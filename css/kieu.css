@@ -150,3 +150,9 @@ figure.hinh3d{border:1px solid var(--vien);border-radius:12px;padding:14px;backg
 .m3d .luu-y{border:1px solid var(--vien);border-radius:8px;padding:8px 12px}
 @container (max-width:520px){.m3d{grid-template-columns:minmax(0,1fr)}.m3d canvas{aspect-ratio:1.2}}
 .bdt td{white-space:nowrap}.bdt td.so,.bdt th.so{text-align:center}.bdt td:first-child{font-weight:700}
+
+/* Hình của bài Markdown (VLVC, Phổ): SVG tự mang màu, không dùng kiểu hình của HĐC2 */
+.hinh-md{margin:1.4em 0;background:#fff;border:1px solid var(--vien);border-radius:10px;padding:14px 12px 12px}
+.hinh-md svg,.hinh-md img{display:block;max-width:100%;height:auto;margin:auto}
+.hinh-md figcaption{font:400 .9rem/1.5 var(--ui);color:#55606e;margin-top:10px;padding-top:8px;border-top:1px solid #dde2ea}
+.mo-xem{margin:0 0 1.2em;border:1px solid var(--vien);border-radius:10px;padding:2px 14px;background:var(--mat)}.mo-xem summary{font:600 .95rem var(--ui);color:var(--mau);cursor:pointer;padding:10px 0}

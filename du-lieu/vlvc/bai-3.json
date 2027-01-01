@@ -1,0 +1,746 @@
+{
+ "buoi": 3,
+ "tieuDe": "Hydrat hoá xi măng và xi măng ít clinker",
+ "moDau": "<p>Bản này có đáp án chi tiết sau mỗi bài tập ở mục 8.</p>\n",
+ "phan": [
+  {
+   "so": "p1",
+   "ten": "Mục tiêu bài học",
+   "muc": [
+    {
+     "ma": "p1",
+     "ten": null,
+     "loai": "mo-dau",
+     "html": "<p>Học phần CHEM1458 – Vật liệu vô cơ · Phần 1: Xi măng Portland · Mục 1.7–1.8 của đề cương.</p>\n<p>Sau buổi học, sinh viên có thể:</p>\n<ol>\n<li>Viết phương trình hydrat hoá của C3S, C2S, C3A (có và không có thạch cao), tính lượng nước liên kết, Ca(OH)<sub>2</sub> và thạch cao theo tỉ lệ khối lượng mol.</li>\n<li>Giải thích vai trò của C–S–H, Ca(OH)<sub>2</sub>, ettringit và monosunfat trong đá xi măng; giải thích vì sao thiếu thạch cao thì xi măng ninh kết tức thì.</li>\n<li>Đọc đường nhiệt lượng của hồ xi măng, ước tính độ tăng nhiệt đoạn nhiệt của bê tông khối lớn và đề xuất cách giảm.</li>\n<li>Trình bày phản ứng puzolan, phân biệt tro bay, xỉ lò cao, silica fume, đất sét nung và nêu nguyên lí của xi măng LC3.</li>\n<li>Giải thích ăn mòn sunfat, xâm thực clorua, cacbon hoá và nguyên lí bê tông tự lành; tính lượng CO<sub>2</sub> mà bê tông hấp thụ lại.</li>\n</ol>\n<p><strong>Câu hỏi mở đầu.</strong> Đài móng Landmark 81 dày 8,5 m và hầm Thủ Thiêm dưới sông: bê tông nào chịu được? Một khối phải chịu chính sức nóng do nó sinh ra khi đóng rắn, một khối phải nằm trong nước sông có ion clorua suốt khoảng 100 năm. Cả hai câu trả lời đều nằm trong hoá học của phản ứng giữa xi măng và nước.</p>\n<section class=\"hop cach-lam\"><p class=\"nhan\">Cách học</p>\n<p>Bài này viết để tự học trọn vẹn. Đọc lần lượt từng mục, tự trả lời các ô <strong>Tự kiểm tra</strong> trước khi bấm xem trả lời, rồi che lời giải và làm lại các ví dụ ở mục 7. Kiến thức cần có sẵn: bốn khoáng clinker và kí hiệu hoá xi măng (buổi 1), vai trò của thạch cao khi nghiền xi măng (buổi 2), tính theo phương trình hoá học.</p>\n</section>\n<p>Kí hiệu hoá xi măng dùng như buổi 1: C = CaO, S = SiO<sub>2</sub>, A = Al<sub>2</sub>O<sub>3</sub>, F = Fe<sub>2</sub>O<sub>3</sub>, H = H<sub>2</sub>O, S̄ = SO<sub>3</sub>, C̄ = CO<sub>2</sub>. Vì vậy CH là Ca(OH)<sub>2</sub> và CS̄H2 là thạch cao CaSO<sub>4</sub>·2H<sub>2</sub>O. Khối lượng mol dùng trong bài (g/mol): CaO 56,08; SiO<sub>2</sub> 60,08; Al<sub>2</sub>O<sub>3</sub> 101,96; Fe<sub>2</sub>O<sub>3</sub> 159,69; SO<sub>3</sub> 80,06; H<sub>2</sub>O 18,02; CO<sub>2</sub> 44,01. Từ đó: C3S 228,31; C2S 172,24; C3A 270,19; Ca(OH)<sub>2</sub> 74,10; CaCO<sub>3</sub> 100,09; thạch cao 172,18.</p>\n<p>Trong bài, <strong>hydrat hoá</strong> và <strong>thuỷ hoá</strong> là một: phản ứng của khoáng xi măng với nước tạo ra các hydrat. Hồ xi măng sau khi đã rắn gọi là <strong>đá xi măng</strong>.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "1",
+   "ten": "Hydrat hoá hai khoáng silicat",
+   "muc": [
+    {
+     "ma": "1.1",
+     "ten": "Phương trình phản ứng",
+     "loai": "li-thuyet",
+     "html": "<p>C3S và C2S chiếm khoảng 3/4 clinker. Khi gặp nước, cả hai cho cùng một cặp sản phẩm [6, tr.134–135, tr.159]:</p>\n<ul>\n<li><strong>C–S–H</strong> (canxi silicat hydrat): chất gần như vô định hình, thành phần thay đổi, nên viết có gạch nối để nhắc rằng nó không có công thức cố định.</li>\n<li><strong>Ca(OH)<sub>2</sub></strong> (viết tắt CH, tên khoáng là portlandit): tinh thể hình tấm.</li>\n</ul>\n<p>Phương trình tổng quát của C3S là</p>\n<p>C3S + (3 – x + y)H → CxSHy + (3 – x)CH</p>\n<p>Tỉ lệ mol CaO/SiO<sub>2</sub> (tức x) của C–S–H trong hồ C3S đã rắn đo được từ khoảng 1,4 đến 2,0; giá trị có lẽ đúng nhất là khoảng 1,7 [6, tr.165]. Vì x luôn nhỏ hơn 3 nên hydrat hoá C3S <strong>luôn</strong> giải phóng Ca(OH)<sub>2</sub>.</p>\n<p>Để tính toán, bài này dùng công thức gần đúng C3S2H3 (tức 3CaO·2SiO<sub>2</sub>·3H<sub>2</sub>O, có CaO/SiO<sub>2</sub> = 1,5) cho C–S–H, giống cách sách [6] viết C–S–H trong các phương trình ăn mòn ở chương 6:</p>\n<p>2C3S + 6H → C3S2H3 + 3CH, tức 2(3CaO·SiO<sub>2</sub>) + 6H<sub>2</sub>O → 3CaO·2SiO<sub>2</sub>·3H<sub>2</sub>O + 3Ca(OH)<sub>2</sub></p>\n<p>2C2S + 4H → C3S2H3 + CH, tức 2(2CaO·SiO<sub>2</sub>) + 4H<sub>2</sub>O → 3CaO·2SiO<sub>2</sub>·3H<sub>2</sub>O + Ca(OH)<sub>2</sub></p>\n<p>Hai phương trình khác nhau ở đúng một chỗ: C3S giàu vôi hơn nên thải ra <strong>3 CH</strong>, còn C2S chỉ thải ra <strong>1 CH</strong>.</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">Dễ nhầm</p>\n<p>C3S2H3 chỉ là công thức trung bình để cân bằng phương trình. C–S–H thật không phải một hợp chất có thành phần xác định: tỉ lệ CaO/SiO<sub>2</sub> và lượng nước của nó thay đổi theo điều kiện, và nó không cho vạch nhiễu xạ tia X rõ như một tinh thể [6, tr.135].</p>\n</section>\n<p><strong>Cơ chế.</strong> Ở buổi 1 ta đã biết trong C3S có ion O²⁻ không gắn với silic. Khi gặp nước, O²⁻ nhận proton thành OH⁻, nhóm silicat cũng bị proton hoá rồi tan ra cùng Ca²⁺ [6, tr.162]. Dung dịch sát bề mặt hạt nhanh chóng quá bão hoà đối với C–S–H, nên C–S–H kết tủa ngay trên bề mặt hạt và lớn dần ra khoảng trống chứa nước. Ca(OH)<sub>2</sub> thì kết tinh trong dung dịch thành các tinh thể portlandit lớn, có thể tới vài chục micromet, nằm rải rác trong đá xi măng [6, tr.170]. C2S phản ứng theo cơ chế tương tự nhưng chậm hơn nhiều [6, tr.176].</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 330\" role=\"img\" aria-label=\"Sơ đồ: C3S và C2S cho C–S–H và canxi hiđroxit; C3A với thạch cao cho ettringit rồi monosunfat; C4AF cho sản phẩm tương tự có sắt\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<text x=\"4\" y=\"14\" font-size=\"11\" text-anchor=\"start\" fill=\"#18213a\" font-weight=\"700\">Khoáng + nước</text>\n<text x=\"356\" y=\"14\" font-size=\"11\" text-anchor=\"end\" fill=\"#18213a\" font-weight=\"700\">Sản phẩm hydrat hoá</text>\n<rect x=\"4\" y=\"24\" width=\"96\" height=\"40\" fill=\"#2a78d6\" rx=\"6\"/>\n<text x=\"52\" y=\"41\" font-size=\"11\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\">C3S</text>\n<text x=\"52\" y=\"56\" font-size=\"10\" text-anchor=\"middle\" fill=\"#fff\">nhanh</text>\n<rect x=\"4\" y=\"72\" width=\"96\" height=\"40\" fill=\"#eb6834\" rx=\"6\"/>\n<text x=\"52\" y=\"89\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">C2S</text>\n<text x=\"52\" y=\"104\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">chậm</text>\n<path d=\"M102 40L150 40M144.7 37.1L150 40L144.7 42.9\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M102 96L150 96M144.7 93.1L150 96L144.7 98.9\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M102 50L150 84M147.4 78.6L150 84L144.0 83.3\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M102 86L150 52M144.0 52.7L150 52L147.4 57.4\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<rect x=\"154\" y=\"24\" width=\"202\" height=\"40\" fill=\"#e6ebf8\" rx=\"6\"/>\n<text x=\"255\" y=\"41\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">C–S–H</text>\n<text x=\"255\" y=\"56\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">gel rất mịn, tạo cường độ</text>\n<rect x=\"154\" y=\"72\" width=\"202\" height=\"40\" fill=\"#e6ebf8\" rx=\"6\"/>\n<text x=\"255\" y=\"89\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">Ca(OH)₂</text>\n<text x=\"255\" y=\"104\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">tinh thể, giữ pH trên 12,5</text>\n<path d=\"M4 124L356 124\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<rect x=\"4\" y=\"136\" width=\"96\" height=\"40\" fill=\"#1baf7a\" rx=\"6\"/>\n<text x=\"52\" y=\"153\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">C3A</text>\n<text x=\"52\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\">+ thạch cao</text>\n<path d=\"M102 156L150 156M144.7 153.1L150 156L144.7 158.9\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<rect x=\"154\" y=\"136\" width=\"202\" height=\"40\" fill=\"#e3f4ec\" rx=\"6\"/>\n<text x=\"255\" y=\"153\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">Ettringit (AFt)</text>\n<text x=\"255\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">hình kim, bọc hạt C3A</text>\n<path d=\"M255 178L255 198M257.9 192.7L255 198L252.1 192.7\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"262\" y=\"192\" font-size=\"10\" text-anchor=\"start\" fill=\"#56607a\">khi hết thạch cao</text>\n<rect x=\"154\" y=\"202\" width=\"202\" height=\"40\" fill=\"#e3f4ec\" rx=\"6\"/>\n<text x=\"255\" y=\"219\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">Monosunfat (AFm)</text>\n<text x=\"255\" y=\"234\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">tấm lục giác mỏng</text>\n<rect x=\"4\" y=\"202\" width=\"96\" height=\"40\" fill=\"#f9eae5\" rx=\"6\"/>\n<text x=\"52\" y=\"219\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">C3A</text>\n<text x=\"52\" y=\"234\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">không thạch cao</text>\n<path d=\"M52 244L52 262M54.9 256.7L52 262L49.1 256.7\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<rect x=\"4\" y=\"266\" width=\"172\" height=\"40\" fill=\"#f9eae5\" rx=\"6\"/>\n<text x=\"90\" y=\"283\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">Ninh kết tức thì</text>\n<text x=\"90\" y=\"298\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">C4AH19, C2AH8 tạo ngay</text>\n<rect x=\"184\" y=\"266\" width=\"172\" height=\"40\" fill=\"#4a3aa7\" rx=\"6\"/>\n<text x=\"270\" y=\"283\" font-size=\"11\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\">C4AF</text>\n<text x=\"270\" y=\"298\" font-size=\"10\" text-anchor=\"middle\" fill=\"#fff\">sản phẩm giống C3A, có Fe</text>\n<text x=\"180\" y=\"324\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">Sơ đồ định tính, theo [6], mục 4.12 và 5.2.</text>\n</svg>\n<figcaption><strong>Hình 1.</strong> Khoáng nào cho sản phẩm nào. Hai khoáng silicat cho C–S–H và Ca(OH)<sub>2</sub>; C3A cho sản phẩm khác nhau tuỳ có thạch cao hay không (mục 2).</figcaption></figure>\n"
+    },
+    {
+     "ma": "1.2",
+     "ten": "Nước liên kết và lượng Ca(OH)<sub>2</sub>",
+     "loai": "li-thuyet",
+     "html": "<p>Từ hai phương trình trên, tính được lượng nước đi vào sản phẩm (<strong>nước liên kết hoá học</strong>) và lượng Ca(OH)<sub>2</sub> sinh ra cho mỗi gam khoáng.</p>\n<p>Với C3S: cứ 2 × 228,31 = 456,62 g C3S phản ứng với 6 × 18,02 = 108,12 g nước, tạo 342,46 g C–S–H và 3 × 74,10 = 222,30 g Ca(OH)<sub>2</sub>. Vậy 1 g C3S cần 108,12 : 456,62 = 0,237 g nước và sinh ra 222,30 : 456,62 = 0,487 g Ca(OH)<sub>2</sub>.</p>\n<p>Với C2S: cứ 2 × 172,24 = 344,48 g C2S phản ứng với 4 × 18,02 = 72,08 g nước, tạo 342,46 g C–S–H và 74,10 g Ca(OH)<sub>2</sub>. Vậy 1 g C2S cần 0,209 g nước và sinh ra 0,215 g Ca(OH)<sub>2</sub>.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Cho 1 g khoáng hydrat hoá hoàn toàn</th>\n<th>C3S</th>\n<th>C2S</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Nước liên kết (g)</td>\n<td>0,237</td>\n<td>0,209</td>\n</tr>\n<tr>\n<td>C–S–H tạo ra (g)</td>\n<td>0,750</td>\n<td>0,994</td>\n</tr>\n<tr>\n<td>Ca(OH)<sub>2</sub> tạo ra (g)</td>\n<td>0,487</td>\n<td>0,215</td>\n</tr>\n</tbody>\n</table></div>\n<p>Con số 0,237 g nước cho 1 g C3S khớp với thực nghiệm: một mẫu hồ C3S được đo có lượng nước liên kết 0,235 g trên 1 g chất rắn đã nung [6, tr.165].</p>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">Ghi nhớ</p>\n<p>Cùng 1 g khoáng, C2S cho <strong>nhiều C–S–H hơn</strong> và chỉ bằng khoảng 44% lượng Ca(OH)<sub>2</sub> của C3S. Xi măng nhiều C2S vì vậy rắn chậm nhưng về lâu dài có nhiều “keo” hơn và ít Ca(OH)<sub>2</sub>, là pha dễ bị môi trường tấn công nhất (mục 5).</p>\n</section>\n<div data-cau=\"t3-vd-ch\"></div>\n<section class=\"hop nham-lan\"><p class=\"nhan\">Dễ nhầm</p>\n<p>Nước trộn bê tông luôn nhiều hơn nước liên kết hoá học. Phần nước dư giúp hồ đủ dẻo để đổ, nhưng sau đó nó nằm lại trong các lỗ rỗng mao quản hoặc bay hơi, để lại lỗ rỗng. Vì vậy thêm nước cho “dễ thi công” luôn làm bê tông yếu hơn và dễ thấm hơn.</p>\n</section>\n"
+    },
+    {
+     "ma": "1.3",
+     "ten": "Vì sao C–S–H quyết định cường độ",
+     "loai": "li-thuyet",
+     "html": "<p>Hồ xi măng lúc mới trộn là các hạt xi măng lơ lửng trong nước. Nó thành đá khi khoảng trống chứa nước giữa các hạt được <strong>lấp đầy bằng chất rắn</strong> và các hạt được dính vào nhau. Ba lí do khiến C–S–H đảm nhận việc này:</p>\n<ol>\n<li><strong>Nhiều nhất.</strong> Trong 100 g xi măng của Ví dụ 1, hai khoáng silicat cho khoảng 62 g C–S–H nhưng chỉ 31 g Ca(OH)<sub>2</sub>.</li>\n<li><strong>Mọc đúng chỗ.</strong> C–S–H kết tủa trên bề mặt hạt xi măng rồi lớn dần ra ngoài, nên lớp C–S–H của các hạt cạnh nhau đan vào nhau và khoá các hạt lại. Khi khoảng trống bị lấp dần, phản ứng chậm lại vì ion phải khuếch tán qua lớp sản phẩm [6, tr.163].</li>\n<li><strong>Rất mịn.</strong> C–S–H là gel gồm các hạt cực nhỏ, bề mặt tiếp xúc rất lớn, nên chia khoảng trống thành các lỗ rất nhỏ. Cường độ của đá xi măng phụ thuộc trước hết vào độ rỗng: càng ít lỗ rỗng lớn thì càng bền [6, mục 7.4.2].</li>\n</ol>\n<p>Ca(OH)<sub>2</sub> thì ngược lại: tinh thể lớn, dễ tách lớp, tan được trong nước, nên góp rất ít vào cường độ. Nhưng nó không vô ích: Ca(OH)<sub>2</sub> giữ cho dung dịch trong lỗ rỗng của bê tông có pH trên 12,5, nhờ đó cốt thép không gỉ [6, tr.274]. Nó cũng là “nguyên liệu” cho phản ứng puzolan ở mục 4.</p>\n<p>C3S phản ứng nhanh nên quyết định cường độ trong tháng đầu. Đóng góp của C2S chỉ bắt kịp C3S sau khoảng 90 ngày hydrat hoá [6, tr.306].</p>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">Tự kiểm tra</p>\n<p>Hai mẫu đá xi măng có cùng lượng C–S–H, nhưng mẫu A trộn với nhiều nước hơn mẫu B. Mẫu nào bền hơn? Vì sao?</p>\n<details><summary>Xem trả lời</summary>\n<p>Mẫu B. Lượng “keo” như nhau nhưng mẫu A có khoảng trống ban đầu lớn hơn, nên sau khi rắn còn nhiều lỗ rỗng mao quản hơn. Cường độ và độ kín nước đều giảm khi độ rỗng tăng.</p>\n</details></section>\n"
+    }
+   ]
+  },
+  {
+   "so": "2",
+   "ten": "C3A, thạch cao, ettringit và monosunfat",
+   "muc": [
+    {
+     "ma": "2.1",
+     "ten": "Không có thạch cao: ninh kết tức thì",
+     "loai": "li-thuyet",
+     "html": "<p>C3A là khoáng phản ứng với nước nhanh nhất. Nếu chỉ nghiền clinker rồi trộn với nước, C3A lập tức tạo ra các canxi aluminat hydrat dạng tấm lục giác [6, tr.135]:</p>\n<p>2C3A + 21H → C4AH19 + C2AH8</p>\n<p>Phản ứng toả nhiều nhiệt, các tấm hydrat nối ngay các hạt xi măng với nhau, hồ cứng lại trong vài phút. Hiện tượng này gọi là <strong>ninh kết tức thì</strong> (flash set; buổi 2 gọi là ninh kết tức thời). Nó không đảo ngược được: trộn lại cũng không dẻo trở lại, bê tông không kịp đổ và về sau có cường độ kém [6, tr.135]. Theo thời gian, hai hydrat lục giác này chuyển thành C3AH6 dạng lập phương, là canxi aluminat hydrat duy nhất bền ở nhiệt độ thường [6, tr.176].</p>\n"
+    },
+    {
+     "ma": "2.2",
+     "ten": "Có thạch cao: ettringit (AFt)",
+     "loai": "li-thuyet",
+     "html": "<p>Thạch cao tan vào nước cho ion Ca²⁺ và SO<sub>4</sub>²⁻. Khi có sunfat, C3A không tạo các tấm lục giác nữa mà tạo <strong>ettringit</strong> [6, tr.177]:</p>\n<p>C3A + 3CS̄H2 + 26H → C6AS̄3H32</p>\n<p>tức 3CaO·Al<sub>2</sub>O<sub>3</sub> + 3(CaSO<sub>4</sub>·2H<sub>2</sub>O) + 26H<sub>2</sub>O → 3CaO·Al<sub>2</sub>O<sub>3</sub>·3CaSO<sub>4</sub>·32H<sub>2</sub>O</p>\n<p>Ettringit kết tinh thành hình kim hoặc lăng trụ [6, tr.178]. Sau đợt phản ứng nhanh ban đầu, C3A chậm hẳn lại. Cách giải thích được chấp nhận rộng rãi nhất là ettringit kết tủa thành một lớp trên bề mặt hạt C3A và cản nước tiếp xúc với phần C3A bên trong; cũng có tác giả cho rằng nguyên nhân là ion sunfat hấp phụ lên bề mặt C3A [6, tr.177]. Dù theo cơ chế nào, kết quả là hồ xi măng giữ được độ dẻo trong vài giờ, đủ để trộn, chở và đổ.</p>\n<p>Ettringit thuộc nhóm pha <strong>AFt</strong>: A và F chỉ Al<sub>2</sub>O<sub>3</sub> và Fe<sub>2</sub>O<sub>3</sub>, chữ t (tri) chỉ ba phân tử CaSO<sub>4</sub> trong công thức [6, tr.135].</p>\n<section class=\"hop vi-sao\"><p class=\"nhan\">Vì sao?</p>\n<p><strong>Vì sao một ít thạch cao lại kìm được C3A?</strong> Thạch cao không làm C3A “trơ” đi. Nó đổi sản phẩm: thay vì các tấm hydrat nối liền các hạt xi măng, C3A chỉ tạo một lượng nhỏ ettringit ngay trên bề mặt của chính nó rồi gần như dừng lại. Trong lúc đó C3S mới là khoáng quyết định thời điểm ninh kết.</p>\n</section>\n<p>Tỉ lệ khối lượng: cứ 270,19 g C3A cần 3 × 172,18 = 516,54 g thạch cao để thành ettringit, vậy 1 g C3A cần 1,912 g thạch cao. Xi măng chỉ có 3–5% thạch cao (buổi 1), trong khi C3A chiếm 5–12%. Như vậy thạch cao <strong>không đủ</strong> để biến toàn bộ C3A thành ettringit, và điều này dẫn tới giai đoạn tiếp theo.</p>\n"
+    },
+    {
+     "ma": "2.3",
+     "ten": "Khi hết sunfat: monosunfat (AFm)",
+     "loai": "li-thuyet",
+     "html": "<p>Khi thạch cao đã tan hết và sunfat trong dung dịch cạn dần, phần C3A chưa phản ứng lấy sunfat từ chính ettringit đã tạo ra [6, tr.177]:</p>\n<p>C6AS̄3H32 + 2C3A + 4H → 3C4AS̄H12</p>\n<p>Sản phẩm C4AS̄H12 (3CaO·Al<sub>2</sub>O<sub>3</sub>·CaSO<sub>4</sub>·12H<sub>2</sub>O) gọi là <strong>monosunfat</strong>, kết tinh thành tấm lục giác mỏng [6, tr.178]. Nó thuộc nhóm pha <strong>AFm</strong>, chữ m (mono) chỉ một phân tử CaSO<sub>4</sub> [6, tr.135]. Nếu vẫn còn dư C3A sau khi ettringit đã chuyển hết, phần dư tạo C4AH19 [6, tr.177].</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 232\" role=\"img\" aria-label=\"Sơ đồ định tính: thạch cao giảm dần, ettringit tăng rồi giảm khi hết thạch cao, monosunfat tăng sau đó\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<text x=\"4\" y=\"12\" font-size=\"10\" text-anchor=\"start\" fill=\"#56607a\">Lượng mỗi pha</text>\n<path d=\"M30 22L30 170L356 170\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"356\" y=\"184\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">Thời gian</text>\n<path d=\"M176 26L176 170\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\n<text x=\"176\" y=\"184\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">hết thạch cao</text>\n<path d=\"M30 52C38.3 57.3 63.3 71.3 80 84C96.7 96.7 114.0 113.7 130 128C146.0 142.3 168.3 163.0 176 170\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M30 170C35.0 165.0 46.7 152.3 60 140C73.3 127.7 90.7 108.3 110 96C129.3 83.7 158.7 68.3 176 66C193.3 63.7 199.7 72.7 214 82C228.3 91.3 241.0 110.3 262 122C283.0 133.7 327.0 147.0 340 152\" fill=\"none\" stroke=\"#1baf7a\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M176 170C182.3 166.7 199.7 160.7 214 150C228.3 139.3 241.0 119.3 262 106C283.0 92.7 327.0 76.0 340 70\" fill=\"none\" stroke=\"#4a3aa7\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"40\" y=\"44\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#56607a\" font-weight=\"700\">Thạch cao</text>\n<text x=\"118\" y=\"60\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#11805a\" font-weight=\"700\">Ettringit (AFt)</text>\n<text x=\"266\" y=\"50\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a3aa7\" font-weight=\"700\">Monosunfat</text>\n<text x=\"266\" y=\"62\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a3aa7\" font-weight=\"700\">(AFm)</text>\n<text x=\"4\" y=\"204\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">Còn thạch cao: C3A tạo ettringit. Hết thạch cao: ettringit</text>\n<text x=\"4\" y=\"218\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">phản ứng tiếp với C3A còn lại thành monosunfat.</text>\n<text x=\"356\" y=\"230\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">Sơ đồ định tính, theo [6], mục 5.2.3.</text>\n</svg>\n<figcaption><strong>Hình 2.</strong> Thạch cao, ettringit và monosunfat theo thời gian (sơ đồ định tính). Ettringit đạt cực đại đúng lúc thạch cao vừa hết.</figcaption></figure>\n\n<p>Cộng hai phương trình ở mục 2.2 và 2.3 được phương trình tổng khi toàn bộ C3A thành monosunfat: C3A + CS̄H2 + 10H → C4AS̄H12. Cứ 270,19 g C3A cần 172,18 g thạch cao, vậy 1 g C3A cần 0,637 g thạch cao.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Sản phẩm cuối của C3A</th>\n<th>Thạch cao cần cho 1 g C3A (g)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ettringit (AFt)</td>\n<td>1,912</td>\n</tr>\n<tr>\n<td>Monosunfat (AFm)</td>\n<td>0,637</td>\n</tr>\n</tbody>\n</table></div>\n<p>Xi măng thông thường nằm gần dòng thứ hai: trong đá xi măng Portland đã rắn lâu ngày (không có bột đá vôi), sunfat đã dùng hết và pha chứa sunfat chủ yếu là monosunfat [6, tr.136]. Đây là điểm yếu tiềm ẩn: nếu sau này có sunfat từ bên ngoài thấm vào, monosunfat sẽ quay lại thành ettringit ngay trong bê tông đã cứng (mục 5.1).</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">Dễ nhầm</p>\n<p><strong>Ettringit không phải lúc nào cũng có hại.</strong> Ettringit tạo ra trong những giờ đầu, khi hồ còn dẻo, là có lợi vì nó điều chỉnh ninh kết. Ettringit tạo ra <strong>muộn</strong>, trong bê tông đã cứng, mới gây nở và nứt. Cùng một chất, khác thời điểm, khác hậu quả; giống như MgO và CaO tự do ở buổi 1.</p>\n</section>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">Tự kiểm tra</p>\n<p>Vì sao nhà máy không thêm thật nhiều thạch cao để mọi C3A đều thành ettringit cho chắc?</p>\n<details><summary>Xem trả lời</summary>\n<p>Vì khi đó sunfat còn dư sau khi bê tông đã cứng, ettringit tiếp tục hình thành trong khối đã rắn và gây nở, nứt. Do đó tiêu chuẩn giới hạn SO<sub>3</sub> trong xi măng (khoảng 3% theo ASTM C150; 3,5–4,0% theo EN 197-1, buổi 2). Lượng thạch cao tối ưu của từng nhà máy được tìm bằng thực nghiệm, dựa vào thời gian ninh kết và cường độ [6, tr.133].</p>\n</details></section>\n<div data-cau=\"t3-vd-aft\"></div>\n"
+    },
+    {
+     "ma": "2.4",
+     "ten": "Pha ferit C4AF",
+     "loai": "li-thuyet",
+     "html": "<p>Pha ferit cho các sản phẩm tương tự C3A, trong đó một phần Al được thay bằng Fe; khi có thạch cao và vôi nó cũng tạo pha AFt chứa sắt. Tốc độ phản ứng của ferit thay đổi trong khoảng rộng và thường giảm khi hàm lượng Fe tăng [6, tr.179]. Trong tính toán của bài này, C4AF được coi là đóng góp ít vào cường độ và chỉ tính phần nhiệt thuỷ hoá của nó.</p>\n<p><strong>Thêm về bột đá vôi.</strong> Nếu xi măng có bột đá vôi mịn, CaCO<sub>3</sub> phản ứng với phần aluminat tạo monocacbonat (C3A·CaCO<sub>3</sub>·11H<sub>2</sub>O) thay cho monosunfat, và ettringit được giữ lại bền vững [6, tr.135–137]. Chi tiết này là một trong hai chìa khoá của xi măng LC3 ở mục 4.4.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "3",
+   "ten": "Nhiệt thuỷ hoá và bê tông khối lớn",
+   "muc": [
+    {
+     "ma": "3.1",
+     "ten": "Đường nhiệt lượng",
+     "loai": "li-thuyet",
+     "html": "<p>Mọi phản ứng ở mục 1 và 2 đều toả nhiệt. Đặt hồ xi măng vào nhiệt lượng kế đẳng nhiệt và ghi <strong>tốc độ toả nhiệt</strong> (W cho mỗi kg xi măng) theo thời gian, ta được một đường cong có hình dạng đặc trưng. Đây là cách theo dõi phản ứng hydrat hoá phổ biến nhất trong nghiên cứu hiện nay [6, tr.286].</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 278\" role=\"img\" aria-label=\"Sơ đồ định tính tốc độ toả nhiệt của hồ xi măng theo thời gian, chia năm giai đoạn\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<text x=\"4\" y=\"12\" font-size=\"10\" text-anchor=\"start\" fill=\"#56607a\">Tốc độ toả nhiệt</text>\n<path d=\"M34 22L34 186L356 186\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"356\" y=\"214\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">Thời gian (thang không đều)</text>\n<path d=\"M62 26L62 186\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\n<path d=\"M112 26L112 186\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\n<path d=\"M168 26L168 186\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\n<path d=\"M262 26L262 186\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\n<path d=\"M34 40C35.7 49.3 40.0 75.0 44 96C48.0 117.0 50.7 153.3 58 166C65.3 178.7 78.0 173.0 88 172C98.0 171.0 107.7 173.3 118 160C128.3 146.7 141.7 107.0 150 92C158.3 77.0 161.7 71.3 168 70C174.3 68.7 182.0 79.0 188 84C194.0 89.0 199.7 97.0 204 100C208.3 103.0 210.0 99.0 214 102C218.0 105.0 220.0 110.3 228 118C236.0 125.7 250.0 140.3 262 148C274.0 155.7 285.0 160.0 300 164C315.0 168.0 343.3 170.7 352 172L352 186L34 186Z\" fill=\"#2a78d6\" fill-opacity=\"0.12\"/>\n<path d=\"M34 40C35.7 49.3 40.0 75.0 44 96C48.0 117.0 50.7 153.3 58 166C65.3 178.7 78.0 173.0 88 172C98.0 171.0 107.7 173.3 118 160C128.3 146.7 141.7 107.0 150 92C158.3 77.0 161.7 71.3 168 70C174.3 68.7 182.0 79.0 188 84C194.0 89.0 199.7 97.0 204 100C208.3 103.0 210.0 99.0 214 102C218.0 105.0 220.0 110.3 228 118C236.0 125.7 250.0 140.3 262 148C274.0 155.7 285.0 160.0 300 164C315.0 168.0 343.3 170.7 352 172\" fill=\"none\" stroke=\"#2a78d6\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"48\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">I</text>\n<text x=\"87\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">II</text>\n<text x=\"140\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">III</text>\n<text x=\"215\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">IV</text>\n<text x=\"307\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">V</text>\n<text x=\"48\" y=\"199\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#56607a\">phút</text>\n<text x=\"87\" y=\"199\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#56607a\">vài giờ</text>\n<text x=\"140\" y=\"199\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#56607a\">đến 8–12 giờ</text>\n<text x=\"215\" y=\"199\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#56607a\">1–2 ngày</text>\n<text x=\"307\" y=\"199\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#56607a\">nhiều tháng</text>\n<circle cx=\"168\" cy=\"70\" r=\"4\" fill=\"#2a78d6\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"176\" y=\"62\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#18213a\">đỉnh chính: C3S → C–S–H + Ca(OH)₂</text>\n<text x=\"176\" y=\"50\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#56607a\">3,9–4,8 W/kg ở 20 °C [6]</text>\n<path d=\"M240 92L216 100M221.9 101.1L216 100L220.1 95.6\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"243\" y=\"92\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#18213a\">vai: tạo thêm AFt,</text>\n<text x=\"243\" y=\"104\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#18213a\">rồi AFt → AFm</text>\n<text x=\"4\" y=\"232\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">I trước cảm ứng · II cảm ứng (ngủ) · III tăng tốc</text>\n<text x=\"4\" y=\"248\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">IV giảm tốc · V phản ứng chậm do khuếch tán</text>\n<text x=\"4\" y=\"268\" font-size=\"10\" text-anchor=\"start\" fill=\"#56607a\">Sơ đồ định tính; đỉnh chính lấy từ [6], Hình 7.1–7.9.</text>\n</svg>\n<figcaption><strong>Hình 3.</strong> Tốc độ toả nhiệt của hồ xi măng Portland theo thời gian (sơ đồ định tính, trục thời gian không đều). Diện tích dưới đường cong là tổng nhiệt đã toả.</figcaption></figure>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Giai đoạn</th>\n<th>Thời gian điển hình</th>\n<th>Điều xảy ra [6, tr.160, tr.186]</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>I. Trước cảm ứng</td>\n<td>vài phút đầu</td>\n<td>C3S và C3A tan và phản ứng rất nhanh ngay khi gặp nước; ettringit đầu tiên xuất hiện. Đỉnh nhiệt cao nhưng rất ngắn</td>\n</tr>\n<tr>\n<td>II. Cảm ứng (“ngủ”)</td>\n<td>vài giờ</td>\n<td>Phản ứng gần như dừng. Hồ còn dẻo: đây là lúc trộn, chở và đổ bê tông</td>\n</tr>\n<tr>\n<td>III. Tăng tốc</td>\n<td>kết thúc ở đỉnh chính, sau khoảng 5–10 giờ với C3S tinh khiết</td>\n<td>C3S phản ứng mạnh, C–S–H và Ca(OH)<sub>2</sub> hình thành hàng loạt. Hồ ninh kết rồi bắt đầu rắn</td>\n</tr>\n<tr>\n<td>IV. Giảm tốc</td>\n<td>đến vài ngày</td>\n<td>Lớp sản phẩm dày lên, phản ứng chậm dần. Trên sườn xuống thường có một “vai” do ettringit tạo thêm, đôi khi có vai thứ hai do ettringit chuyển thành monosunfat</td>\n</tr>\n<tr>\n<td>V. Chậm, ổn định</td>\n<td>nhiều tháng</td>\n<td>Tốc độ do khuếch tán qua lớp sản phẩm quyết định; phản ứng vẫn đo được sau nhiều tháng</td>\n</tr>\n</tbody>\n</table></div>\n<p>Trong chín đường đo hồ xi măng Portland ở 20 °C, đỉnh chính đạt 3,9–4,8 W/kg sau 7,7–11,7 giờ kể từ lúc trộn [6, Hình 7.1–7.9, tr.286–289].</p>\n<section class=\"hop vi-sao\"><p class=\"nhan\">Vì sao?</p>\n<p><strong>Vì sao có giai đoạn “ngủ”?</strong> Đến nay chưa có câu trả lời thống nhất. Sách [6, tr.162–163] liệt kê bốn giả thuyết: lớp hydrat đầu tiên bọc kín hạt C3S; lớp điện tích kép cản ion; Ca(OH)<sub>2</sub> chậm tạo mầm kết tinh; C–S–H “giai đoạn hai” chậm tạo mầm. Điều chắc chắn là giai đoạn tăng tốc bắt đầu khi C–S–H và Ca(OH)<sub>2</sub> mọc được hàng loạt. Đây là ví dụ về một câu hỏi hoá học còn mở trong một vật liệu rất quen thuộc.</p>\n</section>\n<section class=\"hop cach-lam\"><p class=\"nhan\">Cách học</p>\n<p><strong>Đọc một đường nhiệt lượng</strong></p>\n<ol>\n<li>Tìm đoạn thấp sau đỉnh đầu tiên: đó là giai đoạn cảm ứng. Đoạn này càng dài thì xi măng ninh kết càng chậm.</li>\n<li>Tìm đỉnh chính: chiều cao và thời điểm của nó cho biết C3S phản ứng nhanh hay chậm.</li>\n<li>Tìm “vai” trên sườn xuống: đó là lúc thạch cao vừa hết. Nếu vai xuất hiện trước đỉnh chính thì xi măng thiếu sunfat [6, tr.289].</li>\n<li>Tính diện tích dưới đường cong (W/kg nhân với giây cho J/kg) để có tổng nhiệt đã toả.</li>\n</ol>\n</section>\n"
+    },
+    {
+     "ma": "3.2",
+     "ten": "Nhiệt thuỷ hoá của từng khoáng và của xi măng",
+     "loai": "li-thuyet",
+     "html": "<p>Nhiệt toả ra khi xi măng hydrat hoá hoàn toàn gần bằng tổng nhiệt của các khoáng thành phần [6, tr.186]. Bài này tiếp tục dùng nhiệt thuỷ hoá của buổi 1 (cal/g); đổi sang kJ/kg với 1 cal = 4,184 J.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Khoáng</th>\n<th>Buổi 1 (cal/g)</th>\n<th>Đổi ra (kJ/kg)</th>\n<th>Theo [6, Bảng 5.3, tr.187] (kJ/kg)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>C3S</td>\n<td>120</td>\n<td>502</td>\n<td>520</td>\n</tr>\n<tr>\n<td>C2S</td>\n<td>62</td>\n<td>259</td>\n<td>260</td>\n</tr>\n<tr>\n<td>C3A</td>\n<td>207</td>\n<td>866</td>\n<td>910 (thành C3AH6); 1140 (thành monosunfat); 1670 (thành ettringit)</td>\n</tr>\n<tr>\n<td>C4AF</td>\n<td>100</td>\n<td>418</td>\n<td>420</td>\n</tr>\n</tbody>\n</table></div>\n<p>Hai nguồn khớp nhau với C3S, C2S và C4AF. Riêng C3A, nhiệt toả ra phụ thuộc sản phẩm: tạo ettringit toả nhiều nhiệt gần gấp đôi tạo C3AH6. Vì vậy cách cộng nhiệt theo thành phần khoáng chỉ là ước tính; giá trị tính có thể lệch tới 50 kJ/kg so với giá trị đo [6, tr.290].</p>\n<p>Xi măng của Ví dụ 2 buổi 1 (C3S 54,0%; C2S 21,7%; C3A 8,6%; C4AF 10,3%) toả 106,4 cal/g, tức khoảng 445 kJ/kg, khi hydrat hoá hoàn toàn. Trong thực tế nhiệt này toả ra dần: phần lớn trong những ngày đầu, phần còn lại trong nhiều tháng.</p>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">Ghi nhớ</p>\n<p>Muốn xi măng toả ít nhiệt thì giảm hai khoáng toả nhiều và toả sớm là <strong>C3A</strong> và <strong>C3S</strong>, tăng C2S. Đổi lại, xi măng rắn chậm hơn. Tiêu chuẩn châu Âu EN 197-1 gọi là xi măng ít toả nhiệt (kí hiệu LH) khi nhiệt thuỷ hoá sau 7 ngày không quá 270 J/g [6, tr.492].</p>\n</section>\n"
+    },
+    {
+     "ma": "3.3",
+     "ten": "Độ tăng nhiệt đoạn nhiệt của bê tông khối lớn",
+     "loai": "li-thuyet",
+     "html": "<p>Một viên gạch bê tông mỏng toả nhiệt ra không khí nhanh hơn nhiều so với tốc độ nó sinh nhiệt, nên gần như không nóng lên. Ở giữa một khối dày nhiều mét thì ngược lại: nhiệt sinh ra gần như không thoát được trong những ngày đầu. Trường hợp giới hạn, không mất chút nhiệt nào, gọi là <strong>đoạn nhiệt</strong>. Khi đó toàn bộ nhiệt thuỷ hoá dùng để làm nóng chính khối bê tông:</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">Δ</mi><mi>T</mi><mo>=</mo><mfrac><mrow><mi>Q</mi><mo>×</mo><mi>X</mi></mrow><mrow><mi>ρ</mi><mo>×</mo><mi>c</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\Delta T = \\frac{Q \\times X}{\\rho \\times c}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6833em;\"></span><span class=\"mord\">Δ</span><span class=\"mord mathnormal\" style=\"margin-right:0.1389em;\">T</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.2408em;vertical-align:-0.8804em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.3603em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">ρ</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord mathnormal\">c</span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">Q</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0785em;\">X</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8804em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span></span></div>\n<p>với Q là nhiệt xi măng đã toả (kJ/kg xi măng), X là lượng xi măng trong 1 m³ bê tông (kg/m³), ρ là khối lượng riêng của bê tông (kg/m³) và c là nhiệt dung riêng của bê tông (kJ/(kg·K)).</p>\n<p>Đọc công thức bằng tam suất: 1 m³ bê tông chứa X kg xi măng nên nhận Q × X kJ; để 1 m³ bê tông nóng thêm 1 °C cần ρ × c kJ; vậy nhiệt độ tăng (Q × X) : (ρ × c) độ.</p>\n<p>Trong bài, khi không nói khác thì lấy ρ = 2 400 kg/m³ và c = 1,0 kJ/(kg·K). Đây là <strong>số giả định</strong> tròn, dùng để ước tính; khi thiết kế thật người ta đo nhiệt dung của đúng cấp phối và dùng nhiệt lượng kế đoạn nhiệt [6, tr.289].</p>\n<div data-cau=\"t3-vd-dt\"></div>\n<p><strong>Vì sao nóng lại gây nứt?</strong> Có hai cơ chế.</p>\n<ol>\n<li><strong>Chênh lệch nhiệt độ.</strong> Lõi nóng và nở ra, lớp ngoài nguội hơn và bị lõi kéo căng. Bê tông chịu kéo rất kém, nên lớp ngoài nứt. Về sau, khi cả khối nguội dần và co lại mà bị nền giữ chặt, vết nứt có thể xuyên sâu. Chương 7 của [6, tr.285] mở đầu bằng chính vấn đề này: bê tông mới rắn nguội đi thì co và nứt, nên phải dự đoán và khống chế được độ tăng nhiệt.</li>\n<li><strong>Ettringit muộn do nhiệt.</strong> Nếu bê tông non bị nóng trên khoảng 70 °C, ettringit tạo ra ban đầu bị phá huỷ, sunfat và aluminat bị C–S–H giữ lại. Sau khi bê tông nguội và gặp ẩm, ettringit kết tinh trở lại trong khối đã cứng, gây nở và nứt [6, tr.267].</li>\n</ol>\n"
+    },
+    {
+     "ma": "3.4",
+     "ten": "Các cách giảm nhiệt",
+     "loai": "li-thuyet",
+     "html": "<p>Nhìn lại công thức ΔT: muốn giảm nhiệt độ đỉnh (nhiệt độ lúc đổ cộng ΔT) thì giảm Q, giảm X, giảm nhiệt độ lúc đổ, hoặc cho nhiệt thoát ra dần.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Cách làm</th>\n<th>Tác động vào</th>\n<th>Cơ sở hoá học</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Xi măng ít C3S, ít C3A, nhiều C2S</td>\n<td>Q</td>\n<td>C2S toả nhiệt bằng khoảng một nửa C3S và toả chậm (mục 3.2)</td>\n</tr>\n<tr>\n<td>Thay một phần xi măng bằng tro bay, xỉ lò cao</td>\n<td>Q</td>\n<td>Phụ gia khoáng phản ứng chậm, toả nhiệt muộn (mục 4)</td>\n</tr>\n<tr>\n<td>Giảm lượng chất kết dính trong 1 m³</td>\n<td>X</td>\n<td>Ít xi măng hơn thì ít nhiệt hơn; dùng phụ gia giảm nước để vẫn đạt cường độ</td>\n</tr>\n<tr>\n<td>Dùng nước lạnh, đá lạnh thay một phần nước trộn; làm mát cốt liệu</td>\n<td>nhiệt độ lúc đổ</td>\n<td>Đá tan thu nhiệt, 334 kJ cho mỗi kg</td>\n</tr>\n<tr>\n<td>Chia lớp đổ, để mỗi lớp toả bớt nhiệt rồi mới đổ lớp sau; đặt ống nước làm mát</td>\n<td>nhiệt thoát ra</td>\n<td>Khối mỏng hơn thì không còn gần đoạn nhiệt</td>\n</tr>\n<tr>\n<td>Che phủ, giữ ấm bề mặt</td>\n<td>chênh lệch lõi – mặt</td>\n<td>Mặt ngoài nguội chậm lại nên ít bị kéo căng</td>\n</tr>\n</tbody>\n</table></div>\n<p>Số liệu về xỉ lò cao cho thấy hiệu quả của dòng thứ hai: sau 108 giờ, một xi măng Portland toả 341 J/g, còn năm xi măng chứa 70% xỉ và 30% xi măng Portland chỉ toả 174–242 J/g [6, Bảng 10.11, tr.491].</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 212\" role=\"img\" aria-label=\"Độ tăng nhiệt đoạn nhiệt ước tính của bê tông dùng xi măng Portland và xi măng chứa 70% xỉ lò cao\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<text x=\"4\" y=\"14\" font-size=\"11\" text-anchor=\"start\" fill=\"#18213a\" font-weight=\"700\">Độ tăng nhiệt đoạn nhiệt ước tính (°C)</text>\n<text x=\"8\" y=\"35\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">Xi măng Portland: 341 J/g</text>\n<rect x=\"8\" y=\"40\" width=\"278.4833333333333\" height=\"20\" fill=\"#eb6834\" rx=\"3\"/>\n<text x=\"280.4833333333333\" y=\"54\" font-size=\"11\" text-anchor=\"end\" fill=\"#18213a\" font-weight=\"700\">49,7</text>\n<text x=\"8\" y=\"79\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">70% xỉ, mẫu toả nhiều nhất: 242 J/g</text>\n<rect x=\"8\" y=\"84\" width=\"197.6333333333333\" height=\"20\" fill=\"#2a78d6\" rx=\"3\"/>\n<text x=\"199.6333333333333\" y=\"98\" font-size=\"11\" text-anchor=\"end\" fill=\"#fff\" font-weight=\"700\">35,3</text>\n<text x=\"8\" y=\"123\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">70% xỉ, mẫu toả ít nhất: 174 J/g</text>\n<rect x=\"8\" y=\"128\" width=\"142.1\" height=\"20\" fill=\"#1baf7a\" rx=\"3\"/>\n<text x=\"144.1\" y=\"142\" font-size=\"11\" text-anchor=\"end\" fill=\"#18213a\" font-weight=\"700\">25,4</text>\n<path d=\"M232 26L232 158\" fill=\"none\" stroke=\"#a4442a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\n<text x=\"236\" y=\"166\" font-size=\"10\" text-anchor=\"start\" fill=\"#a4442a\" font-weight=\"700\">40 °C</text>\n<text x=\"4\" y=\"182\" font-size=\"9.8\" text-anchor=\"start\" fill=\"#18213a\">Vạch 40 °C: mức tăng tối đa để đỉnh không quá 70 °C khi đổ ở 30 °C.</text>\n<text x=\"4\" y=\"196\" font-size=\"9.8\" text-anchor=\"start\" fill=\"#56607a\">Nhiệt toả sau 108 giờ lấy từ [6], Bảng 10.11; bê tông giả định</text>\n<text x=\"4\" y=\"208\" font-size=\"9.8\" text-anchor=\"start\" fill=\"#56607a\">350 kg chất kết dính/m³, 2 400 kg/m³, 1,0 kJ/(kg·K).</text>\n</svg>\n<figcaption><strong>Hình 4.</strong> Độ tăng nhiệt đoạn nhiệt ước tính từ nhiệt toả sau 108 giờ của xi măng Portland và xi măng chứa 70% xỉ. Cấp phối bê tông là số giả định của Ví dụ 3.</figcaption></figure>\n<section class=\"hop nham-lan\"><p class=\"nhan\">Dễ nhầm</p>\n<p>Che phủ giữ ấm bề mặt nghe có vẻ ngược đời với một khối đang quá nóng. Nhưng thứ gây nứt sớm là <strong>chênh lệch</strong> nhiệt độ giữa lõi và mặt, nên giữ ấm mặt ngoài làm giảm chênh lệch. Còn nhiệt độ đỉnh của lõi phải được khống chế từ trước bằng cấp phối và nhiệt độ lúc đổ.</p>\n</section>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">Tự kiểm tra</p>\n<p>Đổ liên tục một khối dày 8,5 m và chia thành nhiều lớp mỏng: mỗi cách được gì, mất gì?</p>\n<details><summary>Xem trả lời</summary>\n<p>Đổ liên tục cho khối liền, không có mạch ngừng (chỗ tiếp giáp giữa hai lớp là chỗ yếu và dễ thấm), nhưng lõi gần như đoạn nhiệt nên phải giảm nhiệt bằng cấp phối ít toả nhiệt và bê tông lạnh. Chia lớp cho nhiệt thoát bớt qua mặt mỗi lớp, nhưng kéo dài thời gian thi công và tạo mạch ngừng phải xử lí.</p>\n</details></section>\n"
+    }
+   ]
+  },
+  {
+   "so": "4",
+   "ten": "Phụ gia khoáng và xi măng ít clinker",
+   "muc": [
+    {
+     "ma": "4",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>Buổi 2 đã chỉ ra rằng CO<sub>2</sub> của xi măng sinh ra chủ yếu khi nung clinker, nên cách giảm phát thải nhanh nhất là <strong>dùng ít clinker hơn trong mỗi tấn xi măng</strong>, thay bằng các bột mịn khác có khả năng tạo thêm C–S–H. Các bột này gọi chung là <strong>phụ gia khoáng</strong>. Chúng cũng chính là công cụ giảm nhiệt ở mục 3.4.</p>\n"
+    },
+    {
+     "ma": "4.1",
+     "ten": "Ba kiểu phụ gia khoáng",
+     "loai": "li-thuyet",
+     "html": "<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Kiểu</th>\n<th>Định nghĩa</th>\n<th>Ví dụ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Puzolan</strong></td>\n<td>Tự nó gần như không phản ứng với nước, nhưng phản ứng với Ca(OH)<sub>2</sub> tạo thêm C–S–H [6, tr.137]</td>\n<td>Tro bay, silica fume, puzolan núi lửa, tro trấu, đất sét nung (metakaolin)</td>\n</tr>\n<tr>\n<td><strong>Thuỷ lực tiềm ẩn</strong></td>\n<td>Tự tạo được C–S–H với nước, nhưng chỉ khi môi trường đủ kiềm để “đánh thức” [6, tr.140–141]</td>\n<td>Xỉ lò cao hạt hoá nghiền mịn</td>\n</tr>\n<tr>\n<td><strong>Chất độn mịn</strong></td>\n<td>Phản ứng rất ít; chủ yếu lấp khoảng trống và làm bề mặt cho hydrat kết tủa</td>\n<td>Bột đá vôi</td>\n</tr>\n</tbody>\n</table></div>\n<p>Vài nét về từng loại:</p>\n<ul>\n<li><strong>Tro bay</strong> là bụi thu từ khói nhà máy nhiệt điện đốt than nghiền. Khoáng sét lẫn trong than nóng chảy trong ngọn lửa rồi nguội đột ngột thành các hạt cầu thuỷ tinh giàu SiO<sub>2</sub> và Al<sub>2</sub>O<sub>3</sub> [6, tr.369]. Theo ASTM C618, tro bay loại F có tổng SiO<sub>2</sub> + Al<sub>2</sub>O<sub>3</sub> + Fe<sub>2</sub>O<sub>3</sub> trên 70%; loại C trên 50% và giàu canxi hơn [6, tr.369]. Chỉ phần thuỷ tinh mới phản ứng: một tro bay có khoảng 70% thuỷ tinh chứa 65% SiO<sub>2</sub> thì chỉ khoảng 45% khối lượng của nó là SiO<sub>2</sub> có thể phản ứng [6, tr.139].</li>\n<li><strong>Xỉ lò cao</strong> là phần nóng chảy nổi trên gang trong lò cao, giàu CaO, SiO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub>. Khi được làm nguội thật nhanh bằng tia nước áp lực cao, xỉ đông thành hạt thuỷ tinh (có thể tới khoảng 95% là thuỷ tinh) và mới có hoạt tính [6, tr.141].</li>\n<li><strong>Silica fume</strong> là bụi SiO<sub>2</sub> vô định hình ngưng tụ từ khói lò hồ quang luyện silic và ferosilic. Hạt hình cầu, đường kính trung bình khoảng 0,1 µm, chứa 94–98% SiO<sub>2</sub> (lò luyện silic) hoặc 86–90% SiO<sub>2</sub> (lò ferosilic 75%). Vì rất mịn và gần như toàn SiO<sub>2</sub> hoạt tính, nó phản ứng nhanh và thường chỉ dùng khoảng 10% [6, tr.371].</li>\n<li><strong>Puzolan tự nhiên</strong> là tro, tuf núi lửa chứa thuỷ tinh [6, tr.366]. <strong>Tro trấu</strong> đốt ở nhiệt độ thích hợp chứa trên 80% SiO<sub>2</sub> và cũng có hoạt tính puzolan [6, tr.372].</li>\n<li><strong>Metakaolin</strong> thu được khi nung cao lanh ở khoảng 650–800 °C [6, tr.371]. Đây chính là sản phẩm mất nước cấu trúc của kaolinit đã gặp ở buổi 1: Al<sub>2</sub>O<sub>3</sub>·2SiO<sub>2</sub>·2H<sub>2</sub>O → Al<sub>2</sub>O<sub>3</sub>·2SiO<sub>2</sub> + 2H<sub>2</sub>O.</li>\n</ul>\n<section class=\"hop vi-sao\"><p class=\"nhan\">Vì sao?</p>\n<p><strong>Điểm chung của mọi phụ gia khoáng hoạt tính là thuỷ tinh hoặc chất vô định hình.</strong> Thạch anh trong cát cũng là SiO<sub>2</sub> nhưng gần như trơ, vì tinh thể bền và ít tan. SiO<sub>2</sub> trong thuỷ tinh tro bay hay trong silica fume có cấu trúc mất trật tự, năng lượng cao hơn, nên bị dung dịch kiềm của đá xi măng hoà tan được. Đây cũng là ý “giả bền thì phản ứng được” đã gặp với C3S ở buổi 1.</p>\n</section>\n"
+    },
+    {
+     "ma": "4.2",
+     "ten": "Phản ứng puzolan",
+     "loai": "li-thuyet",
+     "html": "<p>Dung dịch trong lỗ rỗng của đá xi măng rất kiềm. Nó hoà tan dần SiO<sub>2</sub> (và Al<sub>2</sub>O<sub>3</sub>) của thuỷ tinh; silicat tan ra gặp Ca²⁺ và kết tủa thành C–S–H. Với công thức gần đúng của mục 1.1:</p>\n<p>3Ca(OH)<sub>2</sub> + 2SiO<sub>2</sub> → 3CaO·2SiO<sub>2</sub>·3H<sub>2</sub>O, viết gọn là 3CH + 2S → C3S2H3</p>\n<p>Cứ 2 × 60,08 = 120,16 g SiO<sub>2</sub> tiêu thụ 3 × 74,10 = 222,30 g Ca(OH)<sub>2</sub> và tạo 342,46 g C–S–H. Vậy 1 g SiO<sub>2</sub> hoạt tính tiêu thụ 1,85 g Ca(OH)<sub>2</sub>.</p>\n<p>Phản ứng puzolan khác hydrat hoá của clinker ở ba điểm:</p>\n<ol>\n<li><strong>Tiêu thụ Ca(OH)<sub>2</sub></strong> thay vì sinh ra. Lượng portlandit cuối cùng trong đá xi măng có puzolan luôn thấp hơn trong đá xi măng Portland [6, tr.381].</li>\n<li><strong>Chậm.</strong> Phản ứng thường chỉ thấy rõ sau 3–14 ngày kể từ lúc trộn, khi khoảng 70–80% C3S đã phản ứng [6, tr.390]. Với tro bay, sau 90 ngày phản ứng vẫn còn xa mới xong [6, tr.374].</li>\n<li><strong>Phụ thuộc clinker.</strong> Không có Ca(OH)<sub>2</sub> do C3S và C2S sinh ra thì puzolan không có gì để phản ứng. Vì vậy lượng puzolan dùng được có giới hạn.</li>\n</ol>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" role=\"img\" aria-label=\"Lượng canxi hiđroxit trong 1 mét khối bê tông giảm khi thay 10 phần trăm xi măng bằng silica fume, đồng thời có thêm C–S–H\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<text x=\"4\" y=\"14\" font-size=\"11\" text-anchor=\"start\" fill=\"#18213a\" font-weight=\"700\">Trong 1 m³ bê tông có 400 kg chất kết dính (kg)</text>\n<path d=\"M8 176L352 176\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<rect x=\"20\" y=\"52.16\" width=\"64\" height=\"123.84\" fill=\"#98a2b8\" rx=\"3\"/>\n<text x=\"52\" y=\"46.16\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">123,8</text>\n<text x=\"52\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\">Ca(OH)₂,</text>\n<text x=\"52\" y=\"202\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\">không silica fume</text>\n<rect x=\"146\" y=\"134.84526498002663\" width=\"64\" height=\"41.15473501997337\" fill=\"#98a2b8\" rx=\"3\"/>\n<text x=\"178\" y=\"128.84526498002663\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">41,2</text>\n<text x=\"178\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\">Ca(OH)₂ còn lại,</text>\n<text x=\"178\" y=\"202\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\">10% silica fume</text>\n<rect x=\"272\" y=\"67.69873501997337\" width=\"64\" height=\"108.30126498002663\" fill=\"#2a78d6\" rx=\"3\"/>\n<text x=\"304\" y=\"61.69873501997337\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">108,3</text>\n<text x=\"304\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\">C–S–H thêm</text>\n<text x=\"304\" y=\"202\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\">từ silica fume</text>\n<path d=\"M90 120L140 120M134.7 117.1L140 120L134.7 122.9\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"115\" y=\"112\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">– 82,7</text>\n<text x=\"180\" y=\"222\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">3Ca(OH)₂ + 2SiO₂ → 3CaO·2SiO₂·3H₂O (C–S–H)</text>\n<text x=\"180\" y=\"240\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">Số của Ví dụ 4: coi phản ứng hoàn toàn, SiO₂ 95% theo [6].</text>\n</svg>\n<figcaption><strong>Hình 5.</strong> Phản ứng puzolan đổi Ca(OH)<sub>2</sub> thành C–S–H. Số liệu của Ví dụ 4: thay 10% xi măng bằng silica fume.</figcaption></figure>\n<div data-cau=\"t3-vd-puz\"></div>\n<p>Thực tế Ca(OH)<sub>2</sub> hiếm khi hết hẳn. Ngoại suy từ thực nghiệm cho thấy 20–22% silica fume là đủ để kết hợp hết Ca(OH)<sub>2</sub> do xi măng giải phóng, nhưng portlandit vẫn được tìm thấy trong đá xi măng chứa 15% silica fume sau 10 năm [6, tr.403]. Nguyên nhân là phản ứng chậm và ion Ca²⁺ khó di chuyển trong đá xi măng đã đặc chắc. Điều này tốt cho cốt thép, vì pH vẫn được giữ cao.</p>\n"
+    },
+    {
+     "ma": "4.3",
+     "ten": "Phụ gia khoáng đổi tính chất của bê tông thế nào",
+     "loai": "li-thuyet",
+     "html": "<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Tính chất</th>\n<th>Thay đổi khi dùng tro bay, xỉ</th>\n<th>Lí do</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Nhiệt thuỷ hoá những ngày đầu</td>\n<td>Giảm</td>\n<td>Ít clinker hơn; phụ gia phản ứng muộn. Tổng nhiệt của xi măng hỗn hợp trong 2 ngày đầu luôn thấp hơn xi măng Portland [6, tr.391]</td>\n</tr>\n<tr>\n<td>Cường độ sớm</td>\n<td>Giảm</td>\n<td>Cùng lí do. Xi măng chứa tro bay có cường độ sớm và 28 ngày thấp hơn xi măng từ cùng clinker [6, tr.148]</td>\n</tr>\n<tr>\n<td>Cường độ muộn</td>\n<td>Tăng dần, có thể vượt</td>\n<td>C–S–H từ phản ứng puzolan tiếp tục lấp lỗ rỗng sau 28 ngày</td>\n</tr>\n<tr>\n<td>Độ kín, độ bền hoá học</td>\n<td>Tăng</td>\n<td>Ít Ca(OH)<sub>2</sub>, lỗ rỗng nhỏ hơn. Khoảng 25% tro bay cải thiện khả năng chống sunfat và chống clorua thấm [6, tr.148]</td>\n</tr>\n<tr>\n<td>Phát thải CO<sub>2</sub></td>\n<td>Giảm</td>\n<td>Ít clinker hơn trong mỗi tấn xi măng</td>\n</tr>\n</tbody>\n</table></div>\n<p>Cái giá là <strong>thời gian</strong>: bê tông phải được giữ ẩm lâu hơn và đạt cường độ thiết kế muộn hơn. Vì vậy với bê tông nhiều phụ gia khoáng, cường độ thường được quy định ở tuổi muộn hơn 28 ngày.</p>\n<p>Tiêu chuẩn EN 197-1 cho phép lượng phụ gia khoáng khá lớn: xi măng CEM II chứa 6–20% hoặc 21–35% tro bay [6, tr.148]; xi măng puzolan CEM IV chứa 11–55% vật liệu puzolan [6, tr.381]; xi măng xỉ lò cao CEM III/B trong các thí nghiệm ở mục 3.4 chứa 70% xỉ [6, tr.491].</p>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">Tự kiểm tra</p>\n<p>Một nhà thầu muốn tháo ván khuôn sau 2 ngày để kịp tiến độ. Nên chọn bê tông có 40% tro bay hay bê tông xi măng Portland thường? Nếu đó là một đài móng dày 3 m thì câu trả lời có đổi không?</p>\n<details><summary>Xem trả lời</summary>\n<p>Cần tháo khuôn sớm thì cần cường độ sớm: chọn xi măng Portland thường. Với đài móng dày, ưu tiên đổi hẳn: không ai cần tháo khuôn sớm ở đáy móng, còn nhiệt độ trong lõi là mối nguy chính, nên chọn bê tông nhiều tro bay và chấp nhận cường độ lên chậm.</p>\n</details></section>\n"
+    },
+    {
+     "ma": "4.4",
+     "ten": "Xi măng LC3: đất sét nung và đá vôi",
+     "loai": "li-thuyet",
+     "html": "<p>Tro bay và xỉ là phụ phẩm của nhiệt điện than và luyện gang, nên nguồn cung có hạn và phụ thuộc hai ngành đó [6, tr.369]. Đất sét chứa kaolinit và đá vôi thì có ở khắp nơi. <strong>LC3</strong> (Limestone Calcined Clay Cement, xi măng đá vôi – đất sét nung) dùng chính hai nguyên liệu này. Công thức thường được dẫn là LC3-50: 50% clinker, 30% đất sét nung, 15% đá vôi và 5% thạch cao [13].</p>\n<p>LC3 dựa trên hai phản ứng đã gặp trong bài:</p>\n<ol>\n<li><strong>Phản ứng puzolan của metakaolin.</strong> Đất sét nung cho metakaolin Al<sub>2</sub>O<sub>3</sub>·2SiO<sub>2</sub> vô định hình. Nó phản ứng với Ca(OH)<sub>2</sub> tạo C–S–H và các canxi aluminat hydrat [6, tr.378].</li>\n<li><strong>Phản ứng của đá vôi với aluminat.</strong> CaCO<sub>3</sub> kết hợp với phần aluminat (lấy từ cả C3A lẫn metakaolin) tạo các pha cacboaluminat như monocacbonat, đồng thời giữ ettringit bền (mục 2.4) [6, tr.135–137]. Vì metakaolin cấp nhiều Al<sub>2</sub>O<sub>3</sub>, đá vôi trong LC3 không chỉ là chất độn mà thật sự tham gia phản ứng.</li>\n</ol>\n<p>Hai điểm giúp LC3 phát thải thấp:</p>\n<ul>\n<li>Lượng clinker chỉ còn khoảng một nửa. Nếu xi măng Portland chứa 95% clinker thì phát thải CO<sub>2</sub> từ phân huỷ đá vôi giảm theo tỉ lệ: cứ 95 phần clinker phát thải một lượng nào đó, vậy 50 phần chỉ phát thải 50 : 95 = 53% lượng đó, tức giảm khoảng 47%.</li>\n<li>Nung đất sét chỉ làm kaolinit mất <strong>nước</strong>, không thoát CO<sub>2</sub> từ nguyên liệu, và chỉ cần khoảng 650–800 °C thay vì 1450 °C của clinker.</li>\n</ul>\n<section class=\"hop nham-lan\"><p class=\"nhan\">Dễ nhầm</p>\n<p>Đá vôi trong LC3 <strong>không được nung</strong>. Nó được nghiền mịn và trộn vào, nên không phát thải CO<sub>2</sub> như đá vôi đi vào lò clinker. Thứ được nung là đất sét.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "5",
+   "ten": "Độ bền của bê tông trong môi trường xâm thực",
+   "muc": [
+    {
+     "ma": "5",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>Bê tông hỏng trước tuổi thường không phải vì quá tải mà vì hoá học: một chất từ môi trường thấm vào và phản ứng với đá xi măng hoặc với cốt thép. Tuyến phòng thủ đầu tiên luôn là làm bê tông <strong>đặc chắc, ít thấm</strong> (ít nước trộn, bảo dưỡng ẩm tốt); tuyến thứ hai là chọn thành phần hoá của chất kết dính.</p>\n"
+    },
+    {
+     "ma": "5.1",
+     "ten": "Ăn mòn sunfat và ettringit muộn",
+     "loai": "li-thuyet",
+     "html": "<p>Sunfat có trong đất, nước ngầm, nước biển và nước thải. Ion SO<sub>4</sub>²⁻ thấm vào bê tông gây hai phản ứng nối tiếp [6, tr.265]:</p>\n<ol>\n<li>Với Ca(OH)<sub>2</sub>, tạo thạch cao: Ca(OH)<sub>2</sub> + SO<sub>4</sub>²⁻ + 2H<sub>2</sub>O → CaSO<sub>4</sub>·2H<sub>2</sub>O + 2OH⁻. Thể tích chất rắn tăng khoảng 120%.</li>\n<li>Thạch cao vừa tạo ra phản ứng với monosunfat, tạo lại ettringit: C4AS̄H12 + 2CS̄H2 + 16H → C6AS̄3H32. Thể tích chất rắn tăng khoảng 55%.</li>\n</ol>\n<p>Ettringit lần này mọc trong đá đã cứng, không còn chỗ giãn, nên tạo ứng suất bên trong làm bê tông nở, nứt và rã dần. Đó là <strong>ettringit muộn do sunfat từ ngoài vào</strong>. (Ettringit muộn do nhiệt ở mục 3.3 có cùng hậu quả nhưng nguồn sunfat ở ngay trong xi măng.)</p>\n<p>Hai “nguyên liệu” của sự phá huỷ đều do xi măng cung cấp: Ca(OH)<sub>2</sub> (từ C3S) và monosunfat (từ C3A). Do đó:</p>\n<ul>\n<li>Mức độ ăn mòn sunfat gắn với hàm lượng C3A: C3A càng cao, ăn mòn càng nặng [6, tr.265]. Xi măng bền sunfat là xi măng ít C3A (ASTM loại V, C3A ≤ 5%, buổi 1).</li>\n<li>Phụ gia khoáng giúp ích theo hai đường: tiêu thụ Ca(OH)<sub>2</sub> và làm bê tông kín hơn.</li>\n<li>Magie sunfat nguy hiểm hơn các sunfat khác vì còn phân huỷ cả C–S–H, tạo Mg(OH)<sub>2</sub> rất ít tan [6, tr.266].</li>\n</ul>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">Tự kiểm tra</p>\n<p>Ở buổi 1, clinker có p = A/F dưới 0,64 thì không có C3A. Vì sao xi măng từ clinker đó bền sunfat?</p>\n<details><summary>Xem trả lời</summary>\n<p>Không có C3A thì gần như không có monosunfat trong đá xi măng, nên sunfat thấm vào không có gì để biến thành ettringit. Phản ứng tạo thạch cao từ Ca(OH)<sub>2</sub> vẫn có thể xảy ra, vì vậy bê tông vẫn phải đặc chắc.</p>\n</details></section>\n"
+    },
+    {
+     "ma": "5.2",
+     "ten": "Xâm thực clorua trong nước lợ và nước biển",
+     "loai": "li-thuyet",
+     "html": "<p>Nước biển chứa nhiều muối, chủ yếu là NaCl (khoảng 27 000 ppm), cùng MgCl<sub>2</sub>, MgSO<sub>4</sub>, CaSO<sub>4</sub>; ở gần cửa sông các nồng độ này loãng đi nhiều [6, Bảng 6.5, tr.268]. Nước sông vùng chịu ảnh hưởng triều vì vậy là nước lợ: ít muối hơn nước biển nhưng vẫn có clorua và sunfat.</p>\n<p>Dù có sunfat, nước biển phá đá xi măng chậm hơn dự đoán, vì thạch cao và ettringit tan nhiều hơn trong dung dịch clorua nên ít gây nở [6, tr.268]. Mối nguy chính của clorua là <strong>cốt thép</strong>.</p>\n<p><strong>Cốt thép được bảo vệ thế nào.</strong> Trong bê tông lành, dung dịch lỗ rỗng có pH trên 12,5. Ở pH đó, trên mặt thép hình thành một màng oxit sắt rất mỏng (dưới 1 µm) và sít chặt, ngăn oxi và nước tới kim loại. Trạng thái này gọi là <strong>thụ động</strong>. Màng bị phá khi pH xuống dưới khoảng 11,5 [6, tr.274].</p>\n<p><strong>Clorua làm gì.</strong> Ion Cl⁻ phá màng thụ động <strong>ngay cả khi pH còn cao</strong>. Nó tạo phức tan với Fe²⁺; phức này gặp OH⁻ thì kết tủa Fe(OH)<sub>2</sub> và nhả Cl⁻ ra để tiếp tục tấn công [6, tr.274]:</p>\n<p>Fe²⁺ + Cl⁻ → phức sắt–clorua; phức sắt–clorua + 2OH⁻ → Fe(OH)<sub>2</sub> + Cl⁻</p>\n<p>Clorua không bị tiêu thụ, nó đóng vai trò gần như chất xúc tác cho sự gỉ. Gỉ sắt có thể tích lớn hơn thép ban đầu nhiều, nên đẩy vỡ lớp bê tông bảo vệ; vết nứt lại mở đường cho clorua vào nhanh hơn.</p>\n<p>Không có một “ngưỡng clorua” duy nhất để thép bắt đầu gỉ: các giá trị công bố trải từ khoảng 0,02% đến 3,08% khối lượng chất kết dính, tuỳ pH, độ ẩm, loại chất kết dính [6, tr.275]. Vì vậy thiết kế dựa vào việc <strong>làm chậm clorua</strong>:</p>\n<ul>\n<li>Bê tông đặc chắc, ít nước trộn, có silica fume hoặc phụ gia khoáng khác để giảm độ thấm [6, tr.275].</li>\n<li>Lớp bê tông bảo vệ cốt thép đủ dày: tối thiểu 50 mm thường được coi là đủ cho bê tông trong nước biển, vùng nhiệt đới nên dày hơn [6, tr.275].</li>\n<li>Giữ bê tông không nứt: vết nứt là đường tắt của clorua.</li>\n</ul>\n<p>Clorua thấm vào bằng khuếch tán. Với một lớp bê tông đồng nhất, chiều sâu thấm tăng tỉ lệ với căn bậc hai của thời gian, giống cacbon hoá ở mục 5.3. Hệ quả: lớp bảo vệ dày gấp đôi thì thời gian bảo vệ dài gấp <strong>bốn</strong>.</p>\n<section class=\"hop vi-sao\"><p class=\"nhan\">Vì sao?</p>\n<p><strong>C3A: kẻ xấu với sunfat, người tốt với clorua.</strong> Các pha aluminat hydrat giữ được clorua trong một muối kép (canxi cloroaluminat hydrat), nên clorua đó không còn tự do để tới cốt thép. Xi măng bền sunfat có ít C3A nên giữ clorua kém hơn [6, tr.412]. Trong nước lợ có cả sunfat lẫn clorua, lời giải hợp lí không phải là đẩy C3A về 0 mà là dùng phụ gia khoáng: tro bay, xỉ, metakaolin vừa giàu aluminat để giữ clorua [6, tr.412], vừa làm bê tông kín và ít Ca(OH)<sub>2</sub>.</p>\n</section>\n<div data-cau=\"t3-vd-cl\"></div>\n"
+    },
+    {
+     "ma": "5.3",
+     "ten": "Cacbon hoá và lượng CO<sub>2</sub> bê tông hấp thụ lại",
+     "loai": "li-thuyet",
+     "html": "<p>CO<sub>2</sub> của không khí khuếch tán vào lỗ rỗng, tan trong nước lỗ rỗng và phản ứng với Ca(OH)<sub>2</sub>:</p>\n<p>Ca(OH)<sub>2</sub> + CO<sub>2</sub> → CaCO<sub>3</sub> + H<sub>2</sub>O</p>\n<p>Phản ứng này có hai mặt.</p>\n<ul>\n<li><strong>Mặt hại.</strong> Ca(OH)<sub>2</sub> bị tiêu thụ nên pH giảm. Khi vùng cacbon hoá chạm tới cốt thép, màng thụ động mất và thép có thể gỉ nếu có đủ oxi và ẩm [6, tr.274].</li>\n<li><strong>Mặt lợi.</strong> CaCO<sub>3</sub> lấp lỗ rỗng, làm lớp bề mặt chắc hơn [6, tr.279]. Và bê tông lấy lại một phần CO<sub>2</sub> đã thải ra khi nung đá vôi: phản ứng trên chính là chiều ngược của CaCO<sub>3</sub> → CaO + CO<sub>2</sub> cộng với CaO + H<sub>2</sub>O → Ca(OH)<sub>2</sub>.</li>\n</ul>\n<p>Trong bê tông không nứt, CO<sub>2</sub> thấm vào bằng khuếch tán, nên chiều sâu cacbon hoá x tỉ lệ với căn bậc hai của thời gian t [6, tr.274]:</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>x</mi><mo>=</mo><mi>k</mi><msqrt><mi>t</mi></msqrt></mrow><annotation encoding=\"application/x-tex\">x = k\\sqrt{t}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:1.04em;vertical-align:-0.0986em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0315em;\">k</span><span class=\"mord sqrt\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.9414em;\"><span class=\"svg-align\" style=\"top:-3em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\" style=\"padding-left:0.833em;\"><span class=\"mord mathnormal\">t</span></span></span><span style=\"top:-2.9014em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"hide-tail\" style=\"min-width:0.853em;height:1.08em;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400em\" height=\"1.08em\" viewBox=\"0 0 400000 1080\" preserveAspectRatio=\"xMinYMin slice\"><path d=\"M95,702\nc-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14\nc0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54\nc44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10\ns173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429\nc69,-144,104.5,-217.7,106.5,-221\nl0 -0\nc5.3,-9.3,12,-14,20,-14\nH400000v40H845.2724\ns-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7\nc-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z\nM834 80h400000v40h-400000z\"/></svg></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.0986em;\"><span></span></span></span></span></span></span></span></span></span></div>\n<p>Hệ số k phụ thuộc chất lượng bê tông và độ ẩm; bê tông càng đặc chắc thì k càng nhỏ. Với bê tông ít nước trộn và được bảo dưỡng tốt, vùng cacbon hoá khó vào sâu quá 25 mm, nên lớp bảo vệ 25–38 mm thường là đủ khi không có clorua [6, tr.274]. Vết nứt rộng hơn khoảng 0,5 mm làm CO<sub>2</sub> vào nhanh hơn [6, tr.274].</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"Chiều sâu cacbon hoá tăng theo căn bậc hai của thời gian; với hệ số 3 mm trên căn năm, lớp bảo vệ 30 mm bị cacbon hoá hết sau 100 năm\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<text x=\"4\" y=\"12\" font-size=\"10\" text-anchor=\"start\" fill=\"#56607a\">Chiều sâu cacbon hoá (mm)</text>\n<path d=\"M40 176L340 176\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"34\" y=\"180\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">0</text>\n<path d=\"M40 140L340 140\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"34\" y=\"144\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">10</text>\n<path d=\"M40 104L340 104\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"34\" y=\"108\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">20</text>\n<path d=\"M40 68L340 68\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"34\" y=\"72\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">30</text>\n<path d=\"M40 32L340 32\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"34\" y=\"36\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">40</text>\n<path d=\"M40 176L40 180\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"40\" y=\"192\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">0</text>\n<path d=\"M115 176L115 180\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"115\" y=\"192\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">25</text>\n<path d=\"M190 176L190 180\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"190\" y=\"192\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">50</text>\n<path d=\"M265 176L265 180\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"265\" y=\"192\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">75</text>\n<path d=\"M340 176L340 180\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"340\" y=\"192\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">100</text>\n<text x=\"340\" y=\"206\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">Thời gian (năm)</text>\n<path d=\"M40 22L40 176L340 176\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M40 68L340 68\" fill=\"none\" stroke=\"#a4442a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\n<text x=\"46\" y=\"63\" font-size=\"10\" text-anchor=\"start\" fill=\"#a4442a\" font-weight=\"700\">cốt thép: lớp bảo vệ 30 mm</text>\n<path d=\"M40 176L46 160.7L52 154.4L58 149.5L64 145.5L70 141.8L76 138.6L82 135.6L88 132.8L94 130.2L100 127.7L106 125.3L112 123.1L118 120.9L124 118.9L130 116.8L136 114.9L142 113L148 111.2L154 109.4L160 107.7L166 106L172 104.4L178 102.8L184 101.2L190 99.6L196 98.1L202 96.6L208 95.2L214 93.7L220 92.3L226 91L232 89.6L238 88.3L244 86.9L250 85.6L256 84.4L262 83.1L268 81.8L274 80.6L280 79.4L286 78.2L292 77L298 75.8L304 74.7L310 73.5L316 72.4L322 71.3L328 70.2L334 69.1L340 68\" fill=\"none\" stroke=\"#2a78d6\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<circle cx=\"88\" cy=\"132.8\" r=\"4\" fill=\"#2a78d6\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"96\" y=\"146.8\" font-size=\"10\" text-anchor=\"start\" fill=\"#18213a\">đo được: 12 mm sau 16 năm</text>\n<circle cx=\"340\" cy=\"68\" r=\"4\" fill=\"#a4442a\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"334\" y=\"84\" font-size=\"10\" text-anchor=\"end\" fill=\"#18213a\" font-weight=\"700\">100 năm</text>\n<text x=\"4\" y=\"222\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">x = k√t với k = 3 mm/√năm (số giả định của Ví dụ 5).</text>\n<text x=\"4\" y=\"236\" font-size=\"10\" text-anchor=\"start\" fill=\"#56607a\">Quy luật căn bậc hai theo [6], tr.274.</text>\n</svg>\n<figcaption><strong>Hình 6.</strong> Chiều sâu cacbon hoá theo thời gian với k = 3 mm/√năm (số giả định của Ví dụ 5). Cacbon hoá nhanh lúc đầu rồi chậm dần.</figcaption></figure>\n\n<p><strong>Bê tông hấp thụ lại bao nhiêu CO<sub>2</sub>?</strong> Cứ 74,10 g Ca(OH)<sub>2</sub> hấp thụ 44,01 g CO<sub>2</sub>, vậy 1 g Ca(OH)<sub>2</sub> hấp thụ 0,594 g CO<sub>2</sub>. Xi măng của Ví dụ 1 cho 31,0 g Ca(OH)<sub>2</sub> trên 100 g xi măng, nên nếu toàn bộ Ca(OH)<sub>2</sub> đó bị cacbon hoá thì 100 g xi măng hấp thụ 31,0 × 44,01 : 74,10 = 18,4 g CO<sub>2</sub>. Trong khi đó clinker chứa 65,5% CaO đã thải 65,5 × 44,01 : 56,08 = 51,4 g CO<sub>2</sub> khi đá vôi phân huỷ. Như vậy, ngay cả khi mọi Ca(OH)<sub>2</sub> đều cacbon hoá, bê tông chỉ lấy lại khoảng 36% lượng CO<sub>2</sub> từ đá vôi; và trong một kết cấu thật, chỉ lớp ngoài cùng dày vài chục milimet kịp cacbon hoá trong tuổi thọ công trình (Ví dụ 5). C–S–H cũng có thể bị cacbon hoá, nhưng bài này chỉ tính phần Ca(OH)<sub>2</sub>.</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">Dễ nhầm</p>\n<p>“Bê tông hấp thụ CO<sub>2</sub>” không có nghĩa là xi măng trung hoà cacbon. Phần hấp thụ lại nhỏ hơn nhiều so với phần đã thải, lại chưa kể CO<sub>2</sub> từ nhiên liệu. Ngoài ra, với bê tông cốt thép, cacbon hoá sâu là điều người thiết kế muốn tránh.</p>\n</section>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">Tự kiểm tra</p>\n<p>Bê tông có nhiều tro bay có ít Ca(OH)<sub>2</sub> hơn. Điều đó làm cacbon hoá chậm đi hay nhanh lên?</p>\n<details><summary>Xem trả lời</summary>\n<p>Có hai tác động ngược chiều. Ít Ca(OH)<sub>2</sub> nghĩa là ít “chất đệm” phải trung hoà, nên cùng một lượng CO<sub>2</sub> sẽ tiến sâu hơn. Nhưng bê tông có tro bay được bảo dưỡng tốt thì kín hơn, CO<sub>2</sub> khuếch tán chậm hơn. Kết quả phụ thuộc vào chất lượng bảo dưỡng: bê tông nhiều phụ gia khoáng mà bảo dưỡng kém thì cacbon hoá nhanh.</p>\n</details></section>\n"
+    },
+    {
+     "ma": "5.4",
+     "ten": "Bê tông tự lành",
+     "loai": "li-thuyet",
+     "html": "<p>Vết nứt nhỏ trong bê tông đôi khi tự kín lại. Có hai kiểu.</p>\n<p><strong>Tự lành tự nhiên.</strong> Trong bê tông luôn còn những hạt xi măng chưa hydrat hoá hết và còn Ca(OH)<sub>2</sub>. Khi vết nứt mở ra và có nước đi qua, hai quá trình đã học ở trên lặp lại ngay trong khe nứt: hạt xi măng còn lại tiếp tục hydrat hoá tạo C–S–H, và Ca(OH)<sub>2</sub> gặp CO<sub>2</sub> tan trong nước tạo CaCO<sub>3</sub> kết tủa trên thành khe. Cách này chỉ bịt được vết nứt hẹp và cần có nước.</p>\n<p><strong>Tự lành chủ động bằng vi khuẩn.</strong> Người ta trộn sẵn vào bê tông các bào tử vi khuẩn (ví dụ <em>Bacillus sphaericus</em>) được bọc trong vi nang hoặc trong hạt đất sét nở, kèm chất dinh dưỡng như canxi lactat. Khi bê tông nứt, vi nang vỡ, nước và oxi đi vào, vi khuẩn hoạt động trở lại, tiêu thụ chất dinh dưỡng và làm CaCO<sub>3</sub> kết tủa lấp khe nứt [6, tr.692]. Với canxi lactat:</p>\n<p>Ca(C<sub>3</sub>H<sub>5</sub>O<sub>3</sub>)<sub>2</sub> + 6O<sub>2</sub> → CaCO<sub>3</sub> + 5CO<sub>2</sub> + 5H<sub>2</sub>O</p>\n<p>CO<sub>2</sub> sinh ra lại gặp Ca(OH)<sub>2</sub> của đá xi măng và tạo thêm CaCO<sub>3</sub>. Vi khuẩn còn tiêu thụ oxi trong khe nứt, là thứ cốt thép cần để gỉ.</p>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">Ghi nhớ</p>\n<p>Tự lành không phải phép màu mà là <strong>kết tủa CaCO<sub>3</sub> và hydrat hoá tiếp</strong> ở đúng chỗ nứt. Cả hai đều cần nước, và đều dùng nguồn canxi có sẵn trong đá xi măng.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "6",
+   "ten": "Trở lại câu hỏi mở đầu",
+   "muc": [
+    {
+     "ma": "6",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>Mục này chỉ dùng các dữ kiện công khai về hai công trình đã ghi trong chương trình môn học; phần còn lại là suy luận hoá học, không phải mô tả cấp phối thật của nhà thầu.</p>\n<p><strong>Đài móng Landmark 81.</strong> Đài móng khoảng 56 × 56 m, dày khoảng 8,5 m, khoảng 17 000 m³ bê tông đổ liên tục một lần. Ở giữa một khối dày như vậy, bê tông gần như đoạn nhiệt. Nếu dùng xi măng Portland thông thường với lượng thông thường, ΔT vào khoảng 50 °C (Ví dụ 3), cộng với nhiệt độ lúc đổ ở xứ nóng thì lõi vượt 70 °C: vừa nứt do chênh lệch nhiệt, vừa có nguy cơ ettringit muộn. Bê tông “chịu được” phải là bê tông <strong>ít toả nhiệt và toả chậm</strong>:</p>\n<ul>\n<li>chất kết dính có phần lớn là tro bay hoặc xỉ lò cao, clinker ít C3A và C3S;</li>\n<li>lượng chất kết dính trong 1 m³ thấp nhất có thể, nhờ phụ gia giảm nước;</li>\n<li>bê tông được làm lạnh trước khi đổ (nước lạnh, đá lạnh), bề mặt được che phủ để lõi và mặt không chênh nhau nhiều.</li>\n</ul>\n<p>Vì đổ liên tục một lần, không dùng được cách chia lớp để thoát nhiệt, nên ba cách trên càng quan trọng.</p>\n<p><strong>Hầm Thủ Thiêm.</strong> Bốn đốt hầm bê tông cốt thép, mỗi đốt nặng khoảng 27 000 tấn, nằm dưới sông Sài Gòn với tuổi thọ thiết kế khoảng 100 năm; bê tông kín nước cấp 30 MPa <strong>ở tuổi 91 ngày</strong>, có màng thép ở đáy và tường. Mỗi chi tiết đều có lí do hoá học:</p>\n<ul>\n<li>Đốt hầm là kết cấu bê tông dày nên cũng gặp bài toán nhiệt của bê tông khối lớn; trong thi công các đốt hầm từng bị nứt, thấm và phải sửa. Vết nứt là đường vào của clorua, nên chống nứt nhiệt cũng là chống ăn mòn.</li>\n<li>Cường độ tính ở 91 ngày thay vì 28 ngày là dấu hiệu của chất kết dính <strong>phát triển cường độ chậm</strong>: loại có nhiều phụ gia khoáng, toả ít nhiệt, về lâu dài đặc chắc và ít Ca(OH)<sub>2</sub>. Đó cũng chính là loại bê tông cản clorua và sunfat tốt (mục 5.1, 5.2).</li>\n<li>“Kín nước” nghĩa là ít nước trộn, lỗ rỗng nhỏ: clorua khuếch tán chậm. Màng thép là lớp ngăn nước bổ sung.</li>\n<li>Với chiều sâu thấm tỉ lệ với căn bậc hai của thời gian, muốn bảo vệ cốt thép 100 năm thì phải đồng thời có hệ số thấm nhỏ và lớp bê tông bảo vệ dày (bài tập 9).</li>\n</ul>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">Ghi nhớ</p>\n<p><strong>Trả lời câu hỏi mở đầu.</strong> Cả hai công trình cần cùng một kiểu bê tông: ít clinker, nhiều phụ gia khoáng, ít nước trộn. Với đài móng, mục đích là toả ít nhiệt và toả chậm. Với hầm dưới sông, mục đích là đá xi măng kín, ít Ca(OH)<sub>2</sub>, giữ được clorua. Cái giá chung là cường độ lên chậm, nên được kiểm tra ở tuổi muộn. Cũng loại bê tông đó phát thải ít CO<sub>2</sub> hơn.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "p8",
+   "ten": "Tóm tắt",
+   "muc": [
+    {
+     "ma": "p8",
+     "ten": null,
+     "loai": "tom-tat",
+     "html": "<ul>\n<li>C3S và C2S cho <strong>C–S–H</strong> (tạo cường độ) và <strong>Ca(OH)<sub>2</sub></strong> (giữ pH cao). Cho 1 g khoáng: C3S liên kết 0,237 g nước và sinh 0,487 g Ca(OH)<sub>2</sub>; C2S liên kết 0,209 g nước và sinh 0,215 g Ca(OH)<sub>2</sub>.</li>\n<li>Không có thạch cao, C3A gây <strong>ninh kết tức thì</strong>. Có thạch cao, C3A tạo <strong>ettringit (AFt)</strong> và chậm lại; khi hết sunfat, ettringit chuyển thành <strong>monosunfat (AFm)</strong>.</li>\n<li>Đường nhiệt lượng có năm giai đoạn: trước cảm ứng, cảm ứng, tăng tốc, giảm tốc, chậm ổn định. Đỉnh chính là của C3S.</li>\n<li>Bê tông khối lớn gần như đoạn nhiệt: ΔT = Q × X : (ρ × c). Giảm nhiệt bằng xi măng ít C3S và C3A, phụ gia khoáng, ít chất kết dính, bê tông lạnh, chia lớp đổ. Trên khoảng 70 °C có nguy cơ ettringit muộn.</li>\n<li><strong>Phản ứng puzolan</strong> tiêu thụ Ca(OH)<sub>2</sub> để tạo thêm C–S–H, xảy ra chậm. Tro bay, silica fume, metakaolin là puzolan; xỉ lò cao là chất thuỷ lực tiềm ẩn. <strong>LC3</strong> kết hợp đất sét nung và đá vôi để chỉ cần khoảng 50% clinker.</li>\n<li><strong>Sunfat</strong> biến Ca(OH)<sub>2</sub> thành thạch cao và monosunfat thành ettringit, gây nở; chống bằng xi măng ít C3A và bê tông kín. <strong>Clorua</strong> phá màng thụ động của cốt thép ngay ở pH cao. <strong>Cacbon hoá</strong> tiêu thụ Ca(OH)<sub>2</sub>, tiến sâu theo căn bậc hai của thời gian, và trả lại một phần nhỏ CO<sub>2</sub>.</li>\n<li>Bê tông <strong>tự lành</strong> nhờ hydrat hoá tiếp và kết tủa CaCO<sub>3</sub> trong khe nứt, có thể được tăng cường bằng vi khuẩn.</li>\n</ul>\n"
+    }
+   ]
+  },
+  {
+   "so": "7",
+   "ten": "Ví dụ minh hoạ",
+   "muc": [
+    {
+     "ma": "7",
+     "ten": null,
+     "loai": "vi-du",
+     "html": "<p>Các ví dụ dùng xi măng có thành phần khoáng của Ví dụ 2 buổi 1: C3S 54,0%; C2S 21,7%; C3A 8,6%; C4AF 10,3%. Để đơn giản, coi các con số này là phần trăm trong xi măng.</p>\n"
+    },
+    {
+     "ma": "7.1",
+     "ten": "Ví dụ 1 – Sản phẩm hydrat hoá của hai khoáng silicat",
+     "loai": "vi-du",
+     "html": "<p><strong>Đề.</strong> Tính khối lượng nước liên kết, C–S–H và Ca(OH)<sub>2</sub> tạo ra khi hai khoáng silicat trong 100 g xi măng trên hydrat hoá hoàn toàn. Nếu trộn xi măng với nước theo tỉ lệ nước : xi măng = 0,45 thì bao nhiêu phần nước trộn đi vào sản phẩm của hai khoáng silicat?</p>\n<p><strong>Lời giải.</strong></p>\n<ol>\n<li>C3S: cứ 456,62 g C3S cần 108,12 g nước, vậy 54,0 g cần 54,0 × 108,12 : 456,62 = 12,79 g. Tương tự, Ca(OH)<sub>2</sub> tạo ra 54,0 × 222,30 : 456,62 = 26,29 g và C–S–H 54,0 × 342,46 : 456,62 = 40,50 g.</li>\n<li>C2S: cứ 344,48 g C2S cần 72,08 g nước, vậy 21,7 g cần 21,7 × 72,08 : 344,48 = 4,54 g. Ca(OH)<sub>2</sub> tạo ra 21,7 × 74,10 : 344,48 = 4,67 g và C–S–H 21,7 × 342,46 : 344,48 = 21,57 g.</li>\n<li>Tổng: nước liên kết 12,79 + 4,54 = 17,33 g; Ca(OH)<sub>2</sub> 26,29 + 4,67 = 30,96 g; C–S–H 40,50 + 21,57 = 62,07 g.</li>\n<li>Kiểm tra bảo toàn khối lượng: 54,0 + 21,7 + 17,33 = 93,03 g chất đầu; 62,07 + 30,96 = 93,03 g sản phẩm.</li>\n<li>Nước trộn cho 100 g xi măng là 45 g. Phần đi vào sản phẩm của silicat: 17,33 : 45 = 38,5%.</li>\n</ol>\n<p>Nhận xét: C–S–H nhiều gấp đôi Ca(OH)<sub>2</sub>, và 85% Ca(OH)<sub>2</sub> là do C3S sinh ra. Hơn một nửa nước trộn không đi vào hai sản phẩm này; một phần vào ettringit và monosunfat, phần còn lại nằm trong lỗ rỗng.</p>\n"
+    },
+    {
+     "ma": "7.2",
+     "ten": "Ví dụ 2 – Thạch cao có đủ cho C3A không?",
+     "loai": "vi-du",
+     "html": "<p><strong>Đề.</strong> 100 g xi măng trên chứa 8,6 g C3A và 5,0 g thạch cao CaSO<sub>4</sub>·2H<sub>2</sub>O (số giả định, trong khoảng 3–5% của buổi 1). (a) Tính %SO<sub>3</sub> của xi măng do thạch cao đưa vào. (b) Cần bao nhiêu gam thạch cao để toàn bộ C3A thành ettringit? (c) Với 5,0 g thạch cao, bao nhiêu gam C3A thành ettringit trước khi thạch cao hết? (d) Sản phẩm cuối cùng của C3A là gì?</p>\n<p><strong>Lời giải.</strong></p>\n<p>(a) Cứ 172,18 g thạch cao chứa 80,06 g SO<sub>3</sub>, vậy 5,0 g chứa 5,0 × 80,06 : 172,18 = 2,32 g, tức 2,32% SO<sub>3</sub>. Con số này dưới giới hạn khoảng 3% của ASTM C150.</p>\n<p>(b) Cứ 270,19 g C3A cần 516,54 g thạch cao để thành ettringit, vậy 8,6 g cần 8,6 × 516,54 : 270,19 = 16,4 g. Xi măng chỉ có 5,0 g: thiếu xa.</p>\n<p>(c) Cứ 516,54 g thạch cao phản ứng với 270,19 g C3A, vậy 5,0 g phản ứng với 5,0 × 270,19 : 516,54 = 2,62 g C3A. Khi đó thạch cao hết, còn 8,6 – 2,62 = 5,98 g C3A chưa phản ứng.</p>\n<p>(d) Để toàn bộ C3A thành monosunfat: cứ 270,19 g C3A cần 172,18 g thạch cao, vậy 8,6 g cần 8,6 × 172,18 : 270,19 = 5,48 g. Xi măng có 5,0 g, gần đủ. Vậy sau khi thạch cao hết, ettringit phản ứng với C3A còn lại; sản phẩm cuối chủ yếu là monosunfat, cộng một ít C4AH19 từ phần C3A dư.</p>\n<p>Nhận xét: lượng thạch cao 3–5% không nhằm biến hết C3A thành ettringit. Nó chỉ cần đủ để kìm C3A trong những giờ đầu, cho tới khi C3S đã ninh kết.</p>\n"
+    },
+    {
+     "ma": "7.3",
+     "ten": "Ví dụ 3 – Độ tăng nhiệt trong đài móng",
+     "loai": "vi-du",
+     "html": "<p><strong>Đề.</strong> Một đài móng 17 000 m³ được đổ bằng bê tông có 350 kg chất kết dính trong 1 m³ (số giả định). Lấy ρ = 2 400 kg/m³, c = 1,0 kJ/(kg·K), nhiệt độ bê tông lúc đổ 30 °C (số giả định), coi lõi là đoạn nhiệt trong 108 giờ đầu. Nhiệt toả sau 108 giờ: xi măng Portland 341 J/g; xi măng chứa 70% xỉ lò cao 174 J/g [6, Bảng 10.11]. (a) Tính ΔT và nhiệt độ lõi cho mỗi loại chất kết dính. (b) Tính tổng nhiệt toả ra trong cả đài móng nếu dùng xi măng Portland.</p>\n<p><strong>Lời giải.</strong></p>\n<p>(a) Lưu ý 341 J/g = 341 kJ/kg.</p>\n<ul>\n<li>Xi măng Portland: 1 m³ bê tông nhận 341 × 350 = 119 350 kJ. Cứ 2 400 kJ làm 1 m³ nóng thêm 1 °C, vậy ΔT = 119 350 : 2 400 = 49,7 °C. Nhiệt độ lõi: 30 + 49,7 = 79,7 °C.</li>\n<li>Xi măng 70% xỉ: 174 × 350 = 60 900 kJ; ΔT = 60 900 : 2 400 = 25,4 °C. Nhiệt độ lõi: 30 + 25,4 = 55,4 °C.</li>\n</ul>\n<p>(b) Lượng xi măng: cứ 1 m³ cần 350 kg, vậy 17 000 m³ cần 17 000 × 350 = 5 950 000 kg (5 950 tấn). Nhiệt toả: 5 950 000 × 341 = 2,03 × 10⁹ kJ.</p>\n<p>Nhận xét: với xi măng Portland, lõi vượt mốc 70 °C và chênh với mặt ngoài có thể tới vài chục độ. Xi măng 70% xỉ giảm ΔT gần một nửa. Nếu thêm đá lạnh để hạ nhiệt độ lúc đổ xuống 20 °C thì lõi chỉ còn khoảng 45 °C.</p>\n"
+    },
+    {
+     "ma": "7.4",
+     "ten": "Ví dụ 4 – Silica fume tiêu thụ bao nhiêu Ca(OH)<sub>2</sub>?",
+     "loai": "vi-du",
+     "html": "<p><strong>Đề.</strong> 1 m³ bê tông có 400 kg chất kết dính (số giả định), gồm 90% xi măng của Ví dụ 1 và 10% silica fume chứa 95% SiO<sub>2</sub> [6, tr.371]. Coi xi măng hydrat hoá hoàn toàn và toàn bộ SiO<sub>2</sub> của silica fume phản ứng theo 3CH + 2S → C3S2H3. (a) Tính lượng Ca(OH)<sub>2</sub> còn lại trong 1 m³ bê tông. (b) Tỉ lệ silica fume nào thì vừa đủ tiêu thụ hết Ca(OH)<sub>2</sub>?</p>\n<p><strong>Lời giải.</strong></p>\n<p>(a) Xi măng: 400 × 0,90 = 360 kg. Theo Ví dụ 1, cứ 100 kg xi măng sinh 30,96 kg Ca(OH)<sub>2</sub>, vậy 360 kg sinh 360 × 30,96 : 100 = 111,5 kg.</p>\n<p>Silica fume: 40 kg, chứa 40 × 0,95 = 38,0 kg SiO<sub>2</sub>. Cứ 120,16 kg SiO<sub>2</sub> tiêu thụ 222,30 kg Ca(OH)<sub>2</sub>, vậy 38,0 kg tiêu thụ 38,0 × 222,30 : 120,16 = 70,3 kg.</p>\n<p>Ca(OH)<sub>2</sub> còn lại: 111,5 – 70,3 = 41,2 kg. Nếu không dùng silica fume, 400 kg xi măng sinh 400 × 30,96 : 100 = 123,8 kg. Vậy Ca(OH)<sub>2</sub> giảm còn một phần ba, và có thêm 38,0 × 342,46 : 120,16 = 108,3 kg C–S–H.</p>\n<p>(b) Xét 100 kg chất kết dính có m kg silica fume. Ca(OH)<sub>2</sub> sinh ra: (100 – m) × 0,3096 kg. Ca(OH)<sub>2</sub> bị tiêu thụ: cứ 1 kg silica fume có 0,95 kg SiO<sub>2</sub>, tiêu thụ 0,95 × 222,30 : 120,16 = 1,758 kg, vậy m kg tiêu thụ 1,758m kg. Vừa đủ khi 1,758m = 30,96 – 0,3096m, tức 2,067m = 30,96 và m = 15,0 kg. Tỉ lệ cần là khoảng 15%.</p>\n<p>Nhận xét: kết quả 15% cùng cỡ với số liệu trong [6, tr.403]: 16% ở tỉ lệ nước : xi măng thấp và 20–22% theo ngoại suy thực nghiệm. Con số 20–22% ứng với C–S–H có CaO/SiO<sub>2</sub> chỉ khoảng 1,1; khi đó mỗi SiO<sub>2</sub> giữ ít vôi hơn so với công thức C3S2H3 (CaO/SiO<sub>2</sub> = 1,5) nên cần nhiều silica fume hơn. Thực tế thường chỉ dùng khoảng 10%, nên Ca(OH)<sub>2</sub> vẫn còn để giữ pH.</p>\n"
+    },
+    {
+     "ma": "7.5",
+     "ten": "Ví dụ 5 – Cacbon hoá và CO<sub>2</sub> hấp thụ lại",
+     "loai": "vi-du",
+     "html": "<p><strong>Đề.</strong> Khoan mẫu một bức tường bê tông 16 năm tuổi, đo được chiều sâu cacbon hoá 12 mm (số giả định). Bê tông có 350 kg xi măng của Ví dụ 1 trong 1 m³; clinker của xi măng này chứa 65,5% CaO (buổi 1). (a) Tính hệ số k. (b) Sau bao lâu vùng cacbon hoá chạm tới cốt thép nằm sau lớp bảo vệ 30 mm? (c) Sau 50 năm, 1 m² bề mặt tường đã hấp thụ bao nhiêu CO<sub>2</sub>, nếu toàn bộ Ca(OH)<sub>2</sub> trong vùng cacbon hoá đã phản ứng? (d) So với CO<sub>2</sub> do đá vôi phân huỷ để làm ra lượng xi măng nằm trong lớp đó.</p>\n<p><strong>Lời giải.</strong></p>\n<p>(a) x = k√t nên k = 12 : √16 = 12 : 4 = 3,0 mm/√năm.</p>\n<p>(b) √t = 30 : 3,0 = 10, vậy t = 100 năm.</p>\n<p>(c) Sau 50 năm: x = 3,0 × √50 = 21,2 mm = 0,0212 m. Thể tích lớp cacbon hoá dưới 1 m² bề mặt: 0,0212 m³. Cứ 1 m³ có 350 kg xi măng, vậy lớp này có 0,0212 × 350 = 7,42 kg xi măng. Cứ 100 kg xi măng sinh 30,96 kg Ca(OH)<sub>2</sub>, vậy có 7,42 × 30,96 : 100 = 2,30 kg Ca(OH)<sub>2</sub>. Cứ 74,10 kg Ca(OH)<sub>2</sub> hấp thụ 44,01 kg CO<sub>2</sub>, vậy hấp thụ 2,30 × 44,01 : 74,10 = 1,37 kg CO<sub>2</sub>.</p>\n<p>(d) Cứ 56,08 kg CaO tạo từ đá vôi thì thoát 44,01 kg CO<sub>2</sub>. 7,42 kg xi măng chứa 7,42 × 0,655 = 4,86 kg CaO (coi xi măng như clinker), ứng với 4,86 × 44,01 : 56,08 = 3,82 kg CO<sub>2</sub>. Tỉ lệ hấp thụ lại: 1,37 : 3,82 = 36%.</p>\n<p>Nhận xét: trong lớp đã cacbon hoá, bê tông lấy lại khoảng một phần ba CO<sub>2</sub> từ đá vôi. Nhưng lớp đó chỉ dày 21 mm sau 50 năm; nếu tường dày 300 mm và cacbon hoá từ hai mặt thì phần đã cacbon hoá chỉ là 2 × 21,2 : 300 = 14% bề dày. Tính trên cả bức tường, CO<sub>2</sub> hấp thụ lại chỉ vào khoảng 5% lượng CO<sub>2</sub> từ đá vôi.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "8",
+   "ten": "Bài tập và đáp án",
+   "muc": [
+    {
+     "ma": "8",
+     "ten": null,
+     "loai": "bai-tap",
+     "html": "<p>Dùng khối lượng mol và các phương trình trong bài. Khi không nói khác: bê tông có ρ = 2 400 kg/m³ và c = 1,0 kJ/(kg·K) (số giả định); làm tròn kết quả đến ba chữ số có nghĩa. Mọi số liệu cấp phối, nhiệt độ và số đo hiện trường trong các bài tập là <strong>số giả định</strong> để luyện tính; có thể thay bằng số khác.</p>\n",
+     "bai": [
+      {
+       "id": "t3-b1",
+       "ma": "1",
+       "muc": null,
+       "ten": "",
+       "html": "<p>(a) Viết phương trình hydrat hoá của C2S (dùng công thức gần đúng C3S2H3 cho C–S–H). (b) Tính khối lượng nước liên kết và khối lượng Ca(OH)<sub>2</sub> tạo ra khi 100 g C2S hydrat hoá hoàn toàn. (c) Cùng 100 g, C3S sinh ra lượng Ca(OH)<sub>2</sub> gấp mấy lần C2S? (d) Vì sao xi măng nhiều C2S, ít C3S được ưa dùng cho công trình trong môi trường xâm thực, dù rắn chậm?</p>\n<div data-cau=\"t3-b1-pt\"></div>\n<div data-cau=\"t3-b1-nuoc\"></div>\n<div data-cau=\"t3-b1-ch\"></div>\n<div data-cau=\"t3-b1-ti\"></div>\n<div data-cau=\"t3-b1-gt\"></div>\n",
+       "cau": "t3-b1-gt"
+      },
+      {
+       "id": "t3-b2",
+       "ma": "2",
+       "muc": null,
+       "ten": "",
+       "html": "<p>Trong 100 g một loại xi măng có 11,0 g C3A và 4,0 g thạch cao CaSO<sub>4</sub>·2H<sub>2</sub>O. (a) Tính %SO<sub>3</sub> của xi măng do thạch cao đưa vào. (b) Cần bao nhiêu gam thạch cao để toàn bộ C3A thành ettringit? (c) Cần bao nhiêu gam thạch cao để toàn bộ C3A thành monosunfat? (d) Với 4,0 g thạch cao, nhiều nhất bao nhiêu phần trăm C3A nằm trong monosunfat khi phản ứng kết thúc? Phần C3A còn lại tạo ra gì?</p>\n<div data-cau=\"t3-b2-so3\"></div>\n<div data-cau=\"t3-b2-aft\"></div>\n<div data-cau=\"t3-b2-afm\"></div>\n<div data-cau=\"t3-b2-pt\"></div>\n<div data-cau=\"t3-b2-gt\"></div>\n",
+       "cau": "t3-b2-gt"
+      },
+      {
+       "id": "t3-b3",
+       "ma": "3",
+       "muc": null,
+       "ten": "",
+       "html": "<p>(a) Một mẻ xi măng nghiền thiếu thạch cao do sự cố cấp liệu. Mỗi nhận định sau về mẻ đó đúng hay sai? (b) Ba mẫu hồ của cùng một xi măng được dừng phản ứng ở ba tuổi khác nhau (1 giờ, 1 ngày, 28 ngày) rồi chụp nhiễu xạ tia X. Cường độ tương đối của các vạch (số liệu giả định, định tính) cho trong bảng. Xếp ba mẫu theo tuổi tăng dần. (c) Giải thích cách em nhận ra mẫu 28 ngày.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Mẫu</th>\n<th>Alit</th>\n<th>Thạch cao</th>\n<th>Ettringit</th>\n<th>Monosunfat</th>\n<th>Portlandit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>X</td>\n<td>yếu</td>\n<td>không thấy</td>\n<td>yếu</td>\n<td>rõ</td>\n<td>mạnh</td>\n</tr>\n<tr>\n<td>Y</td>\n<td>rất mạnh</td>\n<td>rõ</td>\n<td>yếu</td>\n<td>không thấy</td>\n<td>không thấy</td>\n</tr>\n<tr>\n<td>Z</td>\n<td>mạnh</td>\n<td>không thấy</td>\n<td>rõ</td>\n<td>không thấy</td>\n<td>rõ</td>\n</tr>\n</tbody>\n</table></div>\n<div data-cau=\"t3-b3-ds\"></div>\n<div data-cau=\"t3-b3-xrd\"></div>\n<div data-cau=\"t3-b3-gt\"></div>\n",
+       "cau": "t3-b3-gt"
+      },
+      {
+       "id": "t3-b4",
+       "ma": "4",
+       "muc": null,
+       "ten": "",
+       "html": "<p>Đo tốc độ toả nhiệt P của một hồ xi măng Portland ở 20 °C bằng nhiệt lượng kế đẳng nhiệt, được bảng sau (số liệu giả định, có dạng như các đường đo trong [6]). Bỏ qua đỉnh đầu tiên trong 2 giờ đầu.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Thời gian (giờ)</th>\n<th>2</th>\n<th>5</th>\n<th>9</th>\n<th>14</th>\n<th>19</th>\n<th>24</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>P (W/kg)</td>\n<td>0,5</td>\n<td>2,0</td>\n<td>4,1</td>\n<td>2,9</td>\n<td>1,7</td>\n<td>1,1</td>\n</tr>\n</tbody>\n</table></div>\n<p>(a) Tính nhiệt toả ra từ giờ thứ 2 đến giờ thứ 24 bằng cách coi P thay đổi tuyến tính giữa hai điểm đo liên tiếp (quy tắc hình thang). (b) Xi măng này toả 445 kJ/kg khi hydrat hoá hoàn toàn. Ước tính phần trăm nhiệt đã toả sau 24 giờ. (c) Thời điểm nào trong bảng gần với lúc hồ ninh kết nhất? (d) Ở giờ thứ 2, hồ đang ở giai đoạn nào và điều đó có ý nghĩa gì với việc thi công?</p>\n<div data-cau=\"t3-b4-q\"></div>\n<div data-cau=\"t3-b4-pt\"></div>\n<div data-cau=\"t3-b4-nk\"></div>\n<div data-cau=\"t3-b4-gt\"></div>\n",
+       "cau": "t3-b4-gt"
+      },
+      {
+       "id": "t3-b5",
+       "ma": "5",
+       "muc": null,
+       "ten": "",
+       "html": "<p>Đài móng Landmark 81 dùng khoảng 17 000 m³ bê tông đổ liên tục một lần. Giả sử mỗi m³ có 350 kg xi măng Portland và 1 kg xi măng toả 350 kJ trong vài ngày đầu; coi lõi đài móng không mất nhiệt. (a) Tính khối lượng xi măng của cả đài móng. (b) Tính độ tăng nhiệt ΔT. (c) Nếu thay 40% khối lượng xi măng bằng tro bay và coi tro bay chưa toả nhiệt đáng kể trong vài ngày đầu, ΔT còn bao nhiêu? (d) Với phương án có tro bay và nhiệt độ bê tông lúc đổ 28 °C, nhiệt độ lõi cao nhất là bao nhiêu? (e) Chênh lệch giữa lõi nóng và mặt ngoài nguội gây ra điều gì, và vì sao giả thiết ở câu (c) cho kết quả hơi lạc quan?</p>\n<div data-cau=\"t3-b5-m\"></div>\n<div data-cau=\"t3-b5-dt\"></div>\n<div data-cau=\"t3-b5-tro\"></div>\n<div data-cau=\"t3-b5-dinh\"></div>\n<div data-cau=\"t3-b5-gt\"></div>\n",
+       "cau": "t3-b5-gt"
+      },
+      {
+       "id": "t3-b6",
+       "ma": "6",
+       "muc": null,
+       "ten": "",
+       "html": "<p>1 m³ bê tông dùng nước trộn ở 30 °C. Người ta thay 60 kg nước trộn bằng 60 kg đá lạnh ở 0 °C. Nhiệt nóng chảy của nước đá là 334 kJ/kg, nhiệt dung riêng của nước là 4,18 kJ/(kg·K); coi nhiệt dung của 1 m³ bê tông vẫn là 2 400 kJ/K. (a) So với khi dùng toàn nước 30 °C, 60 kg đá lấy đi bao nhiêu nhiệt? (b) Nhiệt độ bê tông lúc đổ giảm bao nhiêu độ? (c) Muốn giảm 8,0 °C thì cần thay bao nhiêu kg nước bằng đá? (d) Vì sao hạ nhiệt độ lúc đổ lại có lợi hơn là chỉ đơn giản trừ đi ngần ấy độ ở nhiệt độ đỉnh?</p>\n<div data-cau=\"t3-b6-q\"></div>\n<div data-cau=\"t3-b6-dt\"></div>\n<div data-cau=\"t3-b6-da\"></div>\n<div data-cau=\"t3-b6-gt\"></div>\n",
+       "cau": "t3-b6-gt"
+      },
+      {
+       "id": "t3-b7",
+       "ma": "7",
+       "muc": null,
+       "ten": "",
+       "html": "<p>Theo [6, Bảng 10.11], sau 108 giờ một xi măng Portland toả 341 J/g, còn một xi măng chứa 70% xỉ lò cao toả 223 J/g. Bê tông tường hầm có 380 kg chất kết dính trong 1 m³; coi lõi tường là đoạn nhiệt trong 108 giờ đầu. (a) Tính ΔT cho mỗi loại chất kết dính. (b) Để nhiệt độ lõi không vượt 70 °C, nhiệt độ bê tông lúc đổ tối đa là bao nhiêu với mỗi loại? (c) Bê tông của hầm Thủ Thiêm được quy định cấp 30 MPa ở tuổi 91 ngày. Lí do hợp lí nhất là gì?</p>\n<div data-cau=\"t3-b7-opc\"></div>\n<div data-cau=\"t3-b7-xi\"></div>\n<div data-cau=\"t3-b7-do-opc\"></div>\n<div data-cau=\"t3-b7-do-xi\"></div>\n<div data-cau=\"t3-b7-91\"></div>\n",
+       "cau": "t3-b7-91"
+      },
+      {
+       "id": "t3-b8",
+       "ma": "8",
+       "muc": null,
+       "ten": "",
+       "html": "<p>Một chất kết dính gồm 70% xi măng của Ví dụ 1 (sinh 30,96 g Ca(OH)<sub>2</sub> trên 100 g xi măng khi hydrat hoá hoàn toàn) và 30% tro bay loại F. Theo [6, tr.139], chỉ khoảng 45% khối lượng tro bay là SiO<sub>2</sub> có thể phản ứng. Xét 100 g chất kết dính và phản ứng 3CH + 2S → C3S2H3. (a) Tính lượng Ca(OH)<sub>2</sub> mà xi măng sinh ra. (b) Tính lượng Ca(OH)<sub>2</sub> cần để phản ứng hết SiO<sub>2</sub> hoạt tính của tro bay. (c) Nhiều nhất bao nhiêu phần trăm SiO<sub>2</sub> hoạt tính phản ứng được? (d) Mỗi nhận định sau đúng hay sai?</p>\n<div data-cau=\"t3-b8-co\"></div>\n<div data-cau=\"t3-b8-can\"></div>\n<div data-cau=\"t3-b8-pt\"></div>\n<div data-cau=\"t3-b8-ds\"></div>\n",
+       "cau": "t3-b8-ds"
+      },
+      {
+       "id": "t3-b9",
+       "ma": "9",
+       "muc": null,
+       "ten": "",
+       "html": "<p>Một trụ bê tông cốt thép đứng trong nước sông lợ. Sau 9 năm, khoan mẫu cho thấy clorua với nồng độ đủ gây gỉ thép đã vào sâu 18 mm. Coi chiều sâu này tăng theo x = k√t. (a) Tính k. (b) Cốt thép nằm sau lớp bảo vệ 50 mm; sau bao nhiêu năm kể từ khi xây thì clorua chạm tới cốt thép? (c) Muốn bảo vệ được 100 năm với cùng loại bê tông thì lớp bảo vệ phải dày bao nhiêu? (d) Mỗi nhận định sau đúng hay sai?</p>\n<div data-cau=\"t3-b9-k\"></div>\n<div data-cau=\"t3-b9-t\"></div>\n<div data-cau=\"t3-b9-x\"></div>\n<div data-cau=\"t3-b9-ds\"></div>\n",
+       "cau": "t3-b9-ds"
+      },
+      {
+       "id": "t3-b10",
+       "ma": "10",
+       "muc": null,
+       "ten": "",
+       "html": "<p>Một bức tường bê tông có tổng diện tích bề mặt tiếp xúc không khí 200 m², chứa 40 m³ bê tông với 350 kg xi măng trong 1 m³. Xi măng chứa 63,0% CaO và khi hydrat hoá hoàn toàn sinh 30,96 g Ca(OH)<sub>2</sub> trên 100 g xi măng. Hệ số cacbon hoá k = 4,0 mm/√năm. (a) Tính chiều sâu cacbon hoá sau 25 năm. (b) Tính khối lượng CO<sub>2</sub> bức tường đã hấp thụ sau 25 năm, coi toàn bộ Ca(OH)<sub>2</sub> trong lớp cacbon hoá đã phản ứng. (c) Lượng đó bằng bao nhiêu phần trăm lượng CO<sub>2</sub> do đá vôi phân huỷ khi sản xuất toàn bộ xi măng của bức tường? (d) Trong bê tông tự lành, vi khuẩn oxi hoá canxi lactat: Ca(C<sub>3</sub>H<sub>5</sub>O<sub>3</sub>)<sub>2</sub> + 6O<sub>2</sub> → CaCO<sub>3</sub> + 5CO<sub>2</sub> + 5H<sub>2</sub>O, và toàn bộ CO<sub>2</sub> sinh ra phản ứng tiếp với Ca(OH)<sub>2</sub>. Tính khối lượng CaCO<sub>3</sub> tạo ra từ 1,00 g canxi lactat (M = 218,22 g/mol). (e) Vì sao cacbon hoá vừa có lợi vừa có hại?</p>\n<div data-cau=\"t3-b10-x\"></div>\n<div data-cau=\"t3-b10-co2\"></div>\n<div data-cau=\"t3-b10-pt\"></div>\n<div data-cau=\"t3-b10-lactat\"></div>\n<div data-cau=\"t3-b10-gt\"></div>\n",
+       "cau": "t3-b10-gt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "p11",
+   "ten": "Tài liệu đọc thêm",
+   "muc": [
+    {
+     "ma": "p11",
+     "ten": null,
+     "loai": "tham-khao",
+     "html": "<p>Không bắt buộc. Bài học này đã đủ cho bài tập và phần thi của buổi 3; các tài liệu sau dành cho bạn muốn tìm hiểu sâu.</p>\n<ul>\n<li>[1] Đỗ Quang Minh, Trần Bá Việt (2017). <em>Công nghệ sản xuất xi măng Portland và các chất kết dính vô cơ</em>. NXB ĐHQG TP.HCM, phần về quá trình đóng rắn (từ tr.240).</li>\n<li>[6] <em>Lea's Chemistry of Cement and Concrete</em>, 5th ed. (2019): mục 4.12 và chương 5 (hydrat hoá), chương 6 (độ bền), mục 7.2 (nhiệt thuỷ hoá), chương 9 (puzolan), chương 10 (xỉ lò cao), mục 14.9.7 (tự lành). Số trang dẫn trong bài là số trang in của sách.</li>\n<li>[9] <em>Self-healing Concrete</em> (tài liệu trong thư mục môn học).</li>\n<li>[10] <em>Carbon sequestration of cement-based composites</em> (tài liệu trong thư mục môn học).</li>\n<li>[13] K. Scrivener, F. Martirena, S. Bishnoi, S. Maity (2018). Calcined clay limestone cements (LC3). <em>Cement and Concrete Research</em> 114, 49–56.</li>\n</ul>\n"
+    }
+   ]
+  }
+ ],
+ "cau": {
+  "t3-vd-ch": {
+   "id": "t3-vd-ch",
+   "loai": "tra_loi_ngan",
+   "de": "Thử ngay: 50,0 g C3S hydrat hoá hoàn toàn theo phương trình 2C3S + 6H → C3S2H3 + 3CH. Tính khối lượng Ca(OH)₂ sinh ra.",
+   "dap_an": 24.3,
+   "don_vi": "g",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "Cứ 456,62 g C3S sinh ra 3 × 74,10 = 222,30 g Ca(OH)₂, vậy 50,0 g sinh ra 50,0 × 222,30 : 456,62 = 24,3 g."
+  },
+  "t3-vd-aft": {
+   "id": "t3-vd-aft",
+   "loai": "dung_sai",
+   "de": "Thử ngay: mỗi nhận định sau đúng hay sai?",
+   "y": [
+    "Ettringit thuộc nhóm AFt vì công thức của nó có ba phân tử CaSO₄.",
+    "Thạch cao làm C3A mất hẳn khả năng phản ứng với nước.",
+    "Khi thạch cao hết, ettringit phản ứng với C3A còn lại tạo monosunfat.",
+    "Xi măng không có thạch cao sẽ ninh kết chậm hơn xi măng thường."
+   ],
+   "dap_an": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "giai_thich": [
+    "Đúng: t là tri, ba CaSO₄.",
+    "Thạch cao chỉ đổi sản phẩm thành ettringit và làm C3A chậm lại trong vài giờ.",
+    "Đúng: C6AS̄3H32 + 2C3A + 4H → 3C4AS̄H12.",
+    "Ngược lại: không có thạch cao thì C3A gây ninh kết tức thì."
+   ]
+  },
+  "t3-vd-dt": {
+   "id": "t3-vd-dt",
+   "loai": "tra_loi_ngan",
+   "de": "Thử ngay: bê tông có 300 kg xi măng trong 1 m³; giả sử xi măng toả 280 kJ/kg trong những ngày đầu và không mất nhiệt ra ngoài. Lấy ρ = 2 400 kg/m³, c = 1,0 kJ/(kg·K). Tính độ tăng nhiệt.",
+   "dap_an": 35,
+   "don_vi": "°C",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "1 m³ nhận 280 × 300 = 84 000 kJ. Cứ 2 400 kJ làm 1 m³ nóng thêm 1 °C, vậy tăng 84 000 : 2 400 = 35,0 °C."
+  },
+  "t3-vd-puz": {
+   "id": "t3-vd-puz",
+   "loai": "trac_nghiem",
+   "de": "Thử ngay: so với đá xi măng Portland thường, đá xi măng có 30% tro bay sau một năm khác ở điểm nào?",
+   "phuong_an": [
+    "Nhiều Ca(OH)₂ hơn, ít C–S–H hơn",
+    "Ít Ca(OH)₂ hơn, do phản ứng puzolan",
+    "Không còn C–S–H, chỉ có thuỷ tinh",
+    "Nhiều ettringit hơn, do tro bay có SO₃"
+   ],
+   "dap_an": 1,
+   "giai_thich": "Tro bay vừa thay bớt clinker (ít C3S sinh Ca(OH)₂ hơn) vừa tiêu thụ Ca(OH)₂ để tạo thêm C–S–H."
+  },
+  "t3-vd-cl": {
+   "id": "t3-vd-cl",
+   "loai": "trac_nghiem",
+   "de": "Thử ngay: vì sao clorua nguy hiểm cho cốt thép hơn nhiều chất xâm thực khác?",
+   "phuong_an": [
+    "Nó trung hoà Ca(OH)₂ nên pH giảm mạnh",
+    "Nó phá màng thụ động cả khi pH còn cao",
+    "Nó tạo ettringit làm nứt lớp bảo vệ",
+    "Nó hoà tan C–S–H quanh thanh cốt thép"
+   ],
+   "dap_an": 1,
+   "giai_thich": "Cl⁻ tạo phức tan với Fe²⁺ rồi được nhả ra để tấn công tiếp, nên phá được màng thụ động dù dung dịch lỗ rỗng vẫn rất kiềm."
+  },
+  "t3-b1-pt": {
+   "id": "t3-b1-pt",
+   "loai": "tu_luan",
+   "de": "(a) Viết phương trình hydrat hoá của C2S.",
+   "an": true
+  },
+  "t3-b1-nuoc": {
+   "id": "t3-b1-nuoc",
+   "loai": "tra_loi_ngan",
+   "de": "(b) Nước liên kết khi 100 g C2S hydrat hoá hoàn toàn",
+   "don_vi": "g",
+   "an": true
+  },
+  "t3-b1-ch": {
+   "id": "t3-b1-ch",
+   "loai": "tra_loi_ngan",
+   "de": "Ca(OH)₂ tạo ra từ 100 g C2S",
+   "don_vi": "g",
+   "an": true
+  },
+  "t3-b1-ti": {
+   "id": "t3-b1-ti",
+   "loai": "tra_loi_ngan",
+   "de": "(c) Lượng Ca(OH)₂ từ C3S gấp mấy lần từ C2S (cùng khối lượng khoáng)?",
+   "don_vi": "lần",
+   "an": true
+  },
+  "t3-b1-gt": {
+   "id": "t3-b1-gt",
+   "loai": "tu_luan",
+   "de": "(d) Giải thích vì sao xi măng nhiều C2S hợp với môi trường xâm thực.",
+   "an": true
+  },
+  "t3-b2-so3": {
+   "id": "t3-b2-so3",
+   "loai": "tra_loi_ngan",
+   "de": "(a) %SO₃ do thạch cao đưa vào",
+   "don_vi": "%",
+   "an": true
+  },
+  "t3-b2-aft": {
+   "id": "t3-b2-aft",
+   "loai": "tra_loi_ngan",
+   "de": "(b) Thạch cao cần để toàn bộ C3A thành ettringit",
+   "don_vi": "g",
+   "an": true
+  },
+  "t3-b2-afm": {
+   "id": "t3-b2-afm",
+   "loai": "tra_loi_ngan",
+   "de": "(c) Thạch cao cần để toàn bộ C3A thành monosunfat",
+   "don_vi": "g",
+   "an": true
+  },
+  "t3-b2-pt": {
+   "id": "t3-b2-pt",
+   "loai": "tra_loi_ngan",
+   "de": "(d) Phần trăm C3A nằm trong monosunfat",
+   "don_vi": "%",
+   "an": true
+  },
+  "t3-b2-gt": {
+   "id": "t3-b2-gt",
+   "loai": "tu_luan",
+   "de": "Phần C3A còn lại tạo ra sản phẩm gì?",
+   "an": true
+  },
+  "t3-b3-ds": {
+   "id": "t3-b3-ds",
+   "loai": "dung_sai",
+   "de": "(a) Mẻ xi măng thiếu thạch cao: mỗi nhận định sau đúng hay sai?",
+   "y": [
+    "Hồ xi măng có thể cứng lại chỉ vài phút sau khi trộn.",
+    "Trộn mạnh thêm vài phút thì hồ dẻo trở lại như bình thường.",
+    "Sản phẩm đầu tiên của C3A là các canxi aluminat hydrat dạng tấm.",
+    "Nguyên nhân là C3S phản ứng quá nhanh khi thiếu ion sunfat."
+   ],
+   "an": true
+  },
+  "t3-b3-xrd": {
+   "id": "t3-b3-xrd",
+   "loai": "trac_nghiem",
+   "de": "(b) Thứ tự ba mẫu theo tuổi tăng dần (1 giờ, 1 ngày, 28 ngày)",
+   "phuong_an": [
+    "X, Y, Z",
+    "Y, X, Z",
+    "Y, Z, X",
+    "Z, Y, X"
+   ],
+   "an": true
+  },
+  "t3-b3-gt": {
+   "id": "t3-b3-gt",
+   "loai": "tu_luan",
+   "de": "(c) Giải thích cách nhận ra mẫu 28 ngày.",
+   "an": true
+  },
+  "t3-b4-q": {
+   "id": "t3-b4-q",
+   "loai": "tra_loi_ngan",
+   "de": "(a) Nhiệt toả từ giờ thứ 2 đến giờ thứ 24",
+   "don_vi": "kJ/kg",
+   "an": true
+  },
+  "t3-b4-pt": {
+   "id": "t3-b4-pt",
+   "loai": "tra_loi_ngan",
+   "de": "(b) Phần trăm nhiệt đã toả sau 24 giờ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t3-b4-nk": {
+   "id": "t3-b4-nk",
+   "loai": "trac_nghiem",
+   "de": "(c) Thời điểm gần với lúc hồ ninh kết nhất",
+   "phuong_an": [
+    "Giờ thứ 2, đáy giai đoạn cảm ứng",
+    "Giờ thứ 5, đầu giai đoạn tăng tốc",
+    "Giờ thứ 14, trong giai đoạn giảm tốc",
+    "Giờ thứ 24, cuối giai đoạn giảm tốc"
+   ],
+   "an": true
+  },
+  "t3-b4-gt": {
+   "id": "t3-b4-gt",
+   "loai": "tu_luan",
+   "de": "(d) Hồ ở giai đoạn nào lúc 2 giờ, và ý nghĩa với thi công?",
+   "an": true
+  },
+  "t3-b5-m": {
+   "id": "t3-b5-m",
+   "loai": "tra_loi_ngan",
+   "de": "(a) Khối lượng xi măng của cả đài móng",
+   "don_vi": "tấn",
+   "an": true
+  },
+  "t3-b5-dt": {
+   "id": "t3-b5-dt",
+   "loai": "tra_loi_ngan",
+   "de": "(b) Độ tăng nhiệt khi dùng 100% xi măng Portland",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b5-tro": {
+   "id": "t3-b5-tro",
+   "loai": "tra_loi_ngan",
+   "de": "(c) Độ tăng nhiệt khi thay 40% xi măng bằng tro bay",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b5-dinh": {
+   "id": "t3-b5-dinh",
+   "loai": "tra_loi_ngan",
+   "de": "(d) Nhiệt độ lõi cao nhất của phương án có tro bay",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b5-gt": {
+   "id": "t3-b5-gt",
+   "loai": "tu_luan",
+   "de": "(e) Hậu quả của chênh lệch nhiệt độ lõi – mặt, và vì sao giả thiết ở câu (c) hơi lạc quan?",
+   "an": true
+  },
+  "t3-b6-q": {
+   "id": "t3-b6-q",
+   "loai": "tra_loi_ngan",
+   "de": "(a) Nhiệt mà 60 kg đá lấy đi",
+   "don_vi": "kJ",
+   "an": true
+  },
+  "t3-b6-dt": {
+   "id": "t3-b6-dt",
+   "loai": "tra_loi_ngan",
+   "de": "(b) Độ giảm nhiệt độ bê tông lúc đổ",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b6-da": {
+   "id": "t3-b6-da",
+   "loai": "tra_loi_ngan",
+   "de": "(c) Khối lượng đá cần để giảm 8,0 °C",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t3-b6-gt": {
+   "id": "t3-b6-gt",
+   "loai": "tu_luan",
+   "de": "(d) Vì sao hạ nhiệt độ lúc đổ có lợi hơn mức giảm tính bằng phép trừ?",
+   "an": true
+  },
+  "t3-b7-opc": {
+   "id": "t3-b7-opc",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ΔT với xi măng Portland",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b7-xi": {
+   "id": "t3-b7-xi",
+   "loai": "tra_loi_ngan",
+   "de": "ΔT với xi măng 70% xỉ",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b7-do-opc": {
+   "id": "t3-b7-do-opc",
+   "loai": "tra_loi_ngan",
+   "de": "(b) Nhiệt độ lúc đổ tối đa với xi măng Portland",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b7-do-xi": {
+   "id": "t3-b7-do-xi",
+   "loai": "tra_loi_ngan",
+   "de": "Nhiệt độ lúc đổ tối đa với xi măng 70% xỉ",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b7-91": {
+   "id": "t3-b7-91",
+   "loai": "trac_nghiem",
+   "de": "(c) Vì sao cường độ được quy định ở tuổi 91 ngày thay vì 28 ngày?",
+   "phuong_an": [
+    "Chất kết dính nhiều phụ gia khoáng, rắn chậm",
+    "Bê tông dưới nước không rắn trong 28 ngày đầu",
+    "Thạch cao trong xi măng cần 91 ngày để tan hết",
+    "C3A chỉ bắt đầu tạo cường độ sau 28 ngày"
+   ],
+   "an": true
+  },
+  "t3-b8-co": {
+   "id": "t3-b8-co",
+   "loai": "tra_loi_ngan",
+   "de": "(a) Ca(OH)₂ do xi măng sinh ra",
+   "don_vi": "g",
+   "an": true
+  },
+  "t3-b8-can": {
+   "id": "t3-b8-can",
+   "loai": "tra_loi_ngan",
+   "de": "(b) Ca(OH)₂ cần để phản ứng hết SiO₂ hoạt tính",
+   "don_vi": "g",
+   "an": true
+  },
+  "t3-b8-pt": {
+   "id": "t3-b8-pt",
+   "loai": "tra_loi_ngan",
+   "de": "(c) Phần trăm SiO₂ hoạt tính phản ứng được",
+   "don_vi": "%",
+   "an": true
+  },
+  "t3-b8-ds": {
+   "id": "t3-b8-ds",
+   "loai": "dung_sai",
+   "de": "(d) Mỗi nhận định sau đúng hay sai?",
+   "y": [
+    "Trong LC3, đá vôi được nung cùng đất sét để tạo thêm CaO.",
+    "Xỉ lò cao làm nguội chậm có hoạt tính kém hơn xỉ hạt hoá.",
+    "Silica fume thường dùng với tỉ lệ thấp hơn nhiều so với tro bay.",
+    "Phản ứng puzolan làm lượng Ca(OH)₂ trong đá xi măng tăng lên."
+   ],
+   "an": true
+  },
+  "t3-b9-k": {
+   "id": "t3-b9-k",
+   "loai": "tra_loi_ngan",
+   "de": "(a) Hệ số k",
+   "don_vi": "mm/√năm",
+   "an": true
+  },
+  "t3-b9-t": {
+   "id": "t3-b9-t",
+   "loai": "tra_loi_ngan",
+   "de": "(b) Thời gian để clorua chạm cốt thép sau lớp bảo vệ 50 mm",
+   "don_vi": "năm",
+   "an": true
+  },
+  "t3-b9-x": {
+   "id": "t3-b9-x",
+   "loai": "tra_loi_ngan",
+   "de": "(c) Lớp bảo vệ cần cho 100 năm",
+   "don_vi": "mm",
+   "an": true
+  },
+  "t3-b9-ds": {
+   "id": "t3-b9-ds",
+   "loai": "dung_sai",
+   "de": "(d) Mỗi nhận định sau đúng hay sai?",
+   "y": [
+    "Clorua chỉ làm thép gỉ sau khi pH của bê tông giảm dưới 11,5.",
+    "Xi măng ít C3A giữ được ít clorua hơn xi măng nhiều C3A.",
+    "Sunfat thấm vào biến monosunfat trong đá xi măng thành ettringit.",
+    "Lớp bảo vệ dày gấp đôi thì thời gian bảo vệ dài gấp đôi."
+   ],
+   "an": true
+  },
+  "t3-b10-x": {
+   "id": "t3-b10-x",
+   "loai": "tra_loi_ngan",
+   "de": "(a) Chiều sâu cacbon hoá sau 25 năm",
+   "don_vi": "mm",
+   "an": true
+  },
+  "t3-b10-co2": {
+   "id": "t3-b10-co2",
+   "loai": "tra_loi_ngan",
+   "de": "(b) CO₂ hấp thụ sau 25 năm",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t3-b10-pt": {
+   "id": "t3-b10-pt",
+   "loai": "tra_loi_ngan",
+   "de": "(c) Phần trăm so với CO₂ từ đá vôi của toàn bộ xi măng",
+   "don_vi": "%",
+   "an": true
+  },
+  "t3-b10-lactat": {
+   "id": "t3-b10-lactat",
+   "loai": "tra_loi_ngan",
+   "de": "(d) CaCO₃ tạo ra từ 1,00 g canxi lactat",
+   "don_vi": "g",
+   "an": true
+  },
+  "t3-b10-gt": {
+   "id": "t3-b10-gt",
+   "loai": "tu_luan",
+   "de": "(e) Vì sao cacbon hoá vừa có lợi vừa có hại?",
+   "an": true
+  }
+ }
+}

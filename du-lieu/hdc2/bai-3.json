@@ -1,0 +1,1248 @@
+{
+ "buoi": 3,
+ "tieuDe": "Nguyên lí II, entropy, năng lượng Gibbs: Cái gì đã mất đi?",
+ "moDau": "<p>Tuần 2 kết thúc bằng một điều chưa giải thích được. Trong thí nghiệm của Joule, quả nặng rơi làm quay bánh khuấy và nước ấm lên; toàn bộ công của quả nặng đã thành nội năng của nước. Năng lượng ấy vẫn còn nguyên, đủ để kéo quả nặng lên chỗ cũ. Nhưng chưa ai thấy nước tự nguội đi để nâng quả nặng lên. Nguyên lí I không cấm điều đó. Vậy cái gì cấm, và cái gì đã mất đi khi quả nặng rơi? Tài liệu này đi theo câu hỏi ấy. Mỗi phần kể một chặng của câu chuyện, rút ra lí thuyết, nêu ví dụ có lời giải, rồi đến bài tập để em tự luyện. Bài tập chia bốn mức: mức 1 (áp dụng trực tiếp), mức 2 (kết hợp hai bước), mức 3 (bài toán thực tế), mức 4 (nâng cao, Olympiad).</p><p><strong>Mục tiêu.</strong> Học xong tuần này, em có thể:</p><ol><li>Giải thích vì sao quy tắc &quot;phản ứng tự phát là phản ứng tỏa nhiệt&quot; sai, bằng ví dụ cụ thể.</li><li>Giải thích vì sao entropy được định nghĩa bằng δq<sub>tn</sub>/T, tính ΔS cho chuyển pha, đun nóng và giãn nở đẳng nhiệt của khí lí tưởng, và nối định nghĩa ấy với S = k ln W.</li><li>Dùng entropy giải thích hành vi của sợi dây thun; chỉ ra vì sao &quot;entropy là độ hỗn loạn&quot; chỉ là hình ảnh gần đúng.</li><li>Suy ra ΔG = ΔH − TΔS từ yêu cầu ΔS(vũ trụ) &gt; 0; tính ΔrS°, ΔrG° từ bảng số liệu và tính nhiệt độ đảo chiều.</li><li>Kể lại nghịch lí con quỷ Maxwell và lời giải của Szilard, Landauer, Bennett; tính kT ln 2.</li><li>Phân biệt &quot;tự phát&quot; (nhiệt động) với &quot;xảy ra nhanh&quot; (động học).</li></ol><p><strong>Cách học.</strong> Đọc hết các mục trên web này là đủ cho quiz, bài tập và buổi học. Mỗi mục đi theo thứ tự: câu chuyện, lí thuyết có hình, ví dụ có lời giải, tóm tắt và câu tự kiểm tra, rồi bài tập. Với câu tự kiểm tra, em trả lời trong đầu trước rồi mới mở đáp án. Tuần này cần lại hai thứ của tuần 2: quy ước ΔU = q + w (w là công hệ nhận) và enthalpy ΔH.</p><p><strong>Đọc thêm (khuyến khích, không bắt buộc).</strong> Nguyễn Đình Chi, <em>Hóa học đại cương</em>, chương 11; Petrucci, <em>General Chemistry</em> 11th ed., chương 13; Zumdahl, <em>Chemistry</em> 10th ed., chương 17.</p><p><strong>Hằng số và số liệu dùng trong tài liệu.</strong> R = 8,314 J·mol⁻¹·K⁻¹; k = 1,380649 × 10⁻²³ J/K; N<sub>A</sub> = 6,022 × 10²³ mol⁻¹; ln 2 = 0,693; 1 eV = 1,602 × 10⁻¹⁹ J; 0 °C = 273,15 K; điều kiện chuẩn 25 °C (298,15 K), 1 bar. Các giá trị ΔfH°, ΔfG°, S° lấy từ Phụ lục D của Petrucci, 11th ed.</p><p><strong>Kí hiệu.</strong> ΔS<sub>hệ</sub> là biến thiên entropy của hệ, ΔS<sub>mt</sub> của môi trường, ΔS(vũ trụ) là tổng của hai số ấy. q<sub>tn</sub> là nhiệt trao đổi trên đường thuận nghịch. ΔrH°, ΔrS°, ΔrG° là biến thiên chuẩn của phản ứng, tính cho đúng số mol ghi trong phương trình, đơn vị kJ/mol và J·mol⁻¹·K⁻¹. Nhiều sách và đề bài viết gọn thành ΔH° (kJ), ΔS° (J/K), ΔG° (kJ) cho phương trình đã viết; hai cách viết cho cùng con số.</p>",
+ "phan": [
+  {
+   "so": "1",
+   "ten": "Sợi dây thun và hòn bi: thế nào là tự phát",
+   "muc": [
+    {
+     "ma": "1.1",
+     "ten": "Câu chuyện: hai điều lạ của dây thun và quy tắc &quot;tỏa nhiệt thì tự xảy ra&quot;",
+     "loai": "cau-chuyen",
+     "html": "<p>Năm 1805, John Gough mô tả hai điều lạ của cao su mà ai cũng kiểm tra được bằng môi, nơi da nhạy với nhiệt độ. Kéo một sợi dây thun thật nhanh rồi áp lên môi thì thấy ấm. Giữ căng một lúc cho dây nguội về nhiệt độ phòng rồi thả nhanh thì thấy mát. Năm 1859, Joule đo định lượng và thấy thêm điều thứ ba: treo một vật vào dây thun rồi hơ nóng dây, vật được nâng lên, tức dây co lại. Một dây đồng làm ngược lại tất cả: kéo thì hơi lạnh đi, đốt nóng thì giãn ra. Em thử ngay được hai điều đầu với một sợi dây thun bản to. Hãy ghi nhớ chúng; mục 3 sẽ giải thích bằng một phép đếm.</p><p>Cùng thời với Joule, các nhà hóa học tìm một quy tắc cho biết phản ứng nào tự xảy ra. Giữa thế kỉ 19, Julius Thomsen và Marcellin Berthelot đo nhiệt của hàng nghìn phản ứng và đi đến một quy tắc rất tự nhiên: phản ứng tự xảy ra là phản ứng tỏa nhiệt nhiều nhất, như hòn bi lăn xuống dốc. Quy tắc đúng với phần lớn phản ứng ở nhiệt độ phòng nên được tin dùng nhiều năm.</p><p>Nhưng có những ngoại lệ không bỏ qua được. Nước đá tự tan trong phòng ấm, và để tan nó phải lấy nhiệt. Ammonium nitrate NH₄NO₃ tự tan trong nước và làm nước lạnh hẳn đi; túi chườm lạnh dùng trong thể thao hoạt động nhờ chính quá trình này. Nước trong chậu tự bay hơi dù bay hơi là thu nhiệt. Một quy tắc mà nước đá cũng không tuân theo thì không thể là định luật. Gibbs (1873–1878) và Helmholtz (1882) thay quy tắc Thomsen–Berthelot bằng một tiêu chuẩn khác; đó là đích đến của tuần này, ở mục 5.</p><p>Hình ảnh hòn bi lăn xuống dốc cũng cần xem lại. Hòn bi dừng ở đáy dốc không phải vì &quot;năng lượng thấp thì thích hơn&quot;. Nếu không có ma sát, hòn bi sẽ lăn qua lăn lại mãi và lên được đúng độ cao ban đầu. Nó dừng vì động năng của nó đã chuyển thành chuyển động nhiệt hỗn loạn của vô số phân tử ở mặt dốc và trong không khí, và phần năng lượng đã chia nhỏ ấy không tự gom lại để đẩy hòn bi lên. Năng lượng không mất; nó tản ra. Câu hỏi của Nguyên lí II là: đo mức độ tản ra ấy bằng đại lượng nào?</p>"
+    },
+    {
+     "ma": "1.2",
+     "ten": "Lí thuyết: quá trình tự phát",
+     "loai": "li-thuyet",
+     "html": "<h3>Định nghĩa</h3><p>Một <strong>quá trình tự phát</strong> là quá trình có thể xảy ra mà không cần môi trường liên tục cung cấp công. Khi đã bắt đầu, nó tự đi tiếp. Quá trình theo chiều ngược lại thì <strong>không tự phát</strong>: muốn nó xảy ra, phải có tác động liên tục từ bên ngoài.</p><div class=\"bang\"><table><thead><tr><th>Quá trình tự phát</th><th>Chiều ngược lại (không tự phát)</th></tr></thead><tbody><tr><td>Nhiệt truyền từ cốc nước nóng ra không khí</td><td>Cốc nước nguội tự nóng lên bằng nhiệt của không khí</td></tr><tr><td>Khí tràn vào khoảng chân không</td><td>Khí tự dồn về một nửa bình</td></tr><tr><td>Giọt mực loang đều trong cốc nước</td><td>Mực tự gom lại thành giọt</td></tr><tr><td>Sắt gỉ trong không khí ẩm</td><td>Gỉ sắt tự tách thành sắt và oxygen</td></tr><tr><td>Nước đá tan ở 25 °C</td><td>Nước lỏng tự đông đặc ở 25 °C</td></tr></tbody></table></div><p>Ba điều cần nói rõ về chữ &quot;tự phát&quot;:</p><ul><li><strong>Tự phát không có nghĩa là nhanh.</strong> Gỗ cháy trong không khí là quá trình tự phát, nhưng khúc gỗ nằm yên hàng chục năm nếu không có que diêm. Nhiệt động lực học trả lời câu &quot;có được phép xảy ra không&quot;; câu &quot;bao lâu&quot; là việc của động hóa học (tuần 4).</li><li><strong>Tự phát không có nghĩa là không cần mồi.</strong> Que diêm chỉ giúp phản ứng bắt đầu. Sau đó phản ứng tự nuôi mình, không cần ai cấp công liên tục.</li><li><strong>Không tự phát không có nghĩa là không thể xảy ra.</strong> Tủ lạnh chuyển nhiệt từ ngăn lạnh ra phòng ấm, máy điện phân tách nước thành hydrogen và oxygen. Cả hai đều xảy ra, nhưng chỉ khi còn cắm điện.</li></ul><h3>Dấu của ΔH không quyết định chiều tự phát</h3><div class=\"bang\"><table><thead><tr><th>Quá trình tự phát ở 25 °C, 1 bar</th><th>ΔH (kJ/mol)</th><th>Tỏa hay thu nhiệt</th></tr></thead><tbody><tr><td>CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)</td><td>−890,3</td><td>tỏa</td></tr><tr><td>H₂O(s) → H₂O(l)</td><td>+6,01</td><td>thu</td></tr><tr><td>H₂O(l) → H₂O(g), hơi loãng trong không khí khô</td><td>+44,0</td><td>thu</td></tr><tr><td>NH₄NO₃(s) → NH₄NO₃(aq)</td><td>+25,7</td><td>thu</td></tr><tr><td>Khí lí tưởng giãn vào chân không</td><td>0</td><td>không</td></tr></tbody></table></div><p>Ba dòng giữa là những quá trình thu nhiệt vẫn tự xảy ra. Dòng cuối còn lạ hơn: khí giãn vào chân không không trao đổi nhiệt, không sinh công, nội năng không đổi, mà vẫn chỉ đi một chiều. Vậy phải có một đại lượng khác, không phải năng lượng, quyết định chiều của quá trình.</p><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 1.</strong> NH₄NO₃ tan có ΔH = +25,7 kJ/mol, làm nước lạnh đi, nhưng vẫn tự tan hết dù không khuấy. Năng lượng để &quot;đi lên dốc&quot; lấy ở đâu, và cái gì đẩy quá trình?</p><p><em>Trả lời.</em> Năng lượng lấy từ chính nước, nên nước lạnh đi; năng lượng vẫn bảo toàn. Cái đẩy quá trình là số cách sắp xếp tăng lên khi các ion rời mạng tinh thể để phân tán khắp dung dịch. Mục 5 sẽ tính được con số: phần lợi về entropy (32,4 kJ/mol ở 25 °C) thắng phần thiệt về enthalpy (25,7 kJ/mol).</p></section><div data-cau=\"t3-vd-tuphat\"></div>"
+    },
+    {
+     "ma": "1.3",
+     "ten": "Lí thuyết: thuận nghịch và không thuận nghịch",
+     "loai": "li-thuyet",
+     "html": "<h3>Hai cách nén một khối khí</h3><p>Tuần 2 đã so sánh hai cách nén đẳng nhiệt 1 mol khí lí tưởng ở 298,15 K cho thể tích giảm 10 lần.</p><ul><li><strong>Nén thật chậm</strong>, mỗi lúc áp suất ngoài chỉ nhỉnh hơn áp suất khí một chút: công cần là w = nRT·ln(V₁/V₂) = 8,314 × 298,15 × ln 10 = 5,71 kJ. Đây là công nhỏ nhất có thể.</li><li><strong>Nén một bước</strong> bằng áp suất ngoài không đổi, bằng áp suất cuối: công cần là w = p₂(V₁ − V₂) = 9nRT = 22,3 kJ.</li></ul><p>Cả hai cách đưa khí đến cùng trạng thái cuối, nên ΔU = 0 như nhau và khí thải ra môi trường một lượng nhiệt đúng bằng công nhận vào. Cách một bước tốn thêm 16,6 kJ công, và toàn bộ phần thêm ấy thành nhiệt thải ra môi trường.</p><p>Bây giờ cho khí giãn trở lại. Nếu giãn thật chậm, khí sinh ra đúng 5,71 kJ công và lấy lại đúng 5,71 kJ nhiệt: cả khí lẫn môi trường trở về y như cũ. Con đường nén chậm xóa được hết dấu vết. Con đường nén một bước thì không: 16,6 kJ công đã thành nhiệt trong môi trường, và không có cách nào lấy lại trọn vẹn.</p><h3>Định nghĩa</h3><p><strong>Quá trình thuận nghịch</strong> là quá trình có thể đảo chiều bằng một thay đổi vô cùng nhỏ của điều kiện bên ngoài, sao cho cả hệ lẫn môi trường trở về đúng trạng thái đầu. Trong suốt quá trình, hệ luôn ở sát trạng thái cân bằng với môi trường: áp suất trong và ngoài chỉ chênh nhau vô cùng nhỏ, nhiệt độ trong và ngoài cũng vậy.</p><p><strong>Quá trình không thuận nghịch</strong> là mọi quá trình còn lại: có chênh lệch hữu hạn về áp suất hoặc nhiệt độ, có ma sát, có trộn lẫn, có phản ứng chạy ào ạt. Sau một quá trình không thuận nghịch, có thể đưa hệ về trạng thái cũ, nhưng môi trường sẽ không còn như cũ.</p><div class=\"bang\"><table><thead><tr><th></th><th>Thuận nghịch</th><th>Không thuận nghịch</th></tr></thead><tbody><tr><td>Tốc độ</td><td>vô cùng chậm (một giới hạn lí tưởng)</td><td>hữu hạn (mọi quá trình thật)</td></tr><tr><td>Chênh lệch p, T giữa hệ và môi trường</td><td>vô cùng nhỏ</td><td>hữu hạn</td></tr><tr><td>Công phải cấp khi nén</td><td>nhỏ nhất</td><td>lớn hơn</td></tr><tr><td>Công thu được khi giãn</td><td>lớn nhất</td><td>nhỏ hơn</td></tr><tr><td>Dấu vết để lại trong vũ trụ</td><td>không</td><td>có</td></tr></tbody></table></div><p>Ví dụ về quá trình thuận nghịch mà em dùng nhiều nhất trong tuần này: <strong>chuyển pha ở đúng nhiệt độ chuyển pha</strong>. Nước đá và nước lỏng ở 0 °C, 1 atm nằm cân bằng với nhau. Môi trường ấm hơn một chút xíu thì đá tan; lạnh hơn một chút xíu thì nước đông lại. Ngược lại, nước đá tan trong phòng 25 °C là không thuận nghịch, vì chênh lệch nhiệt độ là hữu hạn.</p><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 2.</strong> Mọi quá trình tự phát trong thực tế đều không thuận nghịch. Vậy học quá trình thuận nghịch để làm gì?</p><p><em>Trả lời.</em> Vì hai lí do. Thứ nhất, nó là giới hạn tốt nhất: công thu được lớn nhất, công phải cấp nhỏ nhất, nên mọi máy thật được so với nó. Thứ hai, mục 2 sẽ cho thấy entropy chỉ tính được bằng nhiệt trao đổi trên đường thuận nghịch. Vì entropy là hàm trạng thái, ta được phép thay quá trình thật bằng một đường thuận nghịch tưởng tượng nối cùng hai trạng thái để tính.</p></section><section class=\"hop cot-loi\"><p><strong>Cốt lõi.</strong> Quá trình thuận nghịch là ranh giới giữa tự phát và không tự phát. Nó không để lại dấu vết nào; quá trình tự phát thì luôn để lại.</p></section>"
+    },
+    {
+     "ma": "1.4",
+     "ten": "Ví dụ minh họa",
+     "loai": "vi-du",
+     "html": "<section class=\"hop vi-du\"><p><strong>Ví dụ 1.1 (dây thun nóng lên bao nhiêu).</strong> Kéo một sợi dây thun nặng 1,0 g với lực trung bình 5,0 N qua quãng đường 30 cm, đủ nhanh để dây chưa kịp trao đổi nhiệt với không khí. Nếu toàn bộ công kéo thành nhiệt làm nóng dây, dây nóng thêm bao nhiêu độ? Nhiệt dung riêng của cao su khoảng 1,8 J·g⁻¹·K⁻¹.</p><p><em>Lời giải.</em> Công kéo: w = F·s = 5,0 × 0,30 = 1,5 J. Cứ 1,8 J làm 1,0 g cao su nóng thêm 1 K, vậy 1,5 J làm dây nóng thêm 1,5 : 1,8 ≈ <strong>0,8 K</strong>. Môi cảm nhận được chênh lệch cỡ này, còn đầu ngón tay thì khó.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 1.2 (túi chườm lạnh).</strong> Hòa tan 20,0 g NH₄NO₃ (M = 80,04 g/mol) vào 100 g nước ở 25,0 °C trong cốc cách nhiệt. Biết ΔH hòa tan là +25,7 kJ/mol, nhiệt dung riêng của dung dịch coi bằng 4,18 J·g⁻¹·K⁻¹. Tính nhiệt độ cuối.</p><p><em>Lời giải.</em> Cứ 80,04 g là 1 mol, vậy 20,0 g là 20,0 : 80,04 = 0,250 mol. Cứ 1 mol tan thu 25,7 kJ, vậy 0,250 mol thu 0,250 × 25,7 = 6,42 kJ. Nhiệt này lấy từ 120 g dung dịch: cứ 120 × 4,18 = 502 J làm dung dịch lạnh đi 1 K, vậy 6420 J làm lạnh đi 6420 : 502 = 12,8 K. Nhiệt độ cuối khoảng <strong>12,2 °C</strong>. Quá trình thu nhiệt rõ rệt mà vẫn tự xảy ra: đây là phản ví dụ gọn nhất cho quy tắc Thomsen–Berthelot.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 1.3 (công bị lãng phí).</strong> Với số liệu ở mục 1.3 (nén đẳng nhiệt 1 mol khí lí tưởng ở 298,15 K, thể tích giảm 10 lần), tính nhiệt thải ra môi trường theo mỗi cách nén và phần công bị lãng phí của cách nén một bước.</p><p><em>Lời giải.</em> Nhiệt độ không đổi nên ΔU = 0 và q = −w. Nén chậm: khí nhận 5,71 kJ công, thải <strong>5,71 kJ</strong> nhiệt. Nén một bước: khí nhận 22,3 kJ công, thải <strong>22,3 kJ</strong> nhiệt. Phần lãng phí là 22,3 − 5,71 = <strong>16,6 kJ</strong>: lẽ ra không cần bỏ ra, và khi đã thành nhiệt ở nhiệt độ môi trường thì không lấy lại được dưới dạng công.</p></section>"
+    },
+    {
+     "ma": "1.5",
+     "ten": "Tóm tắt và tự kiểm tra",
+     "loai": "tom-tat",
+     "html": "<section class=\"hop cot-loi\"><p><strong>Cốt lõi.</strong> Quá trình tự phát là quá trình tự đi tiếp mà không cần cấp công liên tục. Tỏa nhiệt hay thu nhiệt không quyết định chiều tự phát: nước đá tan, nước bay hơi, NH₄NO₃ tan đều thu nhiệt. Tự phát không có nghĩa là nhanh. Quá trình thuận nghịch là giới hạn lí tưởng, không để lại dấu vết trong vũ trụ.</p></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 1.</strong> Một bạn nói: &quot;Phản ứng đốt cháy hydrogen cần tia lửa mới xảy ra nên không phải phản ứng tự phát.&quot; Nhận xét.</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Sai. Tia lửa chỉ để bắt đầu; sau đó phản ứng tự đi tiếp mà không cần cấp công. Hỗn hợp hydrogen và oxygen để yên rất lâu không phản ứng là vì phản ứng chậm, không phải vì nó không được phép.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 2.</strong> Nước đá tan ở đúng 0 °C trong môi trường 0,001 °C và nước đá tan trong phòng 25 °C: quá trình nào gần thuận nghịch?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Quá trình thứ nhất. Chênh lệch nhiệt độ gần bằng 0, nên chỉ cần hạ môi trường xuống dưới 0 °C một chút là quá trình đảo chiều.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 3.</strong> Khí lí tưởng giãn vào chân không trong bình cách nhiệt. Nhiệt, công và biến thiên nội năng bằng bao nhiêu? Quá trình có tự đảo chiều không?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> q = 0, w = 0 (không có gì chống lại sự giãn), ΔU = 0. Quá trình không tự đảo chiều, dù năng lượng của khí không đổi.</p></details></section>"
+    },
+    {
+     "ma": "1.6",
+     "ten": "Bài tập",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t3-b1.1",
+       "ma": "1.1",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Xét các nhận định sau về quá trình tự phát. Mỗi nhận định đúng hay sai?</p><div data-cau=\"t3-b1.1\"></div>",
+       "cau": "t3-b1.1"
+      },
+      {
+       "id": "t3-b1.2",
+       "ma": "1.2",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Một túi chườm lạnh chứa 30,0 g NH₄NO₃ (M = 80,04 g/mol) và 150 g nước, ban đầu ở 25,0 °C. Khi bóp vỡ vách ngăn, muối tan hết. Biết ΔH hòa tan là +25,7 kJ/mol; coi túi cách nhiệt và nhiệt dung riêng của dung dịch là 4,18 J·g⁻¹·K⁻¹.<br>a) Tính nhiệt lượng dung dịch mất đi.<br>b) Tính nhiệt độ thấp nhất túi đạt được.<br>c) Quá trình này ủng hộ hay bác bỏ quy tắc Thomsen–Berthelot? Vì sao?</p><div data-cau=\"t3-b1.2-q\"></div><div data-cau=\"t3-b1.2-t\"></div><div data-cau=\"t3-b1.2-gt\"></div>",
+       "cau": "t3-b1.2-gt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "2",
+   "ten": "Carnot và Clausius: vì sao chia cho T",
+   "muc": [
+    {
+     "ma": "2.1",
+     "ten": "Câu chuyện: từ cái máy hơi nước đến chữ &quot;entropy&quot;",
+     "loai": "cau-chuyen",
+     "html": "<p>Năm 1824, kĩ sư trẻ người Pháp Sadi Carnot muốn biết động cơ hơi nước có thể tốt đến đâu. Ông hình dung nhiệt &quot;chảy&quot; từ nguồn nóng xuống nguồn lạnh như nước chảy qua bánh xe cối xay, và chứng minh rằng hiệu suất lớn nhất của một động cơ chỉ phụ thuộc nhiệt độ của hai nguồn, không phụ thuộc máy chạy bằng hơi nước hay bằng chất gì khác. Carnot vẫn tin thuyết chất nhiệt, thuyết mà tuần 2 đã cho thấy là sai. Nhưng kết luận của ông về hiệu suất thì đúng.</p><p>Điều đó đặt ra một mâu thuẫn. Theo Carnot, nhiệt đi qua động cơ giống nước đi qua cối xay: vào bao nhiêu ra bấy nhiêu. Theo Joule, nhiệt không được bảo toàn: một phần đã biến thành công. Clausius (1850) và Kelvin (1851) hòa giải hai người. Joule đúng về lượng: nhiệt thải ra ít hơn nhiệt nhận vào, phần chênh là công. Carnot đúng về chiều: phải có nguồn lạnh thì động cơ mới chạy. Cái đúng của Carnot được phát biểu thành một quy luật một chiều của tự nhiên:</p><ul><li><strong>Phát biểu Clausius:</strong> nhiệt không tự truyền từ vật lạnh sang vật nóng.</li><li><strong>Phát biểu Kelvin:</strong> không thể biến toàn bộ nhiệt lấy từ một nguồn thành công trong một chu trình.</li></ul><p>Năm 1865, Clausius tìm được đại lượng đo quy luật một chiều ấy và đặt tên là <em>entropy</em>, từ một chữ Hi Lạp nghĩa là sự biến đổi, cố ý chọn cho giống chữ <em>energy</em>. Ông kết bài báo bằng hai câu: năng lượng của thế giới không đổi; entropy của thế giới hướng tới cực đại. Hai câu ấy là Nguyên lí I và Nguyên lí II.</p>"
+    },
+    {
+     "ma": "2.2",
+     "ten": "Lí thuyết: động cơ nhiệt và giới hạn Carnot",
+     "loai": "li-thuyet",
+     "html": "<h3>Động cơ nhiệt làm gì</h3><p>Một <strong>động cơ nhiệt</strong> hoạt động theo chu trình: nhận nhiệt q<sub>n</sub> từ nguồn nóng ở nhiệt độ T<sub>n</sub>, sinh công, và thải phần nhiệt còn lại cho nguồn lạnh ở nhiệt độ T<sub>l</sub>. Sau mỗi chu trình, chất làm việc trong máy (hơi nước, không khí) trở về trạng thái cũ, nên ΔU = 0 và theo Nguyên lí I:</p><div class=\"ct\" role=\"math\" aria-label=\"công sinh ra = q_n − |q_l|\"><span>công sinh ra = q<sub>n</sub> − |q<sub>l</sub>|</span></div><p><strong>Hiệu suất</strong> η là phần nhiệt nhận vào được biến thành công:</p><div class=\"ct\" role=\"math\" aria-label=\"η = công sinh ra/q_n = 1 − |q_l|/q_n\"><span>η = <span class=\"ps\"><span>công sinh ra</span><span>q<sub>n</sub></span></span> = 1 − <span class=\"ps\"><span>|q<sub>l</sub>|</span><span>q<sub>n</sub></span></span></span></div><figure class=\"hinh\"><svg viewBox=\"0 0 400 268\" role=\"img\" aria-label=\"Sơ đồ động cơ nhiệt: nhận nhiệt từ nguồn nóng, sinh công, thải phần nhiệt còn lại cho nguồn lạnh\"><rect x=\"70\" y=\"10\" width=\"180\" height=\"44\" rx=\"6\" class=\"f2 mo\"/><text x=\"160\" y=\"30\" text-anchor=\"middle\" class=\"dam\">Nguồn nóng</text><text x=\"160\" y=\"46\" text-anchor=\"middle\">T<tspan dy=\"3.5\" font-size=\"10\">n</tspan><tspan dy=\"-3.5\">​</tspan> = 500 K</text><rect x=\"70\" y=\"214\" width=\"180\" height=\"44\" rx=\"6\" class=\"f1 mo\"/><text x=\"160\" y=\"234\" text-anchor=\"middle\" class=\"dam\">Nguồn lạnh</text><text x=\"160\" y=\"250\" text-anchor=\"middle\">T<tspan dy=\"3.5\" font-size=\"10\">l</tspan><tspan dy=\"-3.5\">​</tspan> = 300 K</text><circle cx=\"160\" cy=\"134\" r=\"36\" class=\"khung\"/><text x=\"160\" y=\"138\" text-anchor=\"middle\">động cơ</text><path d=\"M160 56L160 92\" class=\"n2\"/><path d=\"M160 96L157 89.7L163 89.7Z\" class=\"f2\"/><text x=\"168\" y=\"80\" text-anchor=\"start\">q<tspan dy=\"3.5\" font-size=\"10\">n</tspan><tspan dy=\"-3.5\">​</tspan> = 1000 J</text><path d=\"M160 172L160 208\" class=\"n1\"/><path d=\"M160 212L157 205.7L163 205.7Z\" class=\"f1\"/><text x=\"168\" y=\"196\" text-anchor=\"start\">|q<tspan dy=\"3.5\" font-size=\"10\">l</tspan><tspan dy=\"-3.5\">​</tspan>| = 600 J</text><path d=\"M198 134L258 134\" class=\"n3\"/><path d=\"M262 134L255.7 137L255.7 131Z\" class=\"f3\"/><text x=\"268\" y=\"130\" text-anchor=\"start\" class=\"dam\">công w = 400 J</text><text x=\"268\" y=\"150\" text-anchor=\"start\" class=\"nho\">hiệu suất 40%</text><text x=\"268\" y=\"78\" text-anchor=\"start\" class=\"nho\">entropy vào:</text><text x=\"268\" y=\"94\" text-anchor=\"start\" class=\"nho\">1000 : 500 = 2,00 J/K</text><text x=\"268\" y=\"192\" text-anchor=\"start\" class=\"nho\">entropy ra:</text><text x=\"268\" y=\"208\" text-anchor=\"start\" class=\"nho\">600 : 300 = 2,00 J/K</text></svg><figcaption><strong>Hình 2.1. Sơ đồ một động cơ nhiệt thuận nghịch giữa 500 K và 300 K.</strong> Nhiệt vào lớn hơn nhiệt ra, phần chênh là công. Thương số nhiệt chia nhiệt độ thì bằng nhau ở hai đầu.</figcaption></figure><h3>Chu trình Carnot</h3><p>Carnot xét động cơ tốt nhất có thể: mọi bước đều thuận nghịch. Với chất làm việc là n mol khí lí tưởng, chu trình gồm bốn bước.</p><div class=\"bang\"><table><thead><tr><th>Bước</th><th>Điều xảy ra</th><th>Nhiệt khí nhận</th></tr></thead><tbody><tr><td>1. Giãn đẳng nhiệt ở T<sub>n</sub>, từ V₁ đến V₂</td><td>khí tiếp xúc nguồn nóng, giãn chậm</td><td>q<sub>n</sub> = nRT<sub>n</sub>·ln(V₂/V₁)</td></tr><tr><td>2. Giãn đoạn nhiệt, từ V₂ đến V₃</td><td>khí cách nhiệt, nguội từ T<sub>n</sub> xuống T<sub>l</sub></td><td>0</td></tr><tr><td>3. Nén đẳng nhiệt ở T<sub>l</sub>, từ V₃ đến V₄</td><td>khí tiếp xúc nguồn lạnh, bị nén chậm</td><td>q<sub>l</sub> = −nRT<sub>l</sub>·ln(V₃/V₄)</td></tr><tr><td>4. Nén đoạn nhiệt, từ V₄ về V₁</td><td>khí cách nhiệt, nóng lại từ T<sub>l</sub> lên T<sub>n</sub></td><td>0</td></tr></tbody></table></div><p>Ở bước 1 và 3, nhiệt độ không đổi nên ΔU = 0 và nhiệt nhận vào bằng công sinh ra, tính theo công thức giãn nở thuận nghịch của tuần 2. Hai bước đoạn nhiệt nối cùng hai nhiệt độ T<sub>n</sub> và T<sub>l</sub>, và điều đó buộc hai tỉ số thể tích bằng nhau: V₃/V₄ = V₂/V₁. Chia mỗi lượng nhiệt cho nhiệt độ tại đó:</p><div class=\"ct\" role=\"math\" aria-label=\"q_n/T_n = nR·ln(V₂/V₁); q_l/T_l = −nR·ln(V₂/V₁)\"><span><span class=\"ps\"><span>q<sub>n</sub></span><span>T<sub>n</sub></span></span> = nR·ln(V₂/V₁)</span><span><span class=\"ps\"><span>q<sub>l</sub></span><span>T<sub>l</sub></span></span> = −nR·ln(V₂/V₁)</span></div><p>Hai thương số bằng nhau về độ lớn và trái dấu, nên tổng của chúng bằng 0:</p><div class=\"ct\" role=\"math\" aria-label=\"q_n/T_n + q_l/T_l = 0\"><span><span class=\"ps\"><span>q<sub>n</sub></span><span>T<sub>n</sub></span></span> + <span class=\"ps\"><span>q<sub>l</sub></span><span>T<sub>l</sub></span></span> = 0</span></div><p>Từ đó |q<sub>l</sub>|/q<sub>n</sub> = T<sub>l</sub>/T<sub>n</sub>, và hiệu suất của động cơ Carnot là:</p><div class=\"ct\" role=\"math\" aria-label=\"η_Carnot = 1 − T_l/T_n\"><span>η<sub>Carnot</sub> = 1 − <span class=\"ps\"><span>T<sub>l</sub></span><span>T<sub>n</sub></span></span></span></div><p>Nhiệt độ phải tính bằng kelvin. Với T<sub>n</sub> = 500 K và T<sub>l</sub> = 300 K, η = 1 − 300 : 500 = 0,40: nhận 1000 J thì nhiều nhất 400 J thành công, 600 J phải thải cho nguồn lạnh.</p><h3>Ba điều rút ra</h3><ul><li>Hiệu suất lớn nhất <strong>chỉ phụ thuộc hai nhiệt độ</strong>. Thay khí lí tưởng bằng hơi nước hay chất nào khác, kết quả vẫn thế. Carnot chứng minh điều này bằng lập luận: nếu có một động cơ thuận nghịch tốt hơn một động cơ thuận nghịch khác giữa cùng hai nguồn, ghép chúng lại sẽ làm nhiệt tự chảy từ lạnh sang nóng.</li><li>Hiệu suất chỉ bằng 100% khi T<sub>l</sub> = 0 K. Với mọi nguồn lạnh có thật, một phần nhiệt <strong>bắt buộc</strong> phải thải đi.</li><li>Động cơ thật có ma sát, có chênh lệch nhiệt độ hữu hạn, nên hiệu suất còn thấp hơn giới hạn Carnot.</li></ul><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 3.</strong> &quot;Hiệu suất động cơ thấp vì ma sát và mất nhiệt.&quot; Đúng hay sai?</p><p><em>Trả lời.</em> Chỉ đúng một phần. Ma sát làm hiệu suất thấp thêm, nhưng ngay cả động cơ hoàn hảo, không ma sát, vẫn bị chặn bởi 1 − T<sub>l</sub>/T<sub>n</sub>. Đó là giới hạn của tự nhiên, không phải của kĩ thuật. Muốn tăng hiệu suất thì phải tăng nhiệt độ nguồn nóng hoặc hạ nhiệt độ nguồn lạnh.</p></section><div data-cau=\"t3-vd-carnot\"></div>"
+    },
+    {
+     "ma": "2.3",
+     "ten": "Lí thuyết: entropy theo Clausius",
+     "loai": "li-thuyet",
+     "html": "<h3>Một hàm trạng thái mới</h3><p>Nhìn lại kết quả của chu trình Carnot. Nhiệt q không phải hàm trạng thái: sau một chu trình, tổng nhiệt khí nhận là q<sub>n</sub> + q<sub>l</sub>, khác 0. Nhưng chia mỗi lượng nhiệt cho nhiệt độ tại đó rồi cộng lại thì được đúng 0. Một đại lượng mà tổng biến thiên sau mọi chu trình đều bằng 0 chính là một <strong>hàm trạng thái</strong>, như nội năng U và enthalpy H ở tuần 2. Clausius chứng minh điều này đúng cho mọi chu trình thuận nghịch, không riêng chu trình Carnot, và gọi hàm trạng thái ấy là <strong>entropy</strong>, kí hiệu S:</p><div class=\"ct\" role=\"math\" aria-label=\"dS = δq_tn/T\"><span>dS = <span class=\"ps\"><span>δq<sub>tn</sub></span><span>T</span></span></span></div><p>Đọc bằng lời: khi hệ nhận một lượng nhiệt rất nhỏ δq<sub>tn</sub> trên đường thuận nghịch ở nhiệt độ T, entropy của hệ tăng thêm δq<sub>tn</sub>/T. Nếu nhiệt độ không đổi trong cả quá trình, cộng các phần nhỏ lại được:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔS = q_tn/T    (T không đổi)\"><span>ΔS = <span class=\"ps\"><span>q<sub>tn</sub></span><span>T</span></span>    (T không đổi)</span></div><p>Đơn vị của entropy là J/K; tính cho 1 mol chất là J·mol⁻¹·K⁻¹. Hệ nhận nhiệt thì entropy của nó tăng, thải nhiệt thì entropy giảm.</p><h3>Chữ &quot;tn&quot; quan trọng thế nào</h3><p>Cho 1 mol khí lí tưởng giãn đẳng nhiệt đến thể tích gấp đôi theo hai cách.</p><ul><li><strong>Giãn chậm, thuận nghịch:</strong> khí nhận q<sub>tn</sub> = RT·ln 2 từ môi trường. ΔS = q<sub>tn</sub>/T = R·ln 2 = 5,76 J/K.</li><li><strong>Giãn vào chân không:</strong> q = 0. Nếu lấy q/T thì được 0, nhưng đó là kết quả sai.</li></ul><p>Hai cách có cùng trạng thái đầu và cùng trạng thái cuối. Entropy là hàm trạng thái, nên ΔS của khí phải như nhau: 5,76 J/K trong cả hai trường hợp. Nhiệt thực tế trao đổi ở cách thứ hai bằng 0 chỉ cho biết quá trình ấy không thuận nghịch.</p><section class=\"hop loi-gap\"><p><strong>Lỗi hay gặp.</strong> Lấy nhiệt thực tế của một quá trình không thuận nghịch chia cho T để tính ΔS của hệ. Cách làm đúng: tưởng tượng một đường thuận nghịch nối cùng hai trạng thái, tính q<sub>tn</sub> trên đường ấy rồi mới chia cho T.</p></section><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 4.</strong> Cùng 1000 J nhiệt, vì sao đưa vào vật lạnh lại làm entropy tăng nhiều hơn đưa vào vật nóng?</p><p><em>Trả lời.</em> Một tiếng ho trong thư viện yên lặng gây xáo trộn lớn; cùng tiếng ho ấy giữa chợ đông hầu như không ai để ý. Vật lạnh có ít chuyển động nhiệt, nên thêm một lượng năng lượng mở ra rất nhiều cách sắp xếp mới. Vật nóng đã có sẵn nhiều chuyển động; cùng lượng thêm vào mở ra tương đối ít cách mới. Chia cho T đo đúng hiệu ứng tương đối này. Đây cũng là lí do động cơ cần nguồn lạnh: nhiệt nhận ở T<sub>n</sub> mang theo entropy q<sub>n</sub>/T<sub>n</sub>, và máy phải thải đúng lượng entropy ấy ở T<sub>l</sub>, nơi chỉ cần một lượng nhiệt nhỏ hơn là đủ. Phần nhiệt chênh ra chính là công.</p></section>"
+    },
+    {
+     "ma": "2.4",
+     "ten": "Lí thuyết: tính ΔS cho ba quá trình thường gặp",
+     "loai": "li-thuyet",
+     "html": "<h3>Chuyển pha ở nhiệt độ chuyển pha</h3><p>Ở đúng nhiệt độ nóng chảy hoặc nhiệt độ sôi, hai pha cân bằng với nhau nên chuyển pha là thuận nghịch. Ở áp suất không đổi, nhiệt trao đổi bằng ΔH của chuyển pha, vậy:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔS_nc = ΔH_nc/T_nc; ΔS_hh = ΔH_hh/T_s\"><span>ΔS<sub>nc</sub> = <span class=\"ps\"><span>ΔH<sub>nc</sub></span><span>T<sub>nc</sub></span></span></span><span>ΔS<sub>hh</sub> = <span class=\"ps\"><span>ΔH<sub>hh</sub></span><span>T<sub>s</sub></span></span></span></div><p>Ở đây nc là nóng chảy, hh là hóa hơi, T<sub>s</sub> là nhiệt độ sôi. Với nước đá ở 0 °C, ΔH<sub>nc</sub> = 6,01 kJ/mol nên ΔS<sub>nc</sub> = 6010 : 273,15 = 22,0 J·mol⁻¹·K⁻¹. Với nước ở 100 °C, ΔH<sub>hh</sub> = 40,7 kJ/mol nên ΔS<sub>hh</sub> = 40 700 : 373,15 = 109 J·mol⁻¹·K⁻¹. Hóa hơi làm entropy tăng gấp khoảng 5 lần nóng chảy, vì từ lỏng sang khí thể tích mà mỗi phân tử được tự do đi lại tăng lên hàng nghìn lần.</p><p>Chiều ngược lại đổi dấu: nước đông đặc ở 0 °C có ΔS = −22,0 J·mol⁻¹·K⁻¹.</p><p><strong>Quy tắc Trouton.</strong> Với nhiều chất lỏng, entropy hóa hơi ở nhiệt độ sôi thường xấp xỉ nhau, khoảng 87 J·mol⁻¹·K⁻¹ (benzene 87,1; octane 86,2). Lí do: từ lỏng sang khí ở 1 bar, độ tăng &quot;chỗ tự do&quot; của phân tử gần như nhau với mọi chất. Nước (109) và ethanol lệch hẳn lên trên, vì liên kết hydrogen làm chất lỏng có trật tự hơn bình thường, nên khi hóa hơi entropy tăng nhiều hơn. Quy tắc này cho phép ước lượng nhanh nhiệt độ sôi từ nhiệt hóa hơi (Bài 2.3).</p><div data-cau=\"t3-vd-chuyenpha\"></div><h3>Đun nóng hoặc làm lạnh ở áp suất không đổi</h3><p>Khi đun nóng, nhiệt độ thay đổi liên tục nên không chia cho một giá trị T duy nhất được. Chia quá trình thành nhiều bước nhỏ: ở mỗi bước hệ nhận δq<sub>tn</sub> = nC<sub>p</sub>·dT tại nhiệt độ T, entropy tăng nC<sub>p</sub>·dT/T. Cộng tất cả các bước từ T₁ đến T₂ (phép tính tích phân cho hàm logarit), với C<sub>p</sub> coi như không đổi:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔS = nC_p·ln(T₂/T₁)\"><span>ΔS = nC<sub>p</sub>·ln(<span class=\"ps\"><span>T₂</span><span>T₁</span></span>)</span></div><p>C<sub>p</sub> là nhiệt dung mol đẳng áp, T tính bằng kelvin. Đun nóng thì T₂ &gt; T₁, ΔS &gt; 0; làm lạnh thì ΔS &lt; 0. Nếu đun ở thể tích không đổi, thay C<sub>p</sub> bằng C<sub>V</sub>.</p><h3>Giãn nở hoặc nén đẳng nhiệt khí lí tưởng</h3><p>Nội năng của khí lí tưởng chỉ phụ thuộc nhiệt độ, nên ở T không đổi, ΔU = 0 và q<sub>tn</sub> = −w<sub>tn</sub>. Tuần 2 đã có công thuận nghịch, suy ra q<sub>tn</sub> = nRT·ln(V₂/V₁). Chia cho T:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔS = nR·ln(V₂/V₁) = nR·ln(p₁/p₂)\"><span>ΔS = nR·ln(<span class=\"ps\"><span>V₂</span><span>V₁</span></span>) = nR·ln(<span class=\"ps\"><span>p₁</span><span>p₂</span></span>)</span></div><p>Dạng thứ hai có được vì ở nhiệt độ không đổi V₂/V₁ = p₁/p₂. Giãn ra (thể tích tăng, áp suất giảm) thì entropy tăng; nén lại thì entropy giảm. Công thức không chứa T: cứ tăng thể tích gấp đôi là 1 mol khí thêm 5,76 J/K, ở nhiệt độ nào cũng vậy.</p><div class=\"bang\"><table><thead><tr><th>Quá trình</th><th>Công thức</th><th>Điều kiện</th></tr></thead><tbody><tr><td>Chuyển pha</td><td>ΔS<sub>nc</sub> = ΔH<sub>nc</sub> : T<sub>nc</sub>; ΔS<sub>hh</sub> = ΔH<sub>hh</sub> : T<sub>s</sub></td><td>ở đúng nhiệt độ chuyển pha</td></tr><tr><td>Đun nóng, làm lạnh</td><td>ΔS = nC<sub>p</sub>·ln(T₂/T₁)</td><td>p không đổi, C<sub>p</sub> không đổi</td></tr><tr><td>Giãn, nén đẳng nhiệt</td><td>ΔS = nR·ln(V₂/V₁)</td><td>khí lí tưởng, T không đổi</td></tr></tbody></table></div><section class=\"hop loi-gap\"><p><strong>Lỗi hay gặp.</strong> (1) Để ΔH theo kJ rồi chia cho T, ra kết quả nhỏ đi 1000 lần; entropy thường tính bằng J/K. (2) Dùng °C trong ln(T₂/T₁) hoặc ở mẫu số. (3) Dùng ΔS = ΔH/T cho chuyển pha ở nhiệt độ khác nhiệt độ chuyển pha.</p></section>"
+    },
+    {
+     "ma": "2.5",
+     "ten": "Lí thuyết: Nguyên lí II",
+     "loai": "li-thuyet",
+     "html": "<h3>Entropy của môi trường</h3><p>Muốn biết một quá trình có tự phát không, chỉ nhìn entropy của hệ là chưa đủ; phải tính cả môi trường. Môi trường thường rất lớn so với hệ (không khí trong phòng, nước trong bể), nên dù nhận hay mất một lượng nhiệt, nhiệt độ của nó coi như không đổi và nó luôn ở sát cân bằng. Vì vậy biến thiên entropy của môi trường tính được ngay từ nhiệt nó nhận. Hệ nhận q<sub>hệ</sub> thì môi trường mất đúng từng ấy:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔS_mt = −q_hệ/T_mt\"><span>ΔS<sub>mt</sub> = −<span class=\"ps\"><span>q<sub>hệ</sub></span><span>T<sub>mt</sub></span></span></span></div><p>Ở áp suất không đổi, q<sub>hệ</sub> = ΔH<sub>hệ</sub>, nên ΔS<sub>mt</sub> = −ΔH<sub>hệ</sub>/T. Phản ứng tỏa nhiệt (ΔH &lt; 0) làm entropy của môi trường <strong>tăng</strong>; phản ứng thu nhiệt làm entropy của môi trường <strong>giảm</strong>. Quy tắc Thomsen–Berthelot, thật ra, chỉ nhìn thấy một nửa này của bài toán.</p><h3>Phát biểu</h3><p><strong>Nguyên lí II.</strong> Trong mọi quá trình tự phát, entropy của vũ trụ (hệ cộng môi trường) tăng:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔS(vũ trụ) = ΔS_hệ + ΔS_mt &gt; 0\"><span>ΔS(vũ trụ) = ΔS<sub>hệ</sub> + ΔS<sub>mt</sub> &gt; 0</span></div><div class=\"bang\"><table><thead><tr><th>ΔS(vũ trụ)</th><th>Quá trình</th></tr></thead><tbody><tr><td>&gt; 0</td><td>tự phát, không thuận nghịch</td></tr><tr><td>= 0</td><td>thuận nghịch (giới hạn lí tưởng)</td></tr><tr><td>&lt; 0</td><td>không xảy ra; chiều ngược lại mới tự phát</td></tr></tbody></table></div><p>Ba hệ quả dùng thường xuyên:</p><ul><li><strong>Hệ cô lập</strong> không trao đổi gì với môi trường, nên ΔS<sub>mt</sub> = 0 và điều kiện trở thành ΔS<sub>hệ</sub> &gt; 0. Trong hệ cô lập, quá trình tự phát luôn làm entropy của hệ tăng; khi entropy đạt cực đại thì hệ ở cân bằng.</li><li><strong>Hệ không cô lập</strong> có thể giảm entropy, miễn là môi trường tăng nhiều hơn. Nước đông đặc trong tủ đá có ΔS<sub>hệ</sub> &lt; 0, nhưng nhiệt tỏa ra làm ΔS<sub>mt</sub> tăng nhiều hơn.</li><li><strong>Phát biểu Clausius là một trường hợp riêng.</strong> Cho 1000 J nhiệt truyền từ vật lớn ở 400 K sang vật lớn ở 300 K. Vật nóng mất entropy 1000 : 400 = 2,50 J/K, vật lạnh được 1000 : 300 = 3,33 J/K, tổng +0,83 J/K &gt; 0: được phép. Đảo chiều thì tổng là −0,83 J/K: không xảy ra.</li></ul><h3>Vậy cái gì đã mất đi?</h3><p>Trở lại thí nghiệm của Joule. Khi quả nặng rơi và làm nước ấm lên, năng lượng không mất. Cái mất đi là <strong>khả năng sinh công</strong> của năng lượng ấy. Lúc đầu, năng lượng nằm gọn trong một chuyển động có trật tự: mọi nguyên tử của quả nặng cùng đi xuống. Lúc sau, nó chia cho chuyển động hỗn loạn của vô số phân tử nước. Entropy của vũ trụ đã tăng, và Nguyên lí II nói rằng phần tăng ấy không bao giờ lấy lại được. Muốn biến lại một phần nhiệt thành công thì cần một nguồn lạnh hơn để thải entropy, và ngay cả khi đó cũng chỉ lấy lại được nhiều nhất là phần 1 − T<sub>l</sub>/T<sub>n</sub>.</p>"
+    },
+    {
+     "ma": "2.6",
+     "ten": "Ví dụ minh họa",
+     "loai": "vi-du",
+     "html": "<section class=\"hop vi-du\"><p><strong>Ví dụ 2.1 (động cơ Carnot).</strong> Một động cơ thuận nghịch làm việc giữa nguồn nóng 500 K và nguồn lạnh 300 K, mỗi chu trình nhận 1000 J từ nguồn nóng. Tính hiệu suất, công sinh ra, nhiệt thải, và biến thiên entropy của từng nguồn.</p><p><em>Lời giải.</em> η = 1 − 300 : 500 = <strong>0,40</strong>. Cứ 100 J nhận vào thì 40 J thành công, vậy 1000 J cho <strong>400 J</strong> công và thải <strong>600 J</strong>. Nguồn nóng mất 1000 J ở 500 K: ΔS = −1000 : 500 = −2,00 J/K. Nguồn lạnh nhận 600 J ở 300 K: ΔS = +600 : 300 = +2,00 J/K. Tổng bằng <strong>0</strong>: động cơ thuận nghịch không làm entropy của vũ trụ tăng. Nếu máy thải ít hơn 600 J, tổng sẽ âm và vi phạm Nguyên lí II; vì thế 600 J là mức thải tối thiểu.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 2.2 (nhiệt truyền từ nóng sang lạnh).</strong> 1000 J nhiệt truyền từ một vật lớn ở 400 K sang một vật lớn ở 300 K. Tính ΔS(vũ trụ).</p><p><em>Lời giải.</em> Vật nóng: ΔS = −1000 : 400 = −2,50 J/K. Vật lạnh: ΔS = +1000 : 300 = +3,33 J/K. ΔS(vũ trụ) = <strong>+0,83 J/K</strong> &gt; 0, quá trình tự phát. So với Ví dụ 2.1: cũng 1000 J rời nguồn nóng, nhưng ở đây không thu được công nào, và entropy của vũ trụ tăng thay vì giữ nguyên.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 2.3 (chuyển pha).</strong> Tính ΔS khi 1,00 mol nước hóa hơi ở 100 °C, 1 atm (ΔH<sub>hh</sub> = 40,7 kJ/mol) và ΔS của môi trường ở cùng nhiệt độ.</p><p><em>Lời giải.</em> Ở nhiệt độ sôi, hóa hơi là thuận nghịch: ΔS<sub>hệ</sub> = 40 700 : 373,15 = <strong>+109 J/K</strong>. Môi trường mất 40,7 kJ ở 373,15 K: ΔS<sub>mt</sub> = <strong>−109 J/K</strong>. Tổng bằng 0, đúng với một quá trình thuận nghịch: ở 100 °C và 1 atm, nước và hơi nước cân bằng với nhau.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 2.4 (đun nóng).</strong> Tính ΔS khi đun 1,00 mol nước lỏng từ 25 °C lên 100 °C ở áp suất không đổi. C<sub>p</sub> của nước lỏng là 75,3 J·mol⁻¹·K⁻¹.</p><p><em>Lời giải.</em> T₁ = 298,15 K, T₂ = 373,15 K. ΔS = nC<sub>p</sub>·ln(T₂/T₁) = 1,00 × 75,3 × ln(373,15 : 298,15) = 75,3 × 0,2244 = <strong>+16,9 J/K</strong>. So với Ví dụ 2.3: đun nóng nước thêm 75 độ chỉ làm entropy tăng bằng khoảng một phần sáu so với hóa hơi.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 2.5 (giãn nở đẳng nhiệt).</strong> 2,00 mol khí lí tưởng giãn đẳng nhiệt từ 5,00 L đến 15,0 L. Tính ΔS của khí. Kết quả có phụ thuộc việc khí giãn chậm hay giãn vào chân không không?</p><p><em>Lời giải.</em> ΔS = nR·ln(V₂/V₁) = 2,00 × 8,314 × ln 3 = <strong>+18,3 J/K</strong>. Không phụ thuộc cách giãn, vì entropy là hàm trạng thái và hai cách có cùng trạng thái đầu, cuối. Khác nhau ở môi trường: giãn thuận nghịch thì môi trường mất 18,3 J/K (tổng bằng 0); giãn vào chân không thì môi trường không đổi (tổng +18,3 J/K, không thuận nghịch).</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 2.6 (nước đá ở trên và dưới 0 °C).</strong> Xét 1,00 mol nước đá nóng chảy, coi ΔH<sub>nc</sub> = 6,01 kJ/mol và ΔS<sub>nc</sub> = 22,0 J·mol⁻¹·K⁻¹ không đổi trong khoảng nhiệt độ hẹp. Tính ΔS(vũ trụ) khi môi trường ở +10 °C và ở −10 °C.</p><p><em>Lời giải.</em> ΔS<sub>hệ</sub> = +22,0 J/K trong cả hai trường hợp. Ở +10 °C (283,15 K): ΔS<sub>mt</sub> = −6010 : 283,15 = −21,2 J/K; ΔS(vũ trụ) = <strong>+0,8 J/K</strong> &gt; 0, nước đá tan. Ở −10 °C (263,15 K): ΔS<sub>mt</sub> = −6010 : 263,15 = −22,8 J/K; ΔS(vũ trụ) = <strong>−0,8 J/K</strong> &lt; 0, nước đá không tan; chiều ngược lại (đông đặc) mới tự phát. Cùng một quá trình thu nhiệt, cùng ΔS của hệ; thứ thay đổi theo nhiệt độ là cái giá entropy mà môi trường phải trả cho 6,01 kJ nhiệt. Ở đúng 0 °C hai số bằng nhau và tổng bằng 0.</p></section>"
+    },
+    {
+     "ma": "2.7",
+     "ten": "Tóm tắt và tự kiểm tra",
+     "loai": "tom-tat",
+     "html": "<section class=\"hop cot-loi\"><p><strong>Cốt lõi.</strong> Động cơ tốt nhất giữa hai nguồn có hiệu suất 1 − T<sub>l</sub>/T<sub>n</sub>. Entropy là hàm trạng thái, dS = δq<sub>tn</sub>/T. Ba công thức tính: ΔH/T cho chuyển pha, nC<sub>p</sub>·ln(T₂/T₁) cho đun nóng, nR·ln(V₂/V₁) cho giãn nở đẳng nhiệt của khí lí tưởng. Môi trường: ΔS<sub>mt</sub> = −q<sub>hệ</sub>/T. Nguyên lí II: quá trình tự phát có ΔS(vũ trụ) &gt; 0.</p></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 1.</strong> Một động cơ Carnot có nguồn lạnh 300 K. Muốn hiệu suất 50% thì nguồn nóng phải ở nhiệt độ nào?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> 600 K, vì 1 − 300 : 600 = 0,50.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 2.</strong> Hơi nước ngưng tụ thành nước lỏng ở 100 °C. Entropy của hệ tăng hay giảm? Quá trình có vi phạm Nguyên lí II không?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Giảm (−109 J/K cho mỗi mol). Không vi phạm: nhiệt ngưng tụ tỏa ra làm entropy của môi trường tăng ít nhất bằng từng ấy.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 3.</strong> Nén đẳng nhiệt một khí lí tưởng còn một nửa thể tích. Entropy của khí thay đổi thế nào? Điều đó có mâu thuẫn với &quot;entropy luôn tăng&quot; không?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Giảm R·ln 2 = 5,76 J/K cho mỗi mol. Không mâu thuẫn: cái luôn tăng là entropy của vũ trụ. Nhiệt khí thải ra khi bị nén làm entropy của môi trường tăng ít nhất 5,76 J/K.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 4.</strong> Vì sao không dùng được ΔS = ΔH<sub>nc</sub>/T để tính ΔS của hệ khi nước đá tan trong phòng 25 °C với T = 298 K?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Vì đó không phải đường thuận nghịch. Công thức chỉ dùng ở đúng nhiệt độ nóng chảy 273,15 K. Với quá trình thật, phải dựng đường thuận nghịch: tan ở 0 °C rồi đun nước từ 0 °C lên 25 °C.</p></details></section>"
+    },
+    {
+     "ma": "2.8",
+     "ten": "Bài tập",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t3-b2.1",
+       "ma": "2.1",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Một nhà máy nhiệt điện dùng hơi nước ở 540 °C và thải nhiệt ra nước làm mát ở 30 °C. Tính hiệu suất lớn nhất theo Carnot. Vì sao nhà máy thật chỉ đạt khoảng 40%?</p><div data-cau=\"t3-b2.1\"></div><div data-cau=\"t3-b2.1-gt\"></div>",
+       "cau": "t3-b2.1-gt"
+      },
+      {
+       "id": "t3-b2.2",
+       "ma": "2.2",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Trong luyện antimony (Sb), quặng sulfide được khử bằng sắt: Sb₂S₃(s) + 3Fe(s) → 2Sb(s) + 3FeS(s), ΔH = −125 kJ. Quặng oxide được khử bằng carbon: Sb₄O₆(s) + 6C(s) → 4Sb(s) + 6CO(g), ΔH = +778 kJ. Tính ΔS của môi trường cho mỗi phản ứng ở 25 °C (lấy T = 298 K). <em>(Theo Zumdahl, ví dụ 17.4.)</em></p><div data-cau=\"t3-b2.2-a\"></div><div data-cau=\"t3-b2.2-b\"></div>",
+       "cau": "t3-b2.2-b"
+      },
+      {
+       "id": "t3-b2.3",
+       "ma": "2.3",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Bảng số liệu cho ΔfH° của Br₂(g) là +30,91 kJ/mol (Br₂ lỏng là dạng bền, có ΔfH° = 0). Coi nhiệt hóa hơi không đổi theo nhiệt độ và bromine tuân theo quy tắc Trouton, hãy ước lượng nhiệt độ sôi của bromine. So với giá trị thực 332 K. <em>(Theo Petrucci 11th ed., bài 13.18.)</em></p><div data-cau=\"t3-b2.3\"></div>",
+       "cau": "t3-b2.3"
+      },
+      {
+       "id": "t3-b2.4",
+       "ma": "2.4",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Nén đẳng nhiệt 1,00 mol khí lí tưởng ở 298,15 K từ 1,00 bar đến 5,00 bar.<br>a) Tính ΔS của khí.<br>b) Nếu nén thuận nghịch, tính nhiệt khí thải ra và ΔS(vũ trụ).<br>c) Nếu nén một bước bằng áp suất ngoài 5,00 bar không đổi, công khí nhận là 4RT. Tính ΔS(vũ trụ).</p><div data-cau=\"t3-b2.4-a\"></div><div data-cau=\"t3-b2.4-b\"></div><div data-cau=\"t3-b2.4-c\"></div>",
+       "cau": "t3-b2.4-c"
+      },
+      {
+       "id": "t3-b2.5",
+       "ma": "2.5",
+       "muc": 3,
+       "ten": "Pha nước tắm.",
+       "html": "<p>Trộn 1,00 kg nước ở 80,0 °C với 1,00 kg nước ở 20,0 °C trong thùng cách nhiệt. Nhiệt dung riêng của nước là 4,18 J·g⁻¹·K⁻¹, coi không đổi.<br>a) Tính nhiệt độ cuối.<br>b) Tính ΔS của phần nước nóng, của phần nước lạnh, và ΔS tổng.<br>c) Năng lượng của nước trong thùng có đổi không? Vậy cái gì đã mất đi?</p><div data-cau=\"t3-b2.5-t\"></div><div data-cau=\"t3-b2.5-s\"></div><div data-cau=\"t3-b2.5-gt\"></div>",
+       "cau": "t3-b2.5-gt"
+      },
+      {
+       "id": "t3-b2.6",
+       "ma": "2.6",
+       "muc": 4,
+       "ten": "Vì sao nước vẫn bay hơi ở 25 °C.",
+       "html": "<p>Dùng số liệu ở 25 °C: H₂O(l) có ΔfH° = −285,8 kJ/mol, S° = 69,91 J·mol⁻¹·K⁻¹; H₂O(g) có ΔfH° = −241,8 kJ/mol, S° = 188,8 J·mol⁻¹·K⁻¹ (S° của hơi nước ứng với hơi ở 1 bar). <em>(Theo Petrucci 11th ed., bài 13.15, có mở rộng.)</em><br>a) Tính ΔH và ΔS của hệ khi 1 mol nước lỏng chuyển thành hơi ở 25 °C, 1 bar.<br>b) Tính ΔS(vũ trụ) cho quá trình ở câu a. Nước lỏng có tự chuyển thành hơi ở 1 bar, 25 °C không?<br>c) Nếu hơi tạo thành có áp suất p nhỏ hơn 1 bar, entropy của hơi lớn hơn thêm R·ln(1 bar : p). Tìm p để ΔS(vũ trụ) = 0. Đổi ra mmHg và so với bảng áp suất hơi nước ở tuần 1.</p><div data-cau=\"t3-b2.6-h\"></div><div data-cau=\"t3-b2.6-s\"></div><div data-cau=\"t3-b2.6-vt\"></div><div data-cau=\"t3-b2.6-p\"></div>",
+       "cau": "t3-b2.6-p"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "3",
+   "ten": "Boltzmann: entropy là một phép đếm",
+   "muc": [
+    {
+     "ma": "3.1",
+     "ten": "Câu chuyện: đếm số cách",
+     "loai": "cau-chuyen",
+     "html": "<p>Định nghĩa của Clausius cho phép tính entropy nhưng không nói entropy <strong>là gì</strong>. Vì sao một đại lượng tính bằng nhiệt chia nhiệt độ lại quyết định chiều của mọi quá trình, kể cả quá trình không có nhiệt nào như khí giãn vào chân không?</p><p>Năm 1877, Ludwig Boltzmann trả lời bằng thuyết động học phân tử của tuần 1. Một trạng thái mà ta đo được (áp suất này, thể tích này, nhiệt độ này) có thể được tạo ra bằng rất nhiều cách sắp xếp khác nhau của các phân tử. Boltzmann cho rằng entropy đo số cách ấy. Hệ tự đi về phía trạng thái có nhiều cách sắp xếp hơn, không vì một lực nào đẩy, mà vì trạng thái ấy áp đảo về số lượng. Quy luật một chiều của Clausius trở thành một quy luật của xác suất.</p><p>Hệ thức S = k log W khắc trên bia mộ Boltzmann ở Viên là cách viết của Planck. Hằng số k trong đó chính là hằng số Boltzmann em đã gặp trong ⟨ε⟩ = 3/2·kT ở tuần 1.</p>"
+    },
+    {
+     "ma": "3.2",
+     "ten": "Lí thuyết: vi trạng thái và S = k ln W",
+     "loai": "li-thuyet",
+     "html": "<h3>Bốn phân tử trong một bình</h3><p>Xét 4 phân tử khí, đánh số 1, 2, 3, 4, trong một bình chia hai nửa bằng nhau. Mỗi phân tử có 2 lựa chọn (trái hoặc phải), nên có 2 × 2 × 2 × 2 = 2⁴ = 16 cách sắp xếp. Mỗi cách sắp xếp cụ thể, nói rõ phân tử nào ở đâu, gọi là một <strong>vi trạng thái</strong>. Vì các phân tử chuyển động hỗn loạn và không ưu tiên nửa nào, 16 vi trạng thái có xác suất như nhau.</p><p>Nhưng nhìn từ bên ngoài, ta không phân biệt được phân tử 1 với phân tử 2; ta chỉ đo được mỗi nửa có bao nhiêu phân tử. Đó là <strong>trạng thái vĩ mô</strong>. Số vi trạng thái ứng với cùng một trạng thái vĩ mô kí hiệu là <strong>W</strong>.</p><figure class=\"hinh\"><svg viewBox=\"0 0 400 250\" role=\"img\" aria-label=\"Bốn phân tử trong bình hai nửa: số vi trạng thái của năm trạng thái vĩ mô là 1, 4, 6, 4, 1\"><rect x=\"8\" y=\"10\" width=\"72\" height=\"60\" rx=\"4\" class=\"khung\"/><path d=\"M44 10L44 70\" class=\"manh dut\"/><circle cx=\"16\" cy=\"16\" r=\"5\" class=\"f1\"/><circle cx=\"34\" cy=\"28\" r=\"5\" class=\"f1\"/><circle cx=\"18\" cy=\"40\" r=\"5\" class=\"f1\"/><circle cx=\"34\" cy=\"50\" r=\"5\" class=\"f1\"/><text x=\"44\" y=\"88\" text-anchor=\"middle\" class=\"nho\">4 trái, 0 phải</text><rect x=\"26\" y=\"183\" width=\"36\" height=\"13\" class=\"f3 mo\"/><text x=\"44\" y=\"177\" text-anchor=\"middle\" class=\"dam\">W = 1</text><rect x=\"86\" y=\"10\" width=\"72\" height=\"60\" rx=\"4\" class=\"khung\"/><path d=\"M122 10L122 70\" class=\"manh dut\"/><circle cx=\"94\" cy=\"16\" r=\"5\" class=\"f1\"/><circle cx=\"112\" cy=\"28\" r=\"5\" class=\"f1\"/><circle cx=\"96\" cy=\"40\" r=\"5\" class=\"f1\"/><circle cx=\"150\" cy=\"50\" r=\"5\" class=\"f2\"/><text x=\"122\" y=\"88\" text-anchor=\"middle\" class=\"nho\">3 trái, 1 phải</text><rect x=\"104\" y=\"144\" width=\"36\" height=\"52\" class=\"f3 mo\"/><text x=\"122\" y=\"138\" text-anchor=\"middle\" class=\"dam\">W = 4</text><rect x=\"164\" y=\"10\" width=\"72\" height=\"60\" rx=\"4\" class=\"khung\"/><path d=\"M200 10L200 70\" class=\"manh dut\"/><circle cx=\"172\" cy=\"16\" r=\"5\" class=\"f1\"/><circle cx=\"190\" cy=\"28\" r=\"5\" class=\"f1\"/><circle cx=\"212\" cy=\"40\" r=\"5\" class=\"f2\"/><circle cx=\"228\" cy=\"50\" r=\"5\" class=\"f2\"/><text x=\"200\" y=\"88\" text-anchor=\"middle\" class=\"nho\">2 trái, 2 phải</text><rect x=\"182\" y=\"118\" width=\"36\" height=\"78\" class=\"f3 mo\"/><text x=\"200\" y=\"112\" text-anchor=\"middle\" class=\"dam\">W = 6</text><rect x=\"242\" y=\"10\" width=\"72\" height=\"60\" rx=\"4\" class=\"khung\"/><path d=\"M278 10L278 70\" class=\"manh dut\"/><circle cx=\"250\" cy=\"16\" r=\"5\" class=\"f1\"/><circle cx=\"306\" cy=\"28\" r=\"5\" class=\"f2\"/><circle cx=\"290\" cy=\"40\" r=\"5\" class=\"f2\"/><circle cx=\"306\" cy=\"50\" r=\"5\" class=\"f2\"/><text x=\"278\" y=\"88\" text-anchor=\"middle\" class=\"nho\">1 trái, 3 phải</text><rect x=\"260\" y=\"144\" width=\"36\" height=\"52\" class=\"f3 mo\"/><text x=\"278\" y=\"138\" text-anchor=\"middle\" class=\"dam\">W = 4</text><rect x=\"320\" y=\"10\" width=\"72\" height=\"60\" rx=\"4\" class=\"khung\"/><path d=\"M356 10L356 70\" class=\"manh dut\"/><circle cx=\"366\" cy=\"16\" r=\"5\" class=\"f2\"/><circle cx=\"384\" cy=\"28\" r=\"5\" class=\"f2\"/><circle cx=\"368\" cy=\"40\" r=\"5\" class=\"f2\"/><circle cx=\"384\" cy=\"50\" r=\"5\" class=\"f2\"/><text x=\"356\" y=\"88\" text-anchor=\"middle\" class=\"nho\">0 trái, 4 phải</text><rect x=\"338\" y=\"183\" width=\"36\" height=\"13\" class=\"f3 mo\"/><text x=\"356\" y=\"177\" text-anchor=\"middle\" class=\"dam\">W = 1</text><path d=\"M8 196L392 196\" class=\"truc\"/><text x=\"200\" y=\"216\" text-anchor=\"middle\" class=\"nho\">tổng cộng 2⁴ = 16 vi trạng thái, mỗi vi trạng thái có xác suất như nhau</text><text x=\"200\" y=\"236\" text-anchor=\"middle\">trạng thái chia đều 2–2 có nhiều cách nhất: 6 trên 16</text></svg><figcaption><strong>Hình 3.1. Bốn phân tử, hai nửa bình.</strong> Mỗi cột là một trạng thái vĩ mô. Chiều cao thanh là số vi trạng thái W của nó.</figcaption></figure><div class=\"bang\"><table><thead><tr><th>Trạng thái vĩ mô (trái – phải)</th><th>4 – 0</th><th>3 – 1</th><th>2 – 2</th><th>1 – 3</th><th>0 – 4</th></tr></thead><tbody><tr><td>Số vi trạng thái W</td><td>1</td><td>4</td><td>6</td><td>4</td><td>1</td></tr><tr><td>Xác suất</td><td>1/16</td><td>4/16</td><td>6/16</td><td>4/16</td><td>1/16</td></tr></tbody></table></div><p>Cách đếm: trạng thái &quot;3 trái, 1 phải&quot; có 4 cách vì có 4 cách chọn phân tử nằm bên phải. Trạng thái &quot;2 – 2&quot; có 6 cách chọn 2 phân tử trong 4. Tổng quát, số cách chọn m phân tử trong N phân tử là N! : (m!·(N − m)!).</p><p>Trạng thái chia đều có nhiều cách nhất. Với 4 phân tử, khả năng thấy cả bốn dồn về bên trái vẫn là 1/16, không hiếm. Nhưng con số này giảm rất nhanh khi N tăng: mỗi phân tử có xác suất ½ ở bên trái, nên xác suất để cả N phân tử cùng ở bên trái là (½)<sup>N</sup>.</p><div class=\"bang\"><table><thead><tr><th>Số phân tử N</th><th>4</th><th>10</th><th>100</th><th>6 × 10²³</th></tr></thead><tbody><tr><td>Xác suất tất cả dồn về một nửa</td><td>1/16</td><td>1/1024</td><td>8 × 10⁻³¹</td><td>không bao giờ quan sát được</td></tr></tbody></table></div><p>Với 1 mol khí, xác suất ấy là 2 mũ trừ 6 × 10²³, một số có hơn 10²³ chữ số 0 sau dấu phẩy. Khí &quot;không tự dồn về một nửa bình&quot; không phải vì có định luật cơ học nào cấm từng phân tử, mà vì trạng thái ấy chỉ là một trong một số cách nhiều không tưởng tượng nổi.</p><div data-cau=\"t3-vd-dem\"></div><h3>Hệ thức Boltzmann</h3><div class=\"ct\" role=\"math\" aria-label=\"S = k·ln W\"><span>S = k·ln W</span></div><p>Trong đó W là số vi trạng thái ứng với trạng thái vĩ mô đang xét, k = 1,380649 × 10⁻²³ J/K là hằng số Boltzmann. Hệ tự chuyển từ trạng thái có W nhỏ sang trạng thái có W lớn, nên entropy tăng. Trạng thái cân bằng là trạng thái có W lớn nhất.</p><p>Trong ví dụ bốn phân tử, vi trạng thái chỉ kể <strong>vị trí</strong>. Nói đầy đủ, một vi trạng thái phải kể cả vị trí lẫn <strong>năng lượng</strong> của từng phân tử: ai đang ở đâu và ai đang mang bao nhiêu năng lượng. Vì vậy W tăng khi phân tử có thêm chỗ để ở (giãn nở, hóa hơi, hòa tan) và cả khi có thêm năng lượng để chia nhau (đun nóng).</p><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 5.</strong> Vì sao công thức dùng logarit của W mà không dùng thẳng W?</p><p><em>Trả lời.</em> Ghép hai hệ độc lập lại: entropy phải cộng được, S = S₁ + S₂, như thể tích hay nội năng. Nhưng số cách sắp xếp thì nhân với nhau: mỗi cách của hệ 1 kết hợp được với mọi cách của hệ 2, nên W = W₁·W₂. Hàm biến phép nhân thành phép cộng là logarit: ln(W₁·W₂) = ln W₁ + ln W₂.</p></section>"
+    },
+    {
+     "ma": "3.3",
+     "ten": "Lí thuyết: hai định nghĩa gặp nhau",
+     "loai": "li-thuyet",
+     "html": "<p>Cho 1 mol khí lí tưởng giãn đẳng nhiệt đến thể tích gấp đôi. Tính ΔS theo hai cách.</p><p><strong>Theo Boltzmann.</strong> Thể tích gấp đôi thì mỗi phân tử có gấp đôi số chỗ để ở. Với N<sub>A</sub> phân tử, số vi trạng thái tăng 2 mũ N<sub>A</sub> lần:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔS = k·ln(W₂/W₁) = k·ln 2^(N_A) = N_A·k·ln 2 = R·ln 2 = 5,76 J/K\"><span>ΔS = k·ln(W₂/W₁) = k·ln 2<sup>N<sub>A</sub></sup> = N<sub>A</sub>·k·ln 2 = R·ln 2 = 5,76 J/K</span></div><p>Ở đây dùng k·N<sub>A</sub> = R, đúng như ở tuần 1.</p><p><strong>Theo Clausius.</strong> ΔS = nR·ln(V₂/V₁) = 1 × 8,314 × ln 2 = 5,76 J/K.</p><p>Hai con đường hoàn toàn khác nhau, một bên đo nhiệt, một bên đếm số cách, cho cùng một con số. Đây là bằng chứng mạnh nhất rằng entropy của Clausius và phép đếm của Boltzmann là một. Nó cũng giải thích quá trình mà định nghĩa nhiệt không giải thích được: khí giãn vào chân không không trao đổi nhiệt, nhưng số cách sắp xếp vẫn tăng 2 mũ N<sub>A</sub> lần.</p><p>Phép đếm cũng cho thấy vì sao phải chia cho T (Câu hỏi đào sâu 4). Nhiệt đưa vào hệ là năng lượng để các phân tử chia nhau. Khi hệ đang lạnh, các phân tử có ít năng lượng, ít cách chia; thêm một lượng năng lượng làm số cách chia tăng lên nhiều lần. Khi hệ đang nóng, số cách chia đã rất lớn; cùng lượng thêm vào chỉ làm nó tăng một tỉ lệ nhỏ. Logarit đo tỉ lệ tăng, và tỉ lệ ấy giảm theo 1/T.</p>"
+    },
+    {
+     "ma": "3.4",
+     "ten": "Lí thuyết: &quot;độ hỗn loạn&quot; và sợi dây thun",
+     "loai": "li-thuyet",
+     "html": "<h3>&quot;Entropy là độ hỗn loạn&quot; đúng đến đâu</h3><p>Sách phổ thông thường nói entropy đo &quot;độ hỗn loạn&quot; hay &quot;độ mất trật tự&quot;. Hình ảnh này dùng được trong nhiều trường hợp: khí hỗn loạn hơn lỏng, lỏng hỗn loạn hơn rắn, và entropy cũng tăng theo thứ tự ấy. Nhưng nó chỉ là hình ảnh, và có lúc dẫn đến kết luận sai.</p><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 6.</strong> Lắc đều chai dầu ăn và nước rồi để yên: hai lớp tách ra, trông trật tự hơn. Entropy của vũ trụ có giảm không?</p><p><em>Trả lời.</em> Không. Khi dầu phân tán trong nước, các phân tử nước quanh mỗi giọt dầu phải xếp thành &quot;lồng&quot; có trật tự, làm giảm số cách sắp xếp của nước. Tách lớp giải phóng các phân tử nước ấy, nên entropy tổng tăng dù mắt thấy &quot;gọn hơn&quot;. Mắt ta chỉ thấy vị trí của dầu; nó không thấy các phân tử nước và cũng không thấy năng lượng được chia thế nào.</p></section><p>Hai chỗ hình ảnh &quot;hỗn loạn&quot; hay đánh lừa:</p><ul><li>Nó chỉ gợi đến <strong>vị trí</strong>, bỏ quên <strong>năng lượng</strong>. Một khối kim loại nóng và một khối nguội trông trật tự như nhau, nhưng khối nóng có entropy cao hơn.</li><li>&quot;Hỗn loạn&quot; là cảm nhận của người nhìn, không đo được. Số vi trạng thái W thì đếm được.</li></ul><p>Định nghĩa chính xác luôn là: <strong>entropy đo số vi trạng thái ứng với trạng thái vĩ mô</strong>. Khi dạy, em có thể dùng &quot;độ hỗn loạn&quot; để gợi ý ban đầu, rồi thay bằng &quot;số cách sắp xếp&quot;.</p><h3>Giải thích sợi dây thun</h3><p>Cao su gồm những chuỗi polymer rất dài. Mỗi chuỗi có hàng nghìn liên kết đơn quay được, nên có thể cuộn lại theo vô số hình dạng.</p><figure class=\"hinh\"><svg viewBox=\"0 0 400 262\" role=\"img\" aria-label=\"Chuỗi polymer của cao su: cuộn rối có rất nhiều hình dạng, bị kéo duỗi chỉ còn rất ít hình dạng\"><rect x=\"6\" y=\"26\" width=\"124\" height=\"104\" rx=\"6\" class=\"khung\"/><path d=\"M68 78L75.7 82.6L76.5 91.6L82.9 97.9L85 106.6L94 106.3L99.3 99L101.7 90.3L101 81.3L105.3 73.5L113.8 76.6L120.7 82.3L113.6 87.7L104.7 89L97.4 94.3L102.7 101.6L96.3 107.9L94.3 116.7L102.6 120.2L111.5 121.6L109.8 112.8L107 104.3L98.9 100.3L93.8 107.7L88.5 114.9L82.1 121.2L73.4 118.6L65 121.7L64.9 112.7L69 104.7L63.4 97.7L65.9 89L74.6 91.4L76.4 100.2\" class=\"n1\"/><circle cx=\"68\" cy=\"78\" r=\"3.5\" class=\"f1\"/><circle cx=\"76.4\" cy=\"100.2\" r=\"3.5\" class=\"f1\"/><rect x=\"138\" y=\"26\" width=\"124\" height=\"104\" rx=\"6\" class=\"khung\"/><path d=\"M200 78L199.6 69L195.7 60.9L193.1 52.3L185 48.4L181.2 56.5L188.7 61.5L193.7 69L195.3 77.9L196.9 86.7L189.8 92.3L183.9 85.4L175.8 89.5L168.1 84.8L159.7 88.1L158.7 97.1L159.6 106L168 109.3L169 118.2L160 118.6L154.9 111.2L151 103.1L144.7 96.7L149 88.8L157.1 92.9L163.3 86.4L170.3 92.1L176.6 98.5L183 92.1L177.9 84.7L184.7 78.9L192.4 74.2L200.8 70.9L207.6 65\" class=\"n2\"/><circle cx=\"200\" cy=\"78\" r=\"3.5\" class=\"f2\"/><circle cx=\"207.6\" cy=\"65\" r=\"3.5\" class=\"f2\"/><rect x=\"270\" y=\"26\" width=\"124\" height=\"104\" rx=\"6\" class=\"khung\"/><path d=\"M332 78L336.3 70.1L340.9 62.3L346.9 55.6L340.2 49.6L331.2 49.3L326 56.7L317.8 53L320.6 44.4L329.4 46.2L330.8 37.3L330.4 46.3L329.7 55.3L320.8 56.5L311.8 56.5L303.7 60.5L308.2 68.3L317.1 66.8L325.8 68.9L333.7 64.6L342.6 65.5L348.3 72.5L346.1 81.3L337.9 85L333.3 92.7L324.6 94.8L315.6 95.4L314.9 86.4L321.9 80.7L330.1 84.4L339 83.1L343.4 75.3L350.1 69.3L355.1 61.8\" class=\"n3\"/><circle cx=\"332\" cy=\"78\" r=\"3.5\" class=\"f3\"/><circle cx=\"355.1\" cy=\"61.8\" r=\"3.5\" class=\"f3\"/><text x=\"200\" y=\"16\" text-anchor=\"middle\">Thả lỏng: cùng một chuỗi, ba trong vô số hình dạng cuộn rối</text><text x=\"200\" y=\"150\" text-anchor=\"middle\" class=\"nho\">rất nhiều cách sắp xếp, W lớn, entropy cao</text><path d=\"M44 189.5L53.2 200.8L62.4 190.4L71.6 199.6L80.8 192.1L90 200.7L99.2 191.1L108.4 200.9L117.6 190.9L126.8 200.3L136 190.2L145.2 201.6L154.4 189.9L163.6 200.6L172.8 191.3L182 202L191.2 190.6L200.4 199.8L209.6 190.2L218.8 201.7L228 191.3L237.2 201.2L246.4 190.9L255.6 200.2L264.8 190.4L274 201.9L283.2 189.5L292.4 200.1L301.6 191.2L310.8 201.6L320 189.5L329.2 200.7L338.4 192.2L347.6 201.1L356.8 189.8\" class=\"n4\"/><circle cx=\"44\" cy=\"189.5\" r=\"3.5\" class=\"f4\"/><circle cx=\"356.8\" cy=\"189.8\" r=\"3.5\" class=\"f4\"/><path d=\"M40 196L12 196\" class=\"n2\"/><path d=\"M8 196L14.3 193L14.3 199Z\" class=\"f2\"/><path d=\"M361 196L389 196\" class=\"n2\"/><path d=\"M393 196L386.7 199L386.7 193Z\" class=\"f2\"/><text x=\"24\" y=\"182\" text-anchor=\"middle\">kéo</text><text x=\"377\" y=\"182\" text-anchor=\"middle\">kéo</text><text x=\"200\" y=\"228\" text-anchor=\"middle\">Kéo căng: chuỗi duỗi gần thẳng</text><text x=\"200\" y=\"246\" text-anchor=\"middle\" class=\"nho\">rất ít cách sắp xếp, W nhỏ, entropy thấp</text></svg><figcaption><strong>Hình 3.2. Chuỗi polymer của cao su (minh họa, vẽ bằng số ngẫu nhiên).</strong> Trên: ba trong vô số hình dạng cuộn rối của cùng một chuỗi. Dưới: chuỗi bị kéo duỗi chỉ còn rất ít hình dạng.</figcaption></figure><p>Một chuỗi cuộn rối có rất nhiều hình dạng (W lớn); một chuỗi bị kéo gần thẳng chỉ còn rất ít (W nhỏ). <strong>Kéo dây thun là làm giảm W, tức làm giảm entropy của các chuỗi.</strong> Từ đó giải thích được cả ba điều lạ ở mục 1.1.</p><ul><li><strong>Kéo nhanh thì nóng.</strong> Kéo nhanh thì dây chưa kịp trao đổi nhiệt với không khí. Phần entropy do hình dạng chuỗi giảm xuống; vì không có nhiệt thoát ra, phần entropy do chuyển động nhiệt của các nguyên tử phải tăng bù. Chuyển động nhiệt mạnh lên nghĩa là dây nóng lên. Nói theo năng lượng: công kéo không được cất vào liên kết nào, nên hiện ra thành nhiệt.</li><li><strong>Thả nhanh thì mát.</strong> Các chuỗi cuộn rối trở lại, entropy hình dạng tăng; phần entropy chuyển động nhiệt giảm bù, dây lạnh đi.</li><li><strong>Hơ nóng thì co.</strong> Lực căng của dây thun không đến từ liên kết bị kéo giãn như ở lò xo thép, mà đến từ xu hướng các chuỗi quay về trạng thái có nhiều hình dạng hơn. Chuyển động nhiệt càng mạnh thì xu hướng ấy càng mạnh, nên lực căng của cao su tỉ lệ với T. Đun nóng một dây đang treo vật thì lực căng tăng, dây co lại và nâng vật lên.</li></ul><p>Áp suất của khí lí tưởng cũng có nguồn gốc như vậy: p = nRT/V tỉ lệ với T, và khí đẩy pít-tông ra không phải vì năng lượng giảm khi giãn mà vì giãn ra có nhiều cách sắp xếp hơn. Dây kim loại thì khác: lực đàn hồi đến từ năng lượng của liên kết giữa các nguyên tử, nên nó cư xử ngược lại.</p>"
+    },
+    {
+     "ma": "3.5",
+     "ten": "Lí thuyết: Nguyên lí III, entropy chuẩn và ΔrS°",
+     "loai": "li-thuyet",
+     "html": "<h3>Mốc 0 của entropy</h3><p>Với enthalpy, ta chỉ đo được hiệu ΔH và phải tự quy ước mốc (ΔfH° của đơn chất bền bằng 0). Entropy thì có mốc tự nhiên. Hạ nhiệt độ một tinh thể hoàn hảo xuống 0 K: mọi hạt nằm yên ở đúng vị trí của nó trong mạng, chỉ còn đúng một cách sắp xếp, W = 1. Theo hệ thức Boltzmann, S = k·ln 1 = 0.</p><p><strong>Nguyên lí III (tiên đề Planck).</strong> Entropy của một tinh thể hoàn hảo ở 0 K bằng 0.</p><p>Nhờ mốc này, entropy có giá trị <strong>tuyệt đối</strong>. Xuất phát từ 0 K, đun nóng dần và cộng mọi phần δq<sub>tn</sub>/T: phần đun nóng chất rắn, bước nhảy ΔH<sub>nc</sub>/T<sub>nc</sub> khi nóng chảy, phần đun nóng chất lỏng, bước nhảy ΔH<sub>hh</sub>/T<sub>s</sub> khi sôi, phần đun nóng khí.</p><figure class=\"hinh\"><svg viewBox=\"0 0 400 262\" role=\"img\" aria-label=\"Entropy mol của một chất theo nhiệt độ: tăng dần khi đun nóng, nhảy vọt khi nóng chảy và khi sôi\"><path d=\"M46 218L382 218\" class=\"truc\"/><path d=\"M46 18L46 218\" class=\"truc\"/><text x=\"382\" y=\"250\" text-anchor=\"end\">nhiệt độ T (K)</text><text x=\"52\" y=\"14\" text-anchor=\"start\">entropy mol S</text><text x=\"40\" y=\"222\" text-anchor=\"end\" class=\"nho\">0</text><text x=\"46\" y=\"234\" text-anchor=\"middle\" class=\"nho\">0</text><path d=\"M46 218L50.2 217.7L54.4 217.2L58.6 216.4L62.8 215.5L67 214.4L71.2 213.2L75.4 211.9L79.6 210.4L83.8 208.8L88 207.2L92.2 205.4L96.4 203.5L100.6 201.5L104.8 199.4L109 197.3L113.2 195L117.4 192.7L121.6 190.2L125.8 187.7L130 185.1L134.2 182.5L138.4 179.7L142.6 176.9L146.8 174\" class=\"n1\"/><path d=\"M146.8 174L146.8 150\" class=\"n4 dut\"/><path d=\"M146.8 150L153.5 148.5L160.2 147L167 145.5L173.7 144L180.4 142.5L187.1 141L193.8 139.5L200.6 138L207.3 136.5L214 135L220.7 133.5L227.4 132L234.2 130.5L240.9 129L247.6 127.5L254.3 126\" class=\"n3\"/><path d=\"M254.3 126L254.3 58\" class=\"n4 dut\"/><path d=\"M254.3 58L262.3 56.4L270.3 54.9L278.3 53.4L286.2 52L294.2 50.7L302.2 49.3L310.2 48.1L318.2 46.8L326.1 45.6L334.1 44.4L342.1 43.3L350.1 42.2L358.1 41.1L366 40L374 39L382 38\" class=\"n2\"/><path d=\"M146.8 218L146.8 222\" class=\"truc\"/><text x=\"146.8\" y=\"234\" text-anchor=\"middle\" class=\"nho\">T<tspan dy=\"3.5\" font-size=\"10\">nc</tspan><tspan dy=\"-3.5\">​</tspan></text><path d=\"M254.3 218L254.3 222\" class=\"truc\"/><text x=\"254.3\" y=\"234\" text-anchor=\"middle\" class=\"nho\">T<tspan dy=\"3.5\" font-size=\"10\">s</tspan><tspan dy=\"-3.5\">​</tspan></text><text x=\"93\" y=\"184\" text-anchor=\"middle\" class=\"dam\">rắn</text><text x=\"200.6\" y=\"126\" text-anchor=\"middle\" class=\"dam\">lỏng</text><text x=\"328.2\" y=\"32\" text-anchor=\"middle\" class=\"dam\">khí</text><text x=\"153.5\" y=\"168\" text-anchor=\"start\" class=\"nho\">nóng chảy:</text><text x=\"153.5\" y=\"184\" text-anchor=\"start\" class=\"nho\">ΔS = ΔH<tspan dy=\"3.5\" font-size=\"10\">nc</tspan><tspan dy=\"-3.5\">​</tspan> : T<tspan dy=\"3.5\" font-size=\"10\">nc</tspan><tspan dy=\"-3.5\">​</tspan></text><text x=\"247.6\" y=\"86\" text-anchor=\"end\" class=\"nho\">sôi: ΔS = ΔH<tspan dy=\"3.5\" font-size=\"10\">hh</tspan><tspan dy=\"-3.5\">​</tspan> : T<tspan dy=\"3.5\" font-size=\"10\">s</tspan><tspan dy=\"-3.5\">​</tspan></text><circle cx=\"46\" cy=\"218\" r=\"4.5\" class=\"f4 vien\"/><path d=\"M51 216.8L193.8 208\" class=\"manh\"/><text x=\"197.2\" y=\"211\" text-anchor=\"start\" class=\"nho\">tinh thể hoàn hảo ở 0 K: S = 0</text></svg><figcaption><strong>Hình 3.3. Entropy mol của một chất theo nhiệt độ (vẽ định tính).</strong> Entropy tăng dần khi đun nóng và nhảy vọt ở hai lần chuyển pha; bước nhảy khi sôi lớn hơn nhiều so với khi nóng chảy.</figcaption></figure><h3>Entropy mol chuẩn</h3><p><strong>Entropy mol chuẩn</strong> S° là entropy tuyệt đối của 1 mol chất ở trạng thái chuẩn (1 bar); bảng số liệu thường cho ở 298,15 K.</p><div class=\"bang\"><table><thead><tr><th>Chất</th><th>S° (J·mol⁻¹·K⁻¹)</th><th>Chất</th><th>S° (J·mol⁻¹·K⁻¹)</th></tr></thead><tbody><tr><td>C (kim cương)</td><td>2,38</td><td>H₂(g)</td><td>130,7</td></tr><tr><td>C (than chì)</td><td>5,74</td><td>N₂(g)</td><td>191,6</td></tr><tr><td>Fe(s)</td><td>27,28</td><td>O₂(g)</td><td>205,1</td></tr><tr><td>NaCl(s)</td><td>72,13</td><td>NH₃(g)</td><td>192,5</td></tr><tr><td>H₂O(l)</td><td>69,91</td><td>CO₂(g)</td><td>213,7</td></tr><tr><td>H₂O(g)</td><td>188,8</td><td>NO(g)</td><td>210,8</td></tr><tr><td>CH₃OH(l)</td><td>126,8</td><td>NO₂(g)</td><td>240,1</td></tr><tr><td>CH₃OH(g)</td><td>239,8</td><td>SO₂(g)</td><td>248,2</td></tr><tr><td>Br₂(l)</td><td>152,2</td><td>SO₃(g)</td><td>256,8</td></tr><tr><td>Br₂(g)</td><td>245,5</td><td>CaCO₃(s)</td><td>92,9</td></tr><tr><td>CaO(s)</td><td>39,75</td><td>Cl₂(g)</td><td>223,1</td></tr></tbody></table></div><p>Nguồn: Petrucci, 11th ed., Phụ lục D. Đọc bảng này, em thấy ba xu hướng:</p><ul><li><strong>Khí lớn hơn lỏng, lỏng lớn hơn rắn.</strong> Cùng một chất: H₂O(g) 188,8 so với H₂O(l) 69,91; Br₂(g) 245,5 so với Br₂(l) 152,2.</li><li><strong>Phân tử càng nhiều nguyên tử, càng nặng thì S° càng lớn</strong>, vì có thêm kiểu dao động và quay để chia năng lượng: NO 210,8; NO₂ 240,1; SO₂ 248,2; SO₃ 256,8.</li><li><strong>Mạng tinh thể càng cứng, liên kết càng chặt thì S° càng nhỏ.</strong> Kim cương (2,38) thấp hơn than chì (5,74): các nguyên tử bị giữ chặt hơn nên có ít cách dao động hơn.</li></ul><section class=\"hop loi-gap\"><p><strong>Lỗi hay gặp.</strong> Cho rằng S° của đơn chất bằng 0 như ΔfH°. S° là giá trị tuyệt đối tính từ 0 K; ở 298 K, đơn chất nào cũng có S° &gt; 0.</p></section><h3>Biến thiên entropy chuẩn của phản ứng</h3><p>Entropy là hàm trạng thái nên ΔrS° tính như ΔrH° ở tuần 2, lấy tổng của sản phẩm trừ tổng của chất đầu, mỗi chất nhân với hệ số của nó trong phương trình:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔrS° = Σ S°(sản phẩm) − Σ S°(chất đầu)\"><span>ΔrS° = Σ S°(sản phẩm) − Σ S°(chất đầu)</span></div><p>Trước khi tính, em nên <strong>dự đoán dấu</strong>. Chất khí có entropy lớn hơn hẳn chất lỏng và chất rắn, nên chỉ cần đếm số mol khí ở hai vế:</p><ul><li>Số mol khí tăng: ΔrS° &gt; 0. Ví dụ CaCO₃(s) → CaO(s) + CO₂(g).</li><li>Số mol khí giảm: ΔrS° &lt; 0. Ví dụ N₂(g) + 3H₂(g) → 2NH₃(g), từ 4 mol khí còn 2 mol.</li><li>Số mol khí không đổi: ΔrS° nhỏ, dấu không đoán trước được; phải tính.</li></ul>"
+    },
+    {
+     "ma": "3.6",
+     "ten": "Ví dụ minh họa",
+     "loai": "vi-du",
+     "html": "<section class=\"hop vi-du\"><p><strong>Ví dụ 3.1 (đếm vi trạng thái).</strong> Có 6 phân tử đánh số trong bình hai nửa. Tính tổng số vi trạng thái, số vi trạng thái của trạng thái chia đều 3 – 3, và xác suất để cả 6 phân tử ở bên trái.</p><p><em>Lời giải.</em> Tổng số vi trạng thái: 2⁶ = <strong>64</strong>. Trạng thái 3 – 3: số cách chọn 3 phân tử trong 6 là 6! : (3! × 3!) = 720 : 36 = <strong>20</strong>. Chỉ có 1 vi trạng thái cho &quot;cả 6 bên trái&quot;, nên xác suất là 1 : 64 ≈ <strong>1,6%</strong>. So với bốn phân tử (6,25%), khả năng dồn về một phía đã giảm 4 lần chỉ nhờ thêm 2 phân tử.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 3.2 (mô hình một chuỗi cao su).</strong> Mô hình đơn giản nhất của một chuỗi polymer: 10 mắt xích nối nhau trên một đường thẳng, mỗi mắt xích hướng sang phải hoặc sang trái. Tính W khi chuỗi duỗi thẳng hết cỡ và khi hai đầu chuỗi trùng nhau. Tính ΔS khi kéo chuỗi từ trạng thái thứ hai sang trạng thái thứ nhất.</p><p><em>Lời giải.</em> Duỗi hết cỡ: cả 10 mắt cùng hướng sang phải, chỉ có <strong>W = 1</strong> cách. Hai đầu trùng nhau: phải có 5 mắt sang phải và 5 mắt sang trái, số cách chọn là 10! : (5! × 5!) = <strong>252</strong>. Khi kéo duỗi, ΔS = k·ln(1 : 252) = −1,381 × 10⁻²³ × 5,53 = <strong>−7,63 × 10⁻²³ J/K</strong> cho một chuỗi. Entropy giảm khi kéo, và đó là lí do chuỗi &quot;muốn&quot; co lại. Chuỗi thật có hàng nghìn mắt xích và quay được trong không gian ba chiều, nên con số lớn hơn nhiều, nhưng lập luận không đổi.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 3.3 (tính ΔrS°).</strong> Tính ΔrS° ở 25 °C cho phản ứng tổng hợp ammonia N₂(g) + 3H₂(g) → 2NH₃(g). Dự đoán dấu trước khi tính.</p><p><em>Lời giải.</em> Dự đoán: 4 mol khí thành 2 mol khí, entropy giảm. Tính: ΔrS° = 2 × 192,5 − (191,6 + 3 × 130,7) = 385,0 − 583,7 = <strong>−198,7 J·mol⁻¹·K⁻¹</strong>. Dấu âm đúng như dự đoán.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 3.4 (dự đoán dấu không cần bảng).</strong> Dự đoán dấu của ΔS của hệ cho: (a) 2H₂(g) + O₂(g) → 2H₂O(l); (b) NH₄NO₃(s) tan trong nước; (c) nước đá tan; (d) H₂(g) + Cl₂(g) → 2HCl(g).</p><p><em>Lời giải.</em> (a) <strong>Âm</strong>: 3 mol khí biến mất, thành chất lỏng. (b) <strong>Dương</strong>: các ion rời mạng tinh thể, phân tán khắp dung dịch (số liệu: +108,7 J·mol⁻¹·K⁻¹). (c) <strong>Dương</strong>: từ rắn sang lỏng. (d) <strong>Không đoán được bằng cách đếm</strong>: 2 mol khí thành 2 mol khí. Phải tra bảng; kết quả thực là một số dương nhỏ.</p></section>"
+    },
+    {
+     "ma": "3.7",
+     "ten": "Tóm tắt và tự kiểm tra",
+     "loai": "tom-tat",
+     "html": "<section class=\"hop cot-loi\"><p><strong>Cốt lõi.</strong> Một trạng thái vĩ mô ứng với W vi trạng thái, và S = k·ln W. Hệ tự đi về trạng thái có W lớn nhất vì trạng thái ấy áp đảo về số lượng. Phép đếm cho đúng kết quả của Clausius: giãn gấp đôi thì mỗi mol thêm R·ln 2. Tinh thể hoàn hảo ở 0 K có W = 1 nên S = 0; nhờ đó có entropy tuyệt đối S°, và ΔrS° = Σ S°(sản phẩm) − Σ S°(chất đầu).</p></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 1.</strong> Tung 4 đồng xu. Kết quả &quot;2 sấp, 2 ngửa&quot; hay &quot;4 sấp&quot; dễ gặp hơn, gấp mấy lần?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> &quot;2 sấp, 2 ngửa&quot;, gấp 6 lần: có 6 cách tạo ra nó, còn &quot;4 sấp&quot; chỉ có 1 cách. Bài toán giống hệt bốn phân tử trong bình hai nửa.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 2.</strong> Hai hệ có W₁ = 10 và W₂ = 100. Ghép lại, hệ chung có bao nhiêu vi trạng thái, và entropy bằng bao nhiêu lần k?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> W = 10 × 100 = 1000 vi trạng thái. S = k·ln 1000 = 6,91k, đúng bằng k·ln 10 + k·ln 100 = 2,30k + 4,61k.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 3.</strong> Vì sao S° của O₂(g) là 205,1 J·mol⁻¹·K⁻¹ chứ không phải 0, dù O₂ là đơn chất bền?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> S° là entropy tuyệt đối tính từ mốc 0 K, không phải đại lượng quy ước như ΔfH°. Từ 0 K lên 298 K, oxygen đã được đun nóng, nóng chảy, hóa hơi; mỗi bước đều làm entropy tăng.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 4.</strong> Một bạn nói: &quot;Dây thun co lại khi hơ nóng vì cao su nở vì nhiệt kém.&quot; Nhận xét.</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Sai. Dây co lại vì lực căng của cao su có nguồn gốc entropy và tăng theo nhiệt độ: chuỗi polymer càng nóng càng có xu hướng cuộn rối lại.</p></details></section>"
+    },
+    {
+     "ma": "3.8",
+     "ten": "Bài tập",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t3-b3.1",
+       "ma": "3.1",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Có 8 phân tử đánh số trong bình hai nửa bằng nhau.<br>a) Có tất cả bao nhiêu vi trạng thái?<br>b) Trạng thái vĩ mô chia đều 4 – 4 có bao nhiêu vi trạng thái?<br>c) Xác suất để cả 8 phân tử ở nửa bên trái là bao nhiêu phần trăm?</p><div data-cau=\"t3-b3.1-a\"></div><div data-cau=\"t3-b3.1-b\"></div><div data-cau=\"t3-b3.1-c\"></div>",
+       "cau": "t3-b3.1-c"
+      },
+      {
+       "id": "t3-b3.2",
+       "ma": "3.2",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Dùng bảng S° ở mục 3.5, tính ΔrS° ở 25 °C cho phản ứng 2SO₂(g) + O₂(g) → 2SO₃(g). Dấu của kết quả có phù hợp với dự đoán từ số mol khí không?</p><div data-cau=\"t3-b3.2\"></div>",
+       "cau": "t3-b3.2"
+      },
+      {
+       "id": "t3-b3.3",
+       "ma": "3.3",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Dựa vào bảng S° và các xu hướng ở mục 3.5, mỗi nhận định sau đúng hay sai?</p><div data-cau=\"t3-b3.3\"></div>",
+       "cau": "t3-b3.3"
+      },
+      {
+       "id": "t3-b3.4",
+       "ma": "3.4",
+       "muc": 3,
+       "ten": "Thí nghiệm của Joule với dây thun.",
+       "html": "<p>Treo một quả cân vào sợi dây thun rồi dùng máy sấy tóc hơ ấm dây.<br>a) Quả cân đi lên hay đi xuống?<br>b) Trong mô hình một chiều (mỗi mắt xích hướng sang phải hoặc trái), một chuỗi 20 mắt xích ban đầu có 10 phải, 10 trái; khi bị kéo có 15 phải, 5 trái. Tính ΔS của chuỗi theo đơn vị 10⁻²³ J/K. Cho: số cách chọn 10 trong 20 là 184 756; số cách chọn 5 trong 20 là 15 504.<br>c) Giải thích kết quả câu a bằng entropy.</p><div data-cau=\"t3-b3.4-a\"></div><div data-cau=\"t3-b3.4-b\"></div><div data-cau=\"t3-b3.4-gt\"></div>",
+       "cau": "t3-b3.4-gt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "4",
+   "ten": "Con quỷ Maxwell và giá của thông tin",
+   "muc": [
+    {
+     "ma": "4.1",
+     "ten": "Câu chuyện: một sinh vật bé tí thách thức Nguyên lí II",
+     "loai": "cau-chuyen",
+     "html": "<p>Nếu Nguyên lí II chỉ là quy luật của số đông, liệu có lách được nó bằng cách xử lí từng phân tử một không? Năm 1867, trong thư gửi Peter Tait, Maxwell đặt ra đúng câu đố ấy. Một bình khí ở nhiệt độ đồng đều được chia đôi bằng vách ngăn có một cửa nhỏ. Một sinh vật bé tí, nhìn thấy từng phân tử, đứng gác cửa. Theo phân bố Maxwell của tuần 1, trong khí luôn có phân tử nhanh và phân tử chậm. Thấy phân tử nhanh từ trái bay tới thì sinh vật mở cửa cho sang phải; thấy phân tử chậm từ phải bay tới thì mở cửa cho sang trái; còn lại thì đóng. Cửa không có ma sát nên đóng mở không tốn công. Dần dần bên phải nóng lên, bên trái lạnh đi: nhiệt đã đi từ lạnh sang nóng mà không ai tốn công, trái với phát biểu Clausius.</p><figure class=\"hinh\"><svg viewBox=\"0 0 400 262\" role=\"img\" aria-label=\"Con quỷ Maxwell đóng mở cửa giữa hai ngăn khí, cho phân tử nhanh sang phải và phân tử chậm sang trái\"><rect x=\"10\" y=\"50\" width=\"380\" height=\"140\" rx=\"4\" class=\"khung\"/><path d=\"M200 50L200 104\" class=\"net day\"/><path d=\"M200 136L200 190\" class=\"net day\"/><path d=\"M200 104L216 90\" class=\"n4\"/><circle cx=\"40\" cy=\"80\" r=\"5\" class=\"f1\"/><circle cx=\"84\" cy=\"112\" r=\"5\" class=\"f1\"/><circle cx=\"52\" cy=\"150\" r=\"5\" class=\"f1\"/><circle cx=\"120\" cy=\"76\" r=\"5\" class=\"f1\"/><circle cx=\"150\" cy=\"160\" r=\"5\" class=\"f1\"/><circle cx=\"100\" cy=\"168\" r=\"5\" class=\"f1\"/><circle cx=\"160\" cy=\"112\" r=\"5\" class=\"f1\"/><circle cx=\"70\" cy=\"100\" r=\"5\" class=\"f2\"/><circle cx=\"132\" cy=\"134\" r=\"5\" class=\"f2\"/><circle cx=\"250\" cy=\"78\" r=\"5\" class=\"f2\"/><circle cx=\"300\" cy=\"100\" r=\"5\" class=\"f2\"/><circle cx=\"352\" cy=\"80\" r=\"5\" class=\"f2\"/><circle cx=\"270\" cy=\"150\" r=\"5\" class=\"f2\"/><circle cx=\"330\" cy=\"160\" r=\"5\" class=\"f2\"/><circle cx=\"366\" cy=\"126\" r=\"5\" class=\"f2\"/><circle cx=\"296\" cy=\"128\" r=\"5\" class=\"f2\"/><circle cx=\"242\" cy=\"112\" r=\"5\" class=\"f1\"/><circle cx=\"350\" cy=\"104\" r=\"5\" class=\"f1\"/><path d=\"M136 132L184.1 122.8\" class=\"n2\"/><path d=\"M188 122L182.4 126.2L181.2 120.2Z\" class=\"f2\"/><path d=\"M240 114L215.9 119.2\" class=\"n1\"/><path d=\"M212 120L217.5 115.7L218.8 121.7Z\" class=\"f1\"/><path d=\"M192 30L189 14L197 23Z\" class=\"f4\"/><path d=\"M208 30L211 14L203 23Z\" class=\"f4\"/><circle cx=\"200\" cy=\"34\" r=\"11\" class=\"f4\"/><circle cx=\"196\" cy=\"32\" r=\"1.8\" class=\"fm\"/><circle cx=\"204\" cy=\"32\" r=\"1.8\" class=\"fm\"/><path d=\"M195 39Q200 43 205 39\" class=\"manh\"/><text x=\"182\" y=\"28\" text-anchor=\"end\">con quỷ nhìn thấy từng phân tử</text><path d=\"M200 46L204 96\" class=\"manh dut\"/><text x=\"105\" y=\"210\" text-anchor=\"middle\" class=\"dam\">bên trái lạnh dần</text><text x=\"295\" y=\"210\" text-anchor=\"middle\" class=\"dam\">bên phải nóng dần</text><circle cx=\"70\" cy=\"234\" r=\"5\" class=\"f2\"/><text x=\"80\" y=\"238\" text-anchor=\"start\">phân tử nhanh</text><circle cx=\"220\" cy=\"234\" r=\"5\" class=\"f1\"/><text x=\"230\" y=\"238\" text-anchor=\"start\">phân tử chậm</text><text x=\"200\" y=\"258\" text-anchor=\"middle\" class=\"nho\">không tốn công mà nhiệt đi từ lạnh sang nóng?</text></svg><figcaption><strong>Hình 4.1. Con quỷ Maxwell.</strong> Chỉ bằng cách chọn lúc đóng mở cửa, con quỷ phân loại phân tử nhanh và chậm, tạo ra chênh lệch nhiệt độ từ một bình khí đồng đều.</figcaption></figure><p>Kelvin gọi sinh vật này là &quot;con quỷ&quot; năm 1874. Maxwell không định phá Nguyên lí II; ông muốn chỉ ra rằng nó là một định luật <strong>thống kê</strong>, đúng cho số đông phân tử chứ không phải một định luật cơ học cho từng phân tử. Nhưng câu đố thì có thật: nếu một cỗ máy nhỏ làm được việc của con quỷ, ta có động cơ chạy bằng nhiệt của một nguồn duy nhất. Phải có chỗ nào đó con quỷ trả giá. Suốt hơn một trăm năm, mỗi lời giải sửa lời giải trước:</p><div class=\"bang\"><table><thead><tr><th>Năm</th><th>Ai</th><th>Ý tưởng</th></tr></thead><tbody><tr><td>1912</td><td>Smoluchowski</td><td>Một cửa sập tự động cỡ phân tử cũng bị chuyển động nhiệt làm rung, tự mở lung tung, nên không phân loại được. Muốn phân loại phải có một &quot;trí tuệ&quot; biết phân tử đang ở đâu.</td></tr><tr><td>1929</td><td>Szilard</td><td>Rút câu đố về mức tối giản: một phân tử, một câu hỏi &quot;trái hay phải&quot;. Biết câu trả lời (1 bit) thì lấy được công kT ln 2. Thông tin có giá trị năng lượng; Szilard cho rằng cái giá nằm ở phép đo.</td></tr><tr><td>1951</td><td>Brillouin</td><td>Muốn &quot;nhìn&quot; phân tử phải chiếu sáng, và photon phải đủ mạnh để nổi lên trên nền bức xạ nhiệt; việc đó tạo ra entropy.</td></tr><tr><td>1961</td><td>Landauer</td><td>Xóa 1 bit thông tin phải tỏa ra môi trường ít nhất kT ln 2 nhiệt.</td></tr><tr><td>1982</td><td>Bennett</td><td>Phép đo về nguyên tắc có thể không tốn năng lượng. Nhưng bộ nhớ của con quỷ hữu hạn; muốn làm tiếp phải xóa, và chi phí xóa trả lại đúng phần entropy đã &quot;lấy&quot;.</td></tr><tr><td>2012</td><td>Bérut và cộng sự</td><td>Đo trực tiếp nhiệt tỏa ra khi xóa một bit.</td></tr></tbody></table></div><p>Ý của Szilard và Brillouin (cái giá nằm ở phép đo) được tin suốt nhiều chục năm, rồi bị Bennett thay bằng ý của Landauer (cái giá nằm ở việc xóa). Như ở tuần 1 và tuần 2, lời giải thắng nhờ một thí nghiệm đo được đúng con số nó dự đoán.</p>"
+    },
+    {
+     "ma": "4.2",
+     "ten": "Lí thuyết: máy Szilard và giá trị của một bit",
+     "loai": "li-thuyet",
+     "html": "<h3>Một bit là gì</h3><p><strong>Một bit</strong> là lượng thông tin cần để chọn một trong hai khả năng ngang nhau: trái hay phải, 0 hay 1. Biết một phân tử đang ở nửa nào của bình là biết đúng 1 bit.</p><h3>Máy một phân tử của Szilard</h3><p>Szilard thay cả bình khí bằng một phân tử duy nhất trong xi lanh, tiếp xúc với một bể nhiệt ở nhiệt độ T. Chu trình gồm bốn bước:</p><ol><li>Đặt một vách ngăn vào giữa xi lanh. Phân tử bị nhốt ở một trong hai nửa.</li><li>Đo xem phân tử ở nửa nào, ghi kết quả vào bộ nhớ (1 bit).</li><li>Dựa vào kết quả, lắp pít-tông vào phía không có phân tử, rồi để phân tử đẩy pít-tông giãn chậm, đẳng nhiệt, từ thể tích V/2 đến V.</li><li>Rút pít-tông ra. Phân tử lại tự do trong cả xi lanh, như lúc đầu.</li></ol><p>Với một phân tử, phương trình khí lí tưởng là pV = kT (tuần 1: pV = NkT với N = 1). Công thu được ở bước 3 tính như công giãn nở thuận nghịch của tuần 2, thay nRT bằng kT:</p><div class=\"ct\" role=\"math\" aria-label=\"công thu được = kT·ln(V/V/2) = kT·ln 2\"><span>công thu được = kT·ln(<span class=\"ps\"><span>V</span><span>V/2</span></span>) = kT·ln 2</span></div><p>Nội năng của phân tử không đổi (T không đổi), nên toàn bộ công này lấy từ nhiệt của bể. Sau một chu trình, phân tử và xi lanh trở về như cũ, bể nhiệt mất kT·ln 2 nhiệt và entropy của bể giảm k·ln 2. Một nguồn nhiệt duy nhất, biến hết thành công: đúng điều phát biểu Kelvin cấm. Nếu không có gì khác thay đổi, Nguyên lí II đã bị vi phạm.</p><p>Ở 300 K, kT·ln 2 = 1,381 × 10⁻²³ × 300 × 0,693 = 2,87 × 10⁻²¹ J, khoảng 0,018 eV. Con số này vào cỡ một nửa động năng tịnh tiến trung bình của một phân tử ở cùng nhiệt độ (3/2·kT = 6,21 × 10⁻²¹ J, tuần 1).</p><div data-cau=\"t3-vd-landauer\"></div>"
+    },
+    {
+     "ma": "4.3",
+     "ten": "Lí thuyết: Landauer, Bennett và thí nghiệm xóa một bit",
+     "loai": "li-thuyet",
+     "html": "<h3>Thứ chưa trở về như cũ</h3><p>Trong chu trình của Szilard, có một thứ chưa trở về trạng thái đầu: <strong>bộ nhớ</strong>. Trước khi đo, bộ nhớ ở một trạng thái chuẩn. Sau khi đo, nó đang ghi &quot;trái&quot; hoặc &quot;phải&quot;. Muốn chạy chu trình tiếp theo với cùng bộ nhớ ấy, phải xóa nó, tức đưa nó về trạng thái chuẩn dù nó đang ghi gì.</p><p>Xóa là gộp hai trạng thái có thể có (0 hoặc 1) thành một trạng thái (chuẩn). Số trạng thái của bộ nhớ giảm 2 lần, nên theo hệ thức Boltzmann entropy của bộ nhớ giảm k·ln 2. Nguyên lí II đòi entropy của môi trường phải tăng ít nhất bằng từng ấy, nghĩa là bộ nhớ phải tỏa ra môi trường ở nhiệt độ T một lượng nhiệt:</p><div class=\"ct\" role=\"math\" aria-label=\"q_xóa ≥ kT·ln 2\"><span>q<sub>xóa</sub> ≥ kT·ln 2</span></div><p>Đây là <strong>nguyên lí Landauer</strong>. Bennett ghép nó vào câu đố: phép đo có thể làm mà không tốn năng lượng, nhưng xóa thì không. Cộng sổ cho một chu trình:</p><div class=\"bang\"><table><thead><tr><th>Bước</th><th>Công thu được</th><th>Entropy của môi trường</th></tr></thead><tbody><tr><td>Giãn đẳng nhiệt nhờ biết 1 bit</td><td>+ kT·ln 2</td><td>− k·ln 2</td></tr><tr><td>Xóa bộ nhớ 1 bit</td><td>− kT·ln 2 (ít nhất)</td><td>+ k·ln 2 (ít nhất)</td></tr><tr><td>Cả chu trình</td><td>≤ 0</td><td>≥ 0</td></tr></tbody></table></div><p>Con quỷ không lời được gì. Nếu nó không xóa mà cứ ghi tiếp vào bộ nhớ mới, thì bộ nhớ đầy dần những bit ngẫu nhiên: entropy không biến mất, nó chỉ chuyển từ khí vào bộ nhớ. Nguyên lí II vẫn đúng, với điều kiện ta tính cả thông tin vào sổ.</p><h3>Thí nghiệm của Bérut và cộng sự (2012)</h3><p>Bài báo &quot;Experimental verification of Landauer's principle linking information and thermodynamics&quot; (<em>Nature</em> 483, 187–190) đo trực tiếp nhiệt tỏa ra khi xóa một bit. Bộ nhớ 1 bit là một hạt silica đường kính khoảng 2 µm trong nước, giữ bằng nhíp quang học tạo thành một giếng thế kép: hạt ở giếng trái là bit 0, ở giếng phải là bit 1. Rào thế ở giữa đủ cao để hạt không tự nhảy qua.</p><figure class=\"hinh\"><svg viewBox=\"0 0 400 206\" role=\"img\" aria-label=\"Xóa một bit theo thí nghiệm Bérut 2012: hạ rào thế, nghiêng thế đẩy hạt về giếng trái, rồi nâng rào lại\"><path d=\"M9 101.1L11.9 116.1L14.7 127.7L17.6 136.3L20.4 142.2L23.3 145.9L26.1 147.7L29 147.9L31.8 146.9L34.7 144.9L37.5 142.3L40.3 139.1L43.2 135.7L46.1 132.3L48.9 128.9L51.8 125.8L54.6 123.2L57.5 121L60.3 119.3L63.2 118.3L66 118L68.9 118.3L71.7 119.3L74.6 121L77.4 123.2L80.3 125.8L83.1 128.9L85.9 132.3L88.8 135.7L91.6 139.1L94.5 142.3L97.4 144.9L100.2 146.9L103.1 147.9L105.9 147.7L108.8 145.9L111.6 142.2L114.5 136.3L117.3 127.7L120.2 116.1L123 101.1\" class=\"net\"/><circle cx=\"28\" cy=\"141\" r=\"6\" class=\"f1\"/><circle cx=\"104\" cy=\"141\" r=\"6\" class=\"khung dut\"/><text x=\"66\" y=\"168\" text-anchor=\"middle\" class=\"nho\">1. Bit chưa biết:</text><text x=\"66\" y=\"184\" text-anchor=\"middle\" class=\"nho\">hạt ở trái (0)</text><text x=\"66\" y=\"200\" text-anchor=\"middle\" class=\"nho\">hoặc phải (1)</text><text x=\"28\" y=\"60\" text-anchor=\"middle\" class=\"dam\">0</text><text x=\"104\" y=\"60\" text-anchor=\"middle\" class=\"dam\">1</text><path d=\"M143 93.5L145.9 102.9L148.7 110.5L151.6 116.6L154.4 121.3L157.3 124.9L160.1 127.3L163 128.9L165.8 129.8L168.7 130L171.5 129.8L174.4 129.1L177.2 128.1L180.1 127L182.9 125.6L185.8 124.3L188.6 122.9L191.5 121.5L194.3 120.3L197.2 119.1L200 118L202.9 117L205.7 116.2L208.6 115.5L211.4 114.8L214.3 114.1L217.1 113.5L220 112.8L222.8 111.9L225.7 110.9L228.5 109.5L231.4 107.8L234.2 105.5L237.1 102.6L239.9 99L242.8 94.5L245.6 88.9L248.5 82.2L251.3 74.1L254.2 64.4L257 53\" class=\"net\"/><circle cx=\"163.9\" cy=\"122.3\" r=\"6\" class=\"f1\"/><path d=\"M240 100L207.8 110.7\" class=\"n2\"/><path d=\"M204 112L209 107.1L210.9 112.9Z\" class=\"f2\"/><text x=\"200\" y=\"168\" text-anchor=\"middle\" class=\"nho\">2. Hạ rào, nghiêng thế:</text><text x=\"200\" y=\"184\" text-anchor=\"middle\" class=\"nho\">hạt bị đẩy về trái</text><path d=\"M277 101.1L279.9 116.1L282.7 127.7L285.6 136.3L288.4 142.2L291.3 145.9L294.1 147.7L297 147.9L299.8 146.9L302.7 144.9L305.5 142.3L308.4 139.1L311.2 135.7L314.1 132.3L316.9 128.9L319.8 125.8L322.6 123.2L325.5 121L328.3 119.3L331.2 118.3L334 118L336.9 118.3L339.7 119.3L342.6 121L345.4 123.2L348.3 125.8L351.1 128.9L354 132.3L356.8 135.7L359.7 139.1L362.5 142.3L365.4 144.9L368.2 146.9L371.1 147.9L373.9 147.7L376.8 145.9L379.6 142.2L382.5 136.3L385.3 127.7L388.2 116.1L391 101.1\" class=\"net\"/><circle cx=\"296\" cy=\"141\" r=\"6\" class=\"f1\"/><text x=\"334\" y=\"168\" text-anchor=\"middle\" class=\"nho\">3. Nâng rào lại:</text><text x=\"334\" y=\"184\" text-anchor=\"middle\" class=\"nho\">chắc chắn là bit 0</text><text x=\"296\" y=\"60\" text-anchor=\"middle\" class=\"dam\">0</text><text x=\"372\" y=\"60\" text-anchor=\"middle\" class=\"dam\">1</text><path d=\"M120 24L146 24\" class=\"n3\"/><path d=\"M150 24L143.7 27L143.7 21Z\" class=\"f3\"/><path d=\"M254 24L280 24\" class=\"n3\"/><path d=\"M284 24L277.7 27L277.7 21Z\" class=\"f3\"/><text x=\"200\" y=\"18\" text-anchor=\"middle\">nhiệt tỏa ra nước ≥ kT ln 2</text></svg><figcaption><strong>Hình 4.2. Xóa một bit (vẽ giản lược theo ý thí nghiệm Bérut 2012).</strong> Hạ rào thế, nghiêng thế để đẩy hạt về giếng trái dù lúc đầu nó ở đâu, rồi nâng rào lại. Sau khi xóa, bit chắc chắn là 0.</figcaption></figure><p>Nhóm tác giả theo dõi vị trí của hạt, tính ra nhiệt hạt tỏa vào nước trong mỗi lần xóa, và lặp lại rất nhiều lần. Kết quả: nhiệt tỏa ra trung bình giảm dần khi xóa chậm hơn và tiến tới giới hạn kT·ln 2, không xuống thấp hơn.</p><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 7.</strong> Vì sao phải xóa chậm mới chạm được kT ln 2, và vì sao phải lấy trung bình trên rất nhiều lần xóa?</p><p><em>Trả lời.</em> Giống nén khí ở mục 1.3: con đường thuận nghịch, vô cùng chậm, tốn ít nhất; xóa nhanh thì tốn thừa công, và phần thừa thành nhiệt. Với một hạt duy nhất, nhiệt ở từng lần xóa dao động mạnh, có lần nhỏ hơn kT ln 2; Nguyên lí II là định luật về giá trị trung bình, đúng như Maxwell nói từ năm 1867. Entropy &quot;mất&quot; khỏi bộ nhớ đi vào nước quanh hạt dưới dạng nhiệt.</p></section><section class=\"hop cot-loi\"><p><strong>Cốt lõi.</strong> Thông tin không phải thứ trừu tượng đứng ngoài vật lí: nó luôn được ghi trên một vật thể nào đó, và xóa nó có giá tối thiểu kT·ln 2 cho mỗi bit.</p></section>"
+    },
+    {
+     "ma": "4.4",
+     "ten": "Ví dụ minh họa",
+     "loai": "vi-du",
+     "html": "<section class=\"hop vi-du\"><p><strong>Ví dụ 4.1.</strong> Tính kT ln 2 ở 300 K theo J và theo eV.</p><p><em>Lời giải.</em> kT·ln 2 = 1,381 × 10⁻²³ × 300 × 0,693 = <strong>2,87 × 10⁻²¹ J</strong>. Cứ 1,602 × 10⁻¹⁹ J là 1 eV, vậy 2,87 × 10⁻²¹ J là 2,87 × 10⁻²¹ : 1,602 × 10⁻¹⁹ = <strong>0,018 eV</strong>. Một liên kết hóa học có năng lượng vài eV, lớn hơn cỡ hai trăm lần.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 4.2 (xóa một gigabyte).</strong> Theo nguyên lí Landauer, xóa 1 GB dữ liệu (8,0 × 10⁹ bit) ở 300 K phải tỏa ra ít nhất bao nhiêu nhiệt?</p><p><em>Lời giải.</em> Cứ 1 bit cần ít nhất 2,87 × 10⁻²¹ J, vậy 8,0 × 10⁹ bit cần ít nhất 8,0 × 10⁹ × 2,87 × 10⁻²¹ = <strong>2,3 × 10⁻¹¹ J</strong>. Con số rất nhỏ so với năng lượng mà thiết bị thật tiêu tốn; giới hạn Landauer là sàn thấp nhất mà tự nhiên cho phép, không phải chi phí thực tế hiện nay.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 4.3 (con quỷ với một mol khí).</strong> Nếu con quỷ biết mỗi phân tử trong 1 mol khí đang ở nửa nào của bình, nó lấy được nhiều nhất bao nhiêu công ở 300 K? Nó cần ghi bao nhiêu bit?</p><p><em>Lời giải.</em> Mỗi phân tử cho nhiều nhất kT·ln 2, vậy N<sub>A</sub> phân tử cho N<sub>A</sub>·kT·ln 2 = RT·ln 2 = 8,314 × 300 × 0,693 = <strong>1,73 kJ</strong>. Nó cần <strong>6,022 × 10²³ bit</strong>, mỗi phân tử một bit. Xóa từng ấy bit tốn ít nhất đúng 1,73 kJ. Kết quả RT·ln 2 cũng chính là T·ΔS với ΔS = R·ln 2 của mục 3.3: giá trị của thông tin và entropy của khí là một.</p></section>"
+    },
+    {
+     "ma": "4.5",
+     "ten": "Tóm tắt và tự kiểm tra",
+     "loai": "tom-tat",
+     "html": "<section class=\"hop cot-loi\"><p><strong>Cốt lõi.</strong> Con quỷ Maxwell dùng thông tin về từng phân tử để lấy công từ một nguồn nhiệt duy nhất. Máy Szilard cho thấy 1 bit đổi được nhiều nhất kT·ln 2 công. Theo Landauer và Bennett, xóa 1 bit tốn ít nhất kT·ln 2 nhiệt, nên cả chu trình không vi phạm Nguyên lí II. Thí nghiệm năm 2012 đo được giới hạn ấy.</p></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 1.</strong> Vì sao một cái van một chiều cỡ phân tử (cửa sập có lò xo) không thay được con quỷ?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Cửa đủ nhẹ để một phân tử đẩy mở được thì cũng bị chính chuyển động nhiệt làm rung. Nó nóng lên đến nhiệt độ của khí, tự mở đóng lung tung và cho phân tử đi qua cả hai chiều (lập luận của Smoluchowski).</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 2.</strong> Theo Bennett, trong chu trình của con quỷ, bước nào bắt buộc phải tốn: đo, ghi, hay xóa?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Xóa. Đo và ghi về nguyên tắc làm được thuận nghịch; xóa là gộp hai trạng thái thành một, làm entropy của bộ nhớ giảm, nên phải thải nhiệt.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 3.</strong> Ở nhiệt độ thấp hơn, xóa một bit tốn nhiều hơn hay ít hơn?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Ít hơn, vì giới hạn kT·ln 2 tỉ lệ với T.</p></details></section>"
+    },
+    {
+     "ma": "4.6",
+     "ten": "Bài tập",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t3-b4.1",
+       "ma": "4.1",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Tính giới hạn Landauer kT ln 2 ở nhiệt độ sôi của nitrogen lỏng, 77 K, theo đơn vị 10⁻²² J. So với giá trị ở 300 K.</p><div data-cau=\"t3-b4.1\"></div>",
+       "cau": "t3-b4.1"
+      },
+      {
+       "id": "t3-b4.2",
+       "ma": "4.2",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Mỗi nhận định sau về con quỷ Maxwell đúng hay sai?</p><div data-cau=\"t3-b4.2\"></div>",
+       "cau": "t3-b4.2"
+      },
+      {
+       "id": "t3-b4.3",
+       "ma": "4.3",
+       "muc": 3,
+       "ten": "Máy tính còn cách giới hạn bao xa.",
+       "html": "<p>Một bộ xử lí tiêu thụ 50 W ở 300 K. Để ước lượng, giả sử mỗi giây nó xóa 1,0 × 10¹⁸ bit (con số giả định).<br>a) Tính công suất tối thiểu mà nguyên lí Landauer đòi hỏi, theo mW.<br>b) Bộ xử lí tiêu tốn gấp bao nhiêu lần giới hạn ấy?<br>c) Kết quả nói gì về ý nghĩa thực tế của giới hạn Landauer?</p><div data-cau=\"t3-b4.3-a\"></div><div data-cau=\"t3-b4.3-b\"></div><div data-cau=\"t3-b4.3-gt\"></div>",
+       "cau": "t3-b4.3-gt"
+      },
+      {
+       "id": "t3-b4.4",
+       "ma": "4.4",
+       "muc": 4,
+       "ten": "Sổ entropy của máy Szilard.",
+       "html": "<p>Một máy Szilard làm việc với bể nhiệt ở 300 K.<br>a) Tính công lớn nhất thu được trong một chu trình, theo đơn vị 10⁻²¹ J.<br>b) Nếu chưa kể bộ nhớ, entropy của bể nhiệt thay đổi bao nhiêu sau một chu trình (đơn vị 10⁻²⁴ J/K)?<br>c) Lập bảng biến thiên entropy của phân tử khí, bể nhiệt và bộ nhớ cho cả chu trình, kể cả bước xóa, và chỉ ra ΔS(vũ trụ) ≥ 0.</p><div data-cau=\"t3-b4.4-a\"></div><div data-cau=\"t3-b4.4-b\"></div><div data-cau=\"t3-b4.4-gt\"></div>",
+       "cau": "t3-b4.4-gt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "5",
+   "ten": "Năng lượng Gibbs: tiêu chuẩn chỉ cần nhìn vào hệ",
+   "muc": [
+    {
+     "ma": "5.1",
+     "ten": "Câu chuyện: thứ thay thế quy tắc Thomsen–Berthelot",
+     "loai": "cau-chuyen",
+     "html": "<p>Nguyên lí II cho một tiêu chuẩn chắc chắn: quá trình tự phát khi ΔS(vũ trụ) &gt; 0. Nhưng nó bắt nhà hóa học tính entropy của cả môi trường, trong khi thứ họ nắm trong tay là bình phản ứng. Gibbs (1873–1878) và Helmholtz (1882) tìm được cách viết lại tiêu chuẩn ấy chỉ bằng các đại lượng của hệ. Với phản ứng ở nhiệt độ và áp suất không đổi, điều kiện quen thuộc nhất của phòng thí nghiệm, đại lượng cần dùng là <strong>năng lượng Gibbs</strong> G.</p><p>Tiêu chuẩn mới không vứt bỏ quy tắc Thomsen–Berthelot mà chỉ ra chỗ đứng của nó. Quy tắc cũ chỉ nhìn ΔH; tiêu chuẩn mới nhìn ΔH − TΔS. Ở nhiệt độ phòng, với phần lớn phản ứng, ΔH lớn cỡ hàng trăm kJ còn TΔS chỉ cỡ vài chục kJ, nên dấu của ΔH thường quyết định. Vì thế Thomsen và Berthelot thấy quy tắc của mình đúng trong hàng nghìn phép đo. Nó sai đúng ở những chỗ TΔS thắng: nước đá tan, muối tan thu nhiệt, và mọi phản ứng ở nhiệt độ cao.</p>"
+    },
+    {
+     "ma": "5.2",
+     "ten": "Lí thuyết: từ ΔS(vũ trụ) đến ΔG",
+     "loai": "li-thuyet",
+     "html": "<h3>Suy ra</h3><p>Xét một quá trình ở nhiệt độ T và áp suất không đổi. Mục 2.5 cho ΔS<sub>mt</sub> = −ΔH/T, trong đó ΔH là của hệ. Thay vào Nguyên lí II:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔS(vũ trụ) = ΔS − ΔH/T &gt; 0\"><span>ΔS(vũ trụ) = ΔS − <span class=\"ps\"><span>ΔH</span><span>T</span></span> &gt; 0</span></div><p>Từ đây mọi đại lượng không ghi chú đều là của hệ. Nhân hai vế với −T. Vì T &gt; 0, nhân với số âm làm đổi chiều bất đẳng thức:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔH − TΔS &lt; 0\"><span>ΔH − TΔS &lt; 0</span></div><p>Vế trái chỉ chứa đại lượng của hệ. Đặt <strong>năng lượng Gibbs</strong> G = H − TS; ở nhiệt độ không đổi, biến thiên của nó là:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔG = ΔH − TΔS\"><span>ΔG = ΔH − TΔS</span></div><p>G là hàm trạng thái vì H, T và S đều là hàm trạng thái. So hai dòng trên, ta có luôn mối liên hệ:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔG = −T·ΔS(vũ trụ)\"><span>ΔG = −T·ΔS(vũ trụ)</span></div><p>Vậy ΔG không phải một định luật mới. Nó là entropy của vũ trụ, đổi dấu, nhân với T, và viết bằng đại lượng của hệ.</p><div class=\"bang\"><table><thead><tr><th>ΔS(vũ trụ)</th><th>ΔG (T, p không đổi)</th><th>Quá trình</th></tr></thead><tbody><tr><td>&gt; 0</td><td>&lt; 0</td><td>tự phát</td></tr><tr><td>= 0</td><td>= 0</td><td>cân bằng, thuận nghịch</td></tr><tr><td>&lt; 0</td><td>&gt; 0</td><td>không tự phát; chiều ngược lại tự phát</td></tr></tbody></table></div><h3>Hai số hạng nói gì</h3><ul><li><strong>ΔH</strong> là phần của môi trường: phản ứng tỏa nhiệt (ΔH &lt; 0) làm entropy của môi trường tăng, có lợi.</li><li><strong>−TΔS</strong> là phần của hệ: entropy của hệ tăng (ΔS &gt; 0) thì có lợi.</li><li><strong>T</strong> quyết định tỉ giá giữa hai phần. Ở nhiệt độ thấp, một lượng nhiệt nhỏ cũng làm entropy của môi trường tăng nhiều (chia cho T nhỏ), nên ΔH quyết định. Ở nhiệt độ cao, cùng lượng nhiệt ấy &quot;rẻ&quot; đi, và ΔS của hệ quyết định.</li></ul><section class=\"hop loi-gap\"><p><strong>Lỗi hay gặp.</strong> ΔH thường cho theo kJ, ΔS theo J/K. Phải đổi về cùng đơn vị trước khi tính ΔH − TΔS, nếu không số hạng TΔS lớn gấp 1000 lần.</p></section><div data-cau=\"t3-vd-gibbs\"></div><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 8.</strong> G từng được gọi là năng lượng &quot;tự do&quot;. Tự do khỏi cái gì?</p><p><em>Trả lời.</em> −ΔG là công có ích lớn nhất (không kể công giãn nở) mà quá trình có thể cho ra ở T, p không đổi, ví dụ công điện của một viên pin. Trong ΔH, phần TΔS bị giữ lại để trả cho entropy, không dùng làm công được; phần còn lại &quot;tự do&quot; để sử dụng. Khi quá trình chạy không thuận nghịch, công thu được ít hơn −ΔG và phần thiếu thành nhiệt.</p></section>"
+    },
+    {
+     "ma": "5.3",
+     "ten": "Lí thuyết: tính ΔrG° của phản ứng",
+     "loai": "li-thuyet",
+     "html": "<h3>Cách 1: từ ΔrH° và ΔrS°</h3><p>Tính ΔrH° từ ΔfH° (tuần 2), tính ΔrS° từ S° (mục 3.5), rồi:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔrG° = ΔrH° − T·ΔrS°\"><span>ΔrG° = ΔrH° − T·ΔrS°</span></div><p>Cách này dùng được ở mọi nhiệt độ, với giả thiết ΔrH° và ΔrS° thay đổi ít theo nhiệt độ. Giả thiết ấy khá tốt khi không có chất nào chuyển pha trong khoảng nhiệt độ đang xét.</p><h3>Cách 2: từ năng lượng Gibbs tạo thành chuẩn</h3><p><strong>Năng lượng Gibbs tạo thành chuẩn</strong> ΔfG° của một chất là ΔG của phản ứng tạo ra 1 mol chất ấy từ các đơn chất bền ở trạng thái chuẩn. Giống ΔfH°, đơn chất bền có ΔfG° = 0. G là hàm trạng thái nên:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔrG° = Σ ΔfG°(sản phẩm) − Σ ΔfG°(chất đầu)\"><span>ΔrG° = Σ ΔfG°(sản phẩm) − Σ ΔfG°(chất đầu)</span></div><p>Bảng ΔfG° thường cho ở 298,15 K, nên cách này chỉ cho ΔrG° ở 25 °C.</p><div class=\"bang\"><table><thead><tr><th>Chất</th><th>ΔfG° (kJ/mol)</th><th>Chất</th><th>ΔfG° (kJ/mol)</th></tr></thead><tbody><tr><td>H₂O(l)</td><td>−237,1</td><td>NO(g)</td><td>+86,55</td></tr><tr><td>H₂O(g)</td><td>−228,6</td><td>NO₂(g)</td><td>+51,31</td></tr><tr><td>CO₂(g)</td><td>−394,4</td><td>O₃(g)</td><td>+163,2</td></tr><tr><td>CO(g)</td><td>−137,2</td><td>C (kim cương)</td><td>+2,90</td></tr><tr><td>CH₄(g)</td><td>−50,72</td><td>CaCO₃(s)</td><td>−1129</td></tr><tr><td>NH₃(g)</td><td>−16,45</td><td>CaO(s)</td><td>−604,0</td></tr><tr><td>TiO₂(s)</td><td>−889,5</td><td>NH₄NO₃(s)</td><td>−183,9</td></tr><tr><td>TiCl₄(l)</td><td>−737,2</td><td>NH₄NO₃(aq)</td><td>−190,6</td></tr></tbody></table></div><p>Nguồn: Petrucci, 11th ed., Phụ lục D. Đơn chất bền (H₂, O₂, N₂, Cl₂, C than chì, kim loại) có ΔfG° = 0.</p><h3>Chữ &quot;chuẩn&quot; giới hạn điều gì</h3><p>ΔrG° là ΔG khi mọi chất đầu và sản phẩm đều ở trạng thái chuẩn: khí ở 1 bar, chất tan ở nồng độ 1 M, chất rắn và lỏng nguyên chất. Vì vậy câu kết luận đúng là &quot;phản ứng tự phát <strong>ở điều kiện chuẩn</strong>&quot;. Khi áp suất hay nồng độ khác chuẩn, ΔG khác ΔrG°; Bài 2.6 là một ví dụ: nước lỏng không tự chuyển thành hơi ở 1 bar, 25 °C, nhưng tự bay hơi khi hơi nước trong không khí đủ loãng. Cách tính ΔG ở điều kiện bất kì thuộc về chương cân bằng hóa học, không học trong tuần này.</p>"
+    },
+    {
+     "ma": "5.4",
+     "ten": "Lí thuyết: bốn trường hợp dấu và nhiệt độ đảo chiều",
+     "loai": "li-thuyet",
+     "html": "<p>Coi ΔH và ΔS không đổi theo nhiệt độ. Khi đó ΔG = ΔH − TΔS là một hàm bậc nhất của T: một đường thẳng cắt trục tung tại ΔH và có hệ số góc −ΔS.</p><figure class=\"hinh\"><svg viewBox=\"0 0 400 300\" role=\"img\" aria-label=\"Đồ thị ΔG theo nhiệt độ cho bốn trường hợp dấu của ΔH và ΔS; mỗi trường hợp là một đường thẳng có hệ số góc bằng trừ ΔS\"><rect x=\"46\" y=\"134\" width=\"232\" height=\"120\" class=\"f1 mo\"/><path d=\"M46 14L46 254\" class=\"truc\"/><path d=\"M46 134L278 134\" class=\"truc\"/><text x=\"40\" y=\"138\" text-anchor=\"end\" class=\"nho\">0</text><text x=\"50\" y=\"22\" text-anchor=\"start\">ΔG = ΔH − TΔS</text><text x=\"48\" y=\"272\" text-anchor=\"start\">nhiệt độ T</text><text x=\"52\" y=\"248\" text-anchor=\"start\" class=\"nho\">vùng ΔG &lt; 0: tự phát</text><text x=\"40\" y=\"68\" text-anchor=\"end\" class=\"nho\">ΔG > 0</text><text x=\"40\" y=\"200\" text-anchor=\"end\" class=\"nho\">ΔG &lt; 0</text><path d=\"M46 176L278 242\" class=\"n1\"/><text x=\"284\" y=\"252\" text-anchor=\"start\" class=\"nho\">ΔH &lt; 0, ΔS > 0:</text><text x=\"284\" y=\"268\" text-anchor=\"start\" class=\"nho\">tự phát ở mọi T</text><circle cx=\"46\" cy=\"176\" r=\"3.5\" class=\"f1\"/><path d=\"M46 92L278 26\" class=\"n2\"/><text x=\"284\" y=\"16\" text-anchor=\"start\" class=\"nho\">ΔH > 0, ΔS &lt; 0:</text><text x=\"284\" y=\"32\" text-anchor=\"start\" class=\"nho\">không tự phát ở mọi T</text><circle cx=\"46\" cy=\"92\" r=\"3.5\" class=\"f2\"/><path d=\"M46 218L278 68\" class=\"n3\"/><text x=\"284\" y=\"64\" text-anchor=\"start\" class=\"nho\">ΔH &lt; 0, ΔS &lt; 0:</text><text x=\"284\" y=\"80\" text-anchor=\"start\" class=\"nho\">tự phát khi T thấp</text><circle cx=\"46\" cy=\"218\" r=\"3.5\" class=\"f3\"/><path d=\"M46 50L278 200\" class=\"n4\"/><text x=\"284\" y=\"204\" text-anchor=\"start\" class=\"nho\">ΔH > 0, ΔS > 0:</text><text x=\"284\" y=\"220\" text-anchor=\"start\" class=\"nho\">tự phát khi T cao</text><circle cx=\"46\" cy=\"50\" r=\"3.5\" class=\"f4\"/><circle cx=\"175.9\" cy=\"134\" r=\"4.5\" class=\"fm vien\"/><path d=\"M175.9 134L175.9 254\" class=\"manh dut\"/><text x=\"175.9\" y=\"272\" text-anchor=\"middle\" class=\"nho\">T = ΔH : ΔS</text><text x=\"54\" y=\"290\" text-anchor=\"start\" class=\"nho\">chấm đầu mỗi đường: ΔG tiến về ΔH khi T tiến về 0</text></svg><figcaption><strong>Hình 5.1. ΔG theo nhiệt độ cho bốn trường hợp dấu của ΔH và ΔS (vẽ định tính).</strong> Phần tô màu là vùng ΔG &lt; 0. Hai đường cắt trục hoành đổi dấu tại T = ΔH : ΔS.</figcaption></figure><div class=\"bang\"><table><thead><tr><th>ΔH</th><th>ΔS</th><th>ΔG = ΔH − TΔS</th><th>Kết luận</th><th>Ví dụ</th></tr></thead><tbody><tr><td>−</td><td>+</td><td>luôn âm</td><td>tự phát ở mọi nhiệt độ</td><td>2H₂O₂(l) → 2H₂O(l) + O₂(g)</td></tr><tr><td>+</td><td>−</td><td>luôn dương</td><td>không tự phát ở nhiệt độ nào</td><td>3O₂(g) → 2O₃(g)</td></tr><tr><td>−</td><td>−</td><td>âm khi T thấp</td><td>tự phát ở nhiệt độ thấp</td><td>N₂(g) + 3H₂(g) → 2NH₃(g); nước đông đặc</td></tr><tr><td>+</td><td>+</td><td>âm khi T cao</td><td>tự phát ở nhiệt độ cao</td><td>CaCO₃(s) → CaO(s) + CO₂(g); nước đá tan</td></tr></tbody></table></div><p>Hai dòng đầu, ΔH và ΔS cùng kéo về một phía nên nhiệt độ không đổi được kết luận. Hai dòng sau, chúng kéo ngược nhau, và có một nhiệt độ tại đó hai bên hòa: ΔG = 0. Đó là <strong>nhiệt độ đảo chiều</strong>:</p><div class=\"ct\" role=\"math\" aria-label=\"T_đc = ΔH/ΔS\"><span>T<sub>đc</sub> = <span class=\"ps\"><span>ΔH</span><span>ΔS</span></span></span></div><p>Với phản ứng nung vôi, ΔrH° = +178,3 kJ/mol và ΔrS° = +160,5 J·mol⁻¹·K⁻¹, nên T<sub>đc</sub> = 178 300 : 160,5 ≈ 1110 K, khoảng 840 °C. Dưới nhiệt độ ấy, ΔrG° &gt; 0; trên nhiệt độ ấy, ΔrG° &lt; 0. Lò vôi phải nung trên 840 °C.</p><p>Với chuyển pha, nhiệt độ đảo chiều chính là nhiệt độ chuyển pha: T<sub>nc</sub> = ΔH<sub>nc</sub>/ΔS<sub>nc</sub>. Công thức ΔS = ΔH/T của mục 2.4 và điều kiện ΔG = 0 là một.</p><section class=\"hop loi-gap\"><p><strong>Lỗi hay gặp.</strong> (1) Tính T = ΔH/ΔS khi ΔH và ΔS trái dấu, ra nhiệt độ âm: hai trường hợp ấy không có nhiệt độ đảo chiều. (2) Quên đổi kJ ra J, ra nhiệt độ nhỏ đi 1000 lần. (3) Kết luận &quot;tự phát ở nhiệt độ cao&quot; hay &quot;thấp&quot; theo thói quen mà không xét dấu của ΔS.</p></section>"
+    },
+    {
+     "ma": "5.5",
+     "ten": "Lí thuyết: &quot;tự phát&quot; không phải là &quot;nhanh&quot;",
+     "loai": "li-thuyet",
+     "html": "<p>ΔG &lt; 0 nói rằng quá trình <strong>được phép</strong>. Nó không nói quá trình mất một giây hay một tỉ năm.</p><div class=\"bang\"><table><thead><tr><th>Quá trình ở 25 °C</th><th>ΔrG° (kJ/mol)</th><th>Thực tế</th></tr></thead><tbody><tr><td>C (kim cương) → C (than chì)</td><td>−2,90</td><td>không thấy xảy ra ở điều kiện thường</td></tr><tr><td>H₂(g) + ½O₂(g) → H₂O(l)</td><td>−237,1</td><td>hỗn hợp để yên rất lâu; có tia lửa thì nổ</td></tr><tr><td>CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)</td><td>−817,9</td><td>khí đốt không tự cháy khi mở van</td></tr></tbody></table></div><p>Dung dịch sodium acetate quá bão hòa trong túi sưởi có ΔG &lt; 0 cho sự kết tinh suốt nhiều tháng nằm trong kho, nhưng chỉ kết tinh và tỏa nhiệt khi có một mầm tinh thể, lúc ta bẻ miếng kim loại trong túi.</p><p>Lí do chung: để đi từ chất đầu đến sản phẩm, các phân tử phải vượt qua một trạng thái trung gian có năng lượng cao. ΔG chỉ so điểm đầu và điểm cuối; nó không biết gì về đoạn đường ở giữa. Nhiệt động lực học trả lời &quot;có được phép không&quot; và &quot;đi được đến đâu&quot;; động hóa học trả lời &quot;bao lâu&quot; và &quot;bằng đường nào&quot;. Đó là chủ đề của tuần 4.</p><p>Một hệ quả thực tế: chất xúc tác làm phản ứng nhanh lên nhưng không đổi được ΔG. Nó không thể làm một phản ứng có ΔG &gt; 0 tự xảy ra.</p>"
+    },
+    {
+     "ma": "5.6",
+     "ten": "Ví dụ minh họa",
+     "loai": "vi-du",
+     "html": "<section class=\"hop vi-du\"><p><strong>Ví dụ 5.1 (từ ΔfG°).</strong> Tính ΔrG° ở 25 °C cho phản ứng CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l).</p><p><em>Lời giải.</em> ΔrG° = [−394,4 + 2 × (−237,1)] − [−50,72 + 2 × 0] = −868,6 + 50,72 = <strong>−817,9 kJ/mol</strong>. Phản ứng tự phát ở điều kiện chuẩn. So với ΔrH° = −890,3 kJ/mol: ΔrG° ít âm hơn vì entropy của hệ giảm (3 mol khí còn 1 mol khí), phải trả lại một phần.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 5.2 (từ ΔH và ΔS; nhiệt độ đảo chiều).</strong> Phản ứng N₂(g) + 3H₂(g) → 2NH₃(g) có ΔrH° = −92,22 kJ/mol và ΔrS° = −198,7 J·mol⁻¹·K⁻¹. Tính ΔrG° ở 25 °C và ở 500 °C; tìm nhiệt độ đảo chiều.</p><p><em>Lời giải.</em> Ở 298,15 K: ΔrG° = −92,22 − 298,15 × (−0,1987) = −92,22 + 59,24 = <strong>−33,0 kJ/mol</strong>, tự phát ở điều kiện chuẩn. (Từ ΔfG°: 2 × (−16,45) = −32,90 kJ/mol; hai cách khớp nhau.) Ở 773,15 K: ΔrG° = −92,22 + 773,15 × 0,1987 = <strong>+61,4 kJ/mol</strong>, không tự phát ở điều kiện chuẩn. Nhiệt độ đảo chiều: 92 220 : 198,7 = <strong>464 K</strong> (191 °C). Đây là trường hợp ΔH &lt; 0, ΔS &lt; 0: nhiệt độ thấp có lợi về nhiệt động. Nhà máy vẫn chạy ở khoảng 400–500 °C vì ở nhiệt độ thấp phản ứng quá chậm; họ bù bằng áp suất rất cao, tức làm việc xa điều kiện chuẩn.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 5.3 (nung vôi).</strong> Phản ứng CaCO₃(s) → CaO(s) + CO₂(g) có ΔrH° = +178,3 kJ/mol, ΔrS° = +160,5 J·mol⁻¹·K⁻¹. Tính ΔrG° ở 25 °C và nhiệt độ từ đó phản ứng tự phát ở điều kiện chuẩn.</p><p><em>Lời giải.</em> Ở 298,15 K: ΔrG° = 178,3 − 298,15 × 0,1605 = 178,3 − 47,9 = <strong>+130,4 kJ/mol</strong>: đá vôi bền ở nhiệt độ phòng. ΔrG° = 0 khi T = 178 300 : 160,5 ≈ <strong>1110 K</strong> (khoảng 840 °C). Entropy của hệ tăng chủ yếu vì tạo ra 1 mol khí CO₂; ở nhiệt độ đủ cao, phần lợi TΔS ấy vượt được 178,3 kJ phải thu vào.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 5.4 (giải đáp về NH₄NO₃).</strong> Với NH₄NO₃(s) → NH₄NO₃(aq): ΔfH° lần lượt là −365,6 và −339,9 kJ/mol; S° lần lượt là 151,1 và 259,8 J·mol⁻¹·K⁻¹. Tính ΔH, ΔS, ΔG ở 25 °C.</p><p><em>Lời giải.</em> ΔH = −339,9 − (−365,6) = <strong>+25,7 kJ/mol</strong> (thu nhiệt). ΔS = 259,8 − 151,1 = <strong>+108,7 J·mol⁻¹·K⁻¹</strong>. TΔS = 298,15 × 0,1087 = 32,4 kJ/mol. ΔG = 25,7 − 32,4 = <strong>−6,7 kJ/mol</strong> &lt; 0. Tính từ ΔfG°: −190,6 − (−183,9) = −6,7 kJ/mol, khớp. Môi trường mất entropy vì phải cấp 25,7 kJ nhiệt, nhưng hệ được nhiều hơn. Quy tắc Thomsen–Berthelot thua ở đây vì nó chỉ đếm số hạng thứ nhất.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 5.5 (nước đá, nhìn bằng ΔG).</strong> Với nước đá nóng chảy, ΔH = 6010 J/mol và ΔS = 22,0 J·mol⁻¹·K⁻¹. Tính ΔG ở −10 °C, 0 °C và +10 °C.</p><p><em>Lời giải.</em> ΔG = 6010 − T × 22,0. Ở 263,15 K: <strong>+220 J/mol</strong>, không tan. Ở 273,15 K: <strong>0</strong>, cân bằng. Ở 283,15 K: <strong>−220 J/mol</strong>, tan. So với Ví dụ 2.6: ở +10 °C, ΔS(vũ trụ) = +0,777 J/K và −T·ΔS(vũ trụ) = −283,15 × 0,777 = −220 J. Hai cách tính là một, nhưng cách dùng ΔG không cần nhắc đến môi trường.</p></section>"
+    },
+    {
+     "ma": "5.7",
+     "ten": "Tóm tắt và tự kiểm tra",
+     "loai": "tom-tat",
+     "html": "<section class=\"hop cot-loi\"><p><strong>Cốt lõi.</strong> Ở T, p không đổi, ΔG = ΔH − TΔS = −T·ΔS(vũ trụ); quá trình tự phát khi ΔG &lt; 0. ΔrG° tính từ ΔfG° hoặc từ ΔrH° − TΔrS°. Khi ΔH và ΔS cùng dấu, có nhiệt độ đảo chiều T = ΔH/ΔS. ΔG &lt; 0 chỉ nói quá trình được phép, không nói nó nhanh.</p></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 1.</strong> Một phản ứng thu nhiệt và làm giảm số mol khí. Có nhiệt độ nào để nó tự phát ở điều kiện chuẩn không?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Không. ΔH &gt; 0 và ΔS &lt; 0 thì ΔG = ΔH − TΔS dương ở mọi nhiệt độ.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 2.</strong> Vì sao khi tăng nhiệt độ, vai trò của ΔS trong ΔG lớn dần?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Vì ΔS được nhân với T. Nhìn từ entropy: ở nhiệt độ cao, lượng nhiệt ΔH chỉ làm entropy của môi trường đổi ít (chia cho T lớn), nên entropy của hệ trở thành phần quyết định.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 3.</strong> Ở nhiệt độ sôi và áp suất 1 atm, ΔG của sự hóa hơi bằng bao nhiêu?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Bằng 0: lỏng và hơi cân bằng. Vì thế ΔH<sub>hh</sub> = T<sub>s</sub>·ΔS<sub>hh</sub>.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 4.</strong> Một chất xúc tác có làm ΔG của phản ứng âm hơn không?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Không. ΔG chỉ phụ thuộc trạng thái đầu và cuối. Xúc tác chỉ mở một con đường nhanh hơn giữa hai trạng thái ấy.</p></details></section>"
+    },
+    {
+     "ma": "5.8",
+     "ten": "Bài tập",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t3-b5.1",
+       "ma": "5.1",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Dùng bảng ΔfG° ở mục 5.3, tính ΔrG° ở 25 °C cho phản ứng 2NO(g) + O₂(g) → 2NO₂(g). Phản ứng có tự phát ở điều kiện chuẩn không?</p><div data-cau=\"t3-b5.1\"></div>",
+       "cau": "t3-b5.1"
+      },
+      {
+       "id": "t3-b5.2",
+       "ma": "5.2",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Không cần tính, xếp mỗi phản ứng vào một trong bốn trường hợp. Dấu của ΔrH° đã cho; dấu của ΔrS° em tự suy từ số mol khí.<br>(1) 2H₂O₂(l) → 2H₂O(l) + O₂(g), ΔrH° &lt; 0.<br>(2) 3O₂(g) → 2O₃(g), ΔrH° &gt; 0.<br>(3) N₂(g) + 3H₂(g) → 2NH₃(g), ΔrH° &lt; 0.<br>(4) CaCO₃(s) → CaO(s) + CO₂(g), ΔrH° &gt; 0.</p><div data-cau=\"t3-b5.2-1\"></div><div data-cau=\"t3-b5.2-2\"></div><div data-cau=\"t3-b5.2-3\"></div><div data-cau=\"t3-b5.2-4\"></div>",
+       "cau": "t3-b5.2-4"
+      },
+      {
+       "id": "t3-b5.3",
+       "ma": "5.3",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Cho số liệu ở 25 °C. MgCO₃(s): ΔfH° = −1096 kJ/mol, S° = 65,7 J·mol⁻¹·K⁻¹. MgO(s): ΔfH° = −601,7 kJ/mol, S° = 26,94 J·mol⁻¹·K⁻¹. CO₂(g): ΔfH° = −393,5 kJ/mol, S° = 213,7 J·mol⁻¹·K⁻¹. Xét phản ứng MgCO₃(s) → MgO(s) + CO₂(g).<br>a) Tính ΔrH° và ΔrS°.<br>b) Ước lượng nhiệt độ từ đó phản ứng tự phát ở điều kiện chuẩn. So với đá vôi (1110 K) và nhận xét.</p><div data-cau=\"t3-b5.3-h\"></div><div data-cau=\"t3-b5.3-s\"></div><div data-cau=\"t3-b5.3-t\"></div>",
+       "cau": "t3-b5.3-t"
+      },
+      {
+       "id": "t3-b5.4",
+       "ma": "5.4",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Methanol lỏng có ΔfH° = −238,7 kJ/mol, S° = 126,8 J·mol⁻¹·K⁻¹; hơi methanol có ΔfH° = −200,7 kJ/mol, S° = 239,8 J·mol⁻¹·K⁻¹ (25 °C). Coi ΔH và ΔS hóa hơi không đổi theo nhiệt độ, hãy ước lượng nhiệt độ sôi của methanol. So với giá trị thực 337,8 K.</p><div data-cau=\"t3-b5.4\"></div>",
+       "cau": "t3-b5.4"
+      },
+      {
+       "id": "t3-b5.5",
+       "ma": "5.5",
+       "muc": 3,
+       "ten": "Pin nhiên liệu hydrogen.",
+       "html": "<p>Phản ứng H₂(g) + ½O₂(g) → H₂O(l) ở 25 °C có ΔrH° = −285,8 kJ/mol và ΔrG° = −237,1 kJ/mol. Công có ích lớn nhất thu được bằng −ΔrG°.<br>a) Tính công điện lớn nhất thu được từ 1,00 kg H₂ (M = 2,016 g/mol), theo kWh (1 kWh = 3600 kJ).<br>b) Công ấy bằng bao nhiêu phần trăm nhiệt đốt cháy?<br>c) Ngay cả pin nhiên liệu lí tưởng cũng phải tỏa một lượng nhiệt ra môi trường. Lượng ấy là bao nhiêu kJ cho mỗi mol H₂, và vì sao không tránh được?</p><div data-cau=\"t3-b5.5-a\"></div><div data-cau=\"t3-b5.5-b\"></div><div data-cau=\"t3-b5.5-c\"></div><div data-cau=\"t3-b5.5-gt\"></div>",
+       "cau": "t3-b5.5-gt"
+      },
+      {
+       "id": "t3-b5.6",
+       "ma": "5.6",
+       "muc": 3,
+       "ten": "Thiếc trắng và thiếc xám.",
+       "html": "<p>Thiếc có hai dạng thù hình: thiếc trắng (kim loại thường gặp) và thiếc xám (dạng bột, giòn). Ở 25 °C: thiếc trắng có ΔfH° = 0, S° = 51,55 J·mol⁻¹·K⁻¹; thiếc xám có ΔfH° = −2,09 kJ/mol, S° = 44,14 J·mol⁻¹·K⁻¹. Xét quá trình Sn(trắng) → Sn(xám).<br>a) Tính nhiệt độ đảo chiều.<br>b) Thiếc xám bền hơn ở phía nào của nhiệt độ ấy?<br>c) Đồ vật bằng thiếc để ở nơi lạnh vài độ C qua một mùa đông thường không hề hấn gì. Điều đó có mâu thuẫn với kết quả trên không?</p><div data-cau=\"t3-b5.6-t\"></div><div data-cau=\"t3-b5.6-b\"></div><div data-cau=\"t3-b5.6-gt\"></div>",
+       "cau": "t3-b5.6-gt"
+      },
+      {
+       "id": "t3-b5.7",
+       "ma": "5.7",
+       "muc": 4,
+       "ten": "Ghép phản ứng.",
+       "html": "<p>Để sản xuất titanium, người ta cần chuyển TiO₂ thành TiCl₄. Dùng bảng ΔfG° ở mục 5.3 (25 °C).<br>a) Tính ΔrG° của phản ứng (1): TiO₂(s) + 2Cl₂(g) → TiCl₄(l) + O₂(g).<br>b) Tính ΔrG° của phản ứng (2): 2C(than chì) + O₂(g) → 2CO(g).<br>c) Cộng hai phản ứng thành phản ứng (3): TiO₂(s) + 2Cl₂(g) + 2C(than chì) → TiCl₄(l) + 2CO(g). Tính ΔrG° của (3).<br>d) Vì sao thêm carbon lại làm một quá trình không tự phát trở thành tự phát? Trả lời bằng entropy của vũ trụ. <em>(Theo ý mục 13-7 của Petrucci 11th ed. về phản ứng ghép.)</em></p><div data-cau=\"t3-b5.7-a\"></div><div data-cau=\"t3-b5.7-b\"></div><div data-cau=\"t3-b5.7-c\"></div><div data-cau=\"t3-b5.7-gt\"></div>",
+       "cau": "t3-b5.7-gt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "6",
+   "ten": "Tổng kết chương",
+   "muc": [
+    {
+     "ma": "6.1",
+     "ten": "Lí thuyết: mạch ý của cả tuần",
+     "loai": "li-thuyet",
+     "html": "<ol><li>Tỏa nhiệt không phải là tiêu chuẩn của tự phát: nước đá tan, NH₄NO₃ tan, khí giãn vào chân không.</li><li>Carnot: động cơ tốt nhất có hiệu suất 1 − T<sub>l</sub>/T<sub>n</sub>; trên chu trình thuận nghịch, tổng q/T bằng 0.</li><li>Clausius: vì thế δq<sub>tn</sub>/T là vi phân của một hàm trạng thái, entropy S.</li><li>Nguyên lí II: quá trình tự phát có ΔS(vũ trụ) &gt; 0.</li><li>Boltzmann: S = k·ln W; entropy tăng vì trạng thái nhiều cách sắp xếp áp đảo về số lượng. Dây thun là một ví dụ nhìn thấy được.</li><li>Nguyên lí III: tinh thể hoàn hảo ở 0 K có S = 0, nên có entropy tuyệt đối S° và tính được ΔrS°.</li><li>Con quỷ Maxwell: thông tin cũng phải vào sổ entropy; xóa 1 bit tốn ít nhất kT·ln 2.</li><li>Gibbs: ở T, p không đổi, ΔS(vũ trụ) &gt; 0 tương đương ΔG = ΔH − TΔS &lt; 0.</li><li>ΔG &lt; 0 là &quot;được phép&quot;, chưa phải &quot;xảy ra nhanh&quot;.</li></ol><p>Câu trả lời cho câu hỏi của tuần: khi quả nặng của Joule rơi, năng lượng không mất. Cái mất đi là khả năng sinh công của năng lượng ấy, và entropy là số đo của phần đã mất.</p>"
+    },
+    {
+     "ma": "6.2",
+     "ten": "Lí thuyết: chọn công thức nào",
+     "loai": "li-thuyet",
+     "html": "<div class=\"bang\"><table><thead><tr><th>Đề bài cho hoặc hỏi</th><th>Dùng</th></tr></thead><tbody><tr><td>Hiệu suất lớn nhất của động cơ giữa hai nguồn</td><td>η = 1 − T<sub>l</sub>/T<sub>n</sub></td></tr><tr><td>ΔS khi chuyển pha ở nhiệt độ chuyển pha</td><td>ΔS = ΔH : T</td></tr><tr><td>ΔS khi đun nóng, làm lạnh (p không đổi)</td><td>ΔS = nC<sub>p</sub>·ln(T₂/T₁)</td></tr><tr><td>ΔS khi khí lí tưởng giãn, nén đẳng nhiệt</td><td>ΔS = nR·ln(V₂/V₁) = nR·ln(p₁/p₂)</td></tr><tr><td>ΔS của môi trường</td><td>ΔS<sub>mt</sub> = −q<sub>hệ</sub>/T; ở p không đổi là −ΔH/T</td></tr><tr><td>Đếm vi trạng thái</td><td>S = k·ln W; ΔS = k·ln(W₂/W₁)</td></tr><tr><td>ΔS của phản ứng từ bảng</td><td>ΔrS° = Σ S°(sản phẩm) − Σ S°(chất đầu)</td></tr><tr><td>Giá tối thiểu của việc xóa 1 bit</td><td>kT·ln 2</td></tr><tr><td>Phản ứng có tự phát không (T, p không đổi)</td><td>ΔG = ΔH − TΔS, hoặc ΔrG° từ ΔfG°</td></tr><tr><td>Nhiệt độ đổi chiều tự phát</td><td>T = ΔH : ΔS (khi ΔH, ΔS cùng dấu)</td></tr></tbody></table></div>"
+    },
+    {
+     "ma": "6.3",
+     "ten": "Lí thuyết: bốn câu hỏi trước khi bấm máy",
+     "loai": "li-thuyet",
+     "html": "<ol><li>Nhiệt độ đã đổi ra <strong>kelvin</strong> chưa?</li><li>ΔH và ΔS đã <strong>cùng đơn vị</strong> (cùng J hoặc cùng kJ) chưa?</li><li>Đề hỏi entropy của <strong>hệ, môi trường hay vũ trụ</strong>? Chỉ ΔS(vũ trụ) mới cho biết chiều tự phát.</li><li>Dấu của kết quả có khớp với <strong>dự đoán</strong> không (đếm số mol khí, tỏa hay thu nhiệt)?</li></ol>"
+    }
+   ]
+  },
+  {
+   "so": "7",
+   "ten": "Thuật ngữ tiếng Anh",
+   "muc": [
+    {
+     "ma": "7.1",
+     "ten": "Lí thuyết: bảng thuật ngữ của chương",
+     "loai": "li-thuyet",
+     "html": "<p>Phần này giúp em đọc được giáo trình và bài báo tiếng Anh. Em học theo cụm từ, đừng học từng chữ rời.</p><div class=\"bang\"><table><thead><tr><th>Tiếng Anh</th><th>Tiếng Việt</th><th>Cụm từ hay gặp</th></tr></thead><tbody><tr><td>spontaneous process</td><td>quá trình tự phát</td><td>a spontaneous change</td></tr><tr><td>nonspontaneous</td><td>không tự phát</td><td>nonspontaneous under standard conditions</td></tr><tr><td>reversible / irreversible process</td><td>quá trình thuận nghịch / không thuận nghịch</td><td>a reversible isothermal expansion</td></tr><tr><td>heat engine</td><td>động cơ nhiệt</td><td>the efficiency of a heat engine</td></tr><tr><td>hot / cold reservoir</td><td>nguồn nóng / nguồn lạnh</td><td>heat rejected to the cold reservoir</td></tr><tr><td>entropy</td><td>entropy</td><td>an increase in entropy</td></tr><tr><td>state function</td><td>hàm trạng thái</td><td>entropy is a state function</td></tr><tr><td>system / surroundings / universe</td><td>hệ / môi trường / vũ trụ</td><td>the entropy of the surroundings</td></tr><tr><td>second law of thermodynamics</td><td>nguyên lí II nhiệt động lực học</td><td>according to the second law</td></tr><tr><td>third law of thermodynamics</td><td>nguyên lí III nhiệt động lực học</td><td>a perfect crystal at 0 K</td></tr><tr><td>microstate / macrostate</td><td>vi trạng thái / trạng thái vĩ mô</td><td>the number of microstates, W</td></tr><tr><td>phase transition</td><td>chuyển pha</td><td>entropy of vaporization</td></tr><tr><td>standard molar entropy</td><td>entropy mol chuẩn</td><td>standard molar entropies at 298.15 K</td></tr><tr><td>standard entropy of reaction</td><td>biến thiên entropy chuẩn của phản ứng</td><td>calculate ΔrS° from tabulated data</td></tr><tr><td>Gibbs energy (free energy)</td><td>năng lượng Gibbs (năng lượng tự do)</td><td>the Gibbs energy change</td></tr><tr><td>standard Gibbs energy of formation</td><td>năng lượng Gibbs tạo thành chuẩn</td><td>ΔfG° of an element is zero</td></tr><tr><td>endothermic / exothermic</td><td>thu nhiệt / tỏa nhiệt</td><td>an endothermic but spontaneous process</td></tr><tr><td>Maxwell's demon</td><td>con quỷ Maxwell</td><td>the demon sorts fast and slow molecules</td></tr><tr><td>erase a bit</td><td>xóa một bit</td><td>erasing one bit dissipates heat</td></tr><tr><td>rate of reaction</td><td>tốc độ phản ứng</td><td>spontaneity says nothing about rate</td></tr></tbody></table></div><section class=\"hop loi-gap\"><p><strong>Lỗi hay gặp.</strong> <em>Spontaneous</em> trong nhiệt động không có nghĩa &quot;tức thì&quot;. <em>Surroundings</em> (môi trường) luôn ở số nhiều. <em>Free energy</em> trong sách Mỹ thường chỉ năng lượng Gibbs; IUPAC khuyên gọi là <em>Gibbs energy</em>. Tiếng Anh dùng dấu chấm thập phân.</p></section>"
+    },
+    {
+     "ma": "7.2",
+     "ten": "Bài tập thuật ngữ",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t3-b7.1",
+       "ma": "7.1",
+       "muc": 1,
+       "ten": "Ghép cặp.",
+       "html": "<p>Ghép mỗi định nghĩa (1–6) với một thuật ngữ (A–F).<br>(1) A process that can occur without a continuous input of work from outside.<br>(2) A process that can be reversed by an infinitesimal change in conditions.<br>(3) One particular arrangement of the positions and energies of all the particles.<br>(4) Everything outside the system that can exchange energy with it.<br>(5) The absolute entropy of one mole of a substance in its standard state.<br>(6) The state function H − TS, which decreases in a spontaneous change at constant T and p.<br>A. microstate; B. reversible process; C. surroundings; D. spontaneous process; E. standard molar entropy; F. Gibbs energy</p><div data-cau=\"t3-b7.1-1\"></div><div data-cau=\"t3-b7.1-2\"></div><div data-cau=\"t3-b7.1-3\"></div><div data-cau=\"t3-b7.1-4\"></div><div data-cau=\"t3-b7.1-5\"></div><div data-cau=\"t3-b7.1-6\"></div>",
+       "cau": "t3-b7.1-6"
+      },
+      {
+       "id": "t3-b7.2",
+       "ma": "7.2",
+       "muc": 2,
+       "ten": "Điền từ.",
+       "html": "<p>Chọn từ thích hợp: <em>spontaneous, reversible, microstates, surroundings, zero, rate</em>.<br>a) Ice melting at room temperature is a ______ process even though it is endothermic.<br>b) The entropy change is calculated from the heat exchanged along a ______ path.<br>c) According to Boltzmann, entropy increases with the number of ______.<br>d) An exothermic reaction increases the entropy of the ______.<br>e) The entropy of a perfect crystal at 0 K is ______.<br>f) A negative Gibbs energy change says nothing about the ______ of a reaction.</p><div data-cau=\"t3-b7.2-a\"></div><div data-cau=\"t3-b7.2-b\"></div><div data-cau=\"t3-b7.2-c\"></div><div data-cau=\"t3-b7.2-d\"></div><div data-cau=\"t3-b7.2-e\"></div><div data-cau=\"t3-b7.2-f\"></div>",
+       "cau": "t3-b7.2-f"
+      },
+      {
+       "id": "t3-b7.3",
+       "ma": "7.3",
+       "muc": 2,
+       "ten": "Đọc đề tiếng Anh, giải bằng tiếng Việt.",
+       "html": "<p>A reaction has a standard enthalpy change of −125 kJ mol⁻¹ and a standard entropy change of −250 J mol⁻¹ K⁻¹. Assume both are independent of temperature. (a) Calculate the standard Gibbs energy change at 25 °C. (b) Above what temperature is the reaction no longer spontaneous under standard conditions?</p><div data-cau=\"t3-b7.3-g\"></div><div data-cau=\"t3-b7.3-t\"></div>",
+       "cau": "t3-b7.3-t"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "8",
+   "ten": "Câu hỏi thảo luận",
+   "muc": [
+    {
+     "ma": "8",
+     "ten": null,
+     "loai": "thao-luan",
+     "html": "<p>Các câu hỏi này không có một con số đáp án; em chuẩn bị lập luận để thảo luận trên lớp.</p>",
+     "bai": [
+      {
+       "id": "t3-tl1",
+       "ma": "1",
+       "muc": null,
+       "tl": true,
+       "ten": "Sự sống có vi phạm Nguyên lí II không?",
+       "html": "<p>Một hạt giống lớn thành cây, một tế bào thành cơ thể: vật chất tự sắp xếp thành cấu trúc rất có trật tự. Entropy của vũ trụ có giảm không?</p>"
+      },
+      {
+       "id": "t3-tl2",
+       "ma": "2",
+       "muc": null,
+       "tl": true,
+       "ten": "Năng lượng được bảo toàn, vậy &quot;tiết kiệm năng lượng&quot; nghĩa là gì?",
+       "html": "<p>Nếu Nguyên lí I nói năng lượng không mất đi, thứ mà ta dùng hết khi đốt xăng hay chạy máy lạnh là gì?</p>"
+      },
+      {
+       "id": "t3-tl3",
+       "ma": "3",
+       "muc": null,
+       "tl": true,
+       "ten": "Mở cửa tủ lạnh có làm mát được căn phòng kín không?",
+       "html": ""
+      },
+      {
+       "id": "t3-tl4",
+       "ma": "4",
+       "muc": null,
+       "tl": true,
+       "ten": "Nếu Nguyên lí II chỉ là quy luật xác suất, nó có thể sai không?",
+       "html": "<p>Với 4 phân tử, cả bốn dồn về một nửa bình trong 1/16 thời gian. Vậy vì sao ta tin chắc một cốc nước không tự sôi?</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "9",
+   "ten": "Mẹo khi dạy học sinh phổ thông",
+   "muc": [
+    {
+     "ma": "9",
+     "ten": null,
+     "loai": "meo",
+     "html": "<p>Tám mẹo dùng khi dạy phần năng lượng hóa học ở Hóa học 10 và chuyên đề có entropy, năng lượng Gibbs (chương trình 2018).</p><ol><li><strong>Mở bài bằng sợi dây thun.</strong> Mỗi học sinh một sợi dây thun bản to: kéo nhanh rồi áp lên môi, giữ căng vài giây rồi thả nhanh và áp lại. An toàn, không cần hóa chất, và cả lớp có ngay một hiện tượng cần giải thích.</li><li><strong>Phá quan niệm &quot;tỏa nhiệt mới tự xảy ra&quot; bằng ba ví dụ quen.</strong> Nước đá tan, nước trong chậu bay hơi, túi chườm lạnh làm nước lạnh đi. Hỏi học sinh trước: &quot;Các quá trình này tỏa hay thu nhiệt? Có ai phải làm gì cho chúng xảy ra không?&quot;</li><li><strong>Thay &quot;độ hỗn loạn&quot; bằng &quot;số cách sắp xếp&quot;.</strong> Cho học sinh tung 4 đồng xu nhiều lần và đếm: kết quả 2 sấp, 2 ngửa gặp nhiều gấp 6 lần kết quả 4 sấp. Sau đó mới nói: phân tử khí trong bình cũng như vậy, chỉ có điều số &quot;đồng xu&quot; là 10²³.</li><li><strong>Dự đoán dấu ΔS bằng cách đếm số mol khí.</strong> Khí tăng thì ΔS dương, khí giảm thì ΔS âm. Quy tắc một dòng này giải quyết phần lớn câu hỏi định tính ở phổ thông; nhớ nói thêm trường hợp số mol khí không đổi thì phải tính.</li><li><strong>Ba lỗi phải bắt:</strong> để ΔH theo kJ và ΔS theo J/K trong cùng một phép trừ; dùng °C thay cho K; cho rằng S° của đơn chất bằng 0.</li><li><strong>Dạy bốn trường hợp dấu bằng một đồ thị.</strong> Vẽ ΔG theo T là đường thẳng: cắt trục tung ở ΔH, dốc xuống nếu ΔS dương, dốc lên nếu ΔS âm. Học sinh không cần thuộc bảng; nhìn đường thẳng là biết vùng nào ΔG âm.</li><li><strong>Tách bạch &quot;tự phát&quot; và &quot;nhanh&quot; bằng kim cương và túi sưởi.</strong> Kim cương chuyển thành than chì có ΔG âm nhưng không ai thấy; túi sưởi sodium acetate nằm yên cho đến khi bẻ miếng kim loại. Hai ví dụ này chuẩn bị luôn cho bài tốc độ phản ứng.</li><li><strong>Kể chuyện con quỷ Maxwell trong ba phút.</strong> Học sinh rất thích ý &quot;một con quỷ bé tí đứng gác cửa&quot;. Kết chuyện bằng một câu là đủ: muốn biết phải ghi nhớ, muốn ghi tiếp phải xóa, và xóa thì tốn. Không cần công thức.</li></ol>"
+    }
+   ]
+  },
+  {
+   "so": "tk",
+   "ten": "Tài liệu tham khảo",
+   "muc": [
+    {
+     "ma": "tk",
+     "ten": null,
+     "loai": "tham-khao",
+     "html": "<ol><li>Nguyễn Đình Chi, <em>Hóa học đại cương</em>, chương 11.</li><li>R. H. Petrucci và cộng sự, <em>General Chemistry: Principles and Modern Applications</em>, 11th ed., Pearson, chương 13 và Phụ lục D (số liệu ΔfH°, ΔfG°, S°, C<sub>p</sub>; quy tắc Trouton; nhiệt hóa hơi của nước).</li><li>S. S. Zumdahl, S. A. Zumdahl, D. J. DeCoste, <em>Chemistry</em>, 10th ed., Cengage, chương 17 (ví dụ 17.4).</li><li>A. Bérut và cộng sự (2012), Experimental verification of Landauer's principle linking information and thermodynamics, <em>Nature</em> 483, 187–190.</li></ol>"
+    }
+   ]
+  }
+ ],
+ "cau": {
+  "t3-vd-tuphat": {
+   "id": "t3-vd-tuphat",
+   "loai": "trac_nghiem",
+   "de": "Thử ngay: quá trình nào sau đây tự phát ở 25 °C, 1 bar dù thu nhiệt?",
+   "phuong_an": [
+    "Nước đá tan thành nước lỏng",
+    "Nước lỏng đông thành nước đá",
+    "Khí methane cháy trong oxygen",
+    "Hơi nước ngưng thành nước lỏng"
+   ],
+   "dap_an": 0,
+   "giai_thich": "Nước đá tan thu 6,01 kJ/mol và tự xảy ra ở 25 °C. Nước đông đặc ở 25 °C không tự phát. Methane cháy và hơi nước ngưng tụ đều tỏa nhiệt."
+  },
+  "t3-b1.1": {
+   "id": "t3-b1.1",
+   "loai": "dung_sai",
+   "de": "Chọn đúng hoặc sai cho từng ý.",
+   "y": [
+    "Mọi quá trình tỏa nhiệt đều tự phát ở mọi nhiệt độ.",
+    "Nước đá tan ở 25 °C là quá trình tự phát dù thu nhiệt.",
+    "Quá trình tự phát là quá trình luôn xảy ra nhanh.",
+    "Quá trình không tự phát vẫn có thể xảy ra nếu môi trường liên tục cấp công."
+   ],
+   "an": true
+  },
+  "t3-b1.2-q": {
+   "id": "t3-b1.2-q",
+   "loai": "tra_loi_ngan",
+   "de": "a) Nhiệt lượng dung dịch mất đi",
+   "don_vi": "kJ",
+   "an": true
+  },
+  "t3-b1.2-t": {
+   "id": "t3-b1.2-t",
+   "loai": "tra_loi_ngan",
+   "de": "b) Nhiệt độ thấp nhất",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b1.2-gt": {
+   "id": "t3-b1.2-gt",
+   "loai": "tu_luan",
+   "de": "c) Ủng hộ hay bác bỏ quy tắc Thomsen–Berthelot? Vì sao?",
+   "an": true
+  },
+  "t3-vd-carnot": {
+   "id": "t3-vd-carnot",
+   "loai": "tra_loi_ngan",
+   "de": "Thử ngay: một động cơ Carnot làm việc giữa nguồn nóng 450 K và nguồn lạnh 300 K. Hiệu suất là bao nhiêu phần trăm?",
+   "dap_an": 33.3,
+   "don_vi": "%",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "η = 1 − T_l/T_n = 1 − 300 : 450 = 0,333, tức 33,3%."
+  },
+  "t3-vd-chuyenpha": {
+   "id": "t3-vd-chuyenpha",
+   "loai": "tra_loi_ngan",
+   "de": "Thử ngay: một chất lỏng sôi ở 350 K, nhiệt hóa hơi 30,5 kJ/mol. Tính entropy hóa hơi ở nhiệt độ sôi.",
+   "dap_an": 87.1,
+   "don_vi": "J·mol⁻¹·K⁻¹",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "ΔS = ΔH : T = 30 500 : 350 = 87,1 J·mol⁻¹·K⁻¹, đúng cỡ quy tắc Trouton. Nhớ đổi kJ ra J."
+  },
+  "t3-b2.1": {
+   "id": "t3-b2.1",
+   "loai": "tra_loi_ngan",
+   "de": "Hiệu suất lớn nhất",
+   "don_vi": "%",
+   "an": true
+  },
+  "t3-b2.1-gt": {
+   "id": "t3-b2.1-gt",
+   "loai": "tu_luan",
+   "de": "Vì sao nhà máy thật chỉ đạt khoảng 40%?",
+   "an": true
+  },
+  "t3-b2.2-a": {
+   "id": "t3-b2.2-a",
+   "loai": "tra_loi_ngan",
+   "de": "ΔS môi trường, phản ứng với sắt",
+   "don_vi": "J/K",
+   "an": true
+  },
+  "t3-b2.2-b": {
+   "id": "t3-b2.2-b",
+   "loai": "tra_loi_ngan",
+   "de": "ΔS môi trường, phản ứng với carbon",
+   "don_vi": "kJ/K",
+   "an": true
+  },
+  "t3-b2.3": {
+   "id": "t3-b2.3",
+   "loai": "tra_loi_ngan",
+   "de": "Nhiệt độ sôi ước lượng",
+   "don_vi": "K",
+   "an": true
+  },
+  "t3-b2.4-a": {
+   "id": "t3-b2.4-a",
+   "loai": "tra_loi_ngan",
+   "de": "a) ΔS của khí",
+   "don_vi": "J/K",
+   "an": true
+  },
+  "t3-b2.4-b": {
+   "id": "t3-b2.4-b",
+   "loai": "tra_loi_ngan",
+   "de": "b) Nhiệt khí thải ra (độ lớn)",
+   "don_vi": "kJ",
+   "an": true
+  },
+  "t3-b2.4-c": {
+   "id": "t3-b2.4-c",
+   "loai": "tra_loi_ngan",
+   "de": "c) ΔS(vũ trụ) khi nén một bước",
+   "don_vi": "J/K",
+   "an": true
+  },
+  "t3-b2.5-t": {
+   "id": "t3-b2.5-t",
+   "loai": "tra_loi_ngan",
+   "de": "a) Nhiệt độ cuối",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b2.5-s": {
+   "id": "t3-b2.5-s",
+   "loai": "tra_loi_ngan",
+   "de": "b) ΔS tổng",
+   "don_vi": "J/K",
+   "an": true
+  },
+  "t3-b2.5-gt": {
+   "id": "t3-b2.5-gt",
+   "loai": "tu_luan",
+   "de": "c) Năng lượng có đổi không? Cái gì đã mất đi?",
+   "an": true
+  },
+  "t3-b2.6-h": {
+   "id": "t3-b2.6-h",
+   "loai": "tra_loi_ngan",
+   "de": "a) ΔH",
+   "don_vi": "kJ/mol",
+   "an": true
+  },
+  "t3-b2.6-s": {
+   "id": "t3-b2.6-s",
+   "loai": "tra_loi_ngan",
+   "de": "a) ΔS của hệ",
+   "don_vi": "J·mol⁻¹·K⁻¹",
+   "an": true
+  },
+  "t3-b2.6-vt": {
+   "id": "t3-b2.6-vt",
+   "loai": "tra_loi_ngan",
+   "de": "b) ΔS(vũ trụ)",
+   "don_vi": "J·mol⁻¹·K⁻¹",
+   "an": true
+  },
+  "t3-b2.6-p": {
+   "id": "t3-b2.6-p",
+   "loai": "tra_loi_ngan",
+   "de": "c) Áp suất p",
+   "don_vi": "mmHg",
+   "an": true
+  },
+  "t3-vd-dem": {
+   "id": "t3-vd-dem",
+   "loai": "tra_loi_ngan",
+   "de": "Thử ngay: có 5 phân tử đánh số trong bình hai nửa. Trạng thái vĩ mô \"2 trái, 3 phải\" có bao nhiêu vi trạng thái?",
+   "dap_an": 10,
+   "don_vi": "",
+   "sai_so_tuong_doi": 0,
+   "giai_thich": "Số cách chọn 2 phân tử trong 5 để đặt bên trái: 5! : (2! × 3!) = 120 : 12 = 10."
+  },
+  "t3-b3.1-a": {
+   "id": "t3-b3.1-a",
+   "loai": "tra_loi_ngan",
+   "de": "a) Tổng số vi trạng thái",
+   "don_vi": "",
+   "an": true
+  },
+  "t3-b3.1-b": {
+   "id": "t3-b3.1-b",
+   "loai": "tra_loi_ngan",
+   "de": "b) Số vi trạng thái của 4 – 4",
+   "don_vi": "",
+   "an": true
+  },
+  "t3-b3.1-c": {
+   "id": "t3-b3.1-c",
+   "loai": "tra_loi_ngan",
+   "de": "c) Xác suất cả 8 ở bên trái",
+   "don_vi": "%",
+   "an": true
+  },
+  "t3-b3.2": {
+   "id": "t3-b3.2",
+   "loai": "tra_loi_ngan",
+   "de": "ΔrS°",
+   "don_vi": "J·mol⁻¹·K⁻¹",
+   "an": true
+  },
+  "t3-b3.3": {
+   "id": "t3-b3.3",
+   "loai": "dung_sai",
+   "de": "Chọn đúng hoặc sai cho từng ý.",
+   "y": [
+    "Entropy mol chuẩn của một đơn chất bền ở 25 °C bằng 0.",
+    "Ở cùng nhiệt độ, 1 mol hơi nước có entropy lớn hơn 1 mol nước lỏng.",
+    "Phản ứng N₂(g) + 3H₂(g) → 2NH₃(g) có ΔrS° âm.",
+    "Kim cương có entropy mol chuẩn lớn hơn than chì vì kim cương cứng hơn."
+   ],
+   "an": true
+  },
+  "t3-b3.4-a": {
+   "id": "t3-b3.4-a",
+   "loai": "trac_nghiem",
+   "de": "a) Khi hơ ấm dây thun, quả cân",
+   "phuong_an": [
+    "đi lên vì dây thun co lại",
+    "đi xuống vì dây thun giãn ra",
+    "đứng yên vì lực căng không đổi",
+    "dao động vì dây lúc co lúc giãn"
+   ],
+   "an": true
+  },
+  "t3-b3.4-b": {
+   "id": "t3-b3.4-b",
+   "loai": "tra_loi_ngan",
+   "de": "b) ΔS của chuỗi khi bị kéo",
+   "don_vi": "× 10⁻²³ J/K",
+   "an": true
+  },
+  "t3-b3.4-gt": {
+   "id": "t3-b3.4-gt",
+   "loai": "tu_luan",
+   "de": "c) Giải thích bằng entropy.",
+   "an": true
+  },
+  "t3-vd-landauer": {
+   "id": "t3-vd-landauer",
+   "loai": "tra_loi_ngan",
+   "de": "Thử ngay: tính kT ln 2 ở nhiệt độ cơ thể người, 310 K, theo đơn vị 10⁻²¹ J.",
+   "dap_an": 2.97,
+   "don_vi": "× 10⁻²¹ J",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "kT ln 2 = 1,381 × 10⁻²³ × 310 × 0,693 = 2,97 × 10⁻²¹ J."
+  },
+  "t3-b4.1": {
+   "id": "t3-b4.1",
+   "loai": "tra_loi_ngan",
+   "de": "kT ln 2 ở 77 K",
+   "don_vi": "× 10⁻²² J",
+   "an": true
+  },
+  "t3-b4.2": {
+   "id": "t3-b4.2",
+   "loai": "dung_sai",
+   "de": "Chọn đúng hoặc sai cho từng ý.",
+   "y": [
+    "Maxwell nghĩ ra con quỷ để chứng minh Nguyên lí II sai hoàn toàn.",
+    "Theo Landauer, xóa một bit thông tin ở nhiệt độ T tỏa ra ít nhất kT ln 2 nhiệt.",
+    "Theo Bennett, chi phí không tránh được nằm ở việc xóa bộ nhớ của con quỷ.",
+    "Thí nghiệm của Bérut và cộng sự cho thấy xóa càng nhanh thì nhiệt tỏa ra càng ít."
+   ],
+   "an": true
+  },
+  "t3-b4.3-a": {
+   "id": "t3-b4.3-a",
+   "loai": "tra_loi_ngan",
+   "de": "a) Công suất tối thiểu",
+   "don_vi": "mW",
+   "an": true
+  },
+  "t3-b4.3-b": {
+   "id": "t3-b4.3-b",
+   "loai": "tra_loi_ngan",
+   "de": "b) Gấp bao nhiêu lần",
+   "don_vi": "lần",
+   "an": true
+  },
+  "t3-b4.3-gt": {
+   "id": "t3-b4.3-gt",
+   "loai": "tu_luan",
+   "de": "c) Ý nghĩa thực tế của giới hạn Landauer.",
+   "an": true
+  },
+  "t3-b4.4-a": {
+   "id": "t3-b4.4-a",
+   "loai": "tra_loi_ngan",
+   "de": "a) Công lớn nhất mỗi chu trình",
+   "don_vi": "× 10⁻²¹ J",
+   "an": true
+  },
+  "t3-b4.4-b": {
+   "id": "t3-b4.4-b",
+   "loai": "tra_loi_ngan",
+   "de": "b) ΔS của bể nhiệt, chưa kể bộ nhớ",
+   "don_vi": "× 10⁻²⁴ J/K",
+   "an": true
+  },
+  "t3-b4.4-gt": {
+   "id": "t3-b4.4-gt",
+   "loai": "tu_luan",
+   "de": "c) Bảng entropy cho cả chu trình.",
+   "an": true
+  },
+  "t3-vd-gibbs": {
+   "id": "t3-vd-gibbs",
+   "loai": "tra_loi_ngan",
+   "de": "Thử ngay: một phản ứng có ΔH = −80,0 kJ và ΔS = −150 J/K. Tính ΔG ở 400 K.",
+   "dap_an": -20,
+   "don_vi": "kJ",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "Đổi ΔS = −0,150 kJ/K. ΔG = ΔH − TΔS = −80,0 − 400 × (−0,150) = −80,0 + 60,0 = −20,0 kJ. ΔG âm nên phản ứng tự phát ở 400 K."
+  },
+  "t3-b5.1": {
+   "id": "t3-b5.1",
+   "loai": "tra_loi_ngan",
+   "de": "ΔrG°",
+   "don_vi": "kJ/mol",
+   "an": true
+  },
+  "t3-b5.2-1": {
+   "id": "t3-b5.2-1",
+   "loai": "trac_nghiem",
+   "de": "(1)",
+   "phuong_an": [
+    "Tự phát ở mọi nhiệt độ",
+    "Không tự phát ở nhiệt độ nào",
+    "Chỉ tự phát ở nhiệt độ thấp",
+    "Chỉ tự phát ở nhiệt độ cao"
+   ],
+   "an": true
+  },
+  "t3-b5.2-2": {
+   "id": "t3-b5.2-2",
+   "loai": "trac_nghiem",
+   "de": "(2)",
+   "phuong_an": [
+    "Tự phát ở mọi nhiệt độ",
+    "Không tự phát ở nhiệt độ nào",
+    "Chỉ tự phát ở nhiệt độ thấp",
+    "Chỉ tự phát ở nhiệt độ cao"
+   ],
+   "an": true
+  },
+  "t3-b5.2-3": {
+   "id": "t3-b5.2-3",
+   "loai": "trac_nghiem",
+   "de": "(3)",
+   "phuong_an": [
+    "Tự phát ở mọi nhiệt độ",
+    "Không tự phát ở nhiệt độ nào",
+    "Chỉ tự phát ở nhiệt độ thấp",
+    "Chỉ tự phát ở nhiệt độ cao"
+   ],
+   "an": true
+  },
+  "t3-b5.2-4": {
+   "id": "t3-b5.2-4",
+   "loai": "trac_nghiem",
+   "de": "(4)",
+   "phuong_an": [
+    "Tự phát ở mọi nhiệt độ",
+    "Không tự phát ở nhiệt độ nào",
+    "Chỉ tự phát ở nhiệt độ thấp",
+    "Chỉ tự phát ở nhiệt độ cao"
+   ],
+   "an": true
+  },
+  "t3-b5.3-h": {
+   "id": "t3-b5.3-h",
+   "loai": "tra_loi_ngan",
+   "de": "a) ΔrH°",
+   "don_vi": "kJ/mol",
+   "an": true
+  },
+  "t3-b5.3-s": {
+   "id": "t3-b5.3-s",
+   "loai": "tra_loi_ngan",
+   "de": "a) ΔrS°",
+   "don_vi": "J·mol⁻¹·K⁻¹",
+   "an": true
+  },
+  "t3-b5.3-t": {
+   "id": "t3-b5.3-t",
+   "loai": "tra_loi_ngan",
+   "de": "b) Nhiệt độ đảo chiều",
+   "don_vi": "K",
+   "an": true
+  },
+  "t3-b5.4": {
+   "id": "t3-b5.4",
+   "loai": "tra_loi_ngan",
+   "de": "Nhiệt độ sôi ước lượng",
+   "don_vi": "K",
+   "an": true
+  },
+  "t3-b5.5-a": {
+   "id": "t3-b5.5-a",
+   "loai": "tra_loi_ngan",
+   "de": "a) Công điện lớn nhất",
+   "don_vi": "kWh",
+   "an": true
+  },
+  "t3-b5.5-b": {
+   "id": "t3-b5.5-b",
+   "loai": "tra_loi_ngan",
+   "de": "b) Phần trăm so với nhiệt đốt cháy",
+   "don_vi": "%",
+   "an": true
+  },
+  "t3-b5.5-c": {
+   "id": "t3-b5.5-c",
+   "loai": "tra_loi_ngan",
+   "de": "c) Nhiệt tối thiểu tỏa ra",
+   "don_vi": "kJ/mol",
+   "an": true
+  },
+  "t3-b5.5-gt": {
+   "id": "t3-b5.5-gt",
+   "loai": "tu_luan",
+   "de": "c) Vì sao không tránh được?",
+   "an": true
+  },
+  "t3-b5.6-t": {
+   "id": "t3-b5.6-t",
+   "loai": "tra_loi_ngan",
+   "de": "a) Nhiệt độ đảo chiều",
+   "don_vi": "K",
+   "an": true
+  },
+  "t3-b5.6-b": {
+   "id": "t3-b5.6-b",
+   "loai": "trac_nghiem",
+   "de": "b) Thiếc xám bền hơn thiếc trắng",
+   "phuong_an": [
+    "ở dưới nhiệt độ đảo chiều",
+    "ở trên nhiệt độ đảo chiều",
+    "ở mọi nhiệt độ có thể có",
+    "ở đúng nhiệt độ đảo chiều"
+   ],
+   "an": true
+  },
+  "t3-b5.6-gt": {
+   "id": "t3-b5.6-gt",
+   "loai": "tu_luan",
+   "de": "c) Có mâu thuẫn không? Giải thích.",
+   "an": true
+  },
+  "t3-b5.7-a": {
+   "id": "t3-b5.7-a",
+   "loai": "tra_loi_ngan",
+   "de": "a) ΔrG° của (1)",
+   "don_vi": "kJ/mol",
+   "an": true
+  },
+  "t3-b5.7-b": {
+   "id": "t3-b5.7-b",
+   "loai": "tra_loi_ngan",
+   "de": "b) ΔrG° của (2)",
+   "don_vi": "kJ/mol",
+   "an": true
+  },
+  "t3-b5.7-c": {
+   "id": "t3-b5.7-c",
+   "loai": "tra_loi_ngan",
+   "de": "c) ΔrG° của (3)",
+   "don_vi": "kJ/mol",
+   "an": true
+  },
+  "t3-b5.7-gt": {
+   "id": "t3-b5.7-gt",
+   "loai": "tu_luan",
+   "de": "d) Giải thích bằng entropy của vũ trụ.",
+   "an": true
+  },
+  "t3-b7.1-1": {
+   "id": "t3-b7.1-1",
+   "loai": "trac_nghiem",
+   "de": "(1)",
+   "phuong_an": [
+    "microstate",
+    "reversible process",
+    "surroundings",
+    "spontaneous process",
+    "standard molar entropy",
+    "Gibbs energy"
+   ],
+   "an": true
+  },
+  "t3-b7.1-2": {
+   "id": "t3-b7.1-2",
+   "loai": "trac_nghiem",
+   "de": "(2)",
+   "phuong_an": [
+    "microstate",
+    "reversible process",
+    "surroundings",
+    "spontaneous process",
+    "standard molar entropy",
+    "Gibbs energy"
+   ],
+   "an": true
+  },
+  "t3-b7.1-3": {
+   "id": "t3-b7.1-3",
+   "loai": "trac_nghiem",
+   "de": "(3)",
+   "phuong_an": [
+    "microstate",
+    "reversible process",
+    "surroundings",
+    "spontaneous process",
+    "standard molar entropy",
+    "Gibbs energy"
+   ],
+   "an": true
+  },
+  "t3-b7.1-4": {
+   "id": "t3-b7.1-4",
+   "loai": "trac_nghiem",
+   "de": "(4)",
+   "phuong_an": [
+    "microstate",
+    "reversible process",
+    "surroundings",
+    "spontaneous process",
+    "standard molar entropy",
+    "Gibbs energy"
+   ],
+   "an": true
+  },
+  "t3-b7.1-5": {
+   "id": "t3-b7.1-5",
+   "loai": "trac_nghiem",
+   "de": "(5)",
+   "phuong_an": [
+    "microstate",
+    "reversible process",
+    "surroundings",
+    "spontaneous process",
+    "standard molar entropy",
+    "Gibbs energy"
+   ],
+   "an": true
+  },
+  "t3-b7.1-6": {
+   "id": "t3-b7.1-6",
+   "loai": "trac_nghiem",
+   "de": "(6)",
+   "phuong_an": [
+    "microstate",
+    "reversible process",
+    "surroundings",
+    "spontaneous process",
+    "standard molar entropy",
+    "Gibbs energy"
+   ],
+   "an": true
+  },
+  "t3-b7.2-a": {
+   "id": "t3-b7.2-a",
+   "loai": "trac_nghiem",
+   "de": "a)",
+   "phuong_an": [
+    "spontaneous",
+    "reversible",
+    "microstates",
+    "surroundings",
+    "zero",
+    "rate"
+   ],
+   "an": true
+  },
+  "t3-b7.2-b": {
+   "id": "t3-b7.2-b",
+   "loai": "trac_nghiem",
+   "de": "b)",
+   "phuong_an": [
+    "spontaneous",
+    "reversible",
+    "microstates",
+    "surroundings",
+    "zero",
+    "rate"
+   ],
+   "an": true
+  },
+  "t3-b7.2-c": {
+   "id": "t3-b7.2-c",
+   "loai": "trac_nghiem",
+   "de": "c)",
+   "phuong_an": [
+    "spontaneous",
+    "reversible",
+    "microstates",
+    "surroundings",
+    "zero",
+    "rate"
+   ],
+   "an": true
+  },
+  "t3-b7.2-d": {
+   "id": "t3-b7.2-d",
+   "loai": "trac_nghiem",
+   "de": "d)",
+   "phuong_an": [
+    "spontaneous",
+    "reversible",
+    "microstates",
+    "surroundings",
+    "zero",
+    "rate"
+   ],
+   "an": true
+  },
+  "t3-b7.2-e": {
+   "id": "t3-b7.2-e",
+   "loai": "trac_nghiem",
+   "de": "e)",
+   "phuong_an": [
+    "spontaneous",
+    "reversible",
+    "microstates",
+    "surroundings",
+    "zero",
+    "rate"
+   ],
+   "an": true
+  },
+  "t3-b7.2-f": {
+   "id": "t3-b7.2-f",
+   "loai": "trac_nghiem",
+   "de": "f)",
+   "phuong_an": [
+    "spontaneous",
+    "reversible",
+    "microstates",
+    "surroundings",
+    "zero",
+    "rate"
+   ],
+   "an": true
+  },
+  "t3-b7.3-g": {
+   "id": "t3-b7.3-g",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ΔrG° ở 25 °C",
+   "don_vi": "kJ/mol",
+   "an": true
+  },
+  "t3-b7.3-t": {
+   "id": "t3-b7.3-t",
+   "loai": "tra_loi_ngan",
+   "de": "(b) Nhiệt độ",
+   "don_vi": "K",
+   "an": true
+  }
+ }
+}

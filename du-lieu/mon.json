@@ -25,7 +25,11 @@
     "cauHoi": "Nhiệt từ đâu ra?",
     "doc": "Nguyễn Đình Chi, Hóa học đại cương, chương 10",
     "loai": "li-thuyet",
-    "coLiThuyet": false,
+    "soMuc": 36,
+    "soBai": 24,
+    "soCauBT": 65,
+    "soVD": 6,
+    "coLiThuyet": true,
     "soCau": 7
    },
    {
@@ -34,16 +38,24 @@
     "cauHoi": "Cái gì đã mất đi?",
     "doc": "Nguyễn Đình Chi, Hóa học đại cương, chương 11",
     "loai": "li-thuyet",
-    "coLiThuyet": false,
+    "soMuc": 43,
+    "soBai": 26,
+    "soCauBT": 69,
+    "soVD": 6,
+    "coLiThuyet": true,
     "soCau": 7
    },
    {
     "so": 4,
     "chuDe": "Động hóa học",
-    "cauHoi": null,
+    "cauHoi": "Nhanh hay chậm, và vì sao?",
     "doc": "Vũ Đăng Độ, Cơ sở lí thuyết các quá trình hóa học, chương động hóa học",
     "loai": "li-thuyet",
-    "coLiThuyet": false,
+    "soMuc": 50,
+    "soBai": 26,
+    "soCauBT": 75,
+    "soVD": 7,
+    "coLiThuyet": true,
     "soCau": 8
    }
   ]
@@ -71,19 +83,27 @@
    {
     "so": 2,
     "chuDe": "Đại cương quang phổ",
-    "cauHoi": null,
+    "cauHoi": "Vì sao dao động cùng hàng với x, y, z trong bảng đặc trưng thì hấp thụ hồng ngoại?",
     "loai": "li-thuyet",
-    "doc": null,
-    "coLiThuyet": false,
+    "doc": "Hollas, Modern Spectroscopy 4e, chương 2 và mục 3.1; Housecroft & Sharpe, Inorganic Chemistry 5e, mục 3.7, 4.7 và 20.7",
+    "soMuc": 25,
+    "soBai": 24,
+    "soCauBT": 24,
+    "soVD": 6,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
     "so": 3,
     "chuDe": "Phổ hồng ngoại",
-    "cauHoi": null,
+    "cauHoi": "CO tự do hấp thụ ở 2143 cm⁻¹, còn CO trong [V(CO)₆]⁻ ở 1859 cm⁻¹: điều gì đã xảy ra với liên kết C–O?",
     "loai": "li-thuyet",
-    "doc": null,
-    "coLiThuyet": false,
+    "doc": "Housecroft & Sharpe, Inorganic Chemistry 5e, mục 3.7, 4.6 và 24.2; Miessler, Fischer & Tarr, Inorganic Chemistry 5e, mục 4.4.2 và 13.8.1",
+    "soMuc": 26,
+    "soBai": 22,
+    "soCauBT": 22,
+    "soVD": 6,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
@@ -141,7 +161,11 @@
     "cauHoi": "Mỏ đá vôi đổi chất lượng: phải chỉnh tỉ lệ đất sét thế nào để giữ LSF?",
     "loai": "ly-thuyet",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 38,
+    "soBai": 10,
+    "soCauBT": 51,
+    "soVD": 5,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
@@ -150,7 +174,11 @@
     "cauHoi": "Đài móng Landmark 81 dày 8,5 m và hầm Thủ Thiêm dưới sông: bê tông nào chịu được?",
     "loai": "ly-thuyet",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 31,
+    "soBai": 10,
+    "soCauBT": 44,
+    "soVD": 5,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {

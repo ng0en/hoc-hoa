@@ -1,0 +1,1153 @@
+{
+ "buoi": 2,
+ "tieuDe": "Nguyên lí I và nhiệt hóa học: Nhiệt từ đâu ra?",
+ "moDau": "<p>Tuần 1 kết thúc bằng một câu hỏi bỏ ngỏ: nén khí thật nhanh thì bình nóng lên dù không ai đốt, vậy cái nóng ấy từ đâu ra? Tài liệu tuần này đi theo câu hỏi đó. Mỗi phần kể một chặng của câu chuyện, rút ra lí thuyết, nêu ví dụ có lời giải, rồi đến bài tập để em tự luyện. Bài tập chia bốn mức: mức 1 (áp dụng trực tiếp), mức 2 (kết hợp hai bước), mức 3 (bài toán thực tế), mức 4 (nâng cao, Olympiad).</p><p><strong>Mục tiêu.</strong> Học xong tuần này, em có thể:</p><ol><li>Phân biệt nhiệt, công và nội năng; giải thích vì sao &quot;nhiệt chứa trong vật&quot; là cách nói sai.</li><li>Dùng đúng quy ước dấu ΔU = q + w và w = −p<sub>ngoài</sub>·ΔV; giải thích vì sao khí giãn vào chân không không sinh công.</li><li>Giải thích thế nào là hàm trạng thái và chỉ ra vì sao q, w không phải hàm trạng thái.</li><li>Giải thích vì sao cần enthalpy và dùng nó cho bài toán nạp khí vào bình (T = γT₀).</li><li>Chuyển ΔU đo bằng bom nhiệt lượng kế sang ΔH; dùng định luật Hess, enthalpy tạo thành chuẩn và năng lượng liên kết để tính nhiệt phản ứng.</li><li>Kể lại cách Joule đo đương lượng cơ của nhiệt và chỉ ra nguồn sai số chính.</li></ol><p><strong>Cách học.</strong> Đọc hết các mục trên web này là đủ cho quiz, bài tập và buổi học. Mỗi mục đi theo thứ tự: câu chuyện, lí thuyết có hình, ví dụ có lời giải, tóm tắt và câu tự kiểm tra, rồi bài tập. Với câu tự kiểm tra và các ô &quot;Thử ngay&quot;, em trả lời trước rồi mới mở đáp án. Tuần này có rất nhiều dấu cộng trừ; mỗi lần viết dấu, em tự hỏi: năng lượng của hệ tăng hay giảm?</p><p><strong>Đọc thêm (khuyến khích, không bắt buộc).</strong> Nguyễn Đình Chi, <em>Hóa học đại cương</em>, chương 10; Petrucci, <em>General Chemistry</em> 11th ed., chương 7; Zumdahl, <em>Chemistry</em> 10th ed., chương 6.</p><p><strong>Hằng số dùng trong tài liệu.</strong> R = 8,314 J·mol⁻¹·K⁻¹; ở 25 °C (298,15 K), RT = 2,479 kJ/mol; 1 L·bar = 100 J; 1 L·atm = 101,325 J; 1 cal = 4,184 J; nhiệt dung riêng của nước lỏng c = 4,184 J·g⁻¹·K⁻¹ (tức 1 cal·g⁻¹·K⁻¹); g = 9,81 m/s²; 0 °C = 273,15 K. Điều kiện chuẩn: 1 bar; số liệu tra bảng lấy ở 25 °C.</p>",
+ "phan": [
+  {
+   "so": "1",
+   "ten": "Nhiệt là chất hay chuyển động?",
+   "muc": [
+    {
+     "ma": "1.1",
+     "ten": "Câu chuyện: cái bơm xe đạp và chất nhiệt",
+     "loai": "cau-chuyen",
+     "html": "<p>Em bơm săm xe đạp thật nhanh chừng 30 lần rồi sờ tay vào bơm. Đầu bơm, chỗ gần van, ấm lên rõ. Thân bơm, nơi pít-tông trượt lên xuống, gần như không ấm. Không có ngọn lửa nào, chỉ có cánh tay đẩy pít-tông. Vậy đầu bơm nóng vì ma sát của pít-tông hay vì khí bị nén?</p><p>Chủ yếu vì khí bị nén. Nếu do ma sát thì chỗ nóng nhất phải nằm dọc đường pít-tông trượt, tức thân bơm. Chỗ nóng nhất lại là cuối hành trình, nơi khí bị nén mạnh nhất. Nén đủ nhanh thì khí không kịp truyền nhiệt ra ngoài: từ 1 bar lên 4 bar, không khí ở 300 K nóng lên khoảng 446 K (mục 3.4 sẽ tính con số này). Động cơ diesel dùng đúng ý đó: nén không khí 18 lần về thể tích, nhiệt độ lên khoảng 950 K, đủ để nhiên liệu tự bốc cháy mà không cần bugi.</p><p>Nhưng nói &quot;khí bị nén thì nóng&quot; mới chỉ là mô tả. Cái nóng ấy <strong>là gì</strong> và <strong>từ đâu ra</strong>? Năm 1800, câu trả lời chuẩn trong sách là: nhiệt là một chất. Lavoisier xếp &quot;calorique&quot; (chất nhiệt) vào bảng các nguyên tố năm 1789. Chất nhiệt được hình dung là một chất lỏng không trọng lượng, các phần của nó tự đẩy nhau, nó chảy từ vật nóng sang vật lạnh và <strong>được bảo toàn</strong>, không sinh ra cũng không mất đi. Nén khí thì chất nhiệt bị ép ra, giống vắt một miếng bọt biển.</p><p>Thuyết chất nhiệt không phải một ý tưởng ngớ ngẩn. Nó giải thích tốt các phép đo nhiệt lượng (nhiệt &quot;chảy&quot; từ vật nóng sang vật lạnh cho đến khi cân bằng), giải thích sự giãn nở vì nhiệt (thêm chất nhiệt thì vật phồng ra), và năm 1824 Carnot còn dùng nó để phân tích động cơ nhiệt. Ở tuần 1, em đã thấy chính uy tín của thuyết này góp phần khiến mô hình &quot;đạn&quot; của Bernoulli bị bỏ quên gần một thế kỉ. Nó chịu ba đòn:</p><ol><li><strong>Rumford (1798).</strong> Khi giám sát việc khoan nòng đại bác ở Munich, Rumford thấy nhiệt sinh ra không bao giờ cạn, chừng nào mũi khoan còn quay. Nếu nhiệt là một chất được bảo toàn và chỉ bị ép ra khỏi kim loại thì nó phải cạn dần. Ông kết luận nhiệt là chuyển động, nhưng không có con số đủ chính xác để thuyết phục người khác.</li><li><strong>Mayer (1842).</strong> Một bác sĩ tàu thủy nêu ý tưởng năng lượng được bảo toàn và tính ra công và nhiệt đổi cho nhau theo tỉ lệ nào, dựa vào nhiệt dung của chất khí. Giới vật lí gần như không để ý.</li><li><strong>Joule (1843–1850).</strong> Đo trực tiếp bao nhiêu công tạo ra bao nhiêu nhiệt, bằng nhiều cách khác nhau, với độ chính xác mà không ai bác được.</li></ol>"
+    },
+    {
+     "ma": "1.2",
+     "ten": "Câu chuyện: đọc bài báo của Joule (1850)",
+     "loai": "cau-chuyen",
+     "html": "<p>Bài báo có tên &quot;On the mechanical equivalent of heat&quot; (Về đương lượng cơ của nhiệt), đăng trên <em>Philosophical Transactions</em> năm 1850. Câu hỏi của nó rất gọn: cần bao nhiêu công cơ học để làm một lượng nước xác định nóng thêm một độ, và con số ấy có như nhau không khi nhiệt được tạo ra bằng những cách khác nhau?</p><figure class=\"hinh\"><svg viewBox=\"0 0 400 300\" role=\"img\" aria-label=\"Thí nghiệm cánh khuấy của Joule: hai quả nặng rơi kéo dây làm quay bánh khuấy trong bình nước, nhiệt kế đo độ tăng nhiệt độ\"><path d=\"M10 272L390 272\" class=\"truc\"/><rect x=\"152\" y=\"158\" width=\"96\" height=\"100\" class=\"nuoc\"/><path d=\"M150 146V260H250V146\" class=\"net day\"/><path d=\"M200 58L200 246\" class=\"net day\"/><path d=\"M168 186L232 186\" class=\"n2\"/><path d=\"M168 214L232 214\" class=\"n2\"/><path d=\"M168 242L232 242\" class=\"n2\"/><rect x=\"186\" y=\"62\" width=\"28\" height=\"24\" class=\"f2 mo\"/><path d=\"M186 70L84 70\" class=\"net\"/><path d=\"M214 78L316 78\" class=\"net\"/><circle cx=\"70\" cy=\"84\" r=\"14\" class=\"khung\"/><circle cx=\"330\" cy=\"92\" r=\"14\" class=\"khung\"/><circle cx=\"70\" cy=\"84\" r=\"2.5\" class=\"fm\"/><circle cx=\"330\" cy=\"92\" r=\"2.5\" class=\"fm\"/><path d=\"M56 84L56 150\" class=\"net\"/><path d=\"M344 92L344 132\" class=\"net\"/><rect x=\"38\" y=\"150\" width=\"36\" height=\"44\" class=\"f3 mo\"/><rect x=\"326\" y=\"132\" width=\"36\" height=\"44\" class=\"f3 mo\"/><text x=\"56\" y=\"177\" text-anchor=\"middle\">chì</text><text x=\"344\" y=\"159\" text-anchor=\"middle\">chì</text><path d=\"M22 150L22 266\" class=\"n3\"/><path d=\"M22 270L19 263.7L25 263.7Z\" class=\"f3\"/><path d=\"M22 150L25 156.3L19 156.3Z\" class=\"f3\"/><text x=\"12\" y=\"290\" text-anchor=\"start\" class=\"nho\">mỗi lần rơi ≈ 1,6 m</text><path d=\"M232 112L232 176\" class=\"n4\"/><circle cx=\"232\" cy=\"178\" r=\"3.5\" class=\"f4\"/><text x=\"240\" y=\"118\" text-anchor=\"start\">nhiệt kế</text><text x=\"200\" y=\"50\" text-anchor=\"middle\" class=\"nho\">trục quấn dây</text><text x=\"262\" y=\"216\" text-anchor=\"start\">bánh khuấy</text><path d=\"M260 212L234 214\" class=\"manh\"/><text x=\"200\" y=\"290\" text-anchor=\"middle\">bình nước</text><text x=\"344\" y=\"192\" text-anchor=\"middle\" class=\"nho\">mỗi quả ≈ 13 kg</text></svg><figcaption><strong>Hình 1.1. Thí nghiệm cánh khuấy của Joule (vẽ giản lược).</strong> Hai quả nặng rơi, kéo dây làm quay bánh khuấy trong bình nước; công của trọng lực biến thành nội năng của nước và nước ấm lên.</figcaption></figure><p>Hai quả nặng bằng chì, mỗi quả khoảng 13 kg, rơi khoảng 1,6 m qua ròng rọc và làm quay một bánh khuấy bằng đồng thau ngâm trong bình nước. Mỗi lượt đo gồm 20 lần rơi. Công của trọng lực trong một lượt đo là:</p><div class=\"ct\" role=\"math\" aria-label=\"2 × 13,2 kg × 9,81 m/s² × 1,60 m × 20 ≈ 8,3 kJ\"><span>2 × 13,2 kg × 9,81 m/s² × 1,60 m × 20 ≈ 8,3 kJ</span></div><p>Từng ấy công chỉ làm nước nóng thêm chưa tới một phần ba độ. Cả bài báo dựa trên việc đo thật chính xác một độ tăng nhiệt độ nhỏ như vậy. Joule lặp lại với thủy ngân thay cho nước, rồi với hai đĩa gang cọ vào nhau. Kết quả, tính bằng đơn vị thời đó (số foot-pound lực cần để 1 pound nước nóng thêm 1 °F):</p><div class=\"bang\"><table><thead><tr><th>Thí nghiệm của Joule (1850)</th><th>ft·lbf cho 1 lb nước tăng 1 °F (quy về chân không)</th></tr></thead><tbody><tr><td>Khuấy nước</td><td>772,692</td></tr><tr><td>Khuấy thủy ngân</td><td>775,352</td></tr><tr><td>Cọ xát hai đĩa gang (quả nặng lớn)</td><td>776,045</td></tr><tr><td>Cọ xát hai đĩa gang (quả nặng nhỏ)</td><td>773,930</td></tr></tbody></table></div><p>Đổi ra đơn vị hiện đại: 1 ft·lbf = 1,3558 J; 1 lb nước (453,6 g) tăng 1 °F (5/9 °C) cần 453,6 × 5/9 = 252,0 cal. Cứ 252,0 cal ứng với 772,692 × 1,3558 J, vậy 1 cal ứng với 772,692 × 1,3558 : 252,0 ≈ <strong>4,157 J</strong>, chỉ lệch 0,6% so với giá trị hiện nay 4,184 J.</p><p><strong>Nguồn sai số.</strong> Độ tăng nhiệt độ chỉ khoảng 0,3 K, trong khi không khí trong phòng có thể ấm lên hay nguội đi cỡ đó trong lúc đo. Vì vậy nguồn sai số lớn nhất là nhiệt trao đổi giữa bình và không khí. Joule xử lí bằng các lượt &quot;không khuấy&quot; đặt xen kẽ với các lượt đo, để biết riêng phần nhiệt độ thay đổi do không khí. Rumford, từ thí nghiệm khoan nòng pháo, chỉ ước lượng được khoảng 1034 ft·lbf, cao hơn 34%, vì không tính phần nhiệt thất thoát.</p><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 1.</strong> Vì sao kết quả gần như không phụ thuộc chất bị khuấy hay bị cọ xát, và vì sao điều đó đánh đổ thuyết chất nhiệt?</p><p><em>Trả lời.</em> Nếu nhiệt là một chất riêng nằm sẵn trong từng vật thì không có lí do gì nước, thủy ngân và gang lại &quot;nhả&quot; ra cùng một lượng nhiệt cho cùng một lượng công. Bốn con số của Joule lệch nhau dưới 0,5%. Điều đó chỉ có nghĩa là công và nhiệt là hai cách truyền của cùng một thứ, quy đổi theo một tỉ giá cố định. Thứ ấy ngày nay ta gọi là năng lượng. Thuyết chất nhiệt còn gặp một khó khăn nữa: chất nhiệt được bảo toàn, vậy mà ở đây nó được tạo ra không giới hạn, miễn là còn công.</p></section>"
+    },
+    {
+     "ma": "1.3",
+     "ten": "Lí thuyết: hệ và môi trường",
+     "loai": "li-thuyet",
+     "html": "<p>Muốn làm &quot;sổ kế toán&quot; năng lượng, trước hết phải nói rõ sổ của ai. <strong>Hệ</strong> là phần vũ trụ ta chọn để khảo sát: nước trong bình của Joule, khí trong bơm, hỗn hợp phản ứng trong cốc. <strong>Môi trường</strong> là mọi thứ còn lại. Giữa hệ và môi trường là <strong>ranh giới</strong>, có thể là thành bình thật hoặc một mặt tưởng tượng.</p><figure class=\"hinh\"><svg viewBox=\"0 0 400 226\" role=\"img\" aria-label=\"Ba loại hệ: hệ mở trao đổi cả chất và năng lượng, hệ kín chỉ trao đổi năng lượng, hệ cô lập không trao đổi gì\"><rect x=\"28\" y=\"96\" width=\"76\" height=\"52\" class=\"nuoc\"/><path d=\"M26 70V150H106V70\" class=\"net day\"/><path d=\"M52 90L44.7 47.9\" class=\"n1\"/><path d=\"M44 44L48.1 49.7L42.1 50.7Z\" class=\"f1\"/><path d=\"M80 90L87.3 47.9\" class=\"n1\"/><path d=\"M88 44L89.9 50.7L83.9 49.7Z\" class=\"f1\"/><text x=\"66\" y=\"38\" text-anchor=\"middle\" class=\"nho\">hơi nước</text><path d=\"M108 124L130 124\" class=\"n2\"/><path d=\"M134 124L127.7 127L127.7 121Z\" class=\"f2\"/><text x=\"66\" y=\"22\" text-anchor=\"middle\" class=\"dam\">Hệ mở</text><rect x=\"162\" y=\"96\" width=\"76\" height=\"52\" class=\"nuoc\"/><path d=\"M160 70V150H240V70\" class=\"net day\"/><path d=\"M156 70L244 70\" class=\"net day\"/><path d=\"M242 124L264 124\" class=\"n2\"/><path d=\"M268 124L261.7 127L261.7 121Z\" class=\"f2\"/><text x=\"200\" y=\"22\" text-anchor=\"middle\" class=\"dam\">Hệ kín</text><text x=\"200\" y=\"58\" text-anchor=\"middle\" class=\"nho\">nắp kín</text><rect x=\"290\" y=\"60\" width=\"96\" height=\"98\" rx=\"8\" class=\"khung\"/><rect x=\"296\" y=\"66\" width=\"84\" height=\"86\" rx=\"5\" class=\"khung\"/><rect x=\"298\" y=\"96\" width=\"80\" height=\"54\" class=\"nuoc\"/><text x=\"338\" y=\"22\" text-anchor=\"middle\" class=\"dam\">Hệ cô lập</text><text x=\"338\" y=\"52\" text-anchor=\"middle\" class=\"nho\">vỏ cách nhiệt, kín</text><text x=\"66\" y=\"176\" text-anchor=\"middle\">chất: có</text><text x=\"66\" y=\"193\" text-anchor=\"middle\">năng lượng: có</text><text x=\"200\" y=\"176\" text-anchor=\"middle\">chất: không</text><text x=\"200\" y=\"193\" text-anchor=\"middle\">năng lượng: có</text><text x=\"338\" y=\"176\" text-anchor=\"middle\">chất: không</text><text x=\"338\" y=\"193\" text-anchor=\"middle\">năng lượng: không</text><path d=\"M20 214L36 214\" class=\"n1\"/><text x=\"41\" y=\"218\" text-anchor=\"start\" class=\"nho\">chất</text><path d=\"M110 214L126 214\" class=\"n2\"/><text x=\"131\" y=\"218\" text-anchor=\"start\" class=\"nho\">năng lượng (nhiệt, công)</text></svg><figcaption><strong>Hình 1.2. Ba loại hệ.</strong> Phân loại dựa vào cái gì đi qua được ranh giới.</figcaption></figure><div class=\"bang\"><table><thead><tr><th>Loại hệ</th><th>Trao đổi chất</th><th>Trao đổi năng lượng</th><th>Ví dụ</th></tr></thead><tbody><tr><td>Hệ mở</td><td>có</td><td>có</td><td>cốc nước nóng không đậy nắp</td></tr><tr><td>Hệ kín</td><td>không</td><td>có</td><td>chai nước đóng nắp, khí trong xi lanh có pít-tông</td></tr><tr><td>Hệ cô lập</td><td>không</td><td>không</td><td>bình giữ nhiệt lí tưởng đóng kín</td></tr></tbody></table></div><p>Hệ cô lập hoàn toàn không có thật; bình giữ nhiệt tốt chỉ gần đúng như vậy trong vài giờ. Phần lớn tuần này ta xét <strong>hệ kín</strong>: lượng chất không đổi, chỉ có năng lượng ra vào.</p><p>Chọn hệ là quyền của người giải, nhưng đã chọn thì phải giữ nguyên đến hết bài. Rất nhiều lỗi về dấu bắt nguồn từ việc đổi hệ giữa chừng mà không biết. Em sẽ thấy ở mục 3.4 một bài toán mà chọn hệ sai thì ra kết luận ngược hẳn.</p><p><strong>Trạng thái</strong> của hệ được mô tả bằng các đại lượng đo được ngay lúc đó: áp suất, thể tích, nhiệt độ, lượng chất, thành phần. Với một lượng khí lí tưởng, biết hai trong ba đại lượng p, V, T là biết trạng thái, vì pV = nRT cho đại lượng còn lại.</p><div data-cau=\"t2-vd-he\"></div>"
+    },
+    {
+     "ma": "1.4",
+     "ten": "Lí thuyết: nhiệt, công và nội năng",
+     "loai": "li-thuyet",
+     "html": "<h3>Nội năng: thứ hệ có</h3><p>Ở tuần 1, em đã biết các phân tử khí chuyển động hỗn loạn không ngừng và nhiệt độ đo động năng tịnh tiến trung bình của chúng. <strong>Nội năng</strong> U của một hệ là tổng năng lượng của các hạt bên trong hệ, gồm hai phần:</p><ul><li><strong>động năng</strong> của chuyển động hỗn loạn: tịnh tiến, quay, dao động của các phân tử;</li><li><strong>thế năng</strong> tương tác: lực hút đẩy giữa các phân tử, và năng lượng của các liên kết hóa học bên trong phân tử.</li></ul><p>Nội năng không tính chuyển động của cả vật hay vị trí của cả vật. Chữ &quot;nội&quot; nghĩa là bên trong.</p><p>Với <strong>khí lí tưởng</strong>, các phân tử không hút đẩy nhau nên không có thế năng tương tác giữa các phân tử. Nội năng của một lượng khí lí tưởng xác định vì vậy <strong>chỉ phụ thuộc nhiệt độ</strong>, không phụ thuộc thể tích hay áp suất. Với khí lí tưởng một nguyên tử như He, Ar, từ kết quả ⟨ε⟩ = 3/2·kT của tuần 1:</p><div class=\"ct\" role=\"math\" aria-label=\"U = 3/2nRT    (khí lí tưởng một nguyên tử)\"><span>U = <span class=\"ps\"><span>3</span><span>2</span></span>nRT    (khí lí tưởng một nguyên tử)</span></div><p>Ta không đo được giá trị tuyệt đối của U, và cũng không cần. Mọi phép tính chỉ dùng <strong>độ biến thiên</strong> ΔU = U<sub>cuối</sub> − U<sub>đầu</sub>.</p><h3>Nhiệt và công: hai cách năng lượng đi qua ranh giới</h3><p>Nội năng của một hệ kín chỉ thay đổi khi năng lượng đi qua ranh giới. Có đúng hai cách:</p><ul><li><strong>Nhiệt</strong> (q) là năng lượng truyền qua ranh giới <strong>do chênh lệch nhiệt độ</strong> giữa hệ và môi trường. Ở cấp phân tử, đó là những va chạm hỗn loạn: phân tử bên nóng chuyển động nhanh hơn, va vào phân tử bên lạnh và chia bớt động năng. Nhiệt tự truyền từ nơi nóng sang nơi lạnh, và dừng khi hai bên cùng nhiệt độ (cân bằng nhiệt).</li><li><strong>Công</strong> (w) là năng lượng truyền qua ranh giới bằng một <strong>chuyển động có tổ chức</strong>: pít-tông đẩy cả khối khí, trục quay làm bánh khuấy chuyển động, dòng điện chạy qua dây dẫn. Mọi dạng công đều có thể quy về việc nâng một quả nặng.</li></ul><p>Nhiệt và công không phải là hai loại năng lượng. Chúng là hai <strong>cách truyền</strong>. Vì vậy chúng chỉ có nghĩa trong lúc quá trình đang xảy ra.</p><h3>Vì sao &quot;nhiệt chứa trong vật&quot; là cách nói sai</h3><p>Ta quen nói &quot;cốc nước nóng chứa nhiều nhiệt&quot;. Cách nói ấy là thuyết chất nhiệt còn sót lại trong ngôn ngữ. Vật không chứa nhiệt; vật chứa <strong>nội năng</strong>. Nhiệt chỉ là tên gọi của phần năng lượng <strong>đang đi qua</strong> ranh giới do chênh lệch nhiệt độ.</p><p>Một hình ảnh dễ nhớ: nói &quot;vật có nhiều nhiệt&quot; cũng giống nói &quot;hồ có nhiều mưa&quot;. Mưa là một cách nước đi vào hồ; suối chảy vào là một cách khác. Khi đã ở trong hồ thì chỉ còn nước, không còn phân biệt được giọt nào từng là mưa. Nội năng là nước trong hồ; nhiệt và công là mưa và suối.</p><p>Cũng cần phân biệt <strong>nhiệt</strong> với <strong>nhiệt độ</strong>. Nhiệt độ là một tính chất của trạng thái (hệ nóng hay lạnh đến đâu). Nhiệt là một lượng năng lượng đang truyền. Một bể bơi ở 30 °C có nhiệt độ thấp hơn một cốc trà 80 °C, nhưng nội năng của nó lớn hơn rất nhiều vì có nhiều phân tử hơn rất nhiều.</p><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 2.</strong> &quot;Nhiệt dung&quot; (chữ &quot;dung&quot; nghĩa là chứa, như &quot;dung tích&quot;) và &quot;nhiệt lượng&quot; gợi hình ảnh gì về nhiệt? Hình ảnh đó còn đúng không?</p><p><em>Trả lời.</em> Cả hai từ gợi nhiệt là một thứ được chứa trong vật, có lượng, như nước trong bình. Đó chính là thuyết chất nhiệt; tiếng Anh cũng vậy (<em>heat capacity</em>). Các từ ấy vẫn được dùng vì đã quen, nhưng hình ảnh thì không còn đúng: nhiệt dung cho biết cần truyền bao nhiêu năng lượng để nhiệt độ của vật tăng một độ, không cho biết vật &quot;chứa&quot; bao nhiêu nhiệt. Từ ngữ là hóa thạch của lí thuyết cũ.</p></section><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 3.</strong> Nước trong bình của Joule sau khi khuấy có khác gì nước được đun trên bếp tới cùng nhiệt độ không?</p><p><em>Trả lời.</em> Không khác gì. Không có phép đo nào trên cốc nước cho biết năng lượng của nó đã đi vào bằng đường nào. Công và nhiệt chỉ khác nhau trong lúc truyền; khi đã vào hệ, cả hai đều thành nội năng. Đây chính là lí do không thể nói hệ &quot;chứa&quot; bao nhiêu nhiệt hay bao nhiêu công.</p></section><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 4.</strong> Một quả bóng đá đang bay 20 m/s có nội năng lớn hơn khi nó nằm yên không?</p><p><em>Trả lời.</em> Không. Động năng của cả quả bóng là năng lượng &quot;bên ngoài&quot;, không thuộc nội năng; mang quả bóng lên tầng 10 cũng không làm nội năng của nó tăng. Nhưng khi bóng đập vào tường rồi dừng lại, chuyển động có tổ chức ấy biến thành chuyển động hỗn loạn của các phân tử: nội năng tăng, bóng và tường ấm lên một chút. Đó là thí nghiệm của Joule thu nhỏ.</p></section><h3>Đơn vị</h3><p>Nhiệt, công và nội năng đều là năng lượng nên cùng đo bằng <strong>jun</strong> (J): 1 J = 1 N·m = 1 kg·m²·s⁻². Đơn vị cũ <strong>calo</strong> (cal) ra đời từ thời chất nhiệt, là nhiệt cần để 1 g nước nóng thêm 1 °C; ngày nay nó được định nghĩa qua jun: 1 cal = 4,184 J đúng. &quot;Calo&quot; trên nhãn thực phẩm thật ra là kilocalo: 1 kcal = 4,184 kJ. Con số 4,184 chính là &quot;tỉ giá&quot; mà Joule đã đo.</p><section class=\"hop loi-gap\"><p><strong>Lỗi hay gặp.</strong> Nói &quot;nhiệt độ cao nên có nhiều nhiệt&quot;, hoặc &quot;vật truyền nhiệt độ cho vật khác&quot;. Thứ được truyền là năng lượng (dưới dạng nhiệt); nhiệt độ chỉ cho biết chiều truyền.</p></section>"
+    },
+    {
+     "ma": "1.5",
+     "ten": "Ví dụ minh họa",
+     "loai": "vi-du",
+     "html": "<section class=\"hop vi-du\"><p><strong>Ví dụ 1.1 (chọn hệ rồi mới gọi tên).</strong> Một ấm điện đun nước. Năng lượng đi vào nước là nhiệt hay công? Trả lời cho hai cách chọn hệ: (a) hệ là nước; (b) hệ là nước cùng với dây đốt của ấm.</p><p><em>Lời giải.</em> (a) Dây đốt nóng hơn nước, năng lượng truyền từ dây sang nước do chênh lệch nhiệt độ: nước nhận <strong>nhiệt</strong>, q &gt; 0. (b) Bây giờ dây đốt nằm trong hệ. Thứ đi qua ranh giới là dòng điện, một chuyển động có tổ chức của các electron: hệ nhận <strong>công</strong> (công điện), w &gt; 0, còn q ≈ 0. Cùng một lượng năng lượng, gọi là nhiệt hay công tùy ranh giới đặt ở đâu; nội năng của nước thì tăng như nhau.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 1.2 (làm lại thí nghiệm Joule).</strong> Một quả nặng 10,0 kg rơi 2,00 m, qua ròng rọc làm quay cánh khuấy trong một bình cách nhiệt chứa 500 g nước. Thả 25 lần. Nếu toàn bộ công thành nội năng của nước, nước nóng thêm bao nhiêu độ?</p><p><em>Lời giải.</em> Công của 25 lần rơi: 10,0 × 9,81 × 2,00 × 25 = 4905 J. Cứ 1 g nước tăng 1 K cần 4,184 J, vậy 500 g nước tăng 1 K cần 500 × 4,184 = 2092 J. Cứ 2092 J làm nước tăng 1 K, vậy 4905 J làm nước tăng 4905 : 2092 = <strong>2,34 K</strong>. Kéo một vật 10 kg lên 2 m hai mươi lăm lần là việc khá mệt, mà nước chỉ ấm thêm hơn hai độ. Con số nhỏ này cho thấy vì sao &quot;tỉ giá&quot; công–nhiệt được tìm ra muộn: rất nhiều công chỉ tạo ra rất ít &quot;độ nóng&quot;.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 1.3 (nhiệt độ cao có phải là nhiều năng lượng).</strong> So sánh năng lượng cần để (a) đun 200 g nước trong cốc từ 25 °C lên 80 °C; (b) làm 50 m³ nước bể bơi (50 000 kg) ấm thêm 1 °C.</p><p><em>Lời giải.</em> (a) 200 × 4,184 × 55 = 46 024 J ≈ <strong>46 kJ</strong>. (b) 50 000 000 g × 4,184 × 1 = 2,09 × 10⁸ J ≈ <strong>2,1 × 10⁵ kJ</strong>, gấp khoảng 4500 lần. Cốc nước có nhiệt độ cao hơn nhiều, nhưng lượng năng lượng cần truyền cho bể bơi lớn hơn hẳn. Nhiệt độ và năng lượng là hai thứ khác nhau.</p></section>"
+    },
+    {
+     "ma": "1.6",
+     "ten": "Tóm tắt và tự kiểm tra",
+     "loai": "tom-tat",
+     "html": "<section class=\"hop cot-loi\"><p><strong>Cốt lõi.</strong> Nhiệt không phải một chất. Joule cho thấy một lượng công xác định luôn tạo ra cùng một độ nóng, dù khuấy nước, khuấy thủy ngân hay cọ gang: công và nhiệt là hai cách truyền năng lượng. Hệ có nội năng (động năng hỗn loạn và thế năng tương tác của các hạt); hệ không &quot;có&quot; nhiệt hay công. Nội năng của khí lí tưởng chỉ phụ thuộc nhiệt độ.</p></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 1.</strong> Thí nghiệm của Rumford chống lại tính chất nào của chất nhiệt?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Tính được bảo toàn. Nếu chất nhiệt chỉ bị ép ra khỏi kim loại thì lượng của nó có hạn và phải cạn dần; thực tế còn khoan thì còn nóng.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 2.</strong> Xoa hai bàn tay vào nhau thì tay ấm lên. Tay đã nhận nhiệt hay nhận công?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Nhận công. Không có vật nào nóng hơn truyền năng lượng cho tay; chuyển động có tổ chức của hai bàn tay biến thành chuyển động hỗn loạn của các phân tử ở bề mặt da qua ma sát. Đây cũng là thí nghiệm hai đĩa gang của Joule.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 3.</strong> Nguồn sai số lớn nhất trong thí nghiệm cánh khuấy là gì, và Joule xử lí thế nào?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Nhiệt trao đổi giữa bình nước và không khí trong phòng, vì độ tăng nhiệt độ cần đo chỉ khoảng 0,3 K. Joule chạy xen kẽ các lượt &quot;không khuấy&quot; để biết riêng phần nhiệt độ thay đổi do không khí.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 4.</strong> Hai bình giống nhau chứa cùng một lượng khí lí tưởng ở cùng nhiệt độ, nhưng bình A có thể tích gấp đôi bình B. Nội năng của khí trong bình nào lớn hơn?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Bằng nhau. Nội năng của một lượng khí lí tưởng xác định chỉ phụ thuộc nhiệt độ.</p></details></section>"
+    },
+    {
+     "ma": "1.7",
+     "ten": "Bài tập",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t2-b1.1",
+       "ma": "1.1",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Nhãn một thanh sô-cô-la ghi 230 kcal. Đổi ra kJ. Năng lượng ấy bằng công của bao nhiêu lượt đo trong thí nghiệm của Joule (mỗi lượt 8,3 kJ)?</p><div data-cau=\"t2-b1.1-kj\"></div><div data-cau=\"t2-b1.1-luot\"></div>",
+       "cau": "t2-b1.1-luot"
+      },
+      {
+       "id": "t2-b1.2",
+       "ma": "1.2",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Một nhóm sinh viên dựng lại thí nghiệm của Joule: hai quả nặng, mỗi quả 12,0 kg, rơi 1,50 m; thả 30 lần. Bình cách nhiệt chứa 6,00 kg nước.<br>a) Tính tổng công của trọng lực.<br>b) Nếu toàn bộ công thành nội năng của nước, nhiệt độ nước tăng bao nhiêu?<br>c) Nhiệt kế của nhóm chỉ độ tăng nhỏ hơn giá trị ở câu b. Nêu hai nguyên nhân và cách Joule đã xử lí nguyên nhân lớn nhất.</p><div data-cau=\"t2-b1.2-w\"></div><div data-cau=\"t2-b1.2-dt\"></div><div data-cau=\"t2-b1.2-gt\"></div>",
+       "cau": "t2-b1.2-gt"
+      },
+      {
+       "id": "t2-b1.3",
+       "ma": "1.3",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Một cốc nước 80 °C được để nguội trong phòng 25 °C. Lấy nước trong cốc làm hệ, bỏ qua sự bay hơi.</p><div data-cau=\"t2-b1.3\"></div>",
+       "cau": "t2-b1.3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "2",
+   "ten": "Sổ kế toán năng lượng: Nguyên lí I",
+   "muc": [
+    {
+     "ma": "2.1",
+     "ten": "Câu chuyện: từ một tỉ giá đến một định luật",
+     "loai": "cau-chuyen",
+     "html": "<p>Kết quả của Joule thường được tóm tắt bằng một con số, 4,184 J cho mỗi calo. Nhưng ý nghĩa của nó lớn hơn một phép đổi đơn vị. Nếu công và nhiệt luôn đổi được cho nhau theo một tỉ giá cố định, không phụ thuộc chất hay cách làm, thì phải có một đại lượng chung đứng sau cả hai, và đại lượng ấy không tự sinh ra, không tự mất đi. Ý tưởng Mayer nêu năm 1842 mà ít người nghe, nay có số liệu đỡ lưng.</p><p>Từ đó, câu hỏi &quot;nhiệt từ đâu ra&quot; ở cái bơm xe đạp có câu trả lời gọn: cánh tay thực hiện công lên khí; công ấy đi vào khí và thành nội năng; nội năng tăng thì nhiệt độ tăng. Không có chất nhiệt nào bị ép ra cả.</p><p>Phần này biến ý tưởng ấy thành một công cụ tính toán. Nó giống một cuốn sổ kế toán: hệ có một &quot;số dư&quot; là nội năng; có hai loại giao dịch là nhiệt và công; số dư chỉ thay đổi đúng bằng tổng các giao dịch.</p>"
+    },
+    {
+     "ma": "2.2",
+     "ten": "Lí thuyết: Nguyên lí I và quy ước dấu",
+     "loai": "li-thuyet",
+     "html": "<p><strong>Nguyên lí I của nhiệt động lực học</strong> là định luật bảo toàn năng lượng viết cho một hệ kín:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔU = q + w\"><span>ΔU = q + w</span></div><p>Độ biến thiên nội năng của hệ bằng nhiệt hệ nhận cộng với công hệ nhận. Quy ước dấu đứng ở vị trí của hệ, giống sổ tiết kiệm: vào là dương, ra là âm.</p><div class=\"bang\"><table><thead><tr><th>Đại lượng</th><th>Dương khi</th><th>Âm khi</th></tr></thead><tbody><tr><td>q</td><td>hệ nhận nhiệt từ môi trường</td><td>hệ tỏa nhiệt ra môi trường</td></tr><tr><td>w</td><td>hệ nhận công (ví dụ khí bị nén)</td><td>hệ sinh công (ví dụ khí giãn nở đẩy pít-tông)</td></tr><tr><td>ΔU</td><td>nội năng của hệ tăng</td><td>nội năng của hệ giảm</td></tr></tbody></table></div><p>Ba hệ quả dùng thường xuyên:</p><ul><li>Hệ cô lập có q = 0 và w = 0 nên ΔU = 0: năng lượng của hệ cô lập không đổi.</li><li>Quá trình <strong>đoạn nhiệt</strong> (không trao đổi nhiệt, q = 0) có ΔU = w. Bơm xe thật nhanh là gần đoạn nhiệt: khí nhận công, nội năng tăng, khí nóng lên.</li><li>Năng lượng môi trường mất đi đúng bằng năng lượng hệ nhận được: ΔU(hệ) + ΔU(môi trường) = 0.</li></ul><section class=\"hop loi-gap\"><p><strong>Lỗi hay gặp.</strong> Hai quy ước dấu. Sách hóa học (Nguyễn Đình Chi, Petrucci, và tài liệu này) viết ΔU = q + w với w là công hệ <strong>nhận</strong>. Nhiều tài liệu vật lí viết ΔU = Q − A với A là công hệ <strong>sinh ra</strong>. Hai cách đều đúng nếu dùng nhất quán. Lỗi điển hình là viết ΔU = q + w nhưng lại lấy w &gt; 0 khi khí giãn nở. Trước khi điền dấu, em luôn hỏi: năng lượng của hệ tăng hay giảm?</p></section><div data-cau=\"t2-vd-dau\"></div>"
+    },
+    {
+     "ma": "2.3",
+     "ten": "Lí thuyết: công khi thể tích thay đổi",
+     "loai": "li-thuyet",
+     "html": "<h3>Từ lực nhân quãng đường đến p·ΔV</h3><p>Trong hóa học, dạng công gặp nhiều nhất là công do hệ thay đổi thể tích: khí sinh ra đẩy khí quyển lùi lại, hay khí bị pít-tông nén. Xét khí trong xi lanh có pít-tông diện tích S. Môi trường ép lên pít-tông một áp suất p<sub>ngoài</sub>, tức một lực F = p<sub>ngoài</sub>·S. Khi khí giãn ra, đẩy pít-tông đi một đoạn d:</p><ol><li>Khí phải thắng lực F trên quãng đường d, nên khí sinh ra một công có độ lớn F·d = p<sub>ngoài</sub>·S·d.</li><li>Tích S·d chính là phần thể tích tăng thêm, ΔV.</li><li>Hệ sinh công nên theo quy ước, w mang dấu âm.</li></ol><div class=\"ct\" role=\"math\" aria-label=\"w = −p_ngoài·ΔV\"><span>w = −p<sub>ngoài</sub>·ΔV</span></div><p>Công thức tự lo phần dấu: khí giãn nở thì ΔV &gt; 0, w &lt; 0 (hệ sinh công); khí bị nén thì ΔV &lt; 0, w &gt; 0 (hệ nhận công).</p><p><strong>Đơn vị.</strong> Áp suất nhân thể tích cho ra năng lượng: 1 Pa·m³ = 1 J. Với đơn vị quen dùng, 1 L·bar = 100 J và 1 L·atm = 101,325 J. Em tính p·ΔV theo L·bar hoặc L·atm rồi đổi ra jun ở bước cuối.</p><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 5.</strong> Vì sao trong w = −p·ΔV, p phải là áp suất ngoài chứ không phải áp suất của khí?</p><p><em>Trả lời.</em> Công là lực nhân quãng đường ngay tại ranh giới của hệ. Lực mà môi trường đặt lên pít-tông là p<sub>ngoài</sub>·S; năng lượng môi trường nhận được hay mất đi tính theo lực ấy. Ví dụ cực đoan: khí giãn vào chân không có áp suất bên trong lớn, nhưng p<sub>ngoài</sub> = 0, không có gì bị đẩy lùi, nên w = 0. Chỉ khi quá trình diễn ra đủ chậm để áp suất trong và ngoài luôn gần bằng nhau, ta mới được thay p<sub>ngoài</sub> bằng áp suất của khí.</p></section><h3>Ba trường hợp cần nhớ</h3><ul><li><strong>Thể tích không đổi</strong> (bình cứng): ΔV = 0 nên w = 0, và ΔU = q. Nhiệt đo ở thể tích không đổi, kí hiệu q<sub>V</sub>, cho thẳng ΔU.</li><li><strong>Giãn vào chân không</strong>: p<sub>ngoài</sub> = 0 nên w = 0, dù thể tích tăng.</li><li><strong>Áp suất ngoài không đổi</strong>: w = −p<sub>ngoài</sub>·(V₂ − V₁). Phản ứng trong cốc hở thuộc loại này, với p<sub>ngoài</sub> là áp suất khí quyển.</li></ul><h3>Công thuận nghịch</h3><p>Nếu nén hay giãn thật chậm, mỗi lúc chỉ thay đổi áp suất ngoài một chút xíu, thì áp suất ngoài luôn gần bằng áp suất của khí, p = nRT/V. Quá trình như vậy gọi là <strong>thuận nghịch</strong>, vì chỉ cần đổi chiều một chút xíu là nó đi ngược lại. Khi đó áp suất thay đổi liên tục, phải cộng các phần công nhỏ −p·dV lại bằng tích phân. Với khí lí tưởng ở nhiệt độ không đổi:</p><div class=\"ct\" role=\"math\" aria-label=\"w = −∫p·dV = −nRT·∫dV/V = −nRT·lnV₂/V₁\"><span>w = −∫p·dV = −nRT·∫<span class=\"ps\"><span>dV</span><span>V</span></span> = −nRT·ln<span class=\"ps\"><span>V₂</span><span>V₁</span></span></span></div><p>Vì ở nhiệt độ không đổi p₁V₁ = p₂V₂, có thể viết V₂/V₁ = p₁/p₂. Trên giản đồ p–V, độ lớn của công bằng <strong>diện tích dưới đường biểu diễn áp suất ngoài</strong> theo thể tích.</p><div data-cau=\"t2-vd-cong\"></div>"
+    },
+    {
+     "ma": "2.4",
+     "ten": "Lí thuyết: hàm trạng thái và hàm quá trình",
+     "loai": "li-thuyet",
+     "html": "<h3>Hai người leo cùng một ngọn núi</h3><p>Hai người leo từ chân núi lên đỉnh: một người đi cáp treo, một người đi đường mòn vòng vèo. Độ cao chênh lệch giữa đỉnh và chân núi như nhau với cả hai, vì nó chỉ phụ thuộc điểm đầu và điểm cuối. Quãng đường đã đi và mồ hôi đổ ra thì khác nhau, vì chúng phụ thuộc lối đi.</p><p>Trong nhiệt động lực học cũng có hai loại đại lượng như vậy:</p><ul><li><strong>Hàm trạng thái</strong> là đại lượng có giá trị xác định một khi trạng thái của hệ xác định, không phụ thuộc hệ đã đến trạng thái ấy bằng cách nào. Áp suất, thể tích, nhiệt độ, nội năng là hàm trạng thái. Độ biến thiên của hàm trạng thái chỉ phụ thuộc trạng thái đầu và cuối: ΔU = U<sub>cuối</sub> − U<sub>đầu</sub>.</li><li><strong>Hàm quá trình</strong> (còn gọi là hàm đường đi) phụ thuộc cách đi từ trạng thái đầu đến trạng thái cuối. Nhiệt q và công w thuộc loại này.</li></ul><p>Vì sao U phải là hàm trạng thái? Giả sử nó không phải: đi từ A đến B theo đường 1 nội năng tăng 10 J, còn quay về theo đường 2 chỉ giảm 8 J. Cứ đi một vòng như thế, hệ trở lại đúng trạng thái cũ mà dư ra 2 J: ta có một cỗ máy tạo năng lượng từ hư không, trái với định luật bảo toàn năng lượng. Nói cách khác, &quot;U là hàm trạng thái&quot; chính là một cách phát biểu Nguyên lí I.</p><p>Còn q và w? Ta không viết Δq hay Δw, vì hệ không &quot;có&quot; nhiệt hay công ở trạng thái đầu và cuối để mà lấy hiệu. Chỉ tổng q + w là không phụ thuộc đường đi.</p><h3>Một ví dụ bằng số</h3><p>Nén đẳng nhiệt 1 mol khí lí tưởng ở 25 °C từ 1 atm lên 10 atm. Thể tích đầu V₁ = RT/p₁ = 24,47 L, thể tích cuối V₂ = 2,447 L. Đi theo hai đường:</p><ul><li><strong>Đường A, thuận nghịch</strong> (nén thật chậm): w = −nRT·ln(V₂/V₁) = nRT·ln(V₁/V₂) = 8,314 × 298,15 × ln 10 ≈ <strong>+5,71 kJ</strong>.</li><li><strong>Đường B, một bước</strong> (đặt ngay lên pít-tông quả nặng tạo áp suất ngoài 10 atm): w = −10 atm × (2,447 − 24,47) L = +220,2 L·atm ≈ <strong>+22,3 kJ</strong>.</li></ul><figure class=\"hinh\"><svg viewBox=\"0 0 400 292\" role=\"img\" aria-label=\"Nén đẳng nhiệt 1 mol khí lí tưởng từ 1 atm lên 10 atm theo hai đường: nén thật chậm nhận công 5,71 kJ, nén một bước nhận công 22,3 kJ\"><path d=\"M52 238L386 238\" class=\"luoi\"/><text x=\"46\" y=\"242\" text-anchor=\"end\" class=\"nho\">0</text><path d=\"M52 198.7L386 198.7\" class=\"luoi\"/><text x=\"46\" y=\"202.7\" text-anchor=\"end\" class=\"nho\">2</text><path d=\"M52 159.5L386 159.5\" class=\"luoi\"/><text x=\"46\" y=\"163.5\" text-anchor=\"end\" class=\"nho\">4</text><path d=\"M52 120.2L386 120.2\" class=\"luoi\"/><text x=\"46\" y=\"124.2\" text-anchor=\"end\" class=\"nho\">6</text><path d=\"M52 80.9L386 80.9\" class=\"luoi\"/><text x=\"46\" y=\"84.9\" text-anchor=\"end\" class=\"nho\">8</text><path d=\"M52 41.6L386 41.6\" class=\"luoi\"/><text x=\"46\" y=\"45.6\" text-anchor=\"end\" class=\"nho\">10</text><path d=\"M52 238L52 242\" class=\"truc\"/><text x=\"52\" y=\"255\" text-anchor=\"middle\" class=\"nho\">0</text><path d=\"M116.2 238L116.2 242\" class=\"truc\"/><text x=\"116.2\" y=\"255\" text-anchor=\"middle\" class=\"nho\">5</text><path d=\"M180.5 238L180.5 242\" class=\"truc\"/><text x=\"180.5\" y=\"255\" text-anchor=\"middle\" class=\"nho\">10</text><path d=\"M244.7 238L244.7 242\" class=\"truc\"/><text x=\"244.7\" y=\"255\" text-anchor=\"middle\" class=\"nho\">15</text><path d=\"M308.9 238L308.9 242\" class=\"truc\"/><text x=\"308.9\" y=\"255\" text-anchor=\"middle\" class=\"nho\">20</text><path d=\"M373.2 238L373.2 242\" class=\"truc\"/><text x=\"373.2\" y=\"255\" text-anchor=\"middle\" class=\"nho\">25</text><path d=\"M83.4 41.6L88.1 67.2L92.9 87L97.6 102.6L102.3 115.3L107 125.8L111.7 134.7L116.4 142.2L121.1 148.7L125.9 154.4L130.6 159.5L135.3 163.9L140 167.9L144.7 171.4L149.4 174.7L154.1 177.6L158.9 180.2L163.6 182.7L168.3 184.9L173 187L177.7 188.9L182.4 190.7L187.1 192.3L191.9 193.9L196.6 195.3L201.3 196.7L206 197.9L210.7 199.1L215.4 200.2L220.1 201.3L224.9 202.3L229.6 203.2L234.3 204.1L239 205L243.7 205.8L248.4 206.6L253.1 207.3L257.9 208L262.6 208.7L267.3 209.3L272 209.9L276.7 210.5L281.4 211.1L286.2 211.6L290.9 212.2L295.6 212.7L300.3 213.1L305 213.6L309.7 214.1L314.4 214.5L319.2 214.9L323.9 215.3L328.6 215.7L333.3 216.1L338 216.4L342.7 216.8L347.4 217.1L352.2 217.4L356.9 217.8L361.6 218.1L366.3 218.4L366.3 41.6Z\" class=\"f2 mo\"/><path d=\"M83.4 41.6L88.1 67.2L92.9 87L97.6 102.6L102.3 115.3L107 125.8L111.7 134.7L116.4 142.2L121.1 148.7L125.9 154.4L130.6 159.5L135.3 163.9L140 167.9L144.7 171.4L149.4 174.7L154.1 177.6L158.9 180.2L163.6 182.7L168.3 184.9L173 187L177.7 188.9L182.4 190.7L187.1 192.3L191.9 193.9L196.6 195.3L201.3 196.7L206 197.9L210.7 199.1L215.4 200.2L220.1 201.3L224.9 202.3L229.6 203.2L234.3 204.1L239 205L243.7 205.8L248.4 206.6L253.1 207.3L257.9 208L262.6 208.7L267.3 209.3L272 209.9L276.7 210.5L281.4 211.1L286.2 211.6L290.9 212.2L295.6 212.7L300.3 213.1L305 213.6L309.7 214.1L314.4 214.5L319.2 214.9L323.9 215.3L328.6 215.7L333.3 216.1L338 216.4L342.7 216.8L347.4 217.1L352.2 217.4L356.9 217.8L361.6 218.1L366.3 218.4L366.3 238L83.4 238Z\" class=\"f1 mo\"/><path d=\"M52 238L386 238\" class=\"truc\"/><path d=\"M52 22L52 238\" class=\"truc\"/><text x=\"386\" y=\"272\" text-anchor=\"end\">V (L)</text><text x=\"58\" y=\"18\" text-anchor=\"start\">p<tspan dy=\"3.5\" font-size=\"10\">ngoài</tspan><tspan dy=\"-3.5\">​</tspan> (atm)</text><path d=\"M83.4 41.6L88.1 67.2L92.9 87L97.6 102.6L102.3 115.3L107 125.8L111.7 134.7L116.4 142.2L121.1 148.7L125.9 154.4L130.6 159.5L135.3 163.9L140 167.9L144.7 171.4L149.4 174.7L154.1 177.6L158.9 180.2L163.6 182.7L168.3 184.9L173 187L177.7 188.9L182.4 190.7L187.1 192.3L191.9 193.9L196.6 195.3L201.3 196.7L206 197.9L210.7 199.1L215.4 200.2L220.1 201.3L224.9 202.3L229.6 203.2L234.3 204.1L239 205L243.7 205.8L248.4 206.6L253.1 207.3L257.9 208L262.6 208.7L267.3 209.3L272 209.9L276.7 210.5L281.4 211.1L286.2 211.6L290.9 212.2L295.6 212.7L300.3 213.1L305 213.6L309.7 214.1L314.4 214.5L319.2 214.9L323.9 215.3L328.6 215.7L333.3 216.1L338 216.4L342.7 216.8L347.4 217.1L352.2 217.4L356.9 217.8L361.6 218.1L366.3 218.4\" class=\"n1\"/><path d=\"M366.3 218.4L366.3 41.6L83.4 41.6\" class=\"n2 dut\"/><circle cx=\"366.3\" cy=\"218.4\" r=\"4.5\" class=\"f3 vien\"/><circle cx=\"83.4\" cy=\"41.6\" r=\"4.5\" class=\"f3 vien\"/><text x=\"358.3\" y=\"208.4\" text-anchor=\"end\" class=\"dam\">đầu</text><text x=\"92.4\" y=\"58.6\" text-anchor=\"start\" class=\"dam\">cuối</text><text x=\"225.4\" y=\"88.8\" text-anchor=\"middle\">B: nén một bước</text><text x=\"225.4\" y=\"105.8\" text-anchor=\"middle\" class=\"dam\">w = +22,3 kJ</text><text x=\"131.6\" y=\"207.6\" text-anchor=\"start\">A: nén thật chậm</text><text x=\"131.6\" y=\"224.6\" text-anchor=\"start\" class=\"dam\">w = +5,71 kJ</text></svg><figcaption><strong>Hình 2.1. Cùng trạng thái đầu và cuối, hai đường đi.</strong> Công khí nhận bằng diện tích dưới đường áp suất ngoài: phần màu xanh với đường A; phần xanh cộng phần cam với đường B.</figcaption></figure><p>Khí lí tưởng ở cùng nhiệt độ thì cùng nội năng, nên trên cả hai đường ΔU = 0 và q = −w. Đường A tỏa ra môi trường 5,71 kJ nhiệt; đường B tỏa 22,3 kJ, gần gấp 4 lần. Cùng một ΔU, nhưng q và w khác hẳn nhau.</p><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 6.</strong> Năng lượng thừa của cách nén một bước đi đâu?</p><p><em>Trả lời.</em> Quả nặng đặt lên đột ngột sẽ rơi gần như tự do một đoạn, va đập, dao động rồi tắt dần, giống bánh khuấy của Joule: phần công thừa biến thành chuyển động hỗn loạn và thoát ra môi trường dưới dạng nhiệt. Con đường thuận nghịch là con đường cần ít công nhất để nén (và khi giãn nở, cho nhiều công nhất). Đây là lần đầu ta thấy một cách làm lãng phí hơn cách kia mà Nguyên lí I không phân biệt được: với nó, cả hai đều &quot;cân sổ&quot;. Đo sự lãng phí ấy là việc của Nguyên lí II ở tuần 3.</p></section><section class=\"hop cot-loi\"><p><strong>Cốt lõi.</strong> ΔU chỉ phụ thuộc trạng thái đầu và cuối; q và w phụ thuộc đường đi, chỉ tổng của chúng thì không. Khi tính ΔU, em được quyền chọn con đường nào dễ tính nhất, kể cả một con đường không có thật. Toàn bộ nhiệt hóa học ở mục 4 dựa trên quyền này.</p></section>"
+    },
+    {
+     "ma": "2.5",
+     "ten": "Ví dụ minh họa",
+     "loai": "vi-du",
+     "html": "<section class=\"hop vi-du\"><p><strong>Ví dụ 2.1.</strong> Khí trong một xi lanh nhận 850 J nhiệt và giãn nở, sinh ra 320 J công. Tính ΔU của khí. Nội năng của môi trường thay đổi bao nhiêu?</p><p><em>Lời giải.</em> Nhận nhiệt: q = +850 J. Sinh công: w = −320 J. ΔU = q + w = 850 − 320 = <strong>+530 J</strong>. Năng lượng được bảo toàn nên nội năng của môi trường giảm đúng 530 J.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 2.2 (một trạng thái đầu, một trạng thái cuối, ba đường đi).</strong> 1,00 mol khí lí tưởng giãn nở đẳng nhiệt ở 25 °C từ 10,0 L lên 20,0 L. Tính w, q và ΔU nếu khí giãn (a) vào chân không; (b) chống lại áp suất ngoài không đổi 1,00 bar, pít-tông bị chốt chặn lại ở 20,0 L; (c) thuận nghịch.</p><p><em>Lời giải.</em> Khí lí tưởng, nhiệt độ đầu và cuối bằng nhau nên <strong>ΔU = 0</strong> ở cả ba trường hợp, suy ra q = −w.</p><p>(a) p<sub>ngoài</sub> = 0 nên <strong>w = 0</strong> và <strong>q = 0</strong>.</p><p>(b) w = −1,00 × (20,0 − 10,0) = −10,0 L·bar. Cứ 1 L·bar là 100 J, vậy <strong>w = −1,00 kJ</strong> và <strong>q = +1,00 kJ</strong>: khí sinh công và lấy nhiệt của môi trường để giữ nguyên nhiệt độ.</p><p>(c) w = −nRT·ln(V₂/V₁) = −1,00 × 8,314 × 298,15 × ln 2 = −1718 J, tức <strong>w = −1,72 kJ</strong> và <strong>q = +1,72 kJ</strong>.</p><p>Ba con đường, ba giá trị q, ba giá trị w, một giá trị ΔU. Đường thuận nghịch cho nhiều công nhất.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 2.3 (công khi phản ứng sinh khí).</strong> Cho 6,54 g kẽm (M = 65,38 g/mol) vào dung dịch HCl dư trong cốc hở ở 25 °C. Tính công mà hệ phản ứng trao đổi với khí quyển. Coi H₂ là khí lí tưởng và bỏ qua thay đổi thể tích của chất rắn, chất lỏng.</p><p><em>Lời giải.</em> Zn + 2HCl → ZnCl₂ + H₂. Cứ 65,38 g Zn là 1 mol, vậy 6,54 g là 0,100 mol; cứ 1 mol Zn cho 1 mol H₂ nên có 0,100 mol H₂ sinh ra. Khí sinh ra đẩy khí quyển lùi lại một thể tích ΔV = n·RT/p, nên w = −p·ΔV = −n·RT = −0,100 × 8,314 × 298,15 = <strong>−248 J</strong>. Dấu âm: hệ sinh công. Chú ý kết quả không chứa áp suất khí quyển: áp suất thấp thì khí chiếm thể tích lớn hơn, tích p·ΔV vẫn thế.</p></section>"
+    },
+    {
+     "ma": "2.6",
+     "ten": "Tóm tắt và tự kiểm tra",
+     "loai": "tom-tat",
+     "html": "<section class=\"hop cot-loi\"><p><strong>Cốt lõi.</strong> Nguyên lí I: ΔU = q + w, vào hệ là dương. Công thể tích w = −p<sub>ngoài</sub>·ΔV; bình cứng hoặc giãn vào chân không thì w = 0. U là hàm trạng thái; q và w là hàm quá trình. Quá trình thuận nghịch cần ít công nhất khi nén và cho nhiều công nhất khi giãn.</p></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 1.</strong> Khí trong xi lanh giãn nở đẩy pít-tông. Theo quy ước ΔU = q + w, w dương hay âm?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Âm. Khí sinh công, năng lượng rời khỏi hệ.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 2.</strong> Một khí lí tưởng giãn đẳng nhiệt chống lại một áp suất ngoài khác 0. Khí nhận nhiệt hay tỏa nhiệt?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Nhận nhiệt. Đẳng nhiệt nên ΔU = 0; khí sinh công nên w &lt; 0; vậy q = −w &gt; 0. Nếu không nhận được nhiệt (đoạn nhiệt), khí sẽ lạnh đi.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 3.</strong> Có thể nói &quot;khí nhận 300 J công&quot; mà không cần biết quá trình diễn ra thế nào, chỉ cần biết trạng thái đầu và cuối, được không?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Không. Công là hàm quá trình; cùng trạng thái đầu và cuối, mỗi đường đi cho một giá trị công. Chỉ ΔU mới xác định được từ hai trạng thái.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 4.</strong> Một hệ đi hết một chu trình rồi trở về đúng trạng thái ban đầu. ΔU, q và w của cả chu trình liên hệ thế nào?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> ΔU = 0 vì U là hàm trạng thái. Do đó q = −w: nhiệt hệ nhận trong cả chu trình bằng công hệ sinh ra. Từng số q, w thì có thể khác 0; động cơ nhiệt hoạt động như vậy.</p></details></section>"
+    },
+    {
+     "ma": "2.7",
+     "ten": "Bài tập",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t2-b2.1",
+       "ma": "2.1",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Một khí nhận 125 J nhiệt và giãn nở chống lại áp suất ngoài không đổi 1,50 atm, từ 2,00 L lên 6,50 L. Tính w và ΔU.</p><div data-cau=\"t2-b2.1-w\"></div><div data-cau=\"t2-b2.1-du\"></div>",
+       "cau": "t2-b2.1-du"
+      },
+      {
+       "id": "t2-b2.2",
+       "ma": "2.2",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Tính ΔU của hệ trong mỗi trường hợp: (a) khí bị nén, nhận 420 J công, và tỏa 150 J nhiệt; (b) khí giãn nở đoạn nhiệt, sinh 310 J công; (c) khí trong bình cứng nhận 95 J nhiệt.</p><div data-cau=\"t2-b2.2-a\"></div><div data-cau=\"t2-b2.2-b\"></div><div data-cau=\"t2-b2.2-c\"></div>",
+       "cau": "t2-b2.2-c"
+      },
+      {
+       "id": "t2-b2.3",
+       "ma": "2.3",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>0,500 mol khí lí tưởng ở 300 K giãn nở đẳng nhiệt từ 5,00 bar đến 1,00 bar theo hai cách: (a) một bước, chống lại áp suất ngoài không đổi 1,00 bar; (b) thuận nghịch. Tính công trong mỗi cách. Cho biết q trong mỗi cách và giải thích vì sao cách (b) sinh nhiều công hơn.</p><div data-cau=\"t2-b2.3-a\"></div><div data-cau=\"t2-b2.3-b\"></div><div data-cau=\"t2-b2.3-gt\"></div>",
+       "cau": "t2-b2.3-gt"
+      },
+      {
+       "id": "t2-b2.4",
+       "ma": "2.4",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Một lượng khí lí tưởng đi từ trạng thái A (1,0 bar; 10 L; 300 K) đến trạng thái B (2,0 bar; 10 L; 600 K) theo nhiều con đường khác nhau.</p><div data-cau=\"t2-b2.4\"></div>",
+       "cau": "t2-b2.4"
+      },
+      {
+       "id": "t2-b2.5",
+       "ma": "2.5",
+       "muc": 3,
+       "ten": "Nồi nước sôi.",
+       "html": "<p>Một nồi nước đang sôi ở 100 °C dưới áp suất 1 atm. Xét 1,00 mol nước (18,0 g) chuyển từ lỏng thành hơi; để hóa hơi 1 mol nước ở điều kiện này cần cung cấp 40,6 kJ nhiệt. Coi hơi nước là khí lí tưởng và bỏ qua thể tích của nước lỏng.<br>a) Tính công hệ trao đổi khi hơi nước đẩy khí quyển ra.<br>b) Tính ΔU của 1 mol nước.<br>c) Bao nhiêu phần trăm nhiệt cung cấp được dùng để đẩy khí quyển? Phần còn lại dùng vào việc gì?</p><div data-cau=\"t2-b2.5-w\"></div><div data-cau=\"t2-b2.5-du\"></div><div data-cau=\"t2-b2.5-pt\"></div><div data-cau=\"t2-b2.5-gt\"></div>",
+       "cau": "t2-b2.5-gt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "3",
+   "ten": "Đo nhiệt: nhiệt dung và enthalpy",
+   "muc": [
+    {
+     "ma": "3.1",
+     "ten": "Câu chuyện: sống dưới đáy biển không khí",
+     "loai": "cau-chuyen",
+     "html": "<p>Ở tuần 1, Torricelli cho ta một hình ảnh: chúng ta sống dưới đáy một biển không khí. Hình ảnh ấy quay lại tuần này với một hệ quả ít ai để ý. Hầu hết phản ứng trong phòng thí nghiệm, trong bếp, trong cơ thể xảy ra ở áp suất khí quyển không đổi. Hệ phản ứng muốn nở ra thì phải đẩy biển không khí lùi lại, tức là phải trả một khoản công; hệ co lại thì được khí quyển ép vào, tức là nhận một khoản công. Khoản này không do ta chọn và ta cũng hiếm khi quan tâm đến nó, nhưng nó luôn có mặt trong sổ.</p><p>Các nhà hóa học vì vậy cần một đại lượng mà khoản công &quot;bắt buộc&quot; ấy đã được tính sẵn bên trong, để nhiệt đo được trong cốc hở bằng đúng độ biến thiên của nó. Đại lượng ấy là enthalpy. Phần này dựng nó lên từ Nguyên lí I, rồi dùng nó giải một bài toán rất thời sự: vì sao trạm nạp hydrogen cho ô tô phải làm lạnh khí xuống −40 °C trước khi nạp.</p>"
+    },
+    {
+     "ma": "3.2",
+     "ten": "Lí thuyết: nhiệt dung",
+     "loai": "li-thuyet",
+     "html": "<h3>Nhiệt dung riêng và nhiệt dung mol</h3><p>Truyền cùng một lượng nhiệt cho những vật khác nhau thì nhiệt độ của chúng tăng khác nhau. <strong>Nhiệt dung</strong> C của một vật là nhiệt cần để nhiệt độ của vật tăng 1 K. Tính cho 1 gam chất, ta có <strong>nhiệt dung riêng</strong> c (J·g⁻¹·K⁻¹); tính cho 1 mol chất, ta có <strong>nhiệt dung mol</strong> (J·mol⁻¹·K⁻¹). Khi nhiệt dung gần như không đổi trong khoảng nhiệt độ đang xét:</p><div class=\"ct\" role=\"math\" aria-label=\"q = m·c·ΔT = n·C·ΔT    với ΔT = T_cuối − T_đầu\"><span>q = m·c·ΔT = n·C·ΔT    với ΔT = T<sub>cuối</sub> − T<sub>đầu</sub></span></div><p>Độ chênh nhiệt độ tính theo °C hay theo K đều cho cùng một số. ΔT &gt; 0 thì q &gt; 0 (vật nhận nhiệt); ΔT &lt; 0 thì q &lt; 0 (vật tỏa nhiệt).</p><div class=\"bang\"><table><thead><tr><th>Chất</th><th>c (J·g⁻¹·K⁻¹)</th><th>Chất</th><th>c (J·g⁻¹·K⁻¹)</th></tr></thead><tbody><tr><td>Chì</td><td>0,130</td><td>Thủy ngân</td><td>0,140</td></tr><tr><td>Đồng</td><td>0,385</td><td>Ethanol lỏng</td><td>2,44</td></tr><tr><td>Sắt</td><td>0,449</td><td>Nước lỏng</td><td>4,184</td></tr><tr><td>Nhôm</td><td>0,897</td><td>Khí nitrogen</td><td>1,040</td></tr><tr><td>Nước đá</td><td>2,11</td><td>Khí carbon dioxide</td><td>0,843</td></tr></tbody></table></div><p>(Số liệu: Petrucci, Bảng 7.1. Riêng nước lỏng: tài liệu này dùng thống nhất 4,184 J·g⁻¹·K⁻¹, ứng với 1 cal = 4,184 J (Petrucci, mục 7-2); Bảng 7.1 ghi giá trị làm tròn 4,18, và giá trị đo ở 25 °C là 4,1813. Ba số lệch nhau dưới 0,1%.)</p><p>Nước lỏng có nhiệt dung riêng lớn khác thường. Một phần vì phân tử nước nhẹ nên 1 g nước chứa rất nhiều phân tử để chia năng lượng; một phần vì năng lượng còn được dùng để làm lỏng bớt mạng liên kết hydrogen. Nhờ vậy biển và hồ nóng lên chậm, nguội đi chậm, và điều hòa khí hậu vùng ven. Cũng vì vậy Joule phải tốn 8,3 kJ công mà nước trong bình mới ấm thêm chưa tới một phần ba độ.</p><h3>Nhiệt dung đẳng tích và đẳng áp</h3><p>Với chất khí, cần nói rõ đun trong điều kiện nào, vì nhiệt là hàm quá trình.</p><ul><li>Đun trong <strong>bình cứng</strong> (thể tích không đổi): khí không sinh công, toàn bộ nhiệt thành nội năng. Nhiệt dung mol trong điều kiện này là <strong>C<sub>V</sub></strong>, và q<sub>V</sub> = ΔU = n·C<sub>V</sub>·ΔT.</li><li>Đun ở <strong>áp suất không đổi</strong> (xi lanh có pít-tông tự do): khí nóng lên sẽ nở ra, đẩy khí quyển lùi lại. Ngoài phần làm tăng nội năng, phải cấp thêm phần để sinh công. Nhiệt dung mol trong điều kiện này là <strong>C<sub>p</sub></strong>, luôn lớn hơn C<sub>V</sub>.</li></ul><p>Lớn hơn bao nhiêu? Xét n mol khí lí tưởng được đun ở áp suất không đổi, nhiệt độ tăng ΔT:</p><ol><li>Nội năng của khí lí tưởng chỉ phụ thuộc nhiệt độ, nên ΔU vẫn bằng n·C<sub>V</sub>·ΔT như khi đun trong bình cứng.</li><li>Khí nở ra: p·ΔV = Δ(nRT) = nR·ΔT, nên w = −nR·ΔT.</li><li>Từ ΔU = q + w suy ra q = ΔU − w = n·C<sub>V</sub>·ΔT + nR·ΔT = n·(C<sub>V</sub> + R)·ΔT.</li></ol><p>So với định nghĩa q = n·C<sub>p</sub>·ΔT:</p><div class=\"ct\" role=\"math\" aria-label=\"C_p − C_V = R    (khí lí tưởng)\"><span>C<sub>p</sub> − C<sub>V</sub> = R    (khí lí tưởng)</span></div><p>Khoản chênh R = 8,314 J·mol⁻¹·K⁻¹ chính là công mà 1 mol khí phải sinh ra khi nóng thêm 1 K ở áp suất không đổi.</p><h3>Nhiệt dung của khí nói gì về phân tử</h3><p>Với khí một nguyên tử, U = 3/2·nRT nên tăng 1 K thì nội năng của 1 mol tăng 3/2·R: C<sub>V</sub> = 3/2·R = 12,5 J·mol⁻¹·K⁻¹ và C<sub>p</sub> = 5/2·R = 20,8 J·mol⁻¹·K⁻¹. Phân tử hai nguyên tử còn quay được quanh hai trục vuông góc với trục liên kết, nên cần thêm năng lượng cho chuyển động quay: C<sub>V</sub> ≈ 5/2·R và C<sub>p</sub> ≈ 7/2·R = 29,1 J·mol⁻¹·K⁻¹. Phân tử nhiều nguyên tử còn dao động theo nhiều kiểu nên nhiệt dung lớn hơn nữa.</p><p>Tỉ số hai nhiệt dung có kí hiệu riêng, và sẽ xuất hiện ở mục 3.4:</p><div class=\"ct\" role=\"math\" aria-label=\"γ = C_p/C_V\"><span>γ = <span class=\"ps\"><span>C<sub>p</sub></span><span>C<sub>V</sub></span></span></span></div><div class=\"bang\"><table><thead><tr><th>Khí (25 °C)</th><th>C<sub>p</sub> (J·mol⁻¹·K⁻¹)</th><th>C<sub>V</sub> = C<sub>p</sub> − R</th><th>γ</th></tr></thead><tbody><tr><td>He</td><td>20,8</td><td>12,5</td><td>1,67</td></tr><tr><td>H₂</td><td>28,8</td><td>20,5</td><td>1,41</td></tr><tr><td>N₂</td><td>29,1</td><td>20,8</td><td>1,40</td></tr><tr><td>O₂</td><td>29,4</td><td>21,1</td><td>1,39</td></tr><tr><td>CO₂</td><td>37,1</td><td>28,8</td><td>1,29</td></tr><tr><td>CH₄</td><td>35,7</td><td>27,4</td><td>1,30</td></tr></tbody></table></div><p>(C<sub>p</sub>: Petrucci, Phụ lục D. Không khí gồm chủ yếu N₂ và O₂ nên có γ = 1,40.)</p><p>Số liệu khớp với dự đoán: He đúng bằng 5/2·R; các khí hai nguyên tử rất gần 7/2·R. Đo nhiệt dung, một việc thuần túy vĩ mô, cho ta biết phân tử có quay và dao động hay không. Năm 1842, Mayer cũng đã dựa vào nhiệt dung của chất khí để tính ra tỉ giá giữa công và nhiệt.</p>"
+    },
+    {
+     "ma": "3.3",
+     "ten": "Lí thuyết: enthalpy",
+     "loai": "li-thuyet",
+     "html": "<h3>Nhiệt đo trong cốc hở</h3><p>Xét một quá trình ở áp suất không đổi p, bằng áp suất ngoài, và hệ chỉ trao đổi công thể tích. Gọi nhiệt hệ nhận là q<sub>p</sub>. Nguyên lí I cho:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔU = q_p − p·ΔV; q_p = ΔU + p·ΔV\"><span>ΔU = q<sub>p</sub> − p·ΔV</span><span>q<sub>p</sub> = ΔU + p·ΔV</span></div><p>Vì p không đổi, p·ΔV = Δ(pV), nên vế phải là độ biến thiên của tổng U + pV. Tổng ấy được đặt tên là <strong>enthalpy</strong>, kí hiệu H:</p><div class=\"ct\" role=\"math\" aria-label=\"H = U + pV; q_p = ΔH    (áp suất không đổi, chỉ có công thể tích)\"><span>H = U + pV</span><span>q<sub>p</sub> = ΔH    (áp suất không đổi, chỉ có công thể tích)</span></div><p>U, p và V đều là hàm trạng thái nên H cũng là <strong>hàm trạng thái</strong>. Đây là điểm mấu chốt: nhiệt nói chung là hàm quá trình, nhưng nhiệt đo ở áp suất không đổi lại bằng độ biến thiên của một hàm trạng thái, nên có thể lập bảng, cộng trừ, tra cứu. Tương tự, nhiệt đo ở thể tích không đổi bằng ΔU.</p><div class=\"bang\"><table><thead><tr><th>Điều kiện đo</th><th>Nhiệt đo được bằng</th><th>Dụng cụ điển hình</th></tr></thead><tbody><tr><td>Thể tích không đổi</td><td>q<sub>V</sub> = ΔU</td><td>bom nhiệt lượng kế (bình thép kín)</td></tr><tr><td>Áp suất không đổi</td><td>q<sub>p</sub> = ΔH</td><td>cốc hở, nhiệt lượng kế cốc xốp</td></tr></tbody></table></div><h3>pV là gì: năng lượng giành chỗ</h3><p>Có thể hiểu số hạng pV như sau. Muốn có mặt trong một khí quyển áp suất p và chiếm thể tích V, hệ phải đẩy khí quyển lùi ra để lấy chỗ, tốn một công pV. Enthalpy là nội năng cộng thêm &quot;năng lượng giành chỗ&quot; ấy. Khi một phản ứng sinh thêm khí, một phần năng lượng phải dùng để giành chỗ cho khí mới, nên nhiệt tỏa ra trong cốc hở ít hơn trong bình kín. Enthalpy tồn tại vì ta sống dưới đáy biển không khí.</p><h3>Quan hệ giữa ΔH và ΔU</h3><p>Từ định nghĩa, ΔH = ΔU + Δ(pV). Chất rắn và chất lỏng có thể tích nhỏ và gần như không đổi, nên Δ(pV) của chúng không đáng kể. Với khí lí tưởng, pV = nRT. Vì vậy, cho một quá trình ở nhiệt độ T không đổi:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔH = ΔU + Δn_khí·RT\"><span>ΔH = ΔU + Δn<sub>khí</sub>·RT</span></div><p>Trong đó Δn<sub>khí</sub> là số mol <strong>khí</strong> ở sản phẩm trừ số mol <strong>khí</strong> ở chất đầu; không đếm chất rắn, chất lỏng. Ở 25 °C, RT = 2,479 kJ/mol, nên mỗi mol khí sinh thêm làm ΔH lớn hơn ΔU khoảng 2,5 kJ.</p><ul><li>Δn<sub>khí</sub> &gt; 0 (sinh thêm khí): ΔH &gt; ΔU.</li><li>Δn<sub>khí</sub> &lt; 0 (khí mất bớt): ΔH &lt; ΔU.</li><li>Δn<sub>khí</sub> = 0, hoặc không có chất khí: ΔH ≈ ΔU.</li></ul><h3>Tỏa nhiệt, thu nhiệt và chuyển pha</h3><p>Quá trình có ΔH &lt; 0 gọi là <strong>tỏa nhiệt</strong>: ở áp suất không đổi, hệ truyền nhiệt cho môi trường, cốc nóng lên. Quá trình có ΔH &gt; 0 gọi là <strong>thu nhiệt</strong>: hệ lấy nhiệt của môi trường, cốc lạnh đi.</p><p>Chuyển pha là ví dụ đơn giản nhất. Ở áp suất không đổi, nhiệt cần để 1 mol chất nóng chảy hay hóa hơi chính là enthalpy nóng chảy, enthalpy hóa hơi. Với nước (số liệu Petrucci):</p><div class=\"ct\" role=\"math\" aria-label=\"H₂O(s) → H₂O(l)    ΔH = +6,01 kJ/mol ở 0 °C; H₂O(l) → H₂O(g)    ΔH = +44,0 kJ/mol ở 25 °C\"><span>H₂O(s) → H₂O(l)    ΔH = +6,01 kJ/mol ở 0 °C</span><span>H₂O(l) → H₂O(g)    ΔH = +44,0 kJ/mol ở 25 °C</span></div><p>Đi theo chiều ngược lại thì đổi dấu: hơi nước ngưng tụ tỏa ra 44,0 kJ/mol. Con số này sẽ giải thích vì sao đốt cùng một nhiên liệu mà nhiệt tỏa ra khác nhau tùy nước tạo thành ở thể lỏng hay thể hơi (mục 4.5).</p><div data-cau=\"t2-vd-dn\"></div>"
+    },
+    {
+     "ma": "3.4",
+     "ten": "Lí thuyết: bình nạp khí nóng lên bao nhiêu",
+     "loai": "li-thuyet",
+     "html": "<h3>Bài toán</h3><p>Một bình thép rỗng (chân không), cách nhiệt, được nối với một đường ống dẫn khí lí tưởng có nhiệt độ T₀ và áp suất p₀ không đổi. Mở van cho khí tràn vào tới khi áp suất trong bình bằng áp suất ống rồi đóng van. Bỏ qua nhiệt dung của vỏ bình. Nhiệt độ khí trong bình lúc ấy là bao nhiêu?</p><p>Em thử đoán trước khi đọc tiếp: bằng T₀ vì không ai đốt nóng khí; thấp hơn T₀ vì khí giãn nở vào bình rỗng; hay cao hơn T₀?</p><figure class=\"hinh\"><svg viewBox=\"0 0 400 214\" role=\"img\" aria-label=\"Nạp khí vào bình rỗng: khí phía sau đẩy phần khí sẽ vào bình như một pít-tông, thực hiện công p₀V₀ lên nó\"><rect x=\"16\" y=\"70\" width=\"182\" height=\"56\" class=\"khung\"/><rect x=\"84\" y=\"72\" width=\"112\" height=\"52\" class=\"f1 mo\"/><path d=\"M84 70L84 126\" class=\"net day\"/><path d=\"M30 98L74 98\" class=\"n2\"/><path d=\"M78 98L71.7 101L71.7 95Z\" class=\"f2\"/><text x=\"50\" y=\"90\" text-anchor=\"middle\" class=\"nho\">đẩy</text><text x=\"140\" y=\"94\" text-anchor=\"middle\">phần khí</text><text x=\"140\" y=\"110\" text-anchor=\"middle\">sẽ vào bình</text><text x=\"84\" y=\"60\" text-anchor=\"middle\" class=\"nho\">pít-tông tưởng tượng</text><text x=\"16\" y=\"146\" text-anchor=\"start\">ống: p<tspan dy=\"3.5\" font-size=\"10\">0</tspan><tspan dy=\"-3.5\">​</tspan>, T<tspan dy=\"3.5\" font-size=\"10\">0</tspan><tspan dy=\"-3.5\">​</tspan> không đổi</text><text x=\"16\" y=\"166\" text-anchor=\"start\" class=\"dam\">công nhận vào: w = +p<tspan dy=\"3.5\" font-size=\"10\">0</tspan><tspan dy=\"-3.5\">​</tspan>V<tspan dy=\"3.5\" font-size=\"10\">0</tspan><tspan dy=\"-3.5\">​</tspan></text><path d=\"M198 86L222 110V86L198 110Z\" class=\"net\"/><text x=\"210\" y=\"126\" text-anchor=\"middle\" class=\"nho\">van</text><rect x=\"222\" y=\"34\" width=\"164\" height=\"130\" rx=\"18\" class=\"khung\"/><rect x=\"228\" y=\"40\" width=\"152\" height=\"118\" rx=\"14\" class=\"khung\"/><text x=\"304\" y=\"86\" text-anchor=\"middle\">bình rỗng,</text><text x=\"304\" y=\"102\" text-anchor=\"middle\">cách nhiệt</text><text x=\"304\" y=\"130\" text-anchor=\"middle\" class=\"dam\">cuối: T = γT<tspan dy=\"3.5\" font-size=\"10\">0</tspan><tspan dy=\"-3.5\">​</tspan></text><text x=\"304\" y=\"184\" text-anchor=\"middle\">U<tspan dy=\"3.5\" font-size=\"10\">cuối</tspan><tspan dy=\"-3.5\">​</tspan> = U<tspan dy=\"3.5\" font-size=\"10\">0</tspan><tspan dy=\"-3.5\">​</tspan> + p<tspan dy=\"3.5\" font-size=\"10\">0</tspan><tspan dy=\"-3.5\">​</tspan>V<tspan dy=\"3.5\" font-size=\"10\">0</tspan><tspan dy=\"-3.5\">​</tspan> = H<tspan dy=\"3.5\" font-size=\"10\">0</tspan><tspan dy=\"-3.5\">​</tspan></text><text x=\"16\" y=\"206\" text-anchor=\"start\" class=\"nho\">Không có nhiệt ra vào; toàn bộ công thành nội năng.</text></svg><figcaption><strong>Hình 3.1. Nạp khí vào bình rỗng.</strong> Phần khí sẽ vào bình (màu xanh) bị khí phía sau đẩy như một pít-tông.</figcaption></figure><h3>Lời giải bằng Nguyên lí I</h3><p><strong>Bước 1. Chọn hệ.</strong> Hệ là n mol khí mà cuối cùng sẽ nằm trong bình. Lúc đầu lượng khí ấy nằm trong ống, chiếm thể tích V₀ ở áp suất p₀, nhiệt độ T₀.</p><p><strong>Bước 2. Tìm q và w.</strong> Bình cách nhiệt và quá trình nhanh nên q = 0. Phần khí phía sau đẩy hệ vào bình giống một pít-tông ép với áp suất p₀ và quét hết thể tích V₀: hệ nhận công w = −p₀·(0 − V₀) = +p₀V₀. Phía trước hệ là chân không nên không có công nào khác.</p><p><strong>Bước 3. Nguyên lí I.</strong> U<sub>cuối</sub> − U₀ = q + w = p₀V₀, tức là:</p><div class=\"ct\" role=\"math\" aria-label=\"U_cuối = U₀ + p₀V₀ = H₀\"><span>U<sub>cuối</sub> = U₀ + p₀V₀ = H₀</span></div><p>Nội năng của khí trong bình bằng <strong>enthalpy</strong> của khí lúc còn trong ống. Enthalpy xuất hiện ở đây hoàn toàn tự nhiên: khí đi vào mang theo nội năng của nó và cả công mà phần khí phía sau đã đẩy.</p><p><strong>Bước 4. Đổi ra nhiệt độ.</strong> Với khí lí tưởng có nhiệt dung không đổi, U = n·C<sub>V</sub>·T, và H = U + pV = n·C<sub>V</sub>·T + nRT = n·C<sub>p</sub>·T. Thay vào: n·C<sub>V</sub>·T = n·C<sub>p</sub>·T₀, suy ra</p><div class=\"ct\" role=\"math\" aria-label=\"T = C_p/C_V·T₀ = γT₀\"><span>T = <span class=\"ps\"><span>C<sub>p</sub></span><span>C<sub>V</sub></span></span>·T₀ = γT₀</span></div><p>Khí trong bình <strong>nóng hơn</strong> khí trong ống, và kết quả không phụ thuộc áp suất nạp hay thể tích bình.</p><h3>Con số và trạm nạp hydrogen</h3><p>Không khí (γ = 1,40) ở 300 K nạp vào bình rỗng nóng tới 1,40 × 300 = <strong>420 K</strong>, tức 147 °C. Hydrogen (γ ≈ 1,405) ở 15 °C, tức 288 K, nóng tới khoảng 405 K, tức 132 °C. Bình chứa hydrogen 700 bar trên ô tô làm bằng vật liệu composite, lớp lót chỉ chịu được khoảng 85 °C. Vì vậy các trạm nạp hydrogen, theo giao thức SAE J2601, làm lạnh khí xuống −40 °C trước khi nạp: khi ấy γT₀ = 1,405 × 233,15 ≈ 328 K, tức khoảng 54 °C, dưới giới hạn. (Thực tế bình không hoàn toàn rỗng và vỏ bình có hấp thụ nhiệt, nên khí không nóng tới đúng γT₀; Bài 3.4 xét trường hợp bình còn khí.)</p><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 7.</strong> &quot;Khí giãn nở thì lạnh đi, nên khí vào bình phải lạnh.&quot; Lập luận này sai ở đâu?</p><p><em>Trả lời.</em> Sai ở chỗ chọn hệ. Khí nằm trong bình không giãn nở chống lại cái gì cả; nó bị phần khí phía sau đẩy vào, tức là <strong>nhận</strong> công. Phần khí còn lại trong đường ống hay trong bình nguồn mới là phần giãn nở và sinh công, và đúng là nó lạnh đi. Người lặn biết rõ cả hai mặt: bình đang được nạp thì nóng lên, bình đang xả thì lạnh đi.</p></section><div data-cau=\"t2-vd-nap\"></div><h3>Đọc thêm: nén đoạn nhiệt thuận nghịch</h3><p>Phần này giải thích hai con số ở mục 1.1 và cần cho Bài 3.5. Nén một khí lí tưởng thật chậm trong xi lanh cách nhiệt: q = 0, và mỗi bước nhỏ có dU = −p·dV. Thay dU = n·C<sub>V</sub>·dT và p = nRT/V:</p><div class=\"ct\" role=\"math\" aria-label=\"n·C_V·dT = −nRT/V·dV; C_V/T·dT = −R/V·dV\"><span>n·C<sub>V</sub>·dT = −<span class=\"ps\"><span>nRT</span><span>V</span></span>·dV</span><span><span class=\"ps\"><span>C<sub>V</sub></span><span>T</span></span>·dT = −<span class=\"ps\"><span>R</span><span>V</span></span>·dV</span></div><p>Lấy tích phân từ trạng thái 1 đến trạng thái 2 được C<sub>V</sub>·ln(T₂/T₁) = −R·ln(V₂/V₁). Vì R/C<sub>V</sub> = γ − 1, và dùng thêm pV = nRT để đổi từ thể tích sang áp suất:</p><div class=\"ct\" role=\"math\" aria-label=\"T₂/T₁ = (V₁/V₂)^(γ − 1) = (p₂/p₁)^(1 − 1/γ)\"><span><span class=\"ps\"><span>T₂</span><span>T₁</span></span> = (<span class=\"ps\"><span>V₁</span><span>V₂</span></span>)<sup>γ − 1</sup> = (<span class=\"ps\"><span>p₂</span><span>p₁</span></span>)<sup>1 − 1/γ</sup></span></div><p>Với không khí, γ = 1,40 nên 1 − 1/γ = 0,4/1,4. Bơm xe nén từ 1 bar lên 4 bar: T₂ = 300 × 4<sup>0,4/1,4</sup> = 300 × 1,486 = 446 K. Động cơ diesel nén thể tích 18 lần: T₂ = 300 × 18<sup>0,4</sup> = 300 × 3,18 ≈ 950 K. Thành bơm nặng hơn lớp khí bên trong hàng trăm lần nên chỉ ấm lên vài độ, nhưng lớp khí thì nóng thật.</p><section class=\"hop loi-gap\"><p><strong>Lỗi hay gặp.</strong> Dùng công thức này cho mọi quá trình đoạn nhiệt. Nó chỉ đúng khi nén hay giãn <strong>thuận nghịch</strong>. Nạp khí vào bình rỗng, hay nén một bước bằng áp suất ngoài không đổi, cũng đoạn nhiệt nhưng không thuận nghịch; khi ấy phải quay về Nguyên lí I như ở trên.</p></section>"
+    },
+    {
+     "ma": "3.5",
+     "ten": "Ví dụ minh họa",
+     "loai": "vi-du",
+     "html": "<section class=\"hop vi-du\"><p><strong>Ví dụ 3.1.</strong> Một ấm điện công suất 1800 W đun 1,50 L nước (1,50 kg) từ 28 °C đến 100 °C. Nước cần nhận bao nhiêu nhiệt? Nếu toàn bộ điện năng vào nước thì mất bao lâu?</p><p><em>Lời giải.</em> Cứ 1 g nước tăng 1 K cần 4,184 J, vậy 1500 g tăng 72 K cần 4,184 × 1500 × 72 = 451 872 J ≈ <strong>452 kJ</strong>. Ấm cấp 1800 J mỗi giây. Cứ 1800 J mất 1 giây, vậy 451 872 J mất 451 872 : 1800 = 251 giây, khoảng <strong>4,2 phút</strong>. Thực tế lâu hơn một chút vì vỏ ấm cũng nóng lên và có nhiệt thoát ra không khí.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 3.2 (tìm nhiệt dung riêng).</strong> Một mẫu kim loại 85,0 g được ngâm trong nước sôi cho đến khi đạt 100,0 °C, rồi thả nhanh vào 100,0 g nước ở 22,0 °C trong một cốc cách nhiệt. Nhiệt độ cuối là 27,6 °C. Tính nhiệt dung riêng của kim loại. Đó có thể là kim loại nào trong bảng ở mục 3.2?</p><p><em>Lời giải.</em> Cốc cách nhiệt nên nhiệt kim loại tỏa ra bằng nhiệt nước nhận vào. Nước nhận: 100,0 × 4,184 × (27,6 − 22,0) = 2343 J. Kim loại nguội đi 100,0 − 27,6 = 72,4 K. Cứ 85,0 g kim loại nguội 72,4 K thì tỏa 2343 J; vậy 85,0 g nguội 1 K tỏa 2343 : 72,4 = 32,36 J, và 1 g nguội 1 K tỏa 32,36 : 85,0 = <strong>0,381 J·g⁻¹·K⁻¹</strong>. Giá trị này gần với đồng (0,385). Chỉ riêng nhiệt dung riêng chưa đủ để khẳng định, nhưng loại được chì, sắt và nhôm.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 3.3 (C<sub>V</sub> và C<sub>p</sub>).</strong> Đun 2,00 mol N₂ từ 25 °C lên 125 °C. Tính nhiệt cần cung cấp và ΔU nếu đun (a) trong bình cứng; (b) ở áp suất không đổi. Lấy C<sub>p</sub> = 29,1 J·mol⁻¹·K⁻¹.</p><p><em>Lời giải.</em> C<sub>V</sub> = C<sub>p</sub> − R = 29,1 − 8,314 = 20,8 J·mol⁻¹·K⁻¹. (a) q<sub>V</sub> = n·C<sub>V</sub>·ΔT = 2,00 × 20,8 × 100 = 4160 J = <strong>4,16 kJ</strong>, và ΔU = q<sub>V</sub> = <strong>4,16 kJ</strong>. (b) q<sub>p</sub> = n·C<sub>p</sub>·ΔT = 2,00 × 29,1 × 100 = 5820 J = <strong>5,82 kJ</strong>. Nội năng của khí lí tưởng chỉ phụ thuộc nhiệt độ nên ΔU vẫn là <strong>4,16 kJ</strong>. Phần chênh 5,82 − 4,16 = 1,66 kJ đúng bằng nR·ΔT = 2,00 × 8,314 × 100 = 1663 J: đó là công khí sinh ra khi nở.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 3.4 (ΔH và ΔU).</strong> Hóa hơi 1 mol nước lỏng ở 25 °C cần ΔH = +44,0 kJ. Tính ΔU.</p><p><em>Lời giải.</em> H₂O(l) → H₂O(g) có Δn<sub>khí</sub> = 1 − 0 = +1. ΔU = ΔH − Δn<sub>khí</sub>·RT = 44,0 − 1 × 2,479 = <strong>+41,5 kJ</strong>. Trong 44,0 kJ nhiệt nhận vào, 41,5 kJ dùng để tách các phân tử nước khỏi nhau, còn khoảng 2,5 kJ để hơi nước giành chỗ trong khí quyển.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 3.5 (nạp khí).</strong> Một bình lặn rỗng, coi là cách nhiệt, được nạp nhanh bằng helium (γ = 5/3) từ đường ống ở 300 K tới áp suất 200 bar rồi đóng van. (a) Nhiệt độ khí ngay sau khi nạp? (b) Khi bình nguội về 300 K, áp suất còn bao nhiêu?</p><p><em>Lời giải.</em> (a) T = γT₀ = 5/3 × 300 = <strong>500 K</strong>. (b) Van đã đóng, bình cứng: n và V không đổi nên p tỉ lệ với T. Cứ 500 K ứng với 200 bar, vậy 300 K ứng với 200 × 300 : 500 = <strong>120 bar</strong>. Đồng hồ chỉ 200 bar lúc vừa nạp, nhưng lượng khí thật trong bình chỉ bằng 60% mức mong muốn. Vì vậy các trạm nạp bình lặn nạp chậm hoặc ngâm bình trong nước.</p></section>"
+    },
+    {
+     "ma": "3.6",
+     "ten": "Tóm tắt và tự kiểm tra",
+     "loai": "tom-tat",
+     "html": "<section class=\"hop cot-loi\"><p><strong>Cốt lõi.</strong> q = m·c·ΔT = n·C·ΔT. Với khí lí tưởng, C<sub>p</sub> − C<sub>V</sub> = R. Enthalpy H = U + pV là hàm trạng thái; nhiệt đo ở áp suất không đổi bằng ΔH, ở thể tích không đổi bằng ΔU; ΔH = ΔU + Δn<sub>khí</sub>·RT. Khí nạp nhanh vào bình rỗng cách nhiệt nóng tới γT₀ vì nhận công từ phần khí phía sau.</p></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 1.</strong> Cùng nhận một lượng nhiệt, 100 g sắt hay 100 g nước nóng lên nhiều hơn? Gấp khoảng mấy lần?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Sắt, gấp khoảng 9 lần, vì nhiệt dung riêng của sắt (0,449) nhỏ hơn của nước (4,184) khoảng 9 lần.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 2.</strong> Vì sao C<sub>p</sub> của một chất khí luôn lớn hơn C<sub>V</sub>?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Ở áp suất không đổi, khí nóng lên thì nở ra và phải sinh công đẩy môi trường. Nhiệt cấp vào vừa phải làm tăng nội năng như khi đun trong bình cứng, vừa phải bù phần công ấy.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 3.</strong> Phản ứng CaCO₃(s) → CaO(s) + CO₂(g) có ΔH lớn hơn hay nhỏ hơn ΔU?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Lớn hơn, vì Δn<sub>khí</sub> = +1: hệ phải đẩy khí quyển ra để lấy chỗ cho CO₂.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 4.</strong> Trong bài toán nạp khí, nếu chọn hệ là toàn bộ khí trong đường ống và bình nguồn thay cho phần khí vào bình, ta sẽ thấy hệ ấy nóng lên hay lạnh đi?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Lạnh đi (nếu không kịp nhận nhiệt từ bên ngoài). Phần khí ấy giãn nở và sinh công đẩy phần khí đi vào bình, nên nội năng của nó giảm.</p></details></section>"
+    },
+    {
+     "ma": "3.7",
+     "ten": "Bài tập",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t2-b3.1",
+       "ma": "3.1",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Cần bao nhiêu nhiệt để đun 250 g nước từ 25 °C lên 85 °C?</p><div data-cau=\"t2-b3.1\"></div>",
+       "cau": "t2-b3.1"
+      },
+      {
+       "id": "t2-b3.2",
+       "ma": "3.2",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Một miếng nhôm 45,0 g (c = 0,897 J·g⁻¹·K⁻¹) được ngâm trong nước nóng đến 98,0 °C rồi thả vào 120,0 g nước ở 21,5 °C trong cốc cách nhiệt. Tính nhiệt độ cuối.</p><div data-cau=\"t2-b3.2\"></div>",
+       "cau": "t2-b3.2"
+      },
+      {
+       "id": "t2-b3.3",
+       "ma": "3.3",
+       "muc": 2,
+       "ten": "Trạm nạp hydrogen.",
+       "html": "<p>Coi hydrogen là khí lí tưởng có γ = 1,405 và bình ô tô ban đầu rỗng, cách nhiệt.<br>a) Khí từ đường ống ở 15 °C nạp vào bình sẽ nóng tới bao nhiêu kelvin?<br>b) Nếu khí được làm lạnh trước xuống −40 °C thì nhiệt độ trong bình sau khi nạp là bao nhiêu °C?<br>c) Vì sao khí vào bình nóng lên dù không ai đốt?</p><div data-cau=\"t2-b3.3-a\"></div><div data-cau=\"t2-b3.3-b\"></div><div data-cau=\"t2-b3.3-c\"></div>",
+       "cau": "t2-b3.3-c"
+      },
+      {
+       "id": "t2-b3.4",
+       "ma": "3.4",
+       "muc": 3,
+       "ten": "Nạp bình không rỗng.",
+       "html": "<p>Bình cách nhiệt 10,0 L chứa không khí ở 1,00 bar, 27 °C. Nối bình với đường ống không khí 27 °C, 10,0 bar; mở van tới khi áp suất trong bình bằng 10,0 bar thì đóng. Coi không khí là khí lí tưởng, γ = 1,40, bỏ qua nhiệt dung của vỏ bình.<br>a) Tính nhiệt độ khí trong bình ngay sau khi đóng van.<br>b) Bình nguội về 27 °C. Áp suất cuối là bao nhiêu?<br>c) Muốn bình chứa đủ lượng khí ứng với 10,0 bar ở 27 °C, cách nạp nào đơn giản?</p><div data-cau=\"t2-b3.4-a\"></div><div data-cau=\"t2-b3.4-b\"></div><div data-cau=\"t2-b3.4-c\"></div>",
+       "cau": "t2-b3.4-c"
+      },
+      {
+       "id": "t2-b3.5",
+       "ma": "3.5",
+       "muc": 4,
+       "ten": "Hai cách nén đoạn nhiệt.",
+       "html": "<p>1 mol khí lí tưởng hai nguyên tử (C<sub>V</sub> = 5/2·R, γ = 1,40) ở 300 K, 1 bar được nén đoạn nhiệt tới 10 bar theo hai cách: (i) thuận nghịch; (ii) một bước, với áp suất ngoài không đổi 10 bar. Tính nhiệt độ cuối và công khí nhận trong mỗi cách. Vì sao cách (ii) nóng hơn dù cùng áp suất cuối?</p><div data-cau=\"t2-b3.5-t1\"></div><div data-cau=\"t2-b3.5-w1\"></div><div data-cau=\"t2-b3.5-t2\"></div><div data-cau=\"t2-b3.5-w2\"></div><div data-cau=\"t2-b3.5-gt\"></div>",
+       "cau": "t2-b3.5-gt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "4",
+   "ten": "Nhiệt hóa học: đo và tính nhiệt phản ứng",
+   "muc": [
+    {
+     "ma": "4.1",
+     "ten": "Câu chuyện: con số trên nhãn gói đậu phộng",
+     "loai": "cau-chuyen",
+     "html": "<p>Giả sử nhãn một gói đậu phộng rang ghi khoảng 2500 kJ cho 100 g (con số giả định của bài, chỉ để minh họa). Con số kiểu ấy ở đâu ra? Cách thử đầu tiên ai cũng nghĩ tới là đốt một hạt đậu phộng dưới một lon nước rồi đo xem nước nóng lên bao nhiêu. Làm như vậy thì chỉ bắt được một phần nhỏ năng lượng: khí nóng bay vòng qua lon, ngọn lửa bức xạ ra xung quanh, lon và không khí cũng nóng lên, hạt cháy không hết mà để lại than và muội. Chính những thất thoát kiểu này đã khiến con số của Rumford lệch 34%.</p><p>Nhà sản xuất dùng một dụng cụ bịt hết các lối thoát ấy: <strong>bom nhiệt lượng kế</strong>. Mẫu được đốt trong một bình thép kín chứa oxygen nén, bình ngâm hẳn trong nước, bên ngoài là vỏ cách nhiệt. Toàn bộ năng lượng tỏa ra chỉ có một chỗ để đi là vào nước và thành bom.</p><p>Nhưng đo không phải là cách duy nhất. Enthalpy là hàm trạng thái, nên ΔH của một phản ứng chỉ phụ thuộc chất đầu và chất cuối. Nhờ vậy, từ một số ít phản ứng đã đo, ta <strong>tính</strong> được nhiệt của vô số phản ứng khác, kể cả những phản ứng không thể đo trực tiếp. Phần này trình bày một cách đo và ba cách tính.</p>"
+    },
+    {
+     "ma": "4.2",
+     "ten": "Lí thuyết: nhiệt lượng kế",
+     "loai": "li-thuyet",
+     "html": "<h3>Nguyên tắc chung</h3><p><strong>Nhiệt lượng kế</strong> là dụng cụ đo nhiệt của một quá trình bằng cách cho nhiệt ấy làm nóng (hoặc làm lạnh) một lượng chất đã biết nhiệt dung, thường là nước. Nếu cách nhiệt tốt thì phản ứng cùng với nước và bình làm thành một hệ cô lập: nhiệt phản ứng tỏa ra bằng đúng nhiệt nước và bình nhận vào.</p><div class=\"ct\" role=\"math\" aria-label=\"q_pư + q_nlk = 0; q_pư = −C_nlk·ΔT\"><span>q<sub>pư</sub> + q<sub>nlk</sub> = 0</span><span>q<sub>pư</sub> = −C<sub>nlk</sub>·ΔT</span></div><p>C<sub>nlk</sub> là nhiệt dung của cả phần nhận nhiệt (nước, bình, nhiệt kế, que khuấy). Nhiệt độ tăng (ΔT &gt; 0) thì q<sub>pư</sub> &lt; 0: phản ứng tỏa nhiệt.</p><h3>Nhiệt lượng kế cốc xốp: đo ΔH</h3><p>Hai cốc xốp lồng vào nhau, có nắp, nhiệt kế và que khuấy là một nhiệt lượng kế đơn giản cho phản ứng trong dung dịch. Cốc hở với khí quyển nên áp suất không đổi, và nhiệt đo được là q<sub>p</sub> = ΔH. Thường coi dung dịch loãng có nhiệt dung riêng và khối lượng riêng như nước, và bỏ qua nhiệt dung của cốc.</p><h3>Bom nhiệt lượng kế: đo ΔU</h3><figure class=\"hinh\"><svg viewBox=\"0 0 400 300\" role=\"img\" aria-label=\"Bom nhiệt lượng kế: bom thép kín chứa mẫu và oxygen nén, ngâm trong nước có que khuấy và nhiệt kế, bên ngoài là vỏ cách nhiệt\"><rect x=\"40\" y=\"46\" width=\"220\" height=\"240\" rx=\"10\" class=\"khung\"/><rect x=\"54\" y=\"60\" width=\"192\" height=\"212\" rx=\"6\" class=\"khung\"/><rect x=\"56\" y=\"92\" width=\"188\" height=\"178\" class=\"nuoc\"/><rect x=\"108\" y=\"150\" width=\"84\" height=\"104\" rx=\"16\" class=\"f3 mo\"/><path d=\"M124 150H176A16 16 0 0 1 192 166V238A16 16 0 0 1 176 254H124A16 16 0 0 1 108 238V166A16 16 0 0 1 124 150Z\" class=\"net day\"/><path d=\"M136 222H164V232H136Z\" class=\"net\"/><circle cx=\"150\" cy=\"217\" r=\"4.5\" class=\"f2\"/><path d=\"M142 24L142 214\" class=\"manh\"/><path d=\"M158 24L158 214\" class=\"manh\"/><path d=\"M142 214Q150 206 158 214\" class=\"n2\"/><path d=\"M80 20L80 196\" class=\"n4\"/><circle cx=\"80\" cy=\"198\" r=\"3.5\" class=\"f4\"/><path d=\"M220 20L220 226\" class=\"net\"/><path d=\"M208 226L232 226\" class=\"net day\"/><text x=\"278\" y=\"34\" text-anchor=\"start\">dây mồi lửa</text><path d=\"M274 30L160 26\" class=\"manh\"/><text x=\"278\" y=\"62\" text-anchor=\"start\">que khuấy</text><path d=\"M274 58L222 54\" class=\"manh\"/><text x=\"278\" y=\"104\" text-anchor=\"start\">vỏ cách nhiệt</text><path d=\"M274 100L258 96\" class=\"manh\"/><text x=\"278\" y=\"138\" text-anchor=\"start\">nước</text><path d=\"M274 134L244 130\" class=\"manh\"/><text x=\"278\" y=\"180\" text-anchor=\"start\">bom thép: mẫu +</text><path d=\"M274 176L194 172\" class=\"manh\"/><text x=\"278\" y=\"230\" text-anchor=\"start\">chén đựng mẫu</text><path d=\"M274 226L166 226\" class=\"manh\"/><text x=\"278\" y=\"196\" text-anchor=\"start\">O<tspan dy=\"3.5\" font-size=\"10\">2</tspan><tspan dy=\"-3.5\">​</tspan> nén, V không đổi</text><text x=\"72\" y=\"14\" text-anchor=\"end\" class=\"nho\">nhiệt kế</text></svg><figcaption><strong>Hình 4.1. Bom nhiệt lượng kế (vẽ giản lược).</strong> Mẫu cháy trong bình thép kín; nhiệt tỏa ra làm nóng thành bom và nước xung quanh.</figcaption></figure><p>Với phản ứng cháy, mẫu được đặt trong một bình thép dày, nạp oxygen tới áp suất cao rồi đốt bằng một dây mồi có dòng điện chạy qua. Bình thép có thể tích không đổi nên w = 0, và nhiệt đo được là q<sub>V</sub> = ΔU.</p><p>Nhiệt dung của cả bộ (bom, nước, que khuấy) khó tính từ từng bộ phận, nên người ta <strong>hiệu chuẩn</strong>: đốt một lượng chất chuẩn đã biết chính xác nhiệt cháy, đo ΔT, rồi suy ra C<sub>nlk</sub>. Chất chuẩn thường dùng là benzoic acid, có nhiệt cháy 26,42 kJ cho mỗi gam.</p><h3>Từ ΔU của bom sang ΔH</h3><p>Bảng số liệu nhiệt hóa học ghi ΔH, vì phản ứng ngoài đời xảy ra ở áp suất không đổi. Muốn đổi số đo của bom sang ΔH, ta cộng phần công lẽ ra hệ phải trao đổi với khí quyển (mục 3.3):</p><div class=\"ct\" role=\"math\" aria-label=\"ΔH = ΔU + Δn_khí·RT\"><span>ΔH = ΔU + Δn<sub>khí</sub>·RT</span></div><p>Với phản ứng cháy, ΔU cỡ hàng nghìn kJ/mol, còn Δn<sub>khí</sub>·RT chỉ vài kJ/mol, nên hai giá trị thường lệch nhau dưới 1%. Phép hiệu chỉnh này nhỏ nhưng người làm số liệu chính xác không bỏ qua.</p><section class=\"hop loi-gap\"><p><strong>Lỗi hay gặp.</strong> (1) Quên dấu: nước nóng lên nghĩa là phản ứng <strong>mất</strong> năng lượng, q<sub>pư</sub> âm. (2) Đếm cả nước lỏng hay chất rắn vào Δn<sub>khí</sub>. (3) Thay RT = 2,479 mà quên đó là kJ/mol, rồi cộng với ΔU đang tính bằng J.</p></section>"
+    },
+    {
+     "ma": "4.3",
+     "ten": "Lí thuyết: phương trình nhiệt hóa học và định luật Hess",
+     "loai": "li-thuyet",
+     "html": "<h3>Phương trình nhiệt hóa học</h3><p>Một <strong>phương trình nhiệt hóa học</strong> là phương trình hóa học có ghi trạng thái của từng chất và giá trị ΔH kèm theo:</p><div class=\"ct\" role=\"math\" aria-label=\"CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)    ΔH = −890,3 kJ\"><span>CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)    ΔH = −890,3 kJ</span></div><p>Giá trị ΔH ứng với đúng số mol ghi trong phương trình: 1 mol CH₄ cháy với 2 mol O₂. Vì thế có khi ta viết kJ, có khi viết kJ/mol; &quot;mol&quot; ở đây là một mol phản ứng như phương trình đã viết. (Petrucci kí hiệu là ΔrH; sách phổ thông viết ΔrH°₂₉₈ khi ở điều kiện chuẩn, 25 °C.) Ba quy tắc, đều là hệ quả của việc H là hàm trạng thái và tỉ lệ với lượng chất:</p><ol><li><strong>Nhân hệ số thì nhân ΔH.</strong> Đốt 2 mol CH₄ tỏa 2 × 890,3 kJ.</li><li><strong>Đảo chiều thì đổi dấu.</strong> Nếu A → B có ΔH = −100 kJ thì B → A có ΔH = +100 kJ; nếu không, đi một vòng sẽ tạo ra năng lượng từ hư không.</li><li><strong>Phải ghi trạng thái.</strong> Nước tạo thành ở thể lỏng hay thể hơi cho hai giá trị ΔH khác nhau.</li></ol><h3>Định luật Hess</h3><p><strong>Định luật Hess:</strong> nếu một phản ứng có thể viết thành tổng của nhiều bước thì ΔH của nó bằng tổng ΔH của các bước. Định luật này không cần chứng minh riêng. Enthalpy là hàm trạng thái, nên đi từ chất đầu đến sản phẩm bằng đường nào thì ΔH cũng như nhau, kể cả những con đường chỉ có trên giấy.</p><p>Ví dụ kinh điển: đốt than chì thành carbon monoxide.</p><div class=\"ct\" role=\"math\" aria-label=\"C(graphite) + ½O₂(g) → CO(g)    ΔH = ?\"><span>C(graphite) + ½O₂(g) → CO(g)    ΔH = ?</span></div><p>Không đo trực tiếp được phản ứng này, vì đốt carbon thiếu oxygen luôn cho hỗn hợp CO và CO₂. Nhưng hai phản ứng sau thì đo được dễ dàng:</p><div class=\"ct\" role=\"math\" aria-label=\"C(graphite) + O₂(g) → CO₂(g)    ΔH₁ = −393,5 kJ; CO(g) + ½O₂(g) → CO₂(g)    ΔH₂ = −283,0 kJ\"><span>C(graphite) + O₂(g) → CO₂(g)    ΔH₁ = −393,5 kJ</span><span>CO(g) + ½O₂(g) → CO₂(g)    ΔH₂ = −283,0 kJ</span></div><figure class=\"hinh\"><svg viewBox=\"0 0 400 274\" role=\"img\" aria-label=\"Sơ đồ enthalpy của định luật Hess: đốt than chì thẳng thành CO₂ hay đi qua CO đều có tổng biến thiên enthalpy −393,5 kJ\"><path d=\"M26 258L26 26\" class=\"n4\"/><path d=\"M26 22L29 28.3L23 28.3Z\" class=\"f4\"/><text x=\"18\" y=\"14\" text-anchor=\"start\" class=\"nho\">enthalpy</text><path d=\"M60 44L350 44\" class=\"net day\"/><path d=\"M204 99.3L350 99.3\" class=\"net day\"/><path d=\"M60 240.8L350 240.8\" class=\"net day\"/><text x=\"64\" y=\"36\" text-anchor=\"start\">C(graphite) + O<tspan dy=\"3.5\" font-size=\"10\">2</tspan><tspan dy=\"-3.5\">​</tspan>(g)</text><text x=\"354\" y=\"48\" text-anchor=\"start\" class=\"nho\">0</text><text x=\"208\" y=\"117.3\" text-anchor=\"start\">CO(g) + ½O<tspan dy=\"3.5\" font-size=\"10\">2</tspan><tspan dy=\"-3.5\">​</tspan>(g)</text><text x=\"354\" y=\"103.3\" text-anchor=\"start\" class=\"nho\">−110,5</text><text x=\"64\" y=\"258.8\" text-anchor=\"start\">CO<tspan dy=\"3.5\" font-size=\"10\">2</tspan><tspan dy=\"-3.5\">​</tspan>(g)</text><text x=\"354\" y=\"244.8\" text-anchor=\"start\" class=\"nho\">−393,5</text><path d=\"M120 46L120 234.8\" class=\"n1\"/><path d=\"M120 238.8L117 232.4L123 232.4Z\" class=\"f1\"/><text x=\"128\" y=\"164\" text-anchor=\"start\">đốt thẳng</text><text x=\"128\" y=\"181\" text-anchor=\"start\" class=\"dam\">−393,5 kJ</text><path d=\"M326 46L326 93.3\" class=\"n2\"/><path d=\"M326 97.3L323 90.9L329 90.9Z\" class=\"f2\"/><text x=\"318\" y=\"76.5\" text-anchor=\"end\" class=\"dam\">−110,5 kJ</text><path d=\"M326 101.3L326 234.8\" class=\"n3\"/><path d=\"M326 238.8L323 232.4L329 232.4Z\" class=\"f3\"/><text x=\"318\" y=\"174\" text-anchor=\"end\">bước 2</text><text x=\"318\" y=\"191\" text-anchor=\"end\" class=\"dam\">−283,0 kJ</text><text x=\"318\" y=\"59.5\" text-anchor=\"end\">bước 1</text></svg><figcaption><strong>Hình 4.2. Hai đường từ than chì đến CO₂.</strong> Đốt thẳng, hoặc qua CO. Cùng điểm đầu và điểm cuối nên tổng ΔH phải bằng nhau.</figcaption></figure><p>Đi từ C + O₂ đến CO₂ qua trung gian CO phải có tổng ΔH bằng đường đốt thẳng: ΔH + ΔH₂ = ΔH₁, nên ΔH = −393,5 − (−283,0) = <strong>−110,5 kJ</strong>. Cũng có thể làm bằng đại số: giữ nguyên phương trình thứ nhất, đảo chiều phương trình thứ hai (đổi dấu thành +283,0), rồi cộng lại; CO₂ triệt tiêu, còn lại đúng phương trình cần tìm.</p><p><strong>Cách làm bài Hess.</strong> Nhìn phương trình đích, lần lượt tìm từng chất của nó trong các phương trình đã cho. Chất nằm sai vế thì đảo phương trình và đổi dấu ΔH; hệ số lệch thì nhân. Cộng lại và kiểm tra các chất trung gian có triệt tiêu hết không.</p>"
+    },
+    {
+     "ma": "4.4",
+     "ten": "Lí thuyết: enthalpy tạo thành chuẩn",
+     "loai": "li-thuyet",
+     "html": "<h3>Một mốc chung cho mọi chất</h3><p>Định luật Hess cho phép tính, nhưng nếu với mỗi phản ứng lại phải đi tìm một bộ phản ứng trung gian thì rất bất tiện. Các nhà hóa học chọn một cách gọn hơn: với mỗi chất, lập bảng một con số duy nhất, từ đó suy ra mọi phản ứng.</p><p>Không đo được giá trị tuyệt đối của H, cũng như không có &quot;độ cao tuyệt đối&quot; của một ngọn núi; phải chọn một mốc, như mực nước biển. Mốc được chọn là <strong>các đơn chất ở dạng bền nhất</strong>, trong <strong>trạng thái chuẩn</strong>.</p><ul><li><strong>Trạng thái chuẩn</strong> của một chất rắn hay lỏng là chất ấy nguyên chất ở áp suất 1 bar; của một chất khí là khí ấy ở 1 bar, cư xử như khí lí tưởng. Nhiệt độ không nằm trong định nghĩa, nhưng bảng số liệu thường lập ở 25 °C. Kí hiệu ° chỉ trạng thái chuẩn.</li><li><strong>Enthalpy tạo thành chuẩn</strong>, ΔfH°, của một chất là ΔH của phản ứng tạo ra <strong>1 mol</strong> chất ấy từ các <strong>đơn chất ở dạng bền nhất</strong>, mọi chất ở trạng thái chuẩn.</li></ul><p>Ví dụ, ΔfH° của nước lỏng là ΔH° của phản ứng H₂(g) + ½O₂(g) → H₂O(l), bằng −285,8 kJ/mol. Theo định nghĩa, ΔfH° của một đơn chất ở dạng bền nhất <strong>bằng 0</strong>: tạo O₂(g) từ O₂(g) thì không có gì thay đổi. Phải là dạng bền nhất: graphite chứ không phải kim cương, O₂ chứ không phải O₃, bromine lỏng chứ không phải hơi bromine.</p><div class=\"bang\"><table><thead><tr><th>Chất</th><th>ΔfH° (kJ/mol)</th><th>Chất</th><th>ΔfH° (kJ/mol)</th></tr></thead><tbody><tr><td>H₂O(l)</td><td>−285,8</td><td>CH₄(g)</td><td>−74,81</td></tr><tr><td>H₂O(g)</td><td>−241,8</td><td>C₂H₂(g)</td><td>+226,7</td></tr><tr><td>CO(g)</td><td>−110,5</td><td>C₂H₄(g)</td><td>+52,26</td></tr><tr><td>CO₂(g)</td><td>−393,5</td><td>C₂H₆(g)</td><td>−84,68</td></tr><tr><td>NH₃(g)</td><td>−46,11</td><td>C₃H₈(g)</td><td>−103,8</td></tr><tr><td>NO(g)</td><td>+90,25</td><td>C₄H₁₀(g)</td><td>−125,6</td></tr><tr><td>NO₂(g)</td><td>+33,18</td><td>CH₃OH(l)</td><td>−238,7</td></tr><tr><td>N₂O(g)</td><td>+82,05</td><td>C₂H₅OH(l)</td><td>−277,7</td></tr><tr><td>HCl(g)</td><td>−92,31</td><td>C₆H₆(l)</td><td>+49,0</td></tr><tr><td>SO₂(g)</td><td>−296,8</td><td>C₆H₅COOH(s)</td><td>−385,2</td></tr><tr><td>C(kim cương)</td><td>+1,90</td><td>NH₄NO₃(s)</td><td>−365,6</td></tr></tbody></table></div><p>(Ở 298,15 K. Số liệu: Petrucci, Bảng 7.2 và Phụ lục D.)</p><p>ΔfH° âm nghĩa là hợp chất nằm &quot;thấp hơn&quot; các đơn chất của nó trên thang enthalpy; dương nghĩa là nằm &quot;cao hơn&quot;, như C₂H₂ hay NO. Dấu của ΔfH° chưa nói được hợp chất có tự phân hủy hay không; đó là chuyện của tuần 3.</p><h3>Tính ΔH° của phản ứng bất kì</h3><p>Hình dung một con đường hai chặng: trước hết tách tất cả chất đầu về các đơn chất (ngược với phản ứng tạo thành, nên đổi dấu), rồi từ các đơn chất ấy dựng nên sản phẩm. Hai vế có cùng các nguyên tố với cùng số lượng nên &quot;trạm trung chuyển&quot; đơn chất luôn khớp. Theo định luật Hess:</p><div class=\"ct\" role=\"math\" aria-label=\"ΔH° = Σ ν·ΔfH°(sản phẩm) − Σ ν·ΔfH°(chất đầu)\"><span>ΔH° = Σ ν·ΔfH°(sản phẩm) − Σ ν·ΔfH°(chất đầu)</span></div><p>ν là hệ số của từng chất trong phương trình. Công thức này là định luật Hess đã được &quot;đóng gói&quot; sẵn, nên nó chính xác đến đúng độ chính xác của số liệu trong bảng.</p><p><strong>Enthalpy đốt cháy chuẩn</strong> của một chất là ΔH° khi đốt cháy hoàn toàn 1 mol chất ấy trong oxygen. Với nhiên liệu chứa hydrogen, phải nói rõ nước tạo thành ở thể nào. Nếu nước ở thể hơi, mỗi mol nước còn giữ lại 44,0 kJ chưa tỏa ra (enthalpy hóa hơi), nên nhiệt tỏa ra <strong>ít hơn</strong> so với khi nước ngưng tụ thành lỏng.</p><section class=\"hop loi-gap\"><p><strong>Lỗi hay gặp.</strong> (1) Lấy chất đầu trừ sản phẩm. (2) Quên nhân hệ số. (3) Dùng nhầm số của H₂O(g) cho H₂O(l). (4) Gán ΔfH° = 0 cho một dạng không bền nhất của đơn chất, như kim cương hay ozone.</p></section><div data-cau=\"t2-vd-don-chat\"></div>"
+    },
+    {
+     "ma": "4.5",
+     "ten": "Lí thuyết: năng lượng liên kết",
+     "loai": "li-thuyet",
+     "html": "<h3>Phản ứng là phá liên kết rồi tạo liên kết</h3><p>Cách thứ ba để tính nhiệt phản ứng đi thẳng vào phân tử. Trong một phản ứng, một số liên kết ở chất đầu bị phá và một số liên kết mới hình thành ở sản phẩm. <strong>Năng lượng liên kết</strong> E là năng lượng cần để phá 1 mol liên kết trong phân tử <strong>ở thể khí</strong>, tạo thành các nguyên tử hay mảnh phân tử ở thể khí. Nó luôn dương: phá liên kết luôn tốn năng lượng, tạo liên kết luôn tỏa năng lượng.</p><div class=\"bang\"><table><thead><tr><th>Liên kết</th><th>E (kJ/mol)</th><th>Liên kết</th><th>E (kJ/mol)</th><th>Liên kết</th><th>E (kJ/mol)</th></tr></thead><tbody><tr><td>H–H</td><td>436</td><td>C–C</td><td>347</td><td>N≡N</td><td>946</td></tr><tr><td>H–C</td><td>414</td><td>C=C</td><td>611</td><td>O–O</td><td>142</td></tr><tr><td>H–N</td><td>389</td><td>C≡C</td><td>837</td><td>O=O</td><td>498</td></tr><tr><td>H–O</td><td>464</td><td>C–O</td><td>360</td><td>Cl–Cl</td><td>243</td></tr><tr><td>H–Cl</td><td>431</td><td>C=O</td><td>736 (trong CO₂: 799)</td><td>C–Cl</td><td>339</td></tr></tbody></table></div><p>(Số liệu: Petrucci, Bảng 10.3. Giá trị của H₂, HCl, N₂, O₂, Cl₂ là của đúng phân tử ấy; các giá trị khác là trung bình trên nhiều hợp chất.)</p><p>Hình dung con đường: phá hết các liên kết cần phá ở chất đầu (tốn năng lượng, dấu cộng), rồi tạo các liên kết mới ở sản phẩm (tỏa năng lượng, dấu trừ):</p><div class=\"ct\" role=\"math\" aria-label=\"ΔH ≈ Σ E(liên kết bị phá) − Σ E(liên kết hình thành)\"><span>ΔH ≈ Σ E(liên kết bị phá) − Σ E(liên kết hình thành)</span></div><p>Chú ý công thức này &quot;ngược&quot; với công thức của ΔfH°: ở đây chất đầu đứng trước. Không cần thuộc hai công thức riêng; chỉ cần nhớ phá thì tốn, tạo thì tỏa.</p><p>Cách này cho một cái nhìn rất rõ về nguồn gốc của nhiệt phản ứng. Phản ứng tỏa nhiệt khi các liên kết mới bền hơn các liên kết cũ. Đốt nhiên liệu tỏa nhiều nhiệt vì liên kết C=O trong CO₂ và O–H trong H₂O bền hơn nhiều so với C–H, C–C và O=O. Nhiệt không &quot;nằm sẵn&quot; trong nhiên liệu như chất nhiệt; nó xuất hiện khi các nguyên tử sắp xếp lại thành những liên kết bền hơn.</p><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 8.</strong> Vì sao tính ΔH bằng năng lượng liên kết chỉ là ước lượng, còn tính bằng định luật Hess thì chính xác?</p><p><em>Trả lời.</em> Có ba nguồn lệch. Một, năng lượng liên kết trong bảng là giá trị trung bình trên nhiều phân tử: liên kết C–H trong CH₄ không đúng bằng C–H &quot;trung bình&quot;. Hai, năng lượng liên kết chỉ định nghĩa cho thể khí; nếu có chất lỏng hay rắn, chẳng hạn nước tạo thành ở thể lỏng, phải tính thêm nhiệt ngưng tụ. Ba, một số liên kết lệch xa giá trị trung bình, như C=O trong CO₂ (799 so với 736 kJ/mol). Định luật Hess thì chỉ dựa vào việc H là hàm trạng thái, không dựa vào mô hình nào, nên chính xác tới độ chính xác của số liệu. Vì vậy ước lượng bằng năng lượng liên kết đáng tin nhất khi <strong>mọi chất phản ứng và sản phẩm đều ở thể khí</strong>.</p></section>"
+    },
+    {
+     "ma": "4.6",
+     "ten": "Ví dụ minh họa",
+     "loai": "vi-du",
+     "html": "<section class=\"hop vi-du\"><p><strong>Ví dụ 4.1 (bom nhiệt lượng kế và nhãn đậu phộng; số liệu đo là số giả định của bài).</strong> Để hiệu chuẩn một bom nhiệt lượng kế, người ta đốt 0,825 g benzoic acid (nhiệt cháy 26,42 kJ/g) và thấy nhiệt độ tăng 3,12 °C. Sau đó đốt 0,712 g đậu phộng rang trong cùng bom, nhiệt độ tăng 2,55 °C. Tính năng lượng của 100 g đậu phộng.</p><p><em>Lời giải.</em> Hiệu chuẩn: cứ 1 g benzoic acid tỏa 26,42 kJ, vậy 0,825 g tỏa 0,825 × 26,42 = 21,80 kJ. Cứ 3,12 °C ứng với 21,80 kJ, vậy 1 °C ứng với 21,80 : 3,12 = 6,99 kJ: nhiệt dung của nhiệt lượng kế là 6,99 kJ/°C. Đo mẫu: cứ 1 °C ứng với 6,99 kJ, vậy 2,55 °C ứng với 6,99 × 2,55 = 17,8 kJ. Cứ 0,712 g tỏa 17,8 kJ, vậy 100 g tỏa 17,8 × 100 : 0,712 = <strong>2,50 × 10³ kJ</strong>, khớp với con số giả định trên nhãn ở mục 4.1. (Bom cho q<sub>V</sub>, tức ΔU; với thực phẩm, chênh lệch so với ΔH không đáng kể.)</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 4.2 (từ ΔU sang ΔH).</strong> Từ nhiệt cháy 26,42 kJ/g đo trong bom ở 25 °C, tính ΔU và ΔH cho phản ứng cháy của 1 mol benzoic acid, C₆H₅COOH (M = 122,12 g/mol), nước tạo thành ở thể lỏng.</p><p><em>Lời giải.</em> Cứ 1 g tỏa 26,42 kJ, vậy 122,12 g tỏa 26,42 × 122,12 = 3226 kJ: <strong>ΔU = −3226 kJ/mol</strong>. Phương trình: C₆H₅COOH(s) + 15/2 O₂(g) → 7CO₂(g) + 3H₂O(l). Chỉ đếm chất khí: Δn<sub>khí</sub> = 7 − 7,5 = −0,5. ΔH = ΔU + Δn<sub>khí</sub>·RT = −3226 + (−0,5) × 2,479 = −3227,6, làm tròn <strong>ΔH ≈ −3228 kJ/mol</strong>. Chênh lệch chỉ 0,04%.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 4.3 (định luật Hess).</strong> Than chì và kim cương đều cháy thành CO₂: với than chì ΔH° = −393,5 kJ/mol, với kim cương ΔH° = −395,4 kJ/mol. Tính ΔH° của quá trình C(graphite) → C(kim cương).</p><p><em>Lời giải.</em> Phương trình đích có graphite ở vế trái và kim cương ở vế phải. Giữ nguyên phương trình cháy của graphite; đảo chiều phương trình cháy của kim cương và đổi dấu:</p><p>(1) C(graphite) + O₂(g) → CO₂(g), ΔH° = −393,5 kJ.</p><p>(2) CO₂(g) → C(kim cương) + O₂(g), ΔH° = +395,4 kJ.</p><p>Cộng lại, CO₂ và O₂ triệt tiêu: C(graphite) → C(kim cương), ΔH° = −393,5 + 395,4 = <strong>+1,9 kJ/mol</strong>. Kết quả trùng với ΔfH° của kim cương trong bảng. Không ai đo trực tiếp được nhiệt của quá trình này trong nhiệt lượng kế, vì nó không tự xảy ra ở điều kiện thường; định luật Hess cho ta con số từ hai phép đo dễ làm.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 4.4 (enthalpy tạo thành chuẩn).</strong> Tính enthalpy đốt cháy chuẩn của methanol lỏng, nước tạo thành ở thể lỏng. Mỗi gam methanol (M = 32,04 g/mol) cháy tỏa bao nhiêu nhiệt?</p><p><em>Lời giải.</em> CH₃OH(l) + 3/2 O₂(g) → CO₂(g) + 2H₂O(l). ΔH° = [ΔfH°(CO₂) + 2ΔfH°(H₂O, l)] − [ΔfH°(CH₃OH, l) + 3/2 × 0] = [−393,5 + 2 × (−285,8)] − (−238,7) = −965,1 + 238,7 = <strong>−726,4 kJ/mol</strong>. Cứ 32,04 g tỏa 726,4 kJ, vậy 1 g tỏa 726,4 : 32,04 = <strong>22,7 kJ</strong>.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 4.5 (năng lượng liên kết).</strong> Ước lượng ΔH của phản ứng CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g) bằng năng lượng liên kết, dùng giá trị C=O trong CO₂. So với giá trị tính từ ΔfH°. Nếu nước tạo thành ở thể lỏng thì sao?</p><p><em>Lời giải.</em> Liên kết bị phá: 4 C–H và 2 O=O, tốn 4 × 414 + 2 × 498 = 2652 kJ. Liên kết hình thành: 2 C=O (trong CO₂) và 4 O–H, tỏa 2 × 799 + 4 × 464 = 3454 kJ. ΔH ≈ 2652 − 3454 = <strong>−802 kJ/mol</strong>. Từ ΔfH°: −393,5 + 2 × (−241,8) − (−74,81) = −802,3 kJ/mol; hai cách khớp nhau vì mọi chất ở thể khí và đã dùng đúng giá trị C=O của CO₂. Nếu lấy C=O trung bình 736 kJ/mol thì được −676 kJ/mol, lệch tới 16%. Nếu nước ở thể lỏng, 2 mol hơi nước ngưng tụ tỏa thêm 2 × 44,0 = 88 kJ, nên ΔH ≈ −802 − 88 = <strong>−890 kJ/mol</strong>.</p></section>"
+    },
+    {
+     "ma": "4.7",
+     "ten": "Tóm tắt và tự kiểm tra",
+     "loai": "tom-tat",
+     "html": "<section class=\"hop cot-loi\"><p><strong>Cốt lõi.</strong> Cốc xốp đo q<sub>p</sub> = ΔH; bom đo q<sub>V</sub> = ΔU, rồi đổi bằng ΔH = ΔU + Δn<sub>khí</sub>·RT. Vì H là hàm trạng thái, ΔH cộng được theo từng bước (Hess), và mọi phản ứng tính được từ bảng ΔfH°: sản phẩm trừ chất đầu. Năng lượng liên kết cho ước lượng: phá trừ tạo, tốt nhất khi mọi chất ở thể khí.</p></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 1.</strong> Đốt cùng 1 mol ethanol, trường hợp nào tỏa nhiều nhiệt hơn: nước tạo thành ở thể lỏng hay thể hơi?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Thể lỏng. Khi nước ở thể hơi, mỗi mol nước còn giữ 44,0 kJ enthalpy hóa hơi chưa tỏa ra.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 2.</strong> Vì sao định luật Hess đúng?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Vì enthalpy là hàm trạng thái: ΔH chỉ phụ thuộc chất đầu và chất cuối, không phụ thuộc phản ứng đi qua những bước nào.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 3.</strong> ΔfH° của O₂(g), O₃(g) và O(g), cái nào bằng 0?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Chỉ O₂(g), dạng bền nhất của nguyên tố oxygen ở 25 °C và 1 bar.</p></details></section><section class=\"hop tu-kiem\"><p><strong>Tự kiểm tra 4.</strong> Một bạn tính ΔH của phản ứng trung hòa acid–base trong dung dịch nước bằng năng lượng liên kết và được kết quả lệch xa thực nghiệm. Vì sao?</p><details><summary>Xem trả lời</summary><p><em>Trả lời.</em> Năng lượng liên kết chỉ định nghĩa cho phân tử ở thể khí. Trong dung dịch nước, các ion tương tác mạnh với dung môi, và phần năng lượng ấy không có trong bảng năng lượng liên kết.</p></details></section>"
+    },
+    {
+     "ma": "4.8",
+     "ten": "Bài tập",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t2-b4.1",
+       "ma": "4.1",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Trộn 50,0 mL dung dịch HCl 1,00 M với 50,0 mL dung dịch NaOH 1,00 M trong nhiệt lượng kế cốc xốp. Nhiệt độ tăng từ 21,6 °C lên 28,3 °C. Coi dung dịch sau khi trộn nặng 100 g, có nhiệt dung riêng 4,184 J·g⁻¹·K⁻¹; bỏ qua nhiệt dung của cốc. Tính nhiệt tỏa ra và ΔH của phản ứng trung hòa tính cho 1 mol nước tạo thành.</p><div data-cau=\"t2-b4.1-q\"></div><div data-cau=\"t2-b4.1-dh\"></div>",
+       "cau": "t2-b4.1-dh"
+      },
+      {
+       "id": "t2-b4.2",
+       "ma": "4.2",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Cho ΔfH° (kJ/mol): CO₂(g) −393,5; H₂O(l) −285,8; C₂H₅OH(l) −277,7. Tính enthalpy đốt cháy chuẩn của ethanol lỏng (nước tạo thành ở thể lỏng) và nhiệt tỏa ra khi đốt 1 g ethanol (M = 46,07 g/mol).</p><div data-cau=\"t2-b4.2-dh\"></div><div data-cau=\"t2-b4.2-g\"></div>",
+       "cau": "t2-b4.2-g"
+      },
+      {
+       "id": "t2-b4.3",
+       "ma": "4.3",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Đốt propan-2-ol, C₃H₈O (M = 60,10 g/mol), trong bom nhiệt lượng kế ở 25 °C tỏa 33,41 kJ cho mỗi gam. Tính ΔU và ΔH của phản ứng cháy 1 mol propan-2-ol, nước tạo thành ở thể lỏng. <em>(Theo Petrucci, bài 7.65.)</em></p><div data-cau=\"t2-b4.3-du\"></div><div data-cau=\"t2-b4.3-dh\"></div>",
+       "cau": "t2-b4.3-dh"
+      },
+      {
+       "id": "t2-b4.4",
+       "ma": "4.4",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Khí ethyne (acetylene), C₂H₂, dùng trong đèn hàn. Enthalpy đốt cháy chuẩn của ethyne là −1299,5 kJ/mol (nước lỏng). Biết enthalpy đốt cháy chuẩn của graphite là −393,5 kJ/mol và của H₂(g) là −285,8 kJ/mol (nước lỏng). Dùng định luật Hess tính ΔfH° của C₂H₂(g).</p><div data-cau=\"t2-b4.4\"></div>",
+       "cau": "t2-b4.4"
+      },
+      {
+       "id": "t2-b4.5",
+       "ma": "4.5",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Dùng năng lượng liên kết ở mục 4.5 ước lượng ΔH của phản ứng N₂(g) + 3H₂(g) → 2NH₃(g). So với giá trị tính từ ΔfH°(NH₃) = −46,11 kJ/mol và giải thích độ lệch.</p><div data-cau=\"t2-b4.5\"></div><div data-cau=\"t2-b4.5-gt\"></div>",
+       "cau": "t2-b4.5-gt"
+      },
+      {
+       "id": "t2-b4.6",
+       "ma": "4.6",
+       "muc": 3,
+       "ten": "Dự đoán, không cần tính.",
+       "html": "<p>Ở 25 °C, 1 bar (riêng câu d ở 0 °C), ΔH lớn hơn, nhỏ hơn hay gần như bằng ΔU trong mỗi quá trình sau?<br>(a) Đốt glucose rắn, C₆H₁₂O₆, thành CO₂(g) và H₂O(l).<br>(b) Đá khô, CO₂(s), thăng hoa.<br>(c) NH₄NO₃(s) → N₂O(g) + 2H₂O(l).<br>(d) Nước đá tan thành nước lỏng.</p><div data-cau=\"t2-b4.6-a\"></div><div data-cau=\"t2-b4.6-b\"></div><div data-cau=\"t2-b4.6-c\"></div><div data-cau=\"t2-b4.6-d\"></div>",
+       "cau": "t2-b4.6-d"
+      },
+      {
+       "id": "t2-b4.7",
+       "ma": "4.7",
+       "muc": 3,
+       "ten": "Lon gas mini.",
+       "html": "<p>Một lon gas cho bếp du lịch chứa 250 g butane, C₄H₁₀ (M = 58,12 g/mol). Dùng bảng ΔfH° ở mục 4.4.<br>a) Tính enthalpy đốt cháy chuẩn của butane khí, nước tạo thành ở thể lỏng.<br>b) Trên bếp, nước tạo thành bay đi ở thể hơi. Tính nhiệt tỏa ra khi đốt hết một lon trong điều kiện ấy.<br>c) Nếu 45% nhiệt ở câu b vào được nồi, một lon đun được bao nhiêu lít nước từ 25 °C lên 100 °C?</p><div data-cau=\"t2-b4.7-a\"></div><div data-cau=\"t2-b4.7-b\"></div><div data-cau=\"t2-b4.7-c\"></div>",
+       "cau": "t2-b4.7-c"
+      },
+      {
+       "id": "t2-b4.8",
+       "ma": "4.8",
+       "muc": 4,
+       "ten": "Nhiệt độ ngọn lửa.",
+       "html": "<p>Đốt CH₄ với lượng không khí vừa đủ; tính cho 1 mol CH₄ thì hỗn hợp đầu là CH₄ + 2O₂ + 7,52N₂ ở 298 K. Phản ứng có ΔH = −802 kJ/mol (nước ở thể hơi). Giả sử không có nhiệt thoát ra ngoài, toàn bộ nhiệt dùng để đun nóng khí sản phẩm. Lấy C<sub>p</sub> ở 25 °C (J·mol⁻¹·K⁻¹; Petrucci, Phụ lục D): CO₂ 37,1; H₂O(g) 33,6; N₂ 29,1, và giả thiết C<sub>p</sub> không đổi theo nhiệt độ.<br>a) Ước lượng nhiệt độ ngọn lửa.<br>b) Nhiệt dung của chất khí thật ra tăng theo nhiệt độ. Vậy kết quả ở câu a cao hơn hay thấp hơn nhiệt độ thật? Vì sao đốt trong oxygen tinh khiết thì ngọn lửa nóng hơn nhiều?</p><div data-cau=\"t2-b4.8-t\"></div><div data-cau=\"t2-b4.8-gt\"></div>",
+       "cau": "t2-b4.8-gt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "5",
+   "ten": "Tổng kết chương",
+   "muc": [
+    {
+     "ma": "5.1",
+     "ten": "Lí thuyết: từ chất nhiệt đến enthalpy",
+     "loai": "li-thuyet",
+     "html": "<div class=\"bang\"><table><thead><tr><th>Mốc</th><th>Ý tưởng hoặc bằng chứng</th><th>Vai trò trong câu chuyện</th></tr></thead><tbody><tr><td>Lavoisier, 1789</td><td>Nhiệt là một chất (calorique), được bảo toàn</td><td>Ý tưởng thống trị; giải thích được phép đo nhiệt lượng</td></tr><tr><td>Rumford, 1798</td><td>Khoan nòng pháo: nhiệt sinh ra không cạn</td><td>Bằng chứng đầu tiên chống tính bảo toàn của chất nhiệt, nhưng thiếu số liệu chính xác</td></tr><tr><td>Mayer, 1842</td><td>Năng lượng được bảo toàn; tính tỉ giá công–nhiệt từ nhiệt dung của khí</td><td>Ý tưởng đúng, gần như không ai để ý</td></tr><tr><td>Joule, 1843–1850</td><td>Cùng một lượng công luôn cho cùng một lượng nhiệt, dù khuấy nước, thủy ngân hay cọ gang</td><td>Bằng chứng quyết định: nhiệt và công là hai cách truyền năng lượng</td></tr><tr><td>Sau Joule</td><td>Nguyên lí I: ΔU = q + w; nội năng là hàm trạng thái</td><td>Sổ kế toán năng lượng</td></tr><tr><td>Hóa học</td><td>Enthalpy H = U + pV; định luật Hess; bảng ΔfH°</td><td>Công cụ để đo và tính nhiệt phản ứng ở áp suất không đổi</td></tr></tbody></table></div><p>Câu hỏi của tuần, &quot;nhiệt từ đâu ra&quot;, có hai tầng trả lời. Ở cái bơm xe đạp và bình nạp khí: từ công mà khí nhận được. Ở ngọn lửa: từ việc các nguyên tử sắp xếp lại thành những liên kết bền hơn. Cả hai đều là nội năng đổi dạng, không có chất nhiệt nào cả.</p><p>Còn một câu hỏi Nguyên lí I không trả lời được. Joule biến toàn bộ công của quả nặng thành nội năng của nước. Chưa ai thấy nước tự lạnh đi để kéo quả nặng lên lại, dù sổ kế toán năng lượng vẫn cân nếu điều đó xảy ra. Cái gì cấm? Đó là câu hỏi của tuần 3.</p>"
+    },
+    {
+     "ma": "5.2",
+     "ten": "Lí thuyết: chọn công thức nào",
+     "loai": "li-thuyet",
+     "html": "<div class=\"bang\"><table><thead><tr><th>Đề bài cho hoặc hỏi</th><th>Dùng</th></tr></thead><tbody><tr><td>Nhiệt và công, hỏi nội năng</td><td>ΔU = q + w; vào hệ là dương</td></tr><tr><td>Khí giãn hay nén với áp suất ngoài không đổi</td><td>w = −p<sub>ngoài</sub>·ΔV; 1 L·bar = 100 J</td></tr><tr><td>Giãn vào chân không, hoặc bình cứng</td><td>w = 0</td></tr><tr><td>Khí lí tưởng, đẳng nhiệt</td><td>ΔU = 0, q = −w</td></tr><tr><td>Nén, giãn đẳng nhiệt thuận nghịch</td><td>w = −nRT·ln(V₂/V₁)</td></tr><tr><td>Đun nóng, làm lạnh</td><td>q = m·c·ΔT = n·C·ΔT</td></tr><tr><td>Khí lí tưởng: hai loại nhiệt dung</td><td>C<sub>p</sub> − C<sub>V</sub> = R; γ = C<sub>p</sub>/C<sub>V</sub></td></tr><tr><td>Nạp nhanh khí vào bình rỗng cách nhiệt</td><td>T = γT₀</td></tr><tr><td>Số đo của bom nhiệt lượng kế</td><td>q<sub>V</sub> = ΔU; rồi ΔH = ΔU + Δn<sub>khí</sub>·RT</td></tr><tr><td>Số đo của cốc xốp</td><td>q<sub>p</sub> = ΔH</td></tr><tr><td>Cho ΔH của các phản ứng khác</td><td>Định luật Hess: đảo thì đổi dấu, nhân thì nhân</td></tr><tr><td>Cho bảng ΔfH°</td><td>ΔH° = Σ(sản phẩm) − Σ(chất đầu)</td></tr><tr><td>Cho năng lượng liên kết</td><td>ΔH ≈ Σ(phá) − Σ(tạo); chỉ cho thể khí</td></tr></tbody></table></div>"
+    },
+    {
+     "ma": "5.3",
+     "ten": "Lí thuyết: ba câu hỏi trước khi bấm máy",
+     "loai": "li-thuyet",
+     "html": "<ol><li><strong>Hệ là gì</strong>, và năng lượng của hệ tăng hay giảm? Trả lời xong mới viết dấu.</li><li><strong>Đơn vị</strong> đã khớp chưa: J hay kJ, L·bar đã đổi ra J chưa, nhiệt độ trong γT₀ và RT đã là kelvin chưa?</li><li><strong>Trạng thái của từng chất</strong> là gì? Nước lỏng hay hơi cho hai đáp số khác nhau, và Δn<sub>khí</sub> chỉ đếm chất khí.</li></ol>"
+    }
+   ]
+  },
+  {
+   "so": "6",
+   "ten": "Thuật ngữ tiếng Anh",
+   "muc": [
+    {
+     "ma": "6.1",
+     "ten": "Lí thuyết: bảng thuật ngữ của chương",
+     "loai": "li-thuyet",
+     "html": "<p>Phần này giúp em đọc được giáo trình và bài báo tiếng Anh. Em học theo cụm từ, đừng học từng chữ rời.</p><div class=\"bang\"><table><thead><tr><th>Tiếng Anh</th><th>Tiếng Việt</th><th>Cụm từ hay gặp</th></tr></thead><tbody><tr><td>system / surroundings</td><td>hệ / môi trường</td><td>heat flows from the system to the surroundings</td></tr><tr><td>open, closed, isolated system</td><td>hệ mở, hệ kín, hệ cô lập</td><td>a closed system exchanges energy but not matter</td></tr><tr><td>internal energy</td><td>nội năng</td><td>the internal energy of an ideal gas</td></tr><tr><td>heat</td><td>nhiệt</td><td>heat absorbed by the system</td></tr><tr><td>work</td><td>công</td><td>pressure–volume work; work done on the system</td></tr><tr><td>first law of thermodynamics</td><td>nguyên lí I nhiệt động lực học</td><td>according to the first law</td></tr><tr><td>state function</td><td>hàm trạng thái</td><td>enthalpy is a state function</td></tr><tr><td>path function</td><td>hàm quá trình</td><td>heat and work are path functions</td></tr><tr><td>reversible process</td><td>quá trình thuận nghịch</td><td>a reversible isothermal expansion</td></tr><tr><td>isothermal / adiabatic</td><td>đẳng nhiệt / đoạn nhiệt</td><td>an adiabatic compression</td></tr><tr><td>heat capacity</td><td>nhiệt dung</td><td>molar heat capacity at constant pressure</td></tr><tr><td>specific heat (capacity)</td><td>nhiệt dung riêng</td><td>the specific heat of water</td></tr><tr><td>enthalpy</td><td>enthalpy</td><td>enthalpy change of reaction</td></tr><tr><td>exothermic / endothermic</td><td>tỏa nhiệt / thu nhiệt</td><td>an exothermic reaction releases heat</td></tr><tr><td>calorimeter</td><td>nhiệt lượng kế</td><td>a coffee-cup calorimeter</td></tr><tr><td>bomb calorimeter</td><td>bom nhiệt lượng kế</td><td>measured at constant volume</td></tr><tr><td>Hess's law</td><td>định luật Hess</td><td>apply Hess's law</td></tr><tr><td>standard state</td><td>trạng thái chuẩn</td><td>in their standard states</td></tr><tr><td>standard enthalpy of formation</td><td>enthalpy tạo thành chuẩn</td><td>standard enthalpies of formation at 298 K</td></tr><tr><td>enthalpy of combustion</td><td>enthalpy đốt cháy</td><td>the enthalpy of combustion of methane</td></tr><tr><td>bond energy (bond enthalpy)</td><td>năng lượng liên kết</td><td>average bond energies</td></tr><tr><td>mechanical equivalent of heat</td><td>đương lượng cơ của nhiệt</td><td>Joule's mechanical equivalent of heat</td></tr></tbody></table></div><section class=\"hop loi-gap\"><p><strong>Lỗi hay gặp.</strong> <em>Heat</em> là nhiệt, <em>temperature</em> là nhiệt độ; đừng dịch lẫn. <em>Closed system</em> là hệ kín (còn trao đổi năng lượng), <em>isolated system</em> mới là hệ cô lập. Tiếng Anh nói <em>work done on the system</em> (công hệ nhận, w &gt; 0) và <em>work done by the system</em> (công hệ sinh ra, w &lt; 0); hai giới từ <em>on</em> và <em>by</em> quyết định dấu.</p></section>"
+    },
+    {
+     "ma": "6.2",
+     "ten": "Bài tập thuật ngữ",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t2-b6.1",
+       "ma": "6.1",
+       "muc": 1,
+       "ten": "Ghép cặp.",
+       "html": "<p>Ghép mỗi định nghĩa (1–6) với một thuật ngữ (A–F).<br>(1) Energy transferred between a system and its surroundings because of a temperature difference.<br>(2) A property whose value depends only on the present state of the system, not on how that state was reached.<br>(3) The heat required to raise the temperature of one gram of a substance by one kelvin.<br>(4) A process in which no heat is exchanged between the system and its surroundings.<br>(5) The enthalpy change when one mole of a substance is formed from its elements in their standard states.<br>(6) A system that exchanges energy but not matter with its surroundings.<br>A. state function; B. closed system; C. heat; D. adiabatic process; E. specific heat capacity; F. standard enthalpy of formation</p><div data-cau=\"t2-b6.1-1\"></div><div data-cau=\"t2-b6.1-2\"></div><div data-cau=\"t2-b6.1-3\"></div><div data-cau=\"t2-b6.1-4\"></div><div data-cau=\"t2-b6.1-5\"></div><div data-cau=\"t2-b6.1-6\"></div>",
+       "cau": "t2-b6.1-6"
+      },
+      {
+       "id": "t2-b6.2",
+       "ma": "6.2",
+       "muc": 2,
+       "ten": "Điền từ.",
+       "html": "<p>Chọn từ thích hợp: <em>surroundings, exothermic, constant, path, gases, internal</em>.<br>a) In an ______ reaction, heat flows from the system to the surroundings.<br>b) The ______ energy of an ideal gas depends only on its temperature.<br>c) Heat and work are ______ functions; their values depend on how the change is carried out.<br>d) A bomb calorimeter measures the heat of reaction at ______ volume.<br>e) When a gas expands against an external pressure, it does work on the ______.<br>f) Bond energies give the most reliable estimates when all reactants and products are ______.</p><div data-cau=\"t2-b6.2-a\"></div><div data-cau=\"t2-b6.2-b\"></div><div data-cau=\"t2-b6.2-c\"></div><div data-cau=\"t2-b6.2-d\"></div><div data-cau=\"t2-b6.2-e\"></div><div data-cau=\"t2-b6.2-f\"></div>",
+       "cau": "t2-b6.2-f"
+      },
+      {
+       "id": "t2-b6.3",
+       "ma": "6.3",
+       "muc": 2,
+       "ten": "Đọc đề tiếng Anh, giải bằng tiếng Việt.",
+       "html": "<p>(a) A gas expands from 1.50 L to 4.00 L against a constant external pressure of 2.00 bar and absorbs 650 J of heat. Calculate the work done and the change in internal energy of the gas. (b) When 1 mol of carbon monoxide is burned to carbon dioxide at constant volume at 25 °C, the internal energy change is −281.8 kJ. Calculate the enthalpy change. <em>Lưu ý: tiếng Anh dùng dấu chấm thập phân.</em></p><div data-cau=\"t2-b6.3-w\"></div><div data-cau=\"t2-b6.3-du\"></div><div data-cau=\"t2-b6.3-dh\"></div>",
+       "cau": "t2-b6.3-dh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "7",
+   "ten": "Câu hỏi thảo luận",
+   "muc": [
+    {
+     "ma": "7",
+     "ten": null,
+     "loai": "thao-luan",
+     "html": "<p>Các câu hỏi này không có một con số đáp án duy nhất; em chuẩn bị lập luận để thảo luận trên lớp.</p>",
+     "bai": [
+      {
+       "id": "t2-tl1",
+       "ma": "1",
+       "muc": null,
+       "tl": true,
+       "ten": "Mở cửa tủ lạnh để làm mát một căn phòng kín: phòng mát đi hay nóng lên?",
+       "html": ""
+      },
+      {
+       "id": "t2-tl2",
+       "ma": "2",
+       "muc": null,
+       "tl": true,
+       "ten": "Nếu năng lượng luôn được bảo toàn, vì sao lại có &quot;khủng hoảng năng lượng&quot;?",
+       "html": ""
+      },
+      {
+       "id": "t2-tl3",
+       "ma": "3",
+       "muc": null,
+       "tl": true,
+       "ten": "Sờ tay vào thanh sắt và miếng gỗ cùng ở 20 °C, ta thấy sắt lạnh hơn. Vậy tay ta đo nhiệt độ hay đo cái gì?",
+       "html": ""
+      },
+      {
+       "id": "t2-tl4",
+       "ma": "4",
+       "muc": null,
+       "tl": true,
+       "ten": "Joule từng mang nhiệt kế đi đo nước ở đỉnh và chân một thác nước. Nước rơi 50 m nóng thêm bao nhiêu, và vì sao khó đo?",
+       "html": ""
+      },
+      {
+       "id": "t2-tl5",
+       "ma": "5",
+       "muc": null,
+       "tl": true,
+       "ten": "Không khí xì qua van thì lạnh đi (như ở bình xịt), nhưng hydrogen xì qua van ở nhiệt độ phòng lại nóng lên. Vì sao?",
+       "html": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "8",
+   "ten": "Mẹo khi dạy học sinh phổ thông",
+   "muc": [
+    {
+     "ma": "8",
+     "ten": null,
+     "loai": "meo",
+     "html": "<p>Tám mẹo dùng ngay khi dạy chương &quot;Năng lượng hóa học&quot; (Hóa học 10, chương trình 2018) và phần nhiệt động lực học của Vật lí 12.</p><ol><li><strong>Hai công thức ngược dấu.</strong> ΔrH° = ΣΔfH°(sản phẩm) − ΣΔfH°(chất đầu), nhưng ΔrH° = ΣE<sub>b</sub>(chất đầu) − ΣE<sub>b</sub>(sản phẩm). Mẹo nhớ: &quot;phá liên kết tốn năng lượng, tạo liên kết nhả năng lượng&quot;, nên phần phá mang dấu cộng và đứng trước.</li><li><strong>Đứng ở vị trí của hệ.</strong> ΔH &lt; 0 nghĩa là hệ mất năng lượng, môi trường được, cốc nóng lên. Cho học sinh nói to &quot;ai mất, ai được&quot; trước khi viết dấu.</li><li><strong>Năng lượng liên kết chỉ cho thể khí.</strong> Học sinh hay áp dụng cho nước lỏng rồi thấy lệch 88 kJ so với đáp án đốt CH₄. Dùng Ví dụ 4.5 để các em tự thấy khoản lệch ấy là nhiệt ngưng tụ của 2 mol nước.</li><li><strong>Đơn chất bền có ΔfH° = 0, nhưng phải là dạng bền nhất.</strong> Graphite chứ không phải kim cương; O₂ chứ không phải O₃; bromine lỏng chứ không phải hơi bromine. Đây là bẫy quen của câu hỏi đúng/sai.</li><li><strong>Vẽ sơ đồ năng lượng trước khi tính.</strong> Hai vạch ngang (chất đầu, sản phẩm) và một mũi tên, như Hình 4.2: học sinh yếu nhìn hình là biết dấu, học sinh khá dùng nó cho chu trình Hess nhiều bước.</li><li><strong>Ghi quy ước dấu lên góc bảng.</strong> Sách hóa viết ΔU = q + w với w là công hệ nhận; nhiều tài liệu vật lí viết theo công hệ sinh ra. Kiểm tra sách học sinh đang dùng và ghi đúng quy ước ấy mỗi buổi, đỡ tranh cãi về dấu.</li><li><strong>Đổi kcal trên nhãn thực phẩm.</strong> Cứ 1 kcal là 4,184 kJ. Cho học sinh mang vỏ gói bánh, đổi ra kJ và tính cần leo bao nhiêu tầng cầu thang để &quot;đốt&quot; hết (mỗi tầng 3 m, người 50 kg: khoảng 1,5 kJ công cơ học mỗi tầng). Con số vài trăm tầng làm cả lớp nhớ đơn vị.</li><li><strong>Mở bài bằng cái bơm xe đạp.</strong> Một câu hỏi &quot;vì sao đầu bơm nóng mà thân bơm không&quot; đủ dẫn vào ý công biến thành nội năng, không cần dụng cụ gì ngoài cái bơm của chính học sinh.</li></ol>"
+    }
+   ]
+  },
+  {
+   "so": "tk",
+   "ten": "Tài liệu tham khảo",
+   "muc": [
+    {
+     "ma": "tk",
+     "ten": null,
+     "loai": "tham-khao",
+     "html": "<ol><li>Nguyễn Đình Chi, <em>Hóa học đại cương</em>, chương 10.</li><li>R. H. Petrucci và cộng sự, <em>General Chemistry: Principles and Modern Applications</em>, 11th ed., Pearson, chương 7; Bảng 7.1, 7.2, 10.3 và Phụ lục D (số liệu nhiệt dung, enthalpy tạo thành chuẩn, năng lượng liên kết).</li><li>S. S. Zumdahl, S. A. Zumdahl, D. J. DeCoste, <em>Chemistry</em>, 10th ed., Cengage, chương 6.</li><li>J. P. Joule (1850), On the mechanical equivalent of heat, <em>Phil. Trans. R. Soc.</em> 140, 61–82. <a href=\"https://doi.org/10.1098/rstl.1850.0004\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1098/rstl.1850.0004</a></li><li>SAE J2601, <em>Fueling Protocols for Light Duty Gaseous Hydrogen Surface Vehicles</em> (giao thức nạp hydrogen, làm lạnh khí trước khi nạp).</li></ol>"
+    }
+   ]
+  }
+ ],
+ "cau": {
+  "t2-vd-he": {
+   "id": "t2-vd-he",
+   "loai": "trac_nghiem",
+   "de": "Thử ngay: một nồi áp suất đóng kín đang được đun trên bếp, van chưa xì. Lấy mọi thứ bên trong nồi làm hệ. Đây là hệ gì?",
+   "phuong_an": [
+    "Hệ mở",
+    "Hệ kín",
+    "Hệ cô lập"
+   ],
+   "dap_an": 1,
+   "giai_thich": "Van chưa xì nên không có chất nào ra vào, nhưng bếp vẫn truyền năng lượng vào nồi qua đáy: hệ kín. Khi van bắt đầu xì hơi, hệ trở thành hệ mở."
+  },
+  "t2-b1.1-kj": {
+   "id": "t2-b1.1-kj",
+   "loai": "tra_loi_ngan",
+   "de": "Theo kJ",
+   "don_vi": "kJ",
+   "an": true
+  },
+  "t2-b1.1-luot": {
+   "id": "t2-b1.1-luot",
+   "loai": "tra_loi_ngan",
+   "de": "Số lượt đo của Joule",
+   "don_vi": "lượt",
+   "an": true
+  },
+  "t2-b1.2-w": {
+   "id": "t2-b1.2-w",
+   "loai": "tra_loi_ngan",
+   "de": "a) Tổng công",
+   "don_vi": "kJ",
+   "an": true
+  },
+  "t2-b1.2-dt": {
+   "id": "t2-b1.2-dt",
+   "loai": "tra_loi_ngan",
+   "de": "b) Độ tăng nhiệt độ",
+   "don_vi": "K",
+   "an": true
+  },
+  "t2-b1.2-gt": {
+   "id": "t2-b1.2-gt",
+   "loai": "tu_luan",
+   "de": "c) Hai nguyên nhân và cách xử lí",
+   "an": true
+  },
+  "t2-b1.3": {
+   "id": "t2-b1.3",
+   "loai": "dung_sai",
+   "de": "Mỗi nhận định sau đúng hay sai?",
+   "y": [
+    "Lúc đầu, cốc nước chứa nhiều nhiệt hơn không khí trong phòng.",
+    "Trong lúc nguội, năng lượng truyền từ nước ra phòng dưới dạng nhiệt.",
+    "Nội năng của nước giảm dần trong lúc nguội.",
+    "Khi nước đã về 25 °C thì không còn nhiệt truyền giữa nước và phòng."
+   ],
+   "an": true
+  },
+  "t2-vd-dau": {
+   "id": "t2-vd-dau",
+   "loai": "tra_loi_ngan",
+   "de": "Thử ngay: một khí bị nén, nhận 300 J công, đồng thời tỏa 120 J nhiệt ra môi trường. Tính ΔU của khí.",
+   "dap_an": 180,
+   "don_vi": "J",
+   "sai_so_tuong_doi": 0,
+   "giai_thich": "Nhận công nên w = +300 J; tỏa nhiệt nên q = −120 J. ΔU = q + w = −120 + 300 = +180 J."
+  },
+  "t2-vd-cong": {
+   "id": "t2-vd-cong",
+   "loai": "tra_loi_ngan",
+   "de": "Thử ngay: một khí giãn nở từ 1,00 L đến 3,50 L chống lại áp suất ngoài không đổi 2,00 bar. Tính w (J), nhớ ghi dấu.",
+   "dap_an": -500,
+   "don_vi": "J",
+   "sai_so_tuong_doi": 0.001,
+   "giai_thich": "w = −p_ngoài·ΔV = −2,00 × (3,50 − 1,00) = −5,00 L·bar. Cứ 1 L·bar là 100 J, vậy w = −500 J. Dấu âm: khí sinh công."
+  },
+  "t2-b2.1-w": {
+   "id": "t2-b2.1-w",
+   "loai": "tra_loi_ngan",
+   "de": "w (ghi cả dấu)",
+   "don_vi": "J",
+   "an": true
+  },
+  "t2-b2.1-du": {
+   "id": "t2-b2.1-du",
+   "loai": "tra_loi_ngan",
+   "de": "ΔU (ghi cả dấu)",
+   "don_vi": "J",
+   "an": true
+  },
+  "t2-b2.2-a": {
+   "id": "t2-b2.2-a",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ΔU",
+   "don_vi": "J",
+   "an": true
+  },
+  "t2-b2.2-b": {
+   "id": "t2-b2.2-b",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ΔU",
+   "don_vi": "J",
+   "an": true
+  },
+  "t2-b2.2-c": {
+   "id": "t2-b2.2-c",
+   "loai": "tra_loi_ngan",
+   "de": "(c) ΔU",
+   "don_vi": "J",
+   "an": true
+  },
+  "t2-b2.3-a": {
+   "id": "t2-b2.3-a",
+   "loai": "tra_loi_ngan",
+   "de": "(a) w một bước (ghi cả dấu)",
+   "don_vi": "J",
+   "an": true
+  },
+  "t2-b2.3-b": {
+   "id": "t2-b2.3-b",
+   "loai": "tra_loi_ngan",
+   "de": "(b) w thuận nghịch (ghi cả dấu)",
+   "don_vi": "J",
+   "an": true
+  },
+  "t2-b2.3-gt": {
+   "id": "t2-b2.3-gt",
+   "loai": "tu_luan",
+   "de": "q trong mỗi cách; vì sao cách (b) sinh nhiều công hơn?",
+   "an": true
+  },
+  "t2-b2.4": {
+   "id": "t2-b2.4",
+   "loai": "dung_sai",
+   "de": "Mỗi nhận định sau đúng hay sai?",
+   "y": [
+    "ΔU của khí như nhau với mọi con đường đi từ A đến B.",
+    "Nhiệt khí nhận được như nhau với mọi con đường đi từ A đến B.",
+    "Nếu đi từ A đến B bằng cách đun nóng trong bình cứng thì w = 0.",
+    "Nếu khí đi từ A đến B rồi quay về A thì ΔU của cả chu trình bằng 0."
+   ],
+   "an": true
+  },
+  "t2-b2.5-w": {
+   "id": "t2-b2.5-w",
+   "loai": "tra_loi_ngan",
+   "de": "a) w (ghi cả dấu)",
+   "don_vi": "kJ",
+   "an": true
+  },
+  "t2-b2.5-du": {
+   "id": "t2-b2.5-du",
+   "loai": "tra_loi_ngan",
+   "de": "b) ΔU",
+   "don_vi": "kJ",
+   "an": true
+  },
+  "t2-b2.5-pt": {
+   "id": "t2-b2.5-pt",
+   "loai": "tra_loi_ngan",
+   "de": "c) Phần trăm dùng để đẩy khí quyển",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b2.5-gt": {
+   "id": "t2-b2.5-gt",
+   "loai": "tu_luan",
+   "de": "Phần nhiệt còn lại dùng vào việc gì?",
+   "an": true
+  },
+  "t2-vd-dn": {
+   "id": "t2-vd-dn",
+   "loai": "tra_loi_ngan",
+   "de": "Thử ngay: với phản ứng N₂(g) + 3H₂(g) → 2NH₃(g) ở 25 °C, hiệu ΔH − ΔU bằng bao nhiêu kJ (tính cho phương trình như đã viết)? Ghi cả dấu.",
+   "dap_an": -4.96,
+   "don_vi": "kJ",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "Δn_khí = 2 − (1 + 3) = −2. ΔH − ΔU = Δn_khí·RT = −2 × 2,479 = −4,96 kJ. Khí mất bớt, khí quyển ép vào hệ, nên ΔH âm hơn ΔU."
+  },
+  "t2-vd-nap": {
+   "id": "t2-vd-nap",
+   "loai": "tra_loi_ngan",
+   "de": "Thử ngay: một khí lí tưởng có γ = 1,30 ở 300 K được nạp nhanh vào một bình rỗng cách nhiệt. Nhiệt độ khí trong bình ngay sau khi nạp là bao nhiêu?",
+   "dap_an": 390,
+   "don_vi": "K",
+   "sai_so_tuong_doi": 0.005,
+   "giai_thich": "T = γT₀ = 1,30 × 300 = 390 K. Phải dùng nhiệt độ tuyệt đối: nếu nhân 1,30 với số đo theo °C thì kết quả vô nghĩa."
+  },
+  "t2-b3.1": {
+   "id": "t2-b3.1",
+   "loai": "tra_loi_ngan",
+   "de": "Nhiệt cần cung cấp",
+   "don_vi": "kJ",
+   "an": true
+  },
+  "t2-b3.2": {
+   "id": "t2-b3.2",
+   "loai": "tra_loi_ngan",
+   "de": "Nhiệt độ cuối",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t2-b3.3-a": {
+   "id": "t2-b3.3-a",
+   "loai": "tra_loi_ngan",
+   "de": "a) Nhiệt độ sau khi nạp",
+   "don_vi": "K",
+   "an": true
+  },
+  "t2-b3.3-b": {
+   "id": "t2-b3.3-b",
+   "loai": "tra_loi_ngan",
+   "de": "b) Nhiệt độ sau khi nạp (đã làm lạnh trước)",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t2-b3.3-c": {
+   "id": "t2-b3.3-c",
+   "loai": "trac_nghiem",
+   "de": "c) Nguyên nhân chính khiến khí trong bình nóng lên",
+   "phuong_an": [
+    "Khí trong bình nhận công từ phần khí phía sau đẩy vào.",
+    "Khí cọ xát mạnh với thành ống và van khi chảy qua.",
+    "Khí giãn nở vào bình rỗng nên động năng tăng lên.",
+    "Hydrogen phản ứng tỏa nhiệt với lớp lót của bình."
+   ],
+   "an": true
+  },
+  "t2-b3.4-a": {
+   "id": "t2-b3.4-a",
+   "loai": "tra_loi_ngan",
+   "de": "a) Nhiệt độ ngay sau khi đóng van",
+   "don_vi": "K",
+   "an": true
+  },
+  "t2-b3.4-b": {
+   "id": "t2-b3.4-b",
+   "loai": "tra_loi_ngan",
+   "de": "b) Áp suất sau khi nguội",
+   "don_vi": "bar",
+   "an": true
+  },
+  "t2-b3.4-c": {
+   "id": "t2-b3.4-c",
+   "loai": "tu_luan",
+   "de": "c) Cách nạp",
+   "an": true
+  },
+  "t2-b3.5-t1": {
+   "id": "t2-b3.5-t1",
+   "loai": "tra_loi_ngan",
+   "de": "(i) Nhiệt độ cuối",
+   "don_vi": "K",
+   "an": true
+  },
+  "t2-b3.5-w1": {
+   "id": "t2-b3.5-w1",
+   "loai": "tra_loi_ngan",
+   "de": "(i) Công khí nhận",
+   "don_vi": "kJ",
+   "an": true
+  },
+  "t2-b3.5-t2": {
+   "id": "t2-b3.5-t2",
+   "loai": "tra_loi_ngan",
+   "de": "(ii) Nhiệt độ cuối",
+   "don_vi": "K",
+   "an": true
+  },
+  "t2-b3.5-w2": {
+   "id": "t2-b3.5-w2",
+   "loai": "tra_loi_ngan",
+   "de": "(ii) Công khí nhận",
+   "don_vi": "kJ",
+   "an": true
+  },
+  "t2-b3.5-gt": {
+   "id": "t2-b3.5-gt",
+   "loai": "tu_luan",
+   "de": "Vì sao cách (ii) nóng hơn?",
+   "an": true
+  },
+  "t2-vd-don-chat": {
+   "id": "t2-vd-don-chat",
+   "loai": "trac_nghiem",
+   "de": "Thử ngay: ở 25 °C, chất nào dưới đây có ΔfH° bằng 0?",
+   "phuong_an": [
+    "O₃(g)",
+    "C(kim cương)",
+    "Br₂(l)",
+    "H₂O(l)"
+   ],
+   "dap_an": 2,
+   "giai_thich": "Ở 25 °C và 1 bar, dạng bền nhất của bromine là chất lỏng nên ΔfH° của Br₂(l) bằng 0. Ozone và kim cương không phải dạng bền nhất của oxygen và carbon; nước là hợp chất."
+  },
+  "t2-b4.1-q": {
+   "id": "t2-b4.1-q",
+   "loai": "tra_loi_ngan",
+   "de": "Nhiệt tỏa ra (độ lớn)",
+   "don_vi": "kJ",
+   "an": true
+  },
+  "t2-b4.1-dh": {
+   "id": "t2-b4.1-dh",
+   "loai": "tra_loi_ngan",
+   "de": "ΔH cho 1 mol nước (ghi cả dấu)",
+   "don_vi": "kJ/mol",
+   "an": true
+  },
+  "t2-b4.2-dh": {
+   "id": "t2-b4.2-dh",
+   "loai": "tra_loi_ngan",
+   "de": "Enthalpy đốt cháy chuẩn (ghi cả dấu)",
+   "don_vi": "kJ/mol",
+   "an": true
+  },
+  "t2-b4.2-g": {
+   "id": "t2-b4.2-g",
+   "loai": "tra_loi_ngan",
+   "de": "Nhiệt tỏa ra khi đốt 1 g (độ lớn)",
+   "don_vi": "kJ",
+   "an": true
+  },
+  "t2-b4.3-du": {
+   "id": "t2-b4.3-du",
+   "loai": "tra_loi_ngan",
+   "de": "ΔU (ghi cả dấu)",
+   "don_vi": "kJ/mol",
+   "an": true
+  },
+  "t2-b4.3-dh": {
+   "id": "t2-b4.3-dh",
+   "loai": "tra_loi_ngan",
+   "de": "ΔH (ghi cả dấu)",
+   "don_vi": "kJ/mol",
+   "an": true
+  },
+  "t2-b4.4": {
+   "id": "t2-b4.4",
+   "loai": "tra_loi_ngan",
+   "de": "ΔfH° của C₂H₂(g) (ghi cả dấu)",
+   "don_vi": "kJ/mol",
+   "an": true
+  },
+  "t2-b4.5": {
+   "id": "t2-b4.5",
+   "loai": "tra_loi_ngan",
+   "de": "ΔH ước lượng từ năng lượng liên kết (ghi cả dấu)",
+   "don_vi": "kJ",
+   "an": true
+  },
+  "t2-b4.5-gt": {
+   "id": "t2-b4.5-gt",
+   "loai": "tu_luan",
+   "de": "So sánh và giải thích độ lệch",
+   "an": true
+  },
+  "t2-b4.6-a": {
+   "id": "t2-b4.6-a",
+   "loai": "trac_nghiem",
+   "de": "(a) Đốt glucose",
+   "phuong_an": [
+    "ΔH lớn hơn ΔU",
+    "ΔH gần như bằng ΔU",
+    "ΔH nhỏ hơn ΔU"
+   ],
+   "an": true
+  },
+  "t2-b4.6-b": {
+   "id": "t2-b4.6-b",
+   "loai": "trac_nghiem",
+   "de": "(b) Đá khô thăng hoa",
+   "phuong_an": [
+    "ΔH lớn hơn ΔU",
+    "ΔH gần như bằng ΔU",
+    "ΔH nhỏ hơn ΔU"
+   ],
+   "an": true
+  },
+  "t2-b4.6-c": {
+   "id": "t2-b4.6-c",
+   "loai": "trac_nghiem",
+   "de": "(c) NH₄NO₃ phân hủy",
+   "phuong_an": [
+    "ΔH lớn hơn ΔU",
+    "ΔH gần như bằng ΔU",
+    "ΔH nhỏ hơn ΔU"
+   ],
+   "an": true
+  },
+  "t2-b4.6-d": {
+   "id": "t2-b4.6-d",
+   "loai": "trac_nghiem",
+   "de": "(d) Nước đá tan (so thật kĩ, dù chênh lệch rất nhỏ)",
+   "phuong_an": [
+    "ΔH lớn hơn ΔU",
+    "ΔH đúng bằng ΔU",
+    "ΔH nhỏ hơn ΔU"
+   ],
+   "an": true
+  },
+  "t2-b4.7-a": {
+   "id": "t2-b4.7-a",
+   "loai": "tra_loi_ngan",
+   "de": "a) Enthalpy đốt cháy, nước lỏng (ghi cả dấu)",
+   "don_vi": "kJ/mol",
+   "an": true
+  },
+  "t2-b4.7-b": {
+   "id": "t2-b4.7-b",
+   "loai": "tra_loi_ngan",
+   "de": "b) Nhiệt tỏa ra của cả lon, tính theo MJ (1 MJ = 1000 kJ)",
+   "don_vi": "MJ",
+   "an": true
+  },
+  "t2-b4.7-c": {
+   "id": "t2-b4.7-c",
+   "loai": "tra_loi_ngan",
+   "de": "c) Thể tích nước đun được",
+   "don_vi": "L",
+   "an": true
+  },
+  "t2-b4.8-t": {
+   "id": "t2-b4.8-t",
+   "loai": "tra_loi_ngan",
+   "de": "a) Nhiệt độ ngọn lửa ước lượng",
+   "don_vi": "K",
+   "an": true
+  },
+  "t2-b4.8-gt": {
+   "id": "t2-b4.8-gt",
+   "loai": "tu_luan",
+   "de": "b) Giải thích",
+   "an": true
+  },
+  "t2-b6.1-1": {
+   "id": "t2-b6.1-1",
+   "loai": "trac_nghiem",
+   "de": "(1)",
+   "phuong_an": [
+    "state function",
+    "closed system",
+    "heat",
+    "adiabatic process",
+    "specific heat capacity",
+    "standard enthalpy of formation"
+   ],
+   "an": true
+  },
+  "t2-b6.1-2": {
+   "id": "t2-b6.1-2",
+   "loai": "trac_nghiem",
+   "de": "(2)",
+   "phuong_an": [
+    "state function",
+    "closed system",
+    "heat",
+    "adiabatic process",
+    "specific heat capacity",
+    "standard enthalpy of formation"
+   ],
+   "an": true
+  },
+  "t2-b6.1-3": {
+   "id": "t2-b6.1-3",
+   "loai": "trac_nghiem",
+   "de": "(3)",
+   "phuong_an": [
+    "state function",
+    "closed system",
+    "heat",
+    "adiabatic process",
+    "specific heat capacity",
+    "standard enthalpy of formation"
+   ],
+   "an": true
+  },
+  "t2-b6.1-4": {
+   "id": "t2-b6.1-4",
+   "loai": "trac_nghiem",
+   "de": "(4)",
+   "phuong_an": [
+    "state function",
+    "closed system",
+    "heat",
+    "adiabatic process",
+    "specific heat capacity",
+    "standard enthalpy of formation"
+   ],
+   "an": true
+  },
+  "t2-b6.1-5": {
+   "id": "t2-b6.1-5",
+   "loai": "trac_nghiem",
+   "de": "(5)",
+   "phuong_an": [
+    "state function",
+    "closed system",
+    "heat",
+    "adiabatic process",
+    "specific heat capacity",
+    "standard enthalpy of formation"
+   ],
+   "an": true
+  },
+  "t2-b6.1-6": {
+   "id": "t2-b6.1-6",
+   "loai": "trac_nghiem",
+   "de": "(6)",
+   "phuong_an": [
+    "state function",
+    "closed system",
+    "heat",
+    "adiabatic process",
+    "specific heat capacity",
+    "standard enthalpy of formation"
+   ],
+   "an": true
+  },
+  "t2-b6.2-a": {
+   "id": "t2-b6.2-a",
+   "loai": "trac_nghiem",
+   "de": "a)",
+   "phuong_an": [
+    "surroundings",
+    "exothermic",
+    "constant",
+    "path",
+    "gases",
+    "internal"
+   ],
+   "an": true
+  },
+  "t2-b6.2-b": {
+   "id": "t2-b6.2-b",
+   "loai": "trac_nghiem",
+   "de": "b)",
+   "phuong_an": [
+    "surroundings",
+    "exothermic",
+    "constant",
+    "path",
+    "gases",
+    "internal"
+   ],
+   "an": true
+  },
+  "t2-b6.2-c": {
+   "id": "t2-b6.2-c",
+   "loai": "trac_nghiem",
+   "de": "c)",
+   "phuong_an": [
+    "surroundings",
+    "exothermic",
+    "constant",
+    "path",
+    "gases",
+    "internal"
+   ],
+   "an": true
+  },
+  "t2-b6.2-d": {
+   "id": "t2-b6.2-d",
+   "loai": "trac_nghiem",
+   "de": "d)",
+   "phuong_an": [
+    "surroundings",
+    "exothermic",
+    "constant",
+    "path",
+    "gases",
+    "internal"
+   ],
+   "an": true
+  },
+  "t2-b6.2-e": {
+   "id": "t2-b6.2-e",
+   "loai": "trac_nghiem",
+   "de": "e)",
+   "phuong_an": [
+    "surroundings",
+    "exothermic",
+    "constant",
+    "path",
+    "gases",
+    "internal"
+   ],
+   "an": true
+  },
+  "t2-b6.2-f": {
+   "id": "t2-b6.2-f",
+   "loai": "trac_nghiem",
+   "de": "f)",
+   "phuong_an": [
+    "surroundings",
+    "exothermic",
+    "constant",
+    "path",
+    "gases",
+    "internal"
+   ],
+   "an": true
+  },
+  "t2-b6.3-w": {
+   "id": "t2-b6.3-w",
+   "loai": "tra_loi_ngan",
+   "de": "(a) w (ghi cả dấu)",
+   "don_vi": "J",
+   "an": true
+  },
+  "t2-b6.3-du": {
+   "id": "t2-b6.3-du",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ΔU (ghi cả dấu)",
+   "don_vi": "J",
+   "an": true
+  },
+  "t2-b6.3-dh": {
+   "id": "t2-b6.3-dh",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ΔH (ghi cả dấu)",
+   "don_vi": "kJ",
+   "an": true
+  }
+ }
+}
