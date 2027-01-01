@@ -1,0 +1,458 @@
+[
+ {
+  "id": "t1-q1",
+  "tuan": 1,
+  "loai": "dung_sai",
+  "de": "Xét mô hình khí lí tưởng và thuyết động học phân tử.",
+  "y": [
+   "Mô hình khí lí tưởng bỏ qua va chạm giữa các phân tử.",
+   "Ở cùng nhiệt độ, phân tử H₂ và O₂ có cùng động năng tịnh tiến trung bình.",
+   "Trong phương trình van der Waals, lực hút làm áp suất đo được lớn hơn áp suất của khí lí tưởng.",
+   "Khí thực gần lí tưởng nhất khi áp suất thấp và nhiệt độ cao."
+  ],
+  "dap_an": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "giai_thich": [
+   "Mô hình chỉ bỏ qua kích thước và lực tương tác; va chạm đàn hồi vẫn có.",
+   "⟨ε⟩ = 3/2·kT không phụ thuộc khối lượng.",
+   "Lực hút làm áp suất nhỏ hơn, nên phải cộng an²/V².",
+   "Phân tử xa nhau, động năng lớn so với năng lượng hút."
+  ],
+  "nguon": "Quiz đọc tuần 1 – Chi ch.9"
+ },
+ {
+  "id": "t1-q2",
+  "tuan": 1,
+  "loai": "tra_loi_ngan",
+  "de": "0,300 mol O₂ và 0,200 mol N₂ trong bình 5,00 L ở 27 °C. Tính áp suất riêng phần của O₂ (atm), làm tròn 2 chữ số thập phân.",
+  "dap_an": 1.48,
+  "don_vi": "atm",
+  "sai_so_tuong_doi": 0.01,
+  "giai_thich": "p = nRT/V = 0,300 × 0,08206 × 300,15 : 5,00 = 1,48 atm.",
+  "nguon": "Quiz đọc tuần 1 – Chi ch.9"
+ },
+ {
+  "id": "t1-q3",
+  "tuan": 1,
+  "loai": "tra_loi_ngan",
+  "de": "Tính tốc độ căn quân phương của nguyên tử He (4,003 g/mol) ở 300 K (m/s), làm tròn đến hàng đơn vị.",
+  "dap_an": 1367,
+  "don_vi": "m/s",
+  "sai_so_tuong_doi": 0.005,
+  "giai_thich": "u = √(3RT/M) với M = 0,004003 kg/mol. Lỗi hay gặp: để M theo g/mol, ra 43,2.",
+  "nguon": "Quiz đọc tuần 1 – Chi ch.9"
+ },
+ {
+  "id": "t1-q4",
+  "tuan": 1,
+  "loai": "tra_loi_ngan",
+  "de": "Ở điều kiện chuẩn (25 °C, 1 bar), 1 mol khí lí tưởng chiếm bao nhiêu lít? Làm tròn 2 chữ số thập phân.",
+  "dap_an": 24.79,
+  "don_vi": "L",
+  "sai_so_tuong_doi": 0.002,
+  "giai_thich": "V = RT/p = 0,08314 × 298,15 : 1 = 24,79 L.",
+  "nguon": "Quiz đọc tuần 1 – Chi ch.9"
+ },
+ {
+  "id": "t1-q5",
+  "tuan": 1,
+  "loai": "trac_nghiem",
+  "de": "Tỉ lệ u_mp : ū : u_rms của một khí lí tưởng là",
+  "phuong_an": [
+   "1 : 1,128 : 1,225, như nhau với mọi khí và mọi nhiệt độ.",
+   "1 : 1,225 : 1,128, như nhau với mọi khí và mọi nhiệt độ.",
+   "1 : 1,128 : 1,225 nhưng thay đổi theo nhiệt độ.",
+   "1 : 1,414 : 1,732, như nhau với mọi khí và mọi nhiệt độ."
+  ],
+  "dap_an": 0,
+  "giai_thich": "√2 : √(8/π) : √3 = 1 : 1,128 : 1,225; tỉ lệ không chứa T và M.",
+  "nguon": "Quiz đọc tuần 1 – Chi ch.9"
+ },
+ {
+  "id": "t1-q6",
+  "tuan": 1,
+  "loai": "tu_luan_hoan_thanh",
+  "de": "Điều em thấy khó hiểu nhất trong chương 9 là gì?",
+  "dap_an": null,
+  "giai_thich": "Chấm hoàn thành: có trả lời là đủ điểm.",
+  "nguon": "Quiz đọc"
+ },
+ {
+  "id": "t2-q1",
+  "tuan": 2,
+  "loai": "dung_sai",
+  "de": "Xét một hệ kín trao đổi nhiệt và công với môi trường, quy ước ΔU = q + w.",
+  "y": [
+   "Khi hệ nhận nhiệt từ môi trường thì q > 0.",
+   "Khi khí trong xi lanh giãn nở đẩy pít-tông thì w > 0.",
+   "Nội năng của một lượng khí lí tưởng xác định chỉ phụ thuộc nhiệt độ.",
+   "Nhiệt q là một hàm trạng thái."
+  ],
+  "dap_an": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "giai_thich": [
+   "Quy ước: năng lượng vào hệ mang dấu dương.",
+   "Hệ sinh công nên w < 0.",
+   "Khí lí tưởng không có thế năng tương tác.",
+   "q phụ thuộc con đường."
+  ],
+  "nguon": "Quiz đọc tuần 2 – Chi ch.10"
+ },
+ {
+  "id": "t2-q2",
+  "tuan": 2,
+  "loai": "dung_sai",
+  "de": "1 mol khí lí tưởng giãn nở đẳng nhiệt ở 25 °C từ 10 L lên 20 L.",
+  "y": [
+   "Nội năng của khí không đổi.",
+   "Nếu khí giãn vào chân không thì khí không sinh công.",
+   "Nếu khí giãn chống lại áp suất ngoài không đổi 1 atm thì khí nhận nhiệt từ môi trường.",
+   "Nhiệt khí nhận được như nhau với mọi cách giãn nở, miễn trạng thái đầu và cuối như nhau."
+  ],
+  "dap_an": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "giai_thich": [
+   "Đẳng nhiệt, khí lí tưởng: ΔU = 0.",
+   "p_ngoài = 0 nên w = 0.",
+   "ΔU = 0, w < 0 nên q = −w > 0.",
+   "q là hàm quá trình."
+  ],
+  "nguon": "Quiz đọc tuần 2 – Chi ch.10"
+ },
+ {
+  "id": "t2-q3",
+  "tuan": 2,
+  "loai": "tra_loi_ngan",
+  "de": "Một hệ nhận 250 J nhiệt và sinh ra 400 J công. Tính ΔU của hệ (J).",
+  "dap_an": -150,
+  "don_vi": "J",
+  "sai_so_tuong_doi": 0,
+  "giai_thich": "ΔU = q + w = 250 + (−400) = −150 J.",
+  "nguon": "Quiz đọc tuần 2 – Chi ch.10"
+ },
+ {
+  "id": "t2-q4",
+  "tuan": 2,
+  "loai": "tra_loi_ngan",
+  "de": "Đốt cháy 1 mol CH₄ trong bom nhiệt lượng kế ở 25 °C, ΔU = −887,8 kJ (nước lỏng). Tính ΔH (kJ), làm tròn 1 chữ số thập phân.",
+  "dap_an": -892.8,
+  "don_vi": "kJ",
+  "sai_so_tuong_doi": 0.0005,
+  "giai_thich": "CH₄ + 2O₂ → CO₂ + 2H₂O(l): Δn_khí = 1 − 3 = −2. ΔH = −887,8 + (−2)(8,314 × 298,15 × 10⁻³) = −892,8 kJ.",
+  "nguon": "Quiz đọc tuần 2 – Chi ch.10"
+ },
+ {
+  "id": "t2-q5",
+  "tuan": 2,
+  "loai": "dung_sai",
+  "de": "Cho ΔfH° (kJ/mol): CO₂(g) −393,5; H₂O(l) −285,8; C₂H₅OH(l) −277,7.",
+  "y": [
+   "ΔfH° của O₂(g) bằng 0.",
+   "Enthalpy đốt cháy chuẩn của ethanol lỏng bằng −1366,7 kJ/mol.",
+   "Nếu nước tạo thành ở thể hơi thì nhiệt tỏa ra khi đốt ethanol lớn hơn.",
+   "Định luật Hess đúng vì enthalpy là hàm trạng thái."
+  ],
+  "dap_an": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "giai_thich": [
+   "Đơn chất bền ở trạng thái chuẩn.",
+   "2(−393,5) + 3(−285,8) − (−277,7).",
+   "Nước hơi còn giữ nhiệt hóa hơi nên tỏa ít hơn.",
+   "Đúng."
+  ],
+  "nguon": "Quiz đọc tuần 2 – Chi ch.10"
+ },
+ {
+  "id": "t2-q6",
+  "tuan": 2,
+  "loai": "trac_nghiem",
+  "de": "Năng lượng liên kết trung bình cho phép ước lượng ΔH của phản ứng. Ước lượng này chính xác nhất khi",
+  "phuong_an": [
+   "mọi chất phản ứng và sản phẩm đều ở thể khí.",
+   "phản ứng xảy ra trong dung dịch nước.",
+   "sản phẩm có nhiều liên kết đôi liên hợp.",
+   "phản ứng có chất rắn tham gia."
+  ],
+  "dap_an": 0,
+  "giai_thich": "Năng lượng liên kết chỉ định nghĩa cho pha khí.",
+  "nguon": "Quiz đọc tuần 2 – Chi ch.10"
+ },
+ {
+  "id": "t2-q7",
+  "tuan": 2,
+  "loai": "tu_luan_hoan_thanh",
+  "de": "Điều em thấy khó hiểu nhất trong chương 10 là gì?",
+  "dap_an": null,
+  "giai_thich": "Chấm hoàn thành: có trả lời là đủ điểm.",
+  "nguon": "Quiz đọc"
+ },
+ {
+  "id": "t3-q1",
+  "tuan": 3,
+  "loai": "dung_sai",
+  "de": "Về entropy và Nguyên lí II.",
+  "y": [
+   "Trong một hệ cô lập, quá trình tự phát luôn làm entropy của hệ tăng.",
+   "Entropy của một hệ không cô lập không bao giờ giảm.",
+   "Entropy là hàm trạng thái.",
+   "Theo tiên đề Planck, entropy của một tinh thể hoàn hảo ở 0 K bằng 0."
+  ],
+  "dap_an": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "giai_thich": [
+   "Đúng.",
+   "Hệ không cô lập có thể giảm entropy nếu môi trường tăng nhiều hơn (ví dụ nước đông đặc).",
+   "Đúng.",
+   "Đúng."
+  ],
+  "nguon": "Quiz đọc tuần 3 – Chi ch.11"
+ },
+ {
+  "id": "t3-q2",
+  "tuan": 3,
+  "loai": "dung_sai",
+  "de": "Một động cơ Carnot làm việc giữa nguồn nóng 500 K và nguồn lạnh 300 K.",
+  "y": [
+   "Hiệu suất của động cơ là 40%.",
+   "Nếu thay khí lí tưởng bằng hơi nước làm tác nhân thì hiệu suất thay đổi.",
+   "Nếu tăng nhiệt độ nguồn nóng lên 600 K thì hiệu suất là 50%.",
+   "Nếu loại bỏ hoàn toàn ma sát thì hiệu suất có thể đạt 100%."
+  ],
+  "dap_an": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "giai_thich": [
+   "1 − 300/500.",
+   "Hiệu suất Carnot không phụ thuộc tác nhân.",
+   "1 − 300/600.",
+   "Giới hạn 1 − T_l/T_n là của tự nhiên."
+  ],
+  "nguon": "Quiz đọc tuần 3 – Chi ch.11"
+ },
+ {
+  "id": "t3-q3",
+  "tuan": 3,
+  "loai": "tra_loi_ngan",
+  "de": "Tính ΔS (J/K) khi 1,00 mol khí lí tưởng giãn nở đẳng nhiệt từ 10,0 L lên 40,0 L, làm tròn 1 chữ số thập phân.",
+  "dap_an": 11.5,
+  "don_vi": "J/K",
+  "sai_so_tuong_doi": 0.005,
+  "giai_thich": "ΔS = nR·ln(V₂/V₁) = 8,314 × ln 4 = 11,5 J/K.",
+  "nguon": "Quiz đọc tuần 3 – Chi ch.11"
+ },
+ {
+  "id": "t3-q4",
+  "tuan": 3,
+  "loai": "tra_loi_ngan",
+  "de": "Nhiệt nóng chảy của nước đá ở 0 °C là 6,01 kJ/mol. Tính ΔS (J/K) khi 1,00 mol nước đá nóng chảy ở 0 °C, làm tròn 1 chữ số thập phân.",
+  "dap_an": 22,
+  "don_vi": "J/K",
+  "sai_so_tuong_doi": 0.005,
+  "giai_thich": "ΔS = q_tn/T = 6010 : 273,15 = 22,0 J/K.",
+  "nguon": "Quiz đọc tuần 3 – Chi ch.11"
+ },
+ {
+  "id": "t3-q5",
+  "tuan": 3,
+  "loai": "dung_sai",
+  "de": "Phản ứng CaCO₃(s) → CaO(s) + CO₂(g) có ΔH° = +178,3 kJ, ΔS° = +160,5 J/K (coi không đổi theo nhiệt độ).",
+  "y": [
+   "Ở 25 °C, phản ứng không tự xảy ra ở điều kiện chuẩn.",
+   "Trên khoảng 1110 K, phản ứng tự xảy ra ở điều kiện chuẩn.",
+   "Ở nhiệt độ mà ΔG° < 0, phản ứng xảy ra nhanh.",
+   "Entropy của hệ tăng chủ yếu vì tạo ra khí."
+  ],
+  "dap_an": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "giai_thich": [
+   "ΔG° = 178,3 − 298 × 0,1605 = +130 kJ.",
+   "T = 178 300 : 160,5 ≈ 1110 K.",
+   "ΔG chỉ nói phản ứng được phép, không nói tốc độ.",
+   "Đúng."
+  ],
+  "nguon": "Quiz đọc tuần 3 – Chi ch.11"
+ },
+ {
+  "id": "t3-q6",
+  "tuan": 3,
+  "loai": "trac_nghiem",
+  "de": "Trong hệ thức Boltzmann S = k ln W, đại lượng W là",
+  "phuong_an": [
+   "số vi trạng thái ứng với cùng một trạng thái vĩ mô của hệ.",
+   "số phân tử có trong hệ ở trạng thái đang xét.",
+   "xác suất để hệ tồn tại ở trạng thái vĩ mô đó.",
+   "công mà hệ có thể sinh ra trong quá trình thuận nghịch."
+  ],
+  "dap_an": 0,
+  "giai_thich": "Định nghĩa của Boltzmann.",
+  "nguon": "Quiz đọc tuần 3 – Chi ch.11"
+ },
+ {
+  "id": "t3-q7",
+  "tuan": 3,
+  "loai": "tu_luan_hoan_thanh",
+  "de": "Điều em thấy khó hiểu nhất trong chương 11 là gì?",
+  "dap_an": null,
+  "giai_thich": "Chấm hoàn thành: có trả lời là đủ điểm.",
+  "nguon": "Quiz đọc"
+ },
+ {
+  "id": "t4-q1",
+  "tuan": 4,
+  "loai": "dung_sai",
+  "de": "Cho phản ứng 2N₂O₅ → 4NO₂ + O₂.",
+  "y": [
+   "Tốc độ tạo thành NO₂ gấp 4 lần tốc độ tạo thành O₂.",
+   "Tốc độ phản ứng bằng −d[N₂O₅]/dt.",
+   "Vì hệ số của N₂O₅ là 2, phản ứng chắc chắn là bậc hai đối với N₂O₅.",
+   "Tốc độ phản ứng có đơn vị mol·L⁻¹·s⁻¹."
+  ],
+  "dap_an": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "giai_thich": [
+   "Hệ số 4 và 1.",
+   "v = −½·d[N₂O₅]/dt.",
+   "Thực nghiệm cho bậc một.",
+   "Đúng."
+  ],
+  "nguon": "Quiz đọc tuần 4 – Vũ Đăng Độ, chương động hóa học"
+ },
+ {
+  "id": "t4-q2",
+  "tuan": 4,
+  "loai": "dung_sai",
+  "de": "Phản ứng 2NO + 2H₂ → N₂ + 2H₂O có phương trình tốc độ v = k[NO]²[H₂].",
+  "y": [
+   "Bậc chung của phản ứng là 3.",
+   "Phản ứng xảy ra bằng va chạm đồng thời của 4 phân tử.",
+   "Bậc đối với H₂ khác hệ số tỉ lượng của H₂.",
+   "Nếu tăng nồng độ NO lên gấp đôi, giữ nguyên H₂, tốc độ tăng gấp 4 lần."
+  ],
+  "dap_an": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "giai_thich": [
+   "2 + 1.",
+   "Phản ứng đi qua nhiều giai đoạn sơ cấp.",
+   "Hệ số 2, bậc 1.",
+   "2² = 4."
+  ],
+  "nguon": "Quiz đọc tuần 4 – Vũ Đăng Độ, chương động hóa học"
+ },
+ {
+  "id": "t4-q3",
+  "tuan": 4,
+  "loai": "tra_loi_ngan",
+  "de": "Một phản ứng bậc một có chu kì bán hủy 20,0 phút. Sau bao nhiêu phút thì còn lại 12,5% chất đầu?",
+  "dap_an": 60,
+  "don_vi": "phút",
+  "sai_so_tuong_doi": 0.005,
+  "giai_thich": "12,5% = (1/2)³: 3 chu kì bán hủy.",
+  "nguon": "Quiz đọc tuần 4 – Vũ Đăng Độ, chương động hóa học"
+ },
+ {
+  "id": "t4-q4",
+  "tuan": 4,
+  "loai": "tra_loi_ngan",
+  "de": "Phản ứng bậc hai 2A → sản phẩm, v = k[A]², k = 0,50 L·mol⁻¹·s⁻¹, [A]₀ = 0,20 mol/L. Tính thời gian (s) để [A] còn 0,10 mol/L (dùng 1/[A] − 1/[A]₀ = kt).",
+  "dap_an": 10,
+  "don_vi": "s",
+  "sai_so_tuong_doi": 0.005,
+  "giai_thich": "1/0,10 − 1/0,20 = 5,0 = 0,50·t.",
+  "nguon": "Quiz đọc tuần 4 – Vũ Đăng Độ, chương động hóa học"
+ },
+ {
+  "id": "t4-q5",
+  "tuan": 4,
+  "loai": "tra_loi_ngan",
+  "de": "Hằng số tốc độ tăng gấp đôi khi nhiệt độ tăng từ 300 K lên 310 K. Tính năng lượng hoạt hóa (kJ/mol), làm tròn 1 chữ số thập phân.",
+  "dap_an": 53.6,
+  "don_vi": "kJ/mol",
+  "sai_so_tuong_doi": 0.005,
+  "giai_thich": "E_a = R·ln 2 : (1/300 − 1/310) = 5,36 × 10⁴ J/mol.",
+  "nguon": "Quiz đọc tuần 4 – Vũ Đăng Độ, chương động hóa học"
+ },
+ {
+  "id": "t4-q6",
+  "tuan": 4,
+  "loai": "dung_sai",
+  "de": "Về chất xúc tác.",
+  "y": [
+   "Chất xúc tác không làm thay đổi hằng số cân bằng của phản ứng.",
+   "Chất xúc tác làm tăng tốc độ phản ứng thuận và nghịch với cùng một tỉ lệ.",
+   "Chất xúc tác có thể làm một phản ứng có ΔG > 0 trở thành tự xảy ra.",
+   "Với cùng chất đầu CO + H₂O, các chất xúc tác khác nhau có thể cho các sản phẩm khác nhau."
+  ],
+  "dap_an": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "giai_thich": [
+   "Xúc tác không đổi ΔG°.",
+   "Giảm cùng E_a cho hai chiều.",
+   "Xúc tác không đổi ΔG.",
+   "Tính chọn lọc của xúc tác."
+  ],
+  "nguon": "Quiz đọc tuần 4 – Vũ Đăng Độ, chương động hóa học"
+ },
+ {
+  "id": "t4-q7",
+  "tuan": 4,
+  "loai": "trac_nghiem",
+  "de": "Theo phương trình Michaelis–Menten, khi nồng độ chất nền [S]₀ rất lớn so với K_M thì",
+  "phuong_an": [
+   "tốc độ gần như không phụ thuộc [S]₀ và tiến tới k₃[E]₀.",
+   "tốc độ tỉ lệ thuận với [S]₀ và không phụ thuộc [E]₀.",
+   "tốc độ tỉ lệ nghịch với [S]₀ vì enzyme bị ức chế.",
+   "tốc độ bằng 0 vì toàn bộ enzyme đã bị tiêu thụ hết."
+  ],
+  "dap_an": 0,
+  "giai_thich": "Enzyme bão hòa: v → v_max, bậc 0 theo chất nền.",
+  "nguon": "Quiz đọc tuần 4 – Vũ Đăng Độ, chương động hóa học"
+ },
+ {
+  "id": "t4-q8",
+  "tuan": 4,
+  "loai": "tu_luan_hoan_thanh",
+  "de": "Điều em thấy khó hiểu nhất trong phần đã đọc là gì?",
+  "dap_an": null,
+  "giai_thich": "Chấm hoàn thành: có trả lời là đủ điểm.",
+  "nguon": "Quiz đọc"
+ }
+]
