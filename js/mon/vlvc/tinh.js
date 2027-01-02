@@ -35,3 +35,26 @@ export function chiaPha(d) {
   const det = a.C * b.S - b.C * a.S, x = (C1 * b.S - b.C * S1) / det, y = (a.C * S1 - C1 * a.S) / det;
   return { C3S: x * 100, C2S: y * 100, C3A: z * 100, trong: x >= -1e-9 && y >= -1e-9 && z >= -1e-9 };
 }
+
+// ---------- Perovskite (buổi 11). Bán kính hiệu dụng Shannon (pm): A ở số phối trí 12, B ở số phối trí 6; cation hữu cơ theo Kieslich và cộng sự. [điện tích, bán kính] ----------
+export const ION = {
+  A: { 'Ca²⁺': [2, 134], 'Sr²⁺': [2, 144], 'Pb²⁺': [2, 149], 'Ba²⁺': [2, 161], 'La³⁺': [3, 136], 'K⁺': [1, 164], 'Cs⁺': [1, 188], 'CH₃NH₃⁺': [1, 217], 'CH(NH₂)₂⁺': [1, 253] },
+  B: { 'Ti⁴⁺': [4, 60.5], 'Zr⁴⁺': [4, 72], 'Fe³⁺': [3, 64.5], 'Mg²⁺': [2, 72], 'Pb²⁺': [2, 119] },
+  X: { 'O²⁻': [-2, 140], 'F⁻': [-1, 133], 'Cl⁻': [-1, 181], 'Br⁻': [-1, 196], 'I⁻': [-1, 220] },
+};
+export const dungNap = (a, b, x) => (a + x) / (Math.SQRT2 * (b + x));
+export const heSoTau = (n, a, b, x) => a > b ? x / b - n * (n - (a / b) / Math.log(a / b)) : NaN;
+export const kubelkaMunk = R => (1 - R) ** 2 / (2 * R);
+export const nguocKM = F => 1 + F - Math.sqrt(F * F + 2 * F);
+// Đường thẳng bình phương tối thiểu qua các điểm [x, y]; giao với đường nền y = nen
+export function khopThang(ds, nen = 0) {
+  const n = ds.length; if (n < 2) return null;
+  const mx = ds.reduce((s, p) => s + p[0], 0) / n, my = ds.reduce((s, p) => s + p[1], 0) / n;
+  const xx = ds.reduce((s, p) => s + (p[0] - mx) ** 2, 0), xy = ds.reduce((s, p) => s + (p[0] - mx) * (p[1] - my), 0), yy = ds.reduce((s, p) => s + (p[1] - my) ** 2, 0);
+  const m = xy / xx, c = my - m * mx; return { m, c, r2: yy ? xy * xy / (xx * yy) : 1, cat: (nen - c) / m };
+}
+// Mẫu mô phỏng: (F·hν)ⁿ = B(hν − Eg), chân bờ làm tròn. nen (eV) nâng cả đường Tauc lên B·nen, nên ngoại suy xuống trục hoành sẽ thấp hơn Eg đúng nen. Trả các điểm [hν, R].
+export const MAU_TAUC = { P: { ten: 'Mẫu 1 (cam, trực tiếp)', n: 2, Eg: 2.34, B: 400, x: [2.1, 2.7] }, Q: { ten: 'Mẫu 2 (trắng, gián tiếp)', n: .5, Eg: 3.25, B: 5, x: [3, 3.8] }, S: { ten: 'Mẫu 3 (đen, trực tiếp)', n: 2, Eg: 1.6, B: 300, x: [1.4, 1.95] } };
+export function phoMau({ n, Eg, B, x }, nen = 0, so = 61) {
+  const w = .006; return Array.from({ length: so }, (_, i) => { const e = x[0] + (x[1] - x[0]) * i / (so - 1), u = w * Math.log(1 + Math.exp((e - Eg) / w)); return [e, nguocKM((B * (u + nen)) ** (1 / n) / e + 1e-4)]; });
+}

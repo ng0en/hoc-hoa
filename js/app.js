@@ -10,7 +10,7 @@ import { quizNhanBai, quizCongBo, quizHetHan, daMoDapAn } from './cai-dat.js';
 
 export const TEN_WEB = 'Hoá học ĐHSP';
 const chinh = document.getElementById('chinh'), dau = document.getElementById('dau'), chan = document.getElementById('chan');
-let kho, sauKhiGan = [];
+let kho, sauKhiGan = [], huyTheoDoi = null;
 const M = () => kho.mon();                                   // học phần của lớp đang xem
 const dv = () => M()?.donVi || 'Tuần', dvt = () => dv().toLowerCase();
 const buoi = t => M()?.buoi.find(b => b.so === +t);
@@ -159,8 +159,24 @@ function veBai(b, da, c) {
   return h('article', { class: 'bai', id: b.id },
     h('div', { class: 'bai-dau' }, h('h3', {}, b.tl ? `Thảo luận ${b.ma}` : `Bài ${b.ma}`, b.ten ? ['. ', tho(b.ten)] : null), b.muc && h('span', { class: 'muc-do' }, `mức ${b.muc}`)),
     tho(b.html), !b.tl && !b.cau && h('div', { class: 'hang' }, nut('xong', 'Đã làm'), nut('chua', 'Chưa chắc')),
-    da?.html?.[b.id] ? h('details', {}, h('summary', {}, b.tl ? 'Xem gợi ý' : 'Xem lời giải'), tho(da.html[b.id]))
+    b.kin ? h('div', { 'data-mo-loi': b.id }) : da?.html?.[b.id] ? h('details', {}, h('summary', {}, 'Xem lời giải'), tho(da.html[b.id]))
       : h('p', { class: 'khoa' }, c.dapAn === 'mo_theo_lich' && c.dapAnTu && !daMoDapAn(c) ? `Đáp án mở lúc ${ngayGio(c.dapAnTu)}.` : 'Đáp án mở khi giảng viên cho phép.'));
+}
+// Lời giải câu đào sâu, thảo luận: sinh viên thấy ngay khi giảng viên mở, không cần tải lại trang.
+// Trang của giảng viên cũng không tự hiện lời giải, vì trang này thường đang được chiếu.
+function ganMoLoi(goc, t) {
+  if (!goc.querySelector('[data-mo-loi]')) return () => {};
+  const gv = kho.trangThai().laGV; let mo = {}, kin = null;
+  const ve = () => goc.querySelectorAll('[data-mo-loi]').forEach(o => {
+    const id = o.dataset.moLoi, html = mo[id], tt = `${!!html}${!!kin}`; if (o.dataset.tt === tt) return; o.dataset.tt = tt; o.className = 'mo-loi';
+    const bao = h('span', { class: 'loi', role: 'alert' }), dat = x => async e => { e.target.disabled = true; bao.textContent = ''; try { await kho.datMoCau(t, id, x); mo = { ...mo }; if (x) mo[id] = x; else delete mo[id]; ve(); } catch (er) { console.error(er); e.target.disabled = false; bao.textContent = 'Chưa lưu được. Kiểm tra mạng rồi bấm lại.'; } };
+    const nut = (x, f, lop) => h('button', { type: 'button', class: 'nut be ' + lop, onclick: f }, x);
+    o.replaceChildren(...[html ? h('details', { open: true }, h('summary', {}, 'Lời giải'), tho(html)) : !gv && h('p', { class: 'khoa' }, 'Lời giải được mở trong buổi học.'),
+      gv && h('div', { class: 'hang' }, html ? nut('Đóng lại với lớp', dat(null), 'phu') : kin?.[id] ? nut('Mở lời giải cho lớp', dat(kin[id]), '') : h('span', { class: 'mo nho' }, kin ? 'Chưa có lời giải câu này. Nạp lại file đáp án ở trang Giảng viên.' : 'Đang tải…'), bao)].filter(Boolean));
+  });
+  huyTheoDoi?.(); huyTheoDoi = kho.theoDoiMoCau(t, d => { mo = d; ve(); });
+  if (gv) kho.cauKin(t).then(d => { kin = d; ve(); }, e => { console.error(e); kin = {}; ve(); });
+  ve(); return ve;
 }
 async function trangDoc(t, p) {
   if (!buoi(t)?.coLiThuyet) return h('div', {}, h('h1', {}, `${dv()} ${t}`), h('p', {}, 'Bài này đang được soạn.'), h('a', { class: 'nut', href: '#/mon' }, 'Về trang môn học'));
@@ -179,13 +195,13 @@ async function trangDoc(t, p) {
   const tongKet = () => { if (!cauAn.length) return null; const r = chamBaiTap(cauAn, daMo ? da?.khoa : null, kho.sv().lam[t]?.tl);
     return h('div', { class: 'bao' }, h('p', {}, daMo ? `Đáp án đã mở, bài làm đã khoá. Em đã làm ${r.daLam}/${r.tong} câu${r.toiDa ? `; phần chấm máy: ${so(r.diem ?? 0)}/${r.toiDa} điểm` : ''}.`
       : `Bài tập làm ngay trên web: câu trả lời tự lưu, sửa được cho tới khi giảng viên mở đáp án. Em đã làm ${r.daLam}/${r.tong} câu.`)); };
-  let than;
+  let than, veLoi = () => {};
   if (baiTap) {
     const bai = tatCaBai.filter(b => !b.tl), khung = h('div', { 'aria-live': 'polite' }), coMuc = bai.some(b => b.muc);
     const loc = h('select', { onchange: () => ve() }, [['', 'Mọi bài'], ...(coMuc ? [['1', 'Mức 1: áp dụng trực tiếp'], ['2', 'Mức 2: kết hợp hai bước'], ['3', 'Mức 3: bài toán thực tế'], ['4', 'Mức 4: nâng cao']] : []),
       ...(bai.some(b => !b.cau) ? [['chua', 'Bài đánh dấu chưa chắc'], ['moi', 'Bài chưa đánh dấu']] : [])].map(([v, x]) => h('option', { value: v }, x)));
     const ve = () => { const tt = kho.sv().bai, v = loc.value, r = bai.filter(b => !v || (v === 'chua' ? tt[b.id] === 'chua' : v === 'moi' ? !b.cau && !tt[b.id] : b.muc === +v));
-      khung.replaceChildren(h('p', { class: 'mo nho' }, `${r.length} bài`), ...r.map(b => veBai(b, da, cd[t]))); ganCau(khung, t, nd, daMo ? da?.khoa : null, trangThaiLuu); ganCongCu(khung); };
+      khung.replaceChildren(h('p', { class: 'mo nho' }, `${r.length} bài`), ...r.map(b => veBai(b, da, cd[t]))); ganCau(khung, t, nd, daMo ? da?.khoa : null, trangThaiLuu); ganCongCu(khung); veLoi(); };
     ve(); than = [h('h1', {}, `Bài tập ${dvt()} ${t}`), tongKet(), h('label', { class: 'hang', style: 'font-family:var(--ui)' }, 'Hiện ', loc), khung, luuBao];
   } else if (!ph.so) than = [h('h1', {}, nd.tieuDe), tho(nd.moDau)];
   else than = [h('h1', {}, nhan(ph)), ph.muc.some(m => (m.bai || []).some(b => b.cau)) ? tongKet() : null, ph.muc.map(m => {
@@ -199,6 +215,7 @@ async function trangDoc(t, p) {
   const trang = h('div', { class: 'doc-luoi' }, h('nav', { class: 'muc-luc', 'aria-label': 'Mục lục' }, ml), h('div', { class: 'noi-dung' }, than,
     !baiTap && h('div', { class: 'truoc-sau' }, tr ? h('a', { class: 'nut phu', href: duong(tr) }, '← Phần trước') : h('span'), s ? h('a', { class: 'nut', href: duong(s) }, 'Phần sau →') : buoi(t).soCau ? h('a', { class: 'nut', href: `#/quiz/${t}` }, 'Làm quiz') : h('a', { class: 'nut', href: '#/mon' }, 'Về trang môn học'))));
   if (!baiTap) { ganCau(trang, t, nd, daMo ? da?.khoa : null, trangThaiLuu); sauKhiGan.push(() => ganCongCu(trang)); }
+  sauKhiGan.push(() => { if (trang.isConnected) veLoi = ganMoLoi(trang, t); });
   return trang;
 }
 
@@ -281,7 +298,7 @@ async function trangOn(che) {
 let luot = 0;
 async function dinhTuyen() {
   const l = ++luot, [, a, b, c] = location.hash.split('/');
-  delete chinh.dataset.tuan; sauKhiGan = [];
+  delete chinh.dataset.tuan; sauKhiGan = []; huyTheoDoi?.(); huyTheoDoi = null;
   let ra;
   try {
     const t = +b, loai = kho.trangThai().loai, laGV = kho.trangThai().laGV, ve = () => veDau({ mon: 'mon', tuan: 'mon', quiz: 'mon', 'on-tap': 'on', 'giang-vien': 'gv', 'diem-danh': 'dd' }[a] || (a ? '' : 'nha'));

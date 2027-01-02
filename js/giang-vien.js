@@ -143,7 +143,7 @@ function nhap(kho, veLai) {
     h('label', {}, 'Đáp án bài tập (các file trong rieng/dap-an/, chọn được nhiều file)', h('input', { type: 'file', accept: '.json', multiple: true, onchange: xuLi(async x => {
       const m = x.name.match(/^dap-an-([a-z0-9]+)-([1-9]\d?)\.json$/); if (!m) throw new Error('tên file phải có dạng dap-an-<môn>-<buổi>.json');
       const d = JSON.parse(await x.text());
-      if (!d.html || !d.khoa || ![...Object.keys(d.html), ...Object.keys(d.khoa)].every(k => k.startsWith(`t${m[2]}-`))) throw new Error('nội dung file không đúng');
-      const n = await kho.napDapAn(m[1], m[2], d); dong(`Đáp án ${m[1]} buổi ${m[2]}: ${Object.keys(d.html).length} lời giải, ${Object.keys(d.khoa).length} đáp án chấm máy, ${n ? `đã chép vào ${n} lớp` : 'sẽ tự chép khi bạn nhập lớp'}.`);
+      if (!d.html || !d.khoa || ![...Object.keys(d.html), ...Object.keys(d.khoa), ...Object.keys(d.moRong || {})].every(k => k.startsWith(`t${m[2]}-`))) throw new Error('nội dung file không đúng');
+      const n = await kho.napDapAn(m[1], m[2], d); dong(`Đáp án ${m[1]} buổi ${m[2]}: ${Object.keys(d.html).length} lời giải, ${Object.keys(d.khoa).length} đáp án chấm máy, ${Object.keys(d.moRong || {}).length} câu mở trong buổi học, ${n ? `đã chép vào ${n} lớp` : 'sẽ tự chép khi bạn nhập lớp'}.`);
     }) }))), bao, h('button', { type: 'button', class: 'nut phu', onclick: veLai }, 'Tải lại trang này'));
 }

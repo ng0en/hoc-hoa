@@ -75,4 +75,7 @@ function heSoNen(o) {
   o.append(cv, h('div', { class: 'mp-dk' }, K.e, T.e), sr); theoCo(cv, ve); ve();
 }
 const CO = { 'hop-khi': hopKhi, maxwell, 'he-so-nen': heSoNen };
-export const ganMoPhong = goc => goc.querySelectorAll('[data-mo-phong]').forEach(o => CO[o.dataset.moPhong]?.(o));
+// Mô phỏng thêm tháng 1/2027: tên "<nhóm>-<tên>", mỗi nhóm một file, chỉ tải khi bài có dùng.
+export const NHOM = { khi: () => import('./mp-khi.js'), nhiet: () => import('./mp-nhiet.js'), ent: () => import('./mp-entropy.js'), dh: () => import('./mp-dong-hoc.js') };
+async function ganMoi(o) { const [nhom] = o.dataset.moPhong.split('-'), ten = o.dataset.moPhong.slice(nhom.length + 1), d = h('div', { class: 'pho-do' }); o.replaceChildren(d); try { await (await NHOM[nhom]()).MP[ten](d); } catch (e) { console.error(e); d.textContent = 'Chưa dựng được mô phỏng.'; } }
+export const ganMoPhong = goc => goc.querySelectorAll('[data-mo-phong]').forEach(o => (CO[o.dataset.moPhong] || ganMoi)(o));

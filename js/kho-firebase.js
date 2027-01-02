@@ -50,7 +50,7 @@ async function napNguoi(u) {
 }
 function nhanDanhMuc(ds) {
   const m = new Map();
-  for (const { caiDat, ...x } of ds) { if (!m.has(x.nam)) m.set(x.nam, []); m.get(x.nam).push(x); }
+  for (const { caiDat, moCau, ...x } of ds) { if (!m.has(x.nam)) m.set(x.nam, []); m.get(x.nam).push(x); }
   dm = [...m].sort((a, b) => b[0].localeCompare(a[0])).map(([nam, l]) => ({ nam, lop: l.sort((a, b) => a.id.localeCompare(b.id)) }));
 }
 export const khoiDong = doiNguoi => new Promise((xong, hong) => {
@@ -102,6 +102,12 @@ export async function dapAn(t) {
   if (tt.loai !== 'gv' && !daMoDapAn((await caiDat())[t])) return null;
   try { const d = await docHoacNull(doc(db, 'lop', L(), 'dapAn', String(t))); return d ? { html: d.html || {}, khoa: d.khoa || {} } : null; } catch (e) { if (biChan(e)) return null; throw e; }
 }
+
+// Câu đào sâu, thảo luận: lời giải gốc nằm ở dapAnGoc (chỉ giảng viên đọc được). Khi giảng viên mở một câu, lời giải của riêng câu đó
+// được chép vào tài liệu lớp, nơi sinh viên của học phần đọc được; đóng lại thì xoá khỏi đó.
+export async function cauKin(t) { return tt.loai === 'gv' ? (await docHoacNull(doc(db, 'dapAnGoc', `${monNay.id}_${t}_cau`)))?.moRong || {} : {}; }
+export const datMoCau = (t, id, html) => setDoc(doc(db, 'lop', L()), { moCau: { [t]: { [id]: html || deleteField() } } }, { merge: true });
+export const theoDoiMoCau = (t, bao) => lop ? onSnapshot(doc(db, 'lop', tt.loai === 'sv' ? lopTheo() : L()), s => bao(s.data()?.moCau?.[t] || {}), console.error) : () => {};
 
 // ---------- Dữ liệu của sinh viên ----------
 const khoaNhap = () => `hh:nhap:${tt.mssv}:${L()}`;
@@ -165,21 +171,21 @@ export async function nhapLop(l) {
   const x = `${l.namHoc}_${l.id}`, r = doc(db, 'lop', x), b = writeBatch(db);
   const [cu, svCu, goc] = await Promise.all([docHoacNull(r), getDocs(collection(r, 'sv')), getDocs(collection(db, 'dapAnGoc'))]);
   const { sv: ds, namHoc, ...meta } = l, co = new Set(ds.map(s => khoaMSSV(s.mssv))), m = await monCuaLop(meta);
-  b.set(r, { ...meta, nam: namHoc, siSo: ds.length, caiDat: cu?.caiDat || themMs(caiDatMacDinh(m ? dsBuoi(m) : [1])) });
+  b.set(r, { ...meta, nam: namHoc, siSo: ds.length, caiDat: cu?.caiDat || themMs(caiDatMacDinh(m ? dsBuoi(m) : [1])), moCau: cu?.moCau || {} });
   ds.forEach((s, i) => { const m = khoaMSSV(s.mssv); b.set(doc(r, 'sv', m), { ...s, stt: i + 1 }, { merge: true });
     b.set(doc(db, 'ghep', m), { ngaySinh: s.ngaySinh, ten: `${s.ho} ${s.ten}`, lop: arrayUnion(x) }, { merge: true }); });
   const nghi = svCu.docs.filter(s => !co.has(s.id));
   for (const s of nghi) { b.update(s.ref, { nghi: true }); b.set(doc(db, 'ghep', s.id), { lop: arrayRemove(x) }, { merge: true }); }
-  for (const g of goc.docs) if (m && g.id.startsWith(m.id + '_')) b.set(doc(r, 'dapAn', g.id.slice(m.id.length + 1)), g.data());
+  for (const g of goc.docs) if (m && g.id.startsWith(m.id + '_') && !g.id.endsWith('_cau')) b.set(doc(r, 'dapAn', g.id.slice(m.id.length + 1)), g.data());
   await b.commit();
   nhanDanhMuc((await getDocs(collection(db, 'lop'))).docs.map(s => s.data()));
   await chonLop(namHoc, l.id);
   return { so: ds.length, nghi: nghi.length, moi: !cu };
 }
 // Đáp án nạp một lần, chép vào mọi lớp; mỗi lớp mở theo cài đặt riêng.
-export async function napDapAn(idMon, t, { html, khoa }) {
+export async function napDapAn(idMon, t, { html, khoa, moRong = {} }) {
   const ma = (await cacMon()).find(x => x.id === idMon)?.ma; if (!ma) throw new Error('không có học phần ' + idMon);
-  const b = writeBatch(db); b.set(doc(db, 'dapAnGoc', `${idMon}_${t}`), { html, khoa });
+  const b = writeBatch(db); b.set(doc(db, 'dapAnGoc', `${idMon}_${t}`), { html, khoa }); b.set(doc(db, 'dapAnGoc', `${idMon}_${t}_cau`), { moRong });
   const lops = (await getDocs(collection(db, 'lop'))).docs.filter(l => String(l.data().hocPhan).includes(ma));
   for (const l of lops) b.set(doc(l.ref, 'dapAn', String(t)), { html, khoa });
   await b.commit(); return lops.length;

@@ -20,10 +20,10 @@ function mayHeSo(cho) {
     if (b.tong > 100) canh.push('Tổng bốn khoáng vượt 100%: xem lại số liệu.');
     ra.replaceChildren(
       h('div', { class: 'bang' }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Hệ số'), h('th', {}, 'Giá trị'), h('th', {}, 'Khoảng thường gặp'))), h('tbody', {},
-        dong('KH', so(k.KH, 3), '0,85–0,95'), dong('LSF', so(k.LSF, 3)), dong('Môđun silic n', so(k.n, 2), '2–3'), dong('Môđun alumin p', so(k.p, 2), '1–3'), dong('Pha lỏng ở 1450 °C', so(k.L1450, 1) + '%')))),
+        dong('KH', so(k.KH, 3), '0,85–0,95'), dong('LSF', so(k.LSF, 3)), dong('Môđun silica n', so(k.n, 2), '2–3'), dong('Môđun alumina p', so(k.p, 2), '1–3'), dong('Pha lỏng ở 1450 °C', so(k.L1450, 1) + '%')))),
       h('p', {}, b.thapA ? `p = ${so(k.p, 2)} < 0,64: không có C3A, dùng công thức mục 4.3.` : `p = ${so(k.p, 2)} ≥ 0,64: dùng công thức mục 4.2.`),
       h('div', { class: 'bang' }, h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Khoáng (Bogue)'), h('th', {}, '% khối lượng'), h('th', {}, 'Điển hình'))), h('tbody', {},
-        dong('C3S', so(b.C3S, 1), '45–65'), dong('C2S', so(b.C2S, 1), '15–30'), dong('C3A', so(b.C3A, 1), '5–12'), dong(b.thapA ? 'ss(C4AF + C2F)' : 'C4AF', so(b.ferit, 1), b.thapA ? '' : '5–12'),
+        dong('C3S', so(b.C3S, 1), '45–65'), dong('C2S', so(b.C2S, 1), '15–30'), dong('C3A', so(b.C3A, 1), '5–12'), dong(b.thapA ? 'ss(C4AF + C2F)' : 'C4AF', so(b.ferrite, 1), b.thapA ? '' : '5–12'),
         dong('Tổng', so(b.tong, 1), '93–97'), dong('Nhiệt thuỷ hoá ước tính', so(b.nhiet, 1) + ' cal/g')))),
       ...(canh.length ? [h('div', { class: 'bao hong' }, canh.map(x => h('p', {}, x)))] : []));
   }
@@ -60,10 +60,12 @@ function mayTamGiac(cho) {
     ra.replaceChildren(
       h('p', {}, Math.abs(tong - 100) > 0.05 ? `Ba oxide có tổng ${so(tong, 1)}%, đã tính lại về 100%: ` : 'Điểm đang vẽ: ', h('b', { style: `color:${mau(1)}` }, `${so(d.C, 1)}% CaO`), ', ', h('b', { style: `color:${mau(2)}` }, `${so(d.S, 1)}% SiO₂`), ', ', h('b', { style: `color:${mau(3)}` }, `${so(d.A, 1)}% Al₂O₃`), '. Mỗi đường màu song song với cạnh đối diện đỉnh của oxide đó.'),
       f.trong ? h('p', {}, `Điểm nằm trong tam giác C3S–C2S–C3A. Khi đạt cân bằng, theo quy tắc đòn bẩy hệ gồm ${so(f.C3S, 1)}% C3S, ${so(f.C2S, 1)}% C2S và ${so(f.C3A, 1)}% C3A.`)
-        : h('p', {}, 'Điểm nằm ngoài tam giác C3S–C2S–C3A: ', f.C2S < 0 ? 'quá nhiều vôi so với silicat, sẽ dư CaO tự do.' : f.C3S < 0 ? 'thiếu vôi, không tạo được C3S.' : 'thành phần này không cho ba khoáng trên.'));
+        : h('p', {}, 'Điểm nằm ngoài tam giác C3S–C2S–C3A: ', f.C2S < 0 ? 'quá nhiều vôi so với silicate, sẽ dư CaO tự do.' : f.C3S < 0 ? 'thiếu vôi, không tạo được C3S.' : 'thành phần này không cho ba khoáng trên.'));
   }
   cho.replaceChildren(h('div', { class: 'o' }, Object.values(o).map(x => x.e)), hinh, ra); ve();
 }
 
+const PEROVSKITE = { 'vlvc-o-mang': 'oMang', 'vlvc-goldschmidt': 'goldschmidt', 'vlvc-tauc': 'tauc' };
 const CO = { 'vlvc-he-so': mayHeSo, 'vlvc-tam-giac': mayTamGiac };
+for (const [k, ten] of Object.entries(PEROVSKITE)) CO[k] = o => import('./perovskite.js').then(m => m[ten](o));
 export const ganMoPhong = goc => goc.querySelectorAll('[data-mo-phong]').forEach(o => CO[o.dataset.moPhong]?.(o));

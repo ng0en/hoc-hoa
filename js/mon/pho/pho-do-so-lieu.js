@@ -2,7 +2,7 @@
 // van: [số sóng cm⁻¹, cường độ, quy kết, (bề rộng riêng nếu khác mặc định)].
 // Vị trí vân lấy từ nguồn ghi ở `nguon`. Cường độ: chỉ dùng số đo khi nguồn có (bộ nào có `epsilon`), còn lại là quy ước để vẽ.
 // Bề rộng vân là giả định ở mọi bộ; người xem đổi được.
-const HC = 'Housecroft & Sharpe, 5e', MI = 'Miessler, 5e', HB = 'Harris & Bertolucci', HO = 'Hollas';
+const HC = 'Housecroft & Sharpe, 5e', MI = 'Miessler, 5e', HB = 'Harris & Bertolucci', HO = 'Hollas', NA = 'Nakamoto, 4e';
 const nm = x => 1e7 / x;
 
 export const BO = {
@@ -39,9 +39,16 @@ export const BO = {
   'fe2co9': { loai: 'ir', xep: true, truc: [2150, 1750], rong: 14, khoangRong: [5, 40], pho: [
     { ten: 'Fe(CO)₅', nguon: `${HC}, bài 24.8`, van: [[2025, 1, 'CO đầu mạch'], [2000, 1, 'CO đầu mạch']] },
     { ten: 'Fe₂(CO)₉', nguon: `${MI}, Hình 13.14`, van: [[2082, 1, 'CO đầu mạch'], [2019, 1, 'CO đầu mạch'], [1829, 1, 'CO cầu nối']] }] },
-  'sulfate': { loai: 'ir', xep: true, truc: [1220, 900], rong: 40, khoangRong: [15, 70], ganDung: true, pho: [
-    { ten: '[Co(NH₃)₆]₂(SO₄)₃·5H₂O', nguon: `Đọc gần đúng từ ${HC}, Hình 4.13`, van: [[1080, 1, 'ν₃, ion cầu ngoại', 75], [970, .12, 'ν₁, rất yếu']] },
-    { ten: '[Co(NH₃)₅(OSO₃)]Br', nguon: `Đọc gần đúng từ ${HC}, Hình 4.13`, van: [[1135, 1, 'ν₃ tách, A₁ hoặc E'], [1040, 1, 'ν₃ tách, A₁ hoặc E'], [975, .6, 'ν₁, hết bị cấm', 22]] }] },
+  'sulfate': { loai: 'ir', xep: true, truc: [1240, 900], rong: 32, khoangRong: [12, 70], pho: [
+    { ten: '[Co(NH₃)₆]₂(SO₄)₃·5H₂O', nguon: `${NA}, Bảng III-23`, van: [[1135, 1, 'ν₃ (1130–1140), ion cầu ngoại', 55], [973, .1, 'ν₁, rất yếu']] },
+    { ten: '[Co(NH₃)₅(OSO₃)]Br', nguon: `${NA}, Bảng III-23`, van: [[1130, 1, 'ν₃ (1117–1143)'], [1038, 1, 'ν₃ (1032–1044)'], [970, .5, 'ν₁, hết bị cấm', 20]] },
+    { ten: 'Sulfate cầu nối hai Co(III)', nguon: `${NA}, Bảng III-23`, van: [[1170, 1, 'ν₃'], [1105, 1, 'ν₃'], [1055, 1, 'ν₃ (1050–1060)'], [995, .5, 'ν₁, hết bị cấm', 20]] }] },
+  'carbonate': { loai: 'ir', xep: true, truc: [1700, 620], rong: 28, khoangRong: [12, 70], pho: [
+    { ten: '[Co(NH₃)₅(CO₃)]Br, một càng', nguon: `${NA}, Bảng III-26`, van: [[1453, 1, 'ν₃, B₂'], [1373, 1, 'ν₃, A₁'], [1070, .4, 'ν₁, A₁'], [850, .5, 'ν₂, B₁'], [756, .4, 'ν₄, A₁'], [678, .4, 'ν₄, B₂']] },
+    { ten: '[Co(NH₃)₄(CO₃)]Cl, hai càng', nguon: `${NA}, Bảng III-26`, van: [[1593, 1, 'ν₃, A₁, C=O ngoài vòng'], [1265, 1, 'ν₃, B₂'], [1030, .4, 'ν₁, A₁'], [834, .5, 'ν₂, B₁'], [760, .4, 'ν₄, A₁'], [673, .4, 'ν₄, B₂']] }] },
+  'nitrite': { loai: 'ir', xep: true, truc: [1600, 560], rong: 26, khoangRong: [10, 60], pho: [
+    { ten: 'K₃[Co(NO₂)₆], gắn qua N', nguon: `${NA}, Bảng III-11`, van: [[1386, 1, 'νas(NO₂)'], [1332, 1, 'νs(NO₂)'], [827, .6, 'δ(ONO)'], [637, .4, 'ρw(NO₂)']] },
+    { ten: '[Co(NH₃)₅(ONO)]Cl₂, gắn qua O', nguon: `${NA}, Bảng III-12`, van: [[1468, 1, 'ν(N=O)'], [1065, 1, 'ν(N–O)'], [825, .6, 'δ(ONO)']] }] },
   'anion': { loai: 'ir', xep: true, truc: [1700, 450], rong: 30, khoangRong: [12, 90], do: true, hien: [0, 1, 2], pho: [
     { ten: 'CO₃²⁻ (CaCO₃)', nguon: `${HC}, Bảng 4.2`, van: [[1460, 1, 'ν₃, E′ (1429–1492, rộng)', 110], [879, .6, 'ν₂, A₂″'], [706, .5, 'ν₄, E′']] },
     { ten: 'NO₃⁻ (NaNO₃)', nguon: `${HC}, Bảng 4.2`, van: [[1405, 1, 'ν₃, E′'], [831, .6, 'ν₂, A₂″'], [692, .5, 'ν₄, E′']] },
@@ -64,7 +71,7 @@ export const BO = {
     { ten: 'Fe(CO)₅', nguon: `${MI}, bài 13.26`, van: [[2025, 1, 'ν(CO)'], [2000, 1, 'ν(CO)']] }] },
   'ca2': { loai: 'ir', truc: [2220, 2040], rong: 9, khoangRong: [3, 40], pho: [{ ten: '[Fe(CO)₃(CN)₃]⁻', nguon: `${HC}, mục 3.7; mạnh, yếu theo sách`, van: [[2121, 1, 'mạnh'], [2096, 1, 'mạnh'], [2162, .35, 'yếu hơn'], [2140, .35, 'yếu hơn']] }] },
   'ca3': { loai: 'ir', xep: true, truc: [2020, 1680], rong: 14, khoangRong: [5, 40], pho: [
-    { ten: 'Phức trityl titan tetracarbonyl', nguon: `${MI}, bài 4.35`, van: [[1932, 1, 'ν(CO)'], [1810, 1, 'ν(CO)']] },
+    { ten: 'Phức trityl titanium tetracarbonyl', nguon: `${MI}, bài 4.35`, van: [[1932, 1, 'ν(CO)'], [1810, 1, 'ν(CO)']] },
     { ten: '[Ti(CO)₆]²⁻', nguon: `${MI}, mục 13.4.1`, van: [[1748, 1, 'ν(CO)']] }] },
 
   /* ---------- Tuần 5 ---------- */
