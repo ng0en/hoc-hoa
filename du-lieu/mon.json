@@ -414,6 +414,9 @@
      "tacGia": "C. Sgarlata và cộng sự",
      "tapChi": "Ceramics",
      "nam": 2025,
+     "pdf": "bai-bao/bai-4-sgarlata-2025.pdf",
+     "sha256": "c6c61f06ac608cb7d43ddaf533fbe3e6d9f8859c186facdc2cf675f3ef74938e",
+     "giayPhep": "CC BY 4.0",
      "link": "https://doi.org/10.3390/ceramics8010005"
     },
     {
@@ -479,6 +482,9 @@
      "tacGia": "M. Saliba và cộng sự",
      "tapChi": "Energy & Environmental Science",
      "nam": 2016,
+     "pdf": "bai-bao/bai-8-saliba-2016.pdf",
+     "sha256": "13d0a7a4eab825f4324519c17c40bad2be8d2846d51350d9876855bfc2861a24",
+     "giayPhep": "CC BY-NC 3.0",
      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4936376/"
     }
    ]
