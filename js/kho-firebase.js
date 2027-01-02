@@ -2,11 +2,12 @@
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js';
 import { getAuth, connectAuthEmulator, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js';
 import { getFirestore, connectFirestoreEmulator, doc, collection, getDoc, getDocs, setDoc, deleteDoc, getDocFromServer, onSnapshot, writeBatch, runTransaction, query, where,
-  serverTimestamp, deleteField, arrayUnion, arrayRemove } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js';
+  serverTimestamp, deleteField, arrayUnion, arrayRemove, Bytes } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js';
 import { firebaseConfig, giaLap } from './cau-hinh.js';
 import { caiDatMacDinh, daMoDapAn, duBuoi } from './cai-dat.js';
 import { svTrong, docMay, ghiMay, lopMacDinh, cham, monCuaLop, cacMon } from './kho-chung.js';
 import { khoaMSSV } from './danh-sach.js';
+import { cat, noi, kieuTep, tenGon } from './tep-slide.js';
 import { taoMa, maMay, dacDiem, DOI_MA, HAN_MA } from './diem-danh.js';
 
 const app = initializeApp(giaLap ? { apiKey: 'gia-lap', projectId: 'demo-hoa-dhsp', authDomain: 'localhost' } : firebaseConfig);
@@ -45,7 +46,7 @@ async function napNguoi(u) {
     // Lớp mà em đã rời thì quy tắc không cho đọc hồ sơ của em ở đó; bỏ qua lớp đó.
     nhanDanhMuc((await Promise.all((g.lop || []).map(async x => {
       const hs = await docHoacNull(doc(db, 'lop', x, 'sv', n.mssv)).catch(e => { if (biChan(e)) return null; throw e; });
-      const l = hs && await docHoacNull(doc(db, 'lop', x)); return l && { ...l, hocCung: hs.hocCung || null, ngonNgu: hs.ngonNgu || null };
+      const l = hs && await docHoacNull(doc(db, 'lop', x)); return l && { ...l, hocCung: hs.hocCung || null, ngonNgu: hs.ngonNgu || null, nhom: hs.nhom || null };
     }))).filter(Boolean));
   }
   const l = lopMacDinh(dm); if (l) await chonLop(l.nam, l.id);
@@ -209,6 +210,37 @@ export async function bangDiem() {
 export const datHocCung = (ma, x) => setDoc(doc(db, 'lop', L(), 'sv', ma), { hocCung: x || null }, { merge: true });
 
 export const datNgonNgu = (ma, x) => setDoc(doc(db, 'lop', L(), 'sv', ma), { ngonNgu: x || null }, { merge: true });
+
+// ---------- Thuyết trình: slide/{nhóm} + các phần của file; câu hỏi không kèm MSSV, người hỏi ghi riêng ở hoiAi ----------
+export const nhomCuaToi = () => tt.loai === 'sv' ? metaLop(L())?.nhom || null : null;
+const r = (...x) => doc(db, 'lop', L(), ...x.map(String)), luc = x => x?.toDate().toISOString() || null;
+export async function docTT() {
+  const la = tt.loai === 'gv', ai = collection(db, 'lop', L(), 'hoiAi');
+  const [s, q, a, ds] = await Promise.all([getDocs(collection(db, 'lop', L(), 'slide')), getDocs(collection(db, 'lop', L(), 'hoi')), getDocs(la ? ai : query(ai, where('mssv', '==', tt.mssv))), la ? danhSach() : []]);
+  const chu = new Map(a.docs.map(x => [x.id, x.data().mssv])), ten = new Map(ds.map(x => [x.ma, `${x.ho} ${x.ten}`]));
+  return { slide: Object.fromEntries(s.docs.map(x => [x.id, { ...x.data(), luc: luc(x.data().luc) }])),
+    hoi: q.docs.map(x => ({ id: x.id, ...x.data(), luc: luc(x.data().luc), cuaToi: !la && chu.has(x.id), ...(la ? { mssv: chu.get(x.id), ten: ten.get(chu.get(x.id)) } : {}) })).sort((a, b) => (a.luc || '').localeCompare(b.luc || '')) };
+}
+export async function nopSlide(n, f, tien) {
+  const b = new Uint8Array(await f.arrayBuffer()), ds = cat(b), ban = Array.from(crypto.getRandomValues(new Uint8Array(8)), x => (x % 36).toString(36)).join(''); let xong = 0; tien(0);
+  for (let i = 0; i < ds.length; i += 3) await Promise.all(ds.slice(i, i + 3).map(async (x, j) => { await setDoc(r('slide', n, 'phan', `${ban}_${i + j}`), { b: Bytes.fromUint8Array(x) }); tien(Math.round(++xong / ds.length * 100)); }));
+  await setDoc(r('slide', n), { ten: tenGon(f.name), co: b.length, phan: ds.length, ban, luc: serverTimestamp() });
+  // Bản cũ (và phần còn sót của lần nộp dở) xoá sau khi bản mới đã trọn; xoá hỏng thì cũng không ảnh hưởng bài nộp.
+  getDocs(collection(db, 'lop', L(), 'slide', String(n), 'phan')).then(s => Promise.all(s.docs.filter(x => !x.id.startsWith(ban + '_')).map(x => deleteDoc(x.ref)))).catch(console.error);
+}
+export async function taiSlide(n, s) {
+  const ds = await Promise.all(Array.from({ length: s.phan }, (_, i) => docHoacNull(r('slide', n, 'phan', `${s.ban}_${i}`)))), b = ds.every(Boolean) ? noi(ds.map(x => x.b.toUint8Array())) : null;
+  if (b?.length !== s.co) throw Object.assign(new Error('Nhóm vừa nộp bản mới. Tải lại trang rồi bấm lại.'), { hien: true });
+  return new Blob([b], { type: kieuTep(s.ten) });
+}
+export async function datHoi(den, chu) {
+  const q = doc(collection(db, 'lop', L(), 'hoi')), b = writeBatch(db);
+  b.set(q, { den: String(den), tu: String(nhomCuaToi()), chu, luc: serverTimestamp() }); b.set(r('hoiAi', q.id), { mssv: tt.mssv }); await b.commit();
+}
+export async function xoaHoi(id) { const b = writeBatch(db); b.delete(r('hoi', id)); b.delete(r('hoiAi', id)); await b.commit(); }
+export const hoiGV = n => docHoacNull(r('hoiGV', n)).catch(e => { if (tt.loai === 'sv' && biChan(e)) return null; throw e; });
+export const luuHoiGV = (n, d) => setDoc(r('hoiGV', n), d);
+export async function datNhom(nhom) { const b = writeBatch(db); for (const [m, n] of Object.entries(nhom)) b.set(r('sv', m), { nhom: n || null }, { merge: true }); await b.commit(); }
 
 // ---------- Điểm danh ----------
 const metaLop = x => dm.flatMap(n => n.lop).find(l => L({ nam: l.nam, id: l.id }) === x);

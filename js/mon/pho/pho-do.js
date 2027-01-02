@@ -19,7 +19,7 @@ function dung(cho, ten) {
 
   const nutDoi = (ten, cac, lay, dat) => h('div', { class: 'pd-nhom', role: 'group', 'aria-label': ten }, cac.map(([v, t]) => { const b = h('button', { type: 'button', onclick: () => { dat(v); ve(); } }, t); b._v = () => lay() === v; nut.push(b); return b; }));
   const nut = [];
-  const thanh = (nhan, min, max, buoc, v, dv, dat, n = 0) => { const o = h('output', {}, tron(v, n) + dv); return h('label', {}, h('span', {}, nhan + ': ', o), h('input', { type: 'range', min, max, step: buoc, value: v, oninput: e => { o.textContent = tron(+e.target.value, n) + dv; dat(+e.target.value); ve(); } })); };
+  const thanh = (nhan, min, max, buoc, v, dv, dat, n = 0) => { const o = h('output', {}, tron(v, n) + dv); return h('label', {}, h('span', {}, nhan + ': ', o), h('input', { type: 'range', 'aria-label': nhan.textContent ?? nhan, min, max, step: buoc, value: v, oninput: e => { o.textContent = tron(+e.target.value, n) + dv; dat(+e.target.value); ve(); } })); };
   const kr = bo.khoangRong || [1000, 6000];
 
   const truc = () => tt.vung || bo.truc, sangX = v => tt.nm ? 1e7 / v : v;

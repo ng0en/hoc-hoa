@@ -2,6 +2,7 @@ import { chayThu } from './cau-hinh.js';
 import { cacMon, monCuaLop, noiDungBuoi, nganHang, cauTuan, cacKi } from './kho-chung.js';
 import { trangGV } from './giang-vien.js';
 import { trangDiemDanh } from './quet-ma.js';
+import { trangTT, buoiCo } from './thuyet-trinh.js';
 import { sangISO } from './danh-sach.js';
 import { h, tho, so, ngayGio, ngay } from './dom.js';
 import { veCau } from './cau.js';
@@ -22,8 +23,8 @@ const LOAI_BUOI = { 'tham-quan': 'Tham quan', 'thuc-hanh': 'Thực hành', 'thuy
 function veDau(trang) {
   const m = (d, t, k) => h('a', { href: d, 'aria-current': trang === k && 'page' }, t), tt = kho.trangThai(), trong = !CAN_VAO.includes(tt.loai);
   dau.replaceChildren(h('div', { class: 'dau-trong' }, h('a', { class: 'ten-web', href: '#/' }, TEN_WEB),
-    trong && h('nav', { class: 'chinh', 'aria-label': 'Mục chính' }, m('#/', 'Môn học', 'nha'), M() && m('#/mon', M().ten, 'mon'), M() && coQuiz() && m('#/on-tap', 'Ôn tập', 'on'),
-      tt.loai === 'sv' && M() ? m('#/diem-danh', 'Điểm danh', 'dd') : null, tt.laGV ? m('#/giang-vien', 'Giảng viên', 'gv') : null), trong && trang === 'mon' && coLao() && h('button', { type: 'button', class: 'nut phu be doi-tieng', lang: lao.dangBat() ? 'vi' : 'lo', onclick: doiTieng }, lao.dangBat() ? 'Tiếng Việt' : 'ພາສາລາວ')));
+    trong && h('nav', { class: 'chinh', 'aria-label': 'Mục chính' }, m('#/', 'Môn học', 'nha'), M() && m('#/mon', M().ten, 'mon'), M() && coQuiz() && m('#/on-tap', 'Ôn tập', 'on'), M()?.thuyetTrinh && m('#/thuyet-trinh', 'Thuyết trình', 'tt'),
+      tt.loai === 'sv' && M() ? m('#/diem-danh', 'Điểm danh', 'dd') : null, tt.laGV ? m('#/giang-vien', 'Giảng viên', 'gv') : null), trong && ['mon', 'tt'].includes(trang) && coLao() && h('button', { type: 'button', class: 'nut phu be doi-tieng', lang: lao.dangBat() ? 'vi' : 'lo', onclick: doiTieng }, lao.dangBat() ? 'Tiếng Việt' : 'ພາສາລາວ')));
   chan.replaceChildren(...(tt.email ? [h('p', {}, tt.ten ? `${tt.ten}, ` : '', tt.email), h('button', { type: 'button', class: 'nut phu be', onclick: () => kho.dangXuat() }, 'Đăng xuất')] : []));
 }
 // Bản tiếng Lào: học phần có bản dịch, và người xem là giảng viên hoặc sinh viên được bật.
@@ -114,6 +115,7 @@ async function trangChu() {
             t.soCauBT ? [h('dt', {}, 'Bài tập'), h('dd', {}, `đã làm ${lam}/${t.soCauBT} câu${daMoDapAn(c) ? ', đã mở đáp án' : ''}`)] : null,
             t.soCau ? [h('dt', {}, 'Quiz'), h('dd', {}, nop.length ? `${so(caoNhat(nop).diem)}/${t.soCau} điểm` : !c.quizMo ? 'chưa mở' : quizHetHan(c) ? 'đã đóng' : c.quizHan ? `đóng lúc ${ngayGio(c.quizHan)}` : 'đang mở')] : null),
           h('div', { class: 'hang' }, t.coLiThuyet && h('a', { class: 'nut be', href: `#/tuan/${t.so}` }, 'Đọc bài'),
+            M().thuyetTrinh && buoiCo(M().thuyetTrinh, t.so) ? h('a', { class: 'nut be phu', href: '#/thuyet-trinh' }, 'Nộp slide, đặt câu hỏi') : null,
             t.soCau ? h('a', { class: 'nut be' + (t.coLiThuyet ? ' phu' : ''), href: `#/quiz/${t.so}` }, 'Quiz') : null,
             t.soBai ? h('a', { class: 'nut be phu', href: `#/tuan/${t.so}/bai-tap` }, 'Bài tập') : null)));
     }))];
@@ -305,10 +307,10 @@ async function dinhTuyen() {
   delete chinh.dataset.tuan; sauKhiGan = []; huyTheoDoi?.(); huyTheoDoi = null;
   let ra;
   try {
-    const t = +b, loai = kho.trangThai().loai, laGV = kho.trangThai().laGV, ve = () => veDau({ mon: 'mon', tuan: 'mon', quiz: 'mon', 'on-tap': 'on', 'giang-vien': 'gv', 'diem-danh': 'dd' }[a] || (a ? '' : 'nha'));
+    const t = +b, loai = kho.trangThai().loai, laGV = kho.trangThai().laGV, ve = () => veDau({ mon: 'mon', tuan: 'mon', quiz: 'mon', 'on-tap': 'on', 'thuyet-trinh': 'tt', 'giang-vien': 'gv', 'diem-danh': 'dd' }[a] || (a ? '' : 'nha'));
     // #/mon/<năm học>/<mã lớp>: chọn lớp rồi vào trang môn.
     if (a === 'mon' && b && c && !CAN_VAO.includes(loai)) { await kho.chonLop(b, c); history.replaceState(null, '', location.pathname + location.search + '#/mon'); }
-    await lao.dat(['mon', 'tuan', 'quiz', 'on-tap', 'diem-danh'].includes(a) && !CAN_VAO.includes(loai) && coLao() && lao.laChon() ? M().id : null);
+    await lao.dat(['mon', 'tuan', 'quiz', 'on-tap', 'diem-danh', 'thuyet-trinh'].includes(a) && !CAN_VAO.includes(loai) && coLao() && lao.laChon() ? M().id : null);
     ve();
     const canLop = h('div', {}, h('h1', {}, 'Chọn môn học trước'), h('a', { class: 'nut', href: '#/' }, 'Xem các môn'));
     ra = loai === 'chua-dang-nhap' ? trangDangNhap() : loai === 'chua-ghep' ? trangGhep()
@@ -316,6 +318,7 @@ async function dinhTuyen() {
       : !a ? await trangMon()
       : !M() ? canLop
       : a === 'mon' ? await trangChu() : a === 'tuan' && buoi(t) ? await trangDoc(t, c) : a === 'quiz' && buoi(t) ? await trangQuiz(t)
+      : a === 'thuyet-trinh' && M().thuyetTrinh ? await trangTT(kho, b)
       : a === 'on-tap' ? await trangOn(b) : a === 'diem-danh' && loai === 'sv' ? await trangDiemDanh(kho)
       : h('p', {}, 'Không có trang này. ', h('a', { href: '#/' }, 'Về trang chủ'));
   } catch (e) { console.error(e); ra = h('div', {}, h('h1', {}, 'Chưa tải được trang'), h('p', {}, 'Kiểm tra kết nối mạng rồi tải lại trang.'), h('a', { href: '#/' }, 'Về trang chủ')); }

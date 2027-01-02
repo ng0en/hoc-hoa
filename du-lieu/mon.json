@@ -176,7 +176,7 @@
     "cauHoi": "Mỏ đá vôi đổi chất lượng: phải chỉnh tỉ lệ đất sét thế nào để giữ LSF?",
     "loai": "ly-thuyet",
     "doc": null,
-    "soMuc": 38,
+    "soMuc": 41,
     "soBai": 10,
     "soCauBT": 51,
     "soVD": 5,
@@ -190,8 +190,8 @@
     "loai": "ly-thuyet",
     "doc": null,
     "soMuc": 31,
-    "soBai": 10,
-    "soCauBT": 44,
+    "soBai": 11,
+    "soCauBT": 47,
     "soVD": 5,
     "coLiThuyet": true,
     "soCau": 0
@@ -211,7 +211,7 @@
     "cauHoi": "“Nhất xương nhì da, thứ ba dạc lò”: “xương” gốm gồm những gì?",
     "loai": "ly-thuyet",
     "doc": null,
-    "soMuc": 37,
+    "soMuc": 38,
     "soBai": 10,
     "soCauBT": 53,
     "soVD": 5,
@@ -224,9 +224,9 @@
     "cauHoi": "Vì sao đất nung ở 800 °C vẫn xốp, còn sứ phải nung trên 1200 °C?",
     "loai": "ly-thuyet",
     "doc": null,
-    "soMuc": 36,
-    "soBai": 10,
-    "soCauBT": 51,
+    "soMuc": 39,
+    "soBai": 11,
+    "soCauBT": 54,
     "soVD": 6,
     "coLiThuyet": true,
     "soCau": 0
@@ -250,7 +250,7 @@
     "cauHoi": "Vì sao men Bát Tràng rạn, men Biên Hoà xanh và hoa lam Chu Đậu màu lam?",
     "loai": "ly-thuyet",
     "doc": null,
-    "soMuc": 32,
+    "soMuc": 37,
     "soBai": 10,
     "soCauBT": 55,
     "soVD": 5,
@@ -298,56 +298,172 @@
    },
    {
     "so": 12,
-    "chuDe": "Thuyết trình 1: nhóm 1–4 (xi măng)",
-    "cauHoi": "Đề xuất có khả thi ở cơ sở cụ thể tại Việt Nam không?",
+    "chuDe": "Đọc bài báo 1: xi măng và bê tông (nhóm 1–4)",
+    "cauHoi": "Người La Mã xưa và các lò thép ngày nay gợi ý điều gì để làm xi măng bền hơn, ít CO2 hơn?",
     "loai": "thuyet-trinh",
     "doc": null,
-    "soMuc": 7,
-    "soBai": 4,
-    "soCauBT": 7,
+    "soMuc": 17,
+    "soBai": 3,
+    "soCauBT": 5,
     "soVD": 0,
     "coLiThuyet": true,
     "soCau": 0
    },
    {
     "so": 13,
-    "chuDe": "Thuyết trình 2: nhóm 5–8 (xi măng)",
-    "cauHoi": "Như buổi 12",
+    "chuDe": "Đọc bài báo 2: gốm sứ (nhóm 5–8)",
+    "cauHoi": "Nhìn thành phần và vi cấu trúc, ta đọc được gì về một món gốm xưa và một viên gạch mới?",
     "loai": "thuyet-trinh",
     "doc": null,
-    "soMuc": 7,
-    "soBai": 4,
-    "soCauBT": 7,
+    "soMuc": 17,
+    "soBai": 3,
+    "soCauBT": 5,
     "soVD": 0,
     "coLiThuyet": true,
     "soCau": 0
    },
    {
     "so": 14,
-    "chuDe": "Thuyết trình 3: nhóm 9–12 (gốm sứ)",
-    "cauHoi": "Đề xuất có khả thi ở một cơ sở gốm sứ cụ thể không?",
+    "chuDe": "Đọc bài báo 3: zeolite và MOF (nhóm 9–12)",
+    "cauHoi": "Lỗ xốp cỡ nanomet giúp làm sạch nước và lấy nước từ không khí ra sao?",
     "loai": "thuyet-trinh",
     "doc": null,
-    "soMuc": 7,
-    "soBai": 4,
-    "soCauBT": 7,
+    "soMuc": 17,
+    "soBai": 3,
+    "soCauBT": 5,
     "soVD": 0,
     "coLiThuyet": true,
     "soCau": 0
    },
    {
     "so": 15,
-    "chuDe": "Thuyết trình 4: nhóm 13–16 (gốm sứ); tổng kết môn, giới thiệu cấu trúc đề tự luận",
-    "cauHoi": "Như buổi 14",
+    "chuDe": "Đọc bài báo 4: perovskite (nhóm 13–16); tổng kết môn, cấu trúc đề tự luận",
+    "cauHoi": "Vì sao đổi kích thước cation lại quyết định một perovskite có bền hay không?",
     "loai": "thuyet-trinh",
     "doc": null,
-    "soMuc": 7,
-    "soBai": 4,
-    "soCauBT": 7,
+    "soMuc": 17,
+    "soBai": 3,
+    "soCauBT": 5,
     "soVD": 0,
     "coLiThuyet": true,
     "soCau": 0
    }
-  ]
+  ],
+  "thuyetTrinh": {
+   "bai": [
+    {
+     "so": 1,
+     "buoi": 12,
+     "nhom": [
+      1,
+      2
+     ],
+     "viet": "Bê tông La Mã và cách trộn nóng với vôi sống",
+     "ten": "Hot mixing: Mechanistic insights into the durability of ancient Roman concrete",
+     "tacGia": "L. M. Seymour và cộng sự",
+     "tapChi": "Science Advances",
+     "nam": 2023,
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821858/"
+    },
+    {
+     "so": 2,
+     "buoi": 12,
+     "nhom": [
+      3,
+      4
+     ],
+     "viet": "Tái chế xi măng cũ trong lò hồ quang điện luyện thép",
+     "ten": "Electric recycling of Portland cement at scale",
+     "tacGia": "C. F. Dunant và cộng sự",
+     "tapChi": "Nature",
+     "nam": 2024,
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11136652/"
+    },
+    {
+     "so": 3,
+     "buoi": 13,
+     "nhom": [
+      5,
+      6
+     ],
+     "viet": "Nhận ra gốm hoa lam Việt Nam, Vân Nam và Cảnh Đức Trấn mà không lấy mẫu",
+     "ten": "Non-Invasive Identification of Blue-And-White Porcelain: Comparison of Vietnamese, Yunnan and Jingdezhen Wares Using Reasoned Visualization and PCA",
+     "tacGia": "P. Colomban và cộng sự",
+     "tapChi": "Heritage",
+     "nam": 2026,
+     "link": "https://doi.org/10.3390/heritage9090362"
+    },
+    {
+     "so": 4,
+     "buoi": 13,
+     "nhom": [
+      7,
+      8
+     ],
+     "viet": "Gạch porcelain khổ lớn có thuỷ tinh thải: nung thấp hơn mà không võng?",
+     "ten": "Porcelain Stoneware Slabs: An Investigation into Pyroplastic Deformation in New Body Formulations Containing Waste Glasses",
+     "tacGia": "C. Sgarlata và cộng sự",
+     "tapChi": "Ceramics",
+     "nam": 2025,
+     "link": "https://doi.org/10.3390/ceramics8010005"
+    },
+    {
+     "so": 5,
+     "buoi": 14,
+     "nhom": [
+      9,
+      10
+     ],
+     "viet": "Hạt zeolite NaA từ cao lanh để giữ ion Pb²⁺ trong nước",
+     "ten": "Synthesis of Glue-Free NaA Zeolite Granules from Natural Kaolin for the Adsorption of Pb(II) Ions in Aqueous Solution Using a Fixed-Bed Column Study",
+     "tacGia": "H. Nguyen Phuoc và cộng sự",
+     "tapChi": "ACS Omega",
+     "nam": 2021,
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8375085/"
+    },
+    {
+     "so": 6,
+     "buoi": 14,
+     "nhom": [
+      11,
+      12
+     ],
+     "viet": "Lấy nước từ không khí sa mạc bằng MOF-801",
+     "ten": "Practical water production from desert air",
+     "tacGia": "F. Fathieh và cộng sự",
+     "tapChi": "Science Advances",
+     "nam": 2018,
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5993474/"
+    },
+    {
+     "so": 7,
+     "buoi": 15,
+     "nhom": [
+      13,
+      14
+     ],
+     "viet": "Hệ số dung nạp mới τ dự đoán chất nào là perovskite",
+     "ten": "New tolerance factor to predict the stability of perovskite oxides and halides",
+     "tacGia": "C. J. Bartel và cộng sự",
+     "tapChi": "Science Advances",
+     "nam": 2019,
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368436/"
+    },
+    {
+     "so": 8,
+     "buoi": 15,
+     "nhom": [
+      15,
+      16
+     ],
+     "viet": "Pin mặt trời perovskite ba cation: thêm caesium để bền hơn",
+     "ten": "Cesium-containing triple cation perovskite solar cells: improved stability, reproducibility and high efficiency",
+     "tacGia": "M. Saliba và cộng sự",
+     "tapChi": "Energy & Environmental Science",
+     "nam": 2016,
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4936376/"
+    }
+   ]
+  }
  }
 ]

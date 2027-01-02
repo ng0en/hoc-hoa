@@ -33,8 +33,9 @@ const LUAT = [
   [`(ψ)(f)${SAU}`, m => [m[1], { duoi: m[2] }]],
   [`(μ)([xyz])${SAU}`, m => [m[1], { duoi: m[2] }]],
 ].map(([r, f]) => [new RegExp(r, 'gu'), f]);
-// Tiền tố chỉ cấu hình in nghiêng theo quy ước của IUPAC (dùng cho cả ba môn); "anti-Stokes" không phải cấu hình nên giữ chữ đứng
-const NGHIENG = [[new RegExp(`${TRUOC}(?:[Cc]is|[Tt]rans|[Ff]ac|[Mm]er|meso|syn|gauche|anti(?!-[Ss])|tert(?=-)|n(?=-(?:hex|hept|pent|but|prop)))(?![\\p{L}\\p{M}.])`, 'gu'), m => [{ ng: m[0] }]]];
+// Tiền tố chỉ cấu hình in nghiêng theo quy ước của IUPAC (dùng cho cả ba môn); "anti-Stokes" không phải cấu hình nên giữ chữ đứng;
+// chữ viết tắt tên tạp chí như "Trans." (viết hoa, có dấu chấm) cũng vậy
+const NGHIENG = [[new RegExp(`${TRUOC}(?!\\p{Lu}\\p{Ll}+\\.)(?:[Cc]is|[Tt]rans|[Ff]ac|[Mm]er|meso|syn|gauche|anti(?!-[Ss])|tert(?=-)|n(?=-(?:hex|hept|pent|but|prop)))(?![\\p{L}\\p{M}])`, 'gu'), m => [{ ng: m[0] }]]];
 
 const TAT = [...LUAT, ...NGHIENG];
 /** Tách chữ thành các mảnh: chuỗi thường, { duoi }, { an } hoặc { lop, con }. */

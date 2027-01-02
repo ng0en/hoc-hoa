@@ -113,9 +113,7 @@ export async function gan3D(g, { pt: id, che = 'phep', lop, gon = false, laKhoa 
     else if (o.loai === 's') dat = t => { dt.f = p => mat(p, em(t)); };
     else if (o.loai === 'i') dat = t => { dt.f = p => p.map(x => x * (1 - 2 * em(t))); };
     else if (o.loai === 'S') { dai *= 2 + o.goc / 240; dat = t => { const a = em(Math.min(1, t * 1.8)), b = em(Math.max(0, (t - .6) / .4)), R = qt(o.goc, a); dt.f = p => mat(ap(R, p), b); }; }
-    // mặt gương đang bị nhìn nghiêng quá: xoay góc nhìn từ từ quanh z trong lúc diễn
-    const c0 = cam, ro = a => Math.abs(ap(nhan(c0, quay([0, 0, 1], a)), o.truc)[2]);
-    if (o.loai === 's' && ro(0) < .4) { const a = ro(.55) > ro(-.55) ? .55 : -.55, d0 = dat; dat = t => { if (!k) cam = nhan(c0, quay([0, 0, 1], a * em(Math.min(1, t * 2)))); d0(t); }; }
+    // góc nhìn không tự đổi khi diễn: vòng nét đứt (vị trí ban đầu) phải đứng yên để so sánh
     dat(0); cap(o);
     chay = { t: performance.now(), dai, dat, f: p => dt.f(p), xong: () => { M = nhan(o.M, M); lichSu.push(o); cap(o); } };
     lai();

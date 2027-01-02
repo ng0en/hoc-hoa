@@ -67,5 +67,10 @@ function mayTamGiac(cho) {
 
 const PEROVSKITE = { 'vlvc-o-mang': 'oMang', 'vlvc-goldschmidt': 'goldschmidt', 'vlvc-tauc': 'tauc' };
 const CO = { 'vlvc-he-so': mayHeSo, 'vlvc-tam-giac': mayTamGiac };
-for (const [k, ten] of Object.entries(PEROVSKITE)) CO[k] = o => import('./perovskite.js').then(m => m[ten](o));
-export const ganMoPhong = goc => goc.querySelectorAll('[data-mo-phong]').forEach(o => CO[o.dataset.moPhong]?.(o));
+for (const [k, ten] of Object.entries(PEROVSKITE)) CO[k] = o => import('./perovskite.js').then(m => { o.classList.add('pho-do'); m[ten](o); });
+// Mô phỏng theo chủ đề, mỗi module chỉ tải khi bài có dùng. Mỗi module xuất CO = { id: hàm dựng }.
+const THEM = { 'vlvc-xm-': () => import('./mp-xi-mang.js'), 'vlvc-gom-': () => import('./mp-gom.js'), 'vlvc-men-': () => import('./mp-men.js'), 'vlvc-khung-': () => import('./mp-khung.js') };
+export const ganMoPhong = goc => goc.querySelectorAll('[data-mo-phong^="vlvc-"]').forEach(o => {
+  const id = o.dataset.moPhong, t = Object.keys(THEM).find(k => id.startsWith(k));
+  if (CO[id]) CO[id](o); else if (t) THEM[t]().then(m => m.CO[id](o)).catch(console.error);
+});

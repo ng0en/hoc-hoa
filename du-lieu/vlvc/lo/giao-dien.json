@@ -168,6 +168,480 @@
   "Không có nền": "ບໍ່ມີພື້ນຫຼັງ",
   "Thêm hấp thụ nền": "ເພີ່ມການດູດກືນພື້ນຫຼັງ",
   "Ba phổ đều là số liệu mô phỏng từ hệ thức Tauc, không phải số đo.": "ທັງສາມສະເປັກຕຣັມແມ່ນຂໍ້ມູນຈຳລອງຈາກສູດ Tauc, ບໍ່ແມ່ນຄ່າວັດຈິງ.",
+  "Nộp slide, đặt câu hỏi": "ສົ່ງສະໄລ໌, ຕັ້ງຄຳຖາມ",
+  "Thuyết trình đọc bài báo": "ນຳສະເໜີການອ່ານບົດຄົ້ນຄວ້າ",
+  "Chỗ nộp slide và đặt câu hỏi chưa mở. Phần hướng dẫn vẫn đọc được ở trang buổi 12.": "ບ່ອນສົ່ງສະໄລ໌ ແລະ ຕັ້ງຄຳຖາມຍັງບໍ່ເປີດ. ສ່ວນຄຳແນະນຳອ່ານໄດ້ຢູ່ໜ້າບົດທີ 12.",
+  "Chưa tải được. Kiểm tra mạng rồi tải lại trang.": "ຍັງໂຫຼດບໍ່ໄດ້. ກວດອິນເຕີເນັດ ແລ້ວໂຫຼດໜ້ານີ້ຄືນ.",
+  "Đọc hướng dẫn": "ອ່ານຄຳແນະນຳ",
+  "Mỗi bài báo có hai nhóm cùng đọc và trình bày độc lập, rồi so sánh với nhau. Nhóm nộp slide trước buổi báo cáo ít nhất 2 ngày; các nhóm khác xem slide và đặt câu hỏi để nhóm chuẩn bị.": "ບົດຄົ້ນຄວ້າແຕ່ລະບົດມີສອງກຸ່ມອ່ານ ແລະ ນຳສະເໜີແຍກກັນ, ແລ້ວນຳມາປຽບທຽບກັນ. ກຸ່ມສົ່ງສະໄລ໌ກ່ອນມື້ນຳສະເໜີຢ່າງໜ້ອຍ 2 ມື້; ກຸ່ມອື່ນເບິ່ງສະໄລ໌ ແລະ ຕັ້ງຄຳຖາມ ເພື່ອໃຫ້ກຸ່ມກຽມຕົວ.",
+  "Hướng dẫn đọc bài, cách chạy buổi và tiêu chí chấm": "ຄຳແນະນຳການອ່ານ, ວິທີດຳເນີນຊົ່ວໂມງຮຽນ ແລະ ເກນການໃຫ້ຄະແນນ",
+  "Em chưa được xếp nhóm trên web. Báo giảng viên nếu lớp đã chia nhóm.": "ນ້ອງຍັງບໍ່ມີກຸ່ມໃນເວັບ. ແຈ້ງອາຈານ ຖ້າຫ້ອງແບ່ງກຸ່ມແລ້ວ.",
+  "Mở bài báo (miễn phí)": "ເປີດບົດຄົ້ນຄວ້າ (ຟຣີ)",
+  "Nhóm": "ກຸ່ມ",
+  "Slide": "ສະໄລ໌",
+  "Câu hỏi": "ຄຳຖາມ",
+  "Mở": "ເປີດ",
+  "Đã nộp": "ສົ່ງແລ້ວ",
+  "Đã nộp (trễ)": "ສົ່ງແລ້ວ (ຊ້າ)",
+  "Chưa nộp": "ຍັງບໍ່ສົ່ງ",
+  "← Tất cả các nhóm": "← ທຸກກຸ່ມ",
+  "Tải slide": "ດາວໂຫຼດສະໄລ໌",
+  "Nhóm này chưa nộp slide.": "ກຸ່ມນີ້ຍັງບໍ່ໄດ້ສົ່ງສະໄລ໌.",
+  "Chưa có câu hỏi.": "ຍັງບໍ່ມີຄຳຖາມ.",
+  "Em đặt câu hỏi được sau khi nhóm này nộp slide.": "ນ້ອງຕັ້ງຄຳຖາມໄດ້ຫຼັງຈາກກຸ່ມນີ້ສົ່ງສະໄລ໌.",
+  "Em cần được xếp nhóm trước khi đặt câu hỏi.": "ນ້ອງຕ້ອງມີກຸ່ມກ່ອນ ຈຶ່ງຕັ້ງຄຳຖາມໄດ້.",
+  "Chọn file trước khi nộp.": "ເລືອກໄຟລ໌ກ່ອນສົ່ງ.",
+  "Chỉ nhận file PowerPoint (.pptx, .ppt) hoặc PDF.": "ຮັບສະເພາະໄຟລ໌ PowerPoint (.pptx, .ppt) ຫຼື PDF.",
+  "Nộp bản mới": "ສົ່ງສະບັບໃໝ່",
+  "Nộp slide": "ສົ່ງສະໄລ໌",
+  "File PowerPoint hoặc PDF, tối đa 15 MB": "ໄຟລ໌ PowerPoint ຫຼື PDF, ບໍ່ເກີນ 15 MB",
+  "Viết câu hỏi rõ hơn một chút.": "ກະລຸນາຂຽນຄຳຖາມໃຫ້ຊັດເຈນກວ່ານີ້.",
+  "Gửi câu hỏi": "ສົ່ງຄຳຖາມ",
+  "Câu hỏi của em cho nhóm này": "ຄຳຖາມຂອງນ້ອງຕໍ່ກຸ່ມນີ້",
+  "Cả lớp thấy câu hỏi và số nhóm của em; chỉ giảng viên thấy tên em. Mỗi lần gửi một câu, tối đa 600 kí tự.": "ທັງຫ້ອງເຫັນຄຳຖາມ ແລະ ເລກກຸ່ມຂອງນ້ອງ; ມີແຕ່ອາຈານທີ່ເຫັນຊື່ຂອງນ້ອງ. ສົ່ງເທື່ອລະໜຶ່ງຄຳຖາມ, ບໍ່ເກີນ 600 ຕົວອັກສອນ.",
+  "Xoá": "ລຶບ",
+  "Bấm lần nữa để xoá": "ກົດອີກເທື່ອເພື່ອລຶບ",
+  "Câu hỏi của giảng viên": "ຄຳຖາມຂອງອາຈານ",
+  "Hệ thống chưa nhận. Tải lại trang rồi thử lại; nếu vẫn bị, báo giảng viên.": "ລະບົບຍັງບໍ່ຮັບ. ໂຫຼດໜ້ານີ້ຄືນ ແລ້ວລອງໃໝ່; ຖ້າຍັງບໍ່ໄດ້ ໃຫ້ແຈ້ງອາຈານ.",
+  "Chưa làm được, có thể do mất mạng. Thử lại.": "ຍັງເຮັດບໍ່ໄດ້, ອາດຈະຍ້ອນອິນເຕີເນັດຂາດ. ລອງໃໝ່.",
+  "Bột thuỷ tinh": "ຜົງແກ້ວ",
+  "Cao lanh": "ດິນເກົາລິນ",
+  "Thạch anh": "Quartz",
+  "Đá vôi": "ຫີນປູນ",
+  "Tro trấu": "ຂີ້ເທົ່າແກບ",
+  "Tro củi": "ຂີ້ເທົ່າຟືນ",
+  "Vôi sống": "ປູນຂາວດິບ",
+  "Đất sét đỏ": "ດິນໜຽວແດງ",
+  "α của xương": "α ຂອງເນື້ອດິນ",
+  "xương": "ເນື້ອດິນ",
+  "Men bị kéo quá độ bền: rạn men.": "ນ້ຳເຄືອບຖືກດຶງເກີນຄວາມທົນທານ: ແຕກລາຍ.",
+  "Men bị kéo: có thể rạn về sau.": "ນ້ຳເຄືອບຖືກດຶງ: ອາດແຕກລາຍພາຍຫຼັງ.",
+  "Men chịu nén nhẹ: tốt.": "ນ້ຳເຄືອບຖືກອັດເບົາໆ: ດີ.",
+  "Men bị nén mạnh: có thể bong ở mép.": "ນ້ຳເຄືອບຖືກອັດແຮງ: ອາດຫຼຸດລອກຢູ່ຂອບ.",
+  "men bị kéo": "ນ້ຳເຄືອບຖືກດຶງ",
+  "men bị nén": "ນ້ຳເຄືອບຖືກອັດ",
+  "men không chịu lực": "ນ້ຳເຄືອບບໍ່ຮັບແຮງ",
+  "Bề dày men vẽ phóng to": "ຄວາມໜານ້ຳເຄືອບແຕ້ມຂະຫຍາຍ",
+  "Cần có cả chất trợ chảy và SiO₂.": "ຕ້ອງມີທັງສານຊ່ວຍຫຼອມ ແລະ SiO₂.",
+  "Trung tính": "ກາງ",
+  "Mô hình. α men cộng theo hệ số Appen (20–400 °C). E = 69 GPa, ν = 0,23, độ bền 69 MPa, nguội 475 °C. Mốc bong −150 MPa là số giả định.": "ແບບຈຳລອງ. α ຂອງນ້ຳເຄືອບບວກຕາມສຳປະສິດ Appen (20–400 °C). E = 69 GPa, ν = 0,23, ຄວາມທົນທານ 69 MPa, ເຢັນລົງ 475 °C. ຄ່າເລີ່ມຫຼຸດລອກ −150 MPa ເປັນຄ່າສົມມຸດ.",
+  "Mô hình. Tro trấu: số đo ở Việt Nam. Tro củi: trung bình 6 loại tro, bỏ qua P₂O₅. Đất sét đỏ và α xương: số giả định. Fe₂O₃ không tính vào α.": "ແບບຈຳລອງ. ຂີ້ເທົ່າແກບ: ຄ່າວັດຢູ່ຫວຽດນາມ. ຂີ້ເທົ່າຟືນ: ສະເລ່ຍຂອງຂີ້ເທົ່າ 6 ຊະນິດ, ບໍ່ນັບ P₂O₅. ດິນໜຽວແດງ ແລະ α ຂອງເນື້ອດິນ: ຄ່າສົມມຸດ. Fe₂O₃ ບໍ່ຄິດເຂົ້າໃນ α.",
+  "Oxide biến tính": "ອອກໄຊດັດແປງ",
+  "O cầu nối": "O ເປັນຂົວ",
+  "O không cầu nối": "O ບໍ່ເປັນຂົວ",
+  "Mạng gần như nguyên vẹn: rất nhớt.": "ໂຄງຂ່າຍເກືອບສົມບູນ: ໜືດຫຼາຍ.",
+  "Mạng còn nối theo ba chiều nhưng đã lỏng.": "ໂຄງຂ່າຍຍັງຕໍ່ກັນສາມມິຕິ ແຕ່ຫຼວມແລ້ວ.",
+  "Mạng bị cắt nhiều: dễ chảy, kém bền nước.": "ໂຄງຂ່າຍຖືກຕັດຫຼາຍ: ຫຼອມງ່າຍ, ທົນນ້ຳບໍ່ດີ.",
+  "Thiếu cation bù điện tích cho AlO₄⁻: mô hình không còn đúng.": "ຂາດ cation ຊົດເຊີຍປະຈຸໃຫ້ AlO₄⁻: ແບບຈຳລອງບໍ່ຖືກຕ້ອງອີກ.",
+  "Hình phẳng: mỗi Si chỉ vẽ 3 trong 4 O. Tỉ lệ cầu bị cắt tính đúng theo thành phần; vị trí chỗ cắt chọn ngẫu nhiên.": "ຮູບແບບແປ: ແຕ່ລະ Si ແຕ້ມພຽງ 3 ໃນ 4 O. ອັດຕາສ່ວນຂົວທີ່ຖືກຕັດຄິດໄລ່ຕາມອົງປະກອບ; ຕຳແໜ່ງທີ່ຕັດເລືອກແບບສຸ່ມ.",
+  "Thuỷ tinh": "ແກ້ວ",
+  "Soda–vôi (chuẩn DGG 1)": "ໂຊດາ–ປູນຂາວ (ມາດຕະຖານ DGG 1)",
+  "Nhiệt độ": "ອຸນຫະພູມ",
+  "Bề dày men": "ຄວາມໜານ້ຳເຄືອບ",
+  "Thời gian giữ": "ເວລາຮັກສາອຸນຫະພູມ",
+  "Đồ thị log η (Pa·s) theo nhiệt độ (°C)": "ເສັ້ນສະແດງ log η (Pa·s) ຕາມອຸນຫະພູມ (°C)",
+  "nhiệt độ (°C)": "ອຸນຫະພູມ (°C)",
+  "Nhiệt độ (°C)": "ອຸນຫະພູມ (°C)",
+  "Nóng chảy": "ຫຼອມ",
+  "Làm việc": "ເຮັດວຽກ",
+  "Mềm": "ອ່ອນຕົວ",
+  "Ủ": "ອົບຄາຍ",
+  "Biến dạng": "ຜິດຮູບ",
+  "Mốc": "ຈຸດໝາຍ",
+  "Chất rắn giòn: ứng suất không tự mất.": "ຂອງແຂງທີ່ເປາະ: ຄວາມເຄັ້ນບໍ່ຫາຍໄປເອງ.",
+  "Gần như rắn: ứng suất mất dần.": "ເກືອບແຂງ: ຄວາມເຄັ້ນຄ່ອຍໆຫາຍໄປ.",
+  "Mềm nhưng chưa chảy phẳng.": "ອ່ອນແລ້ວ ແຕ່ຍັງບໍ່ໄຫຼລຽບ.",
+  "Men dàn phẳng và còn bám trên vách đứng.": "ນ້ຳເຄືອບລຽບ ແລະ ຍັງຕິດຝາຕັ້ງຊື່ຢູ່.",
+  "Men chảy tuột xuống chân sản phẩm.": "ນ້ຳເຄືອບໄຫຼລົງໄປຮອດຕີນຂອງຜະລິດຕະພັນ.",
+  "Độ nhớt theo phương trình VFT của hai thuỷ tinh chuẩn. Độ trượt là mô hình màng lỏng trên vách đứng: ρgd²t/(2η), ρ = 2500 kg/m³.": "ຄວາມໜືດຕາມສົມຜົນ VFT ຂອງແກ້ວມາດຕະຖານສອງຊະນິດ. ໄລຍະໄຫຼແມ່ນແບບຈຳລອງແຜ່ນຂອງແຫຼວບາງເທິງຝາຕັ້ງຊື່: ρgd²t/(2η), ρ = 2500 kg/m³.",
+  "Oxide màu": "ອອກໄຊສີ",
+  "Men nền": "ນ້ຳເຄືອບພື້ນ",
+  "Ít kiềm": "ທາດດ່າງໜ້ອຍ",
+  "Nhiều kiềm": "ທາດດ່າງຫຼາຍ",
+  "Lượng oxide màu": "ປະລິມານອອກໄຊສີ",
+  "Mức khử của lò": "ລະດັບຣີດັກຊັນຂອງເຕົາ",
+  "Phổ hấp thụ của men và màu nhìn thấy": "ສະເປັກຕຣຳການດູດກືນຂອງນ້ຳເຄືອບ ແລະ ສີທີ່ເຫັນ",
+  "Đồ thị độ hấp thụ theo bước sóng (nm)": "ເສັ້ນສະແດງການດູດກືນຕາມຄວາມຍາວຄື້ນ (nm)",
+  "độ hấp thụ": "ການດູດກືນ",
+  "Màu men": "ສີນ້ຳເຄືອບ",
+  "Mô hình. Vị trí dải hấp thụ theo tài liệu, cường độ và tỉ lệ ion theo mức khử là giả định. Màu tính từ phổ, màn hình khác nhau có thể lệch.": "ແບບຈຳລອງ. ຕຳແໜ່ງແຖບການດູດກືນຕາມເອກະສານ, ຄວາມແຮງ ແລະ ອັດຕາສ່ວນໄອອອນຕາມລະດັບຣີດັກຊັນເປັນຄ່າສົມມຸດ. ສີຄິດໄລ່ຈາກສະເປັກຕຣຳ, ແຕ່ລະໜ້າຈໍອາດເຫັນຕ່າງກັນ.",
+  "CoO trong nét vẽ": "CoO ໃນເສັ້ນແຕ້ມ",
+  "Tỉ lệ MnO₂ : CoO": "ອັດຕາສ່ວນ MnO₂ : CoO",
+  "Tỉ lệ Fe₂O₃ : CoO": "ອັດຕາສ່ວນ Fe₂O₃ : CoO",
+  "Ít manganese: kiểu cobalt tinh chế hoặc quặng giàu sắt.": "manganese ໜ້ອຍ: ແບບ cobalt ບໍລິສຸດ ຫຼື ແຮ່ທີ່ມີເຫຼັກຫຼາຍ.",
+  "Giàu manganese: kiểu quặng asbolan.": "manganese ຫຼາຍ: ແບບແຮ່ asbolan.",
+  "Mô hình, nung oxihoá, mọi manganese coi là Mn³⁺. Tỉ lệ theo khối lượng. Cường độ dải là giả định nên chỉ so sánh sắc độ, không dùng để định lượng.": "ແບບຈຳລອງ, ເຜົາອອກຊິເດຊັນ, ຖືວ່າ manganese ທັງໝົດແມ່ນ Mn³⁺. ອັດຕາສ່ວນໂດຍມວນ. ຄວາມແຮງຂອງແຖບເປັນຄ່າສົມມຸດ ຈຶ່ງໃຊ້ປຽບທຽບສີເທົ່ານັ້ນ, ບໍ່ໃຊ້ຫາປະລິມານ.",
+  "Loại đồ gốm": "ປະເພດເຄື່ອງເຊຣາມິກ",
+  "Bát, bình (lòng sâu)": "ຖ້ວຍ, ໂຖ (ກົ້ນເລິກ)",
+  "Cốc, chén": "ຈອກ, ຖ້ວຍຊາ",
+  "Nồi đun nấu": "ໝໍ້ປຸງແຕ່ງ",
+  "Dung tích": "ຄວາມຈຸ",
+  "Chì trong dịch ngâm": "ຕະກົ່ວໃນນ້ຳແຊ່",
+  "Số lần dùng mỗi ngày": "ຈຳນວນເທື່ອທີ່ໃຊ້ຕໍ່ມື້",
+  "So nồng độ chì với giới hạn": "ທຽບຄວາມເຂັ້ມຂຸ້ນຕະກົ່ວກັບຂີດຈຳກັດ",
+  "Không đạt.": "ບໍ່ຜ່ານ.",
+  "Đạt giới hạn chì.": "ຜ່ານຂີດຈຳກັດຕະກົ່ວ.",
+  "Giới hạn: QCVN 12-4:2015/BYT. Lượng chì mỗi ngày là trường hợp xấu: coi mỗi lần dùng chì ra nhiều như một lần ngâm thử 24 giờ với acetic acid 4%.": "ຂີດຈຳກັດ: QCVN 12-4:2015/BYT. ປະລິມານຕະກົ່ວຕໍ່ມື້ແມ່ນກໍລະນີຮ້າຍແຮງ: ຖືວ່າທຸກເທື່ອທີ່ໃຊ້ ຕະກົ່ວອອກມາເທົ່າກັບການແຊ່ທົດສອບ 24 ຊົ່ວໂມງດ້ວຍ acetic acid 4%.",
+  "Hệ số bão hoà vôi KH": "ສຳປະສິດຄວາມອີ່ມຕົວດ້ວຍປູນຂາວ KH",
+  "Đồ thị gam theo nhiệt độ vật liệu (°C)": "ເສັ້ນສະແດງກຣາມຕາມອຸນຫະພູມວັດສະດຸ (°C)",
+  "nhiệt độ vật liệu (°C)": "ອຸນຫະພູມວັດສະດຸ (°C)",
+  "gam": "ກຣາມ",
+  "Phối liệu khô, chưa phản ứng.": "ສ່ວນປະສົມວັດຖຸດິບແຫ້ງ, ຍັງບໍ່ເຮັດປະຕິກິລິຍາ.",
+  "Kaolinite mất nước cấu trúc.": "Kaolinite ເສຍນ້ຳໃນໂຄງສ້າງ.",
+  "Đá vôi phân huỷ, C2S bắt đầu hình thành.": "ຫີນປູນແຕກຕົວ, C2S ເລີ່ມເກີດຂຶ້ນ.",
+  "Hết CaCO₃. CaO còn lại chờ phản ứng.": "CaCO₃ ໝົດແລ້ວ. CaO ທີ່ເຫຼືອລໍຖ້າເຮັດປະຕິກິລິຍາ.",
+  "Pha lỏng xuất hiện. C2S + CaO → C3S.": "ເຟສແຫຼວປາກົດ. C2S + CaO → C3S.",
+  "Vùng kết khối: C3S tăng, CaO tự do giảm.": "ຊ່ວງຜະນຶກຕົວ: C3S ເພີ່ມຂຶ້ນ, CaO ອິດສະຫຼະຫຼຸດລົງ.",
+  "Sét, cát, quặng sắt": "ດິນໜຽວ, ຊາຍ, ແຮ່ເຫຼັກ",
+  "C3A + C4AF rắn": "C3A + C4AF ແຂງ",
+  "C3A + C4AF đã chảy lỏng": "C3A + C4AF ທີ່ຫຼອມແລ້ວ",
+  "Mô hình cho 100 g clinker có SiO₂ 21,8%; Al₂O₃ 5,4%; Fe₂O₃ 3,4%. Lượng chất theo cân bằng khối lượng; khoảng nhiệt độ theo Hình 8; dạng đường cong là giả định. Pha lỏng thật còn hoà tan thêm CaO và SiO₂.": "ແບບຈຳລອງສຳລັບ clinker 100 g ທີ່ມີ SiO₂ 21,8%; Al₂O₃ 5,4%; Fe₂O₃ 3,4%. ປະລິມານສານຕາມການດຸ່ນດ່ຽງມວນ; ຊ່ວງອຸນຫະພູມຕາມຮູບ 8; ຮູບຮ່າງເສັ້ນໂຄ້ງເປັນຂໍ້ສົມມຸດ. ເຟສແຫຼວຕົວຈິງຍັງລະລາຍ CaO ແລະ SiO₂ ຕື່ມອີກ.",
+  "Thành phần": "ອົງປະກອບ",
+  "Pha": "ເຟສ",
+  "Phần theo mol oxide": "ສ່ວນຕາມ mol ອອກໄຊ",
+  "Phần theo khối lượng": "ສ່ວນໂດຍມວນ",
+  "Hệ ở cân bằng gồm hai pha trên.": "ເມື່ອສົມດຸນ ລະບົບມີສອງເຟສຂ້າງເທິງ.",
+  "Dư vôi: còn CaO tự do dù đã cân bằng.": "ປູນຂາວເກີນ: ຍັງມີ CaO ອິດສະຫຼະ ເຖິງວ່າສົມດຸນແລ້ວ.",
+  "Dưới 1250 °C: C3S không bền, cân bằng là C2S + CaO.": "ຕ່ຳກວ່າ 1250 °C: C3S ບໍ່ໝັ້ນຄົງ, ສະພາບສົມດຸນແມ່ນ C2S + CaO.",
+  "Tính theo giản đồ ở Hình 5. Diện tích ô vuông tỉ lệ với lượng pha (theo mol oxide). Số trên đòn là khoảng cách từ điểm tựa đến mỗi pha.": "ຄິດໄລ່ຕາມແຜນວາດໃນຮູບ 5. ເນື້ອທີ່ຮູບສີ່ຫຼ່ຽມເປັນອັດຕາສ່ວນກັບປະລິມານເຟສ (ຕາມ mol ອອກໄຊ). ຕົວເລກເທິງຄານແມ່ນໄລຍະຈາກຈຸດຮອງຫາແຕ່ລະເຟສ.",
+  "Khung": "ໂຄງຮ່າງ",
+  "Một lồng sodalite": "ກົງ sodalite ອັນດຽວ",
+  "Tô vòng": "ລະບາຍສີວົງ",
+  "Khối cầu trong hốc": "ໜ່ວຍມົນໃນໂພງ",
+  "Ẩn khối cầu": "ເຊື່ອງໜ່ວຍມົນ",
+  "Hiện khối cầu": "ສະແດງໜ່ວຍມົນ",
+  "Mỗi nút T trong lồng mới có 3 cạnh. Cạnh thứ tư dành để nối ra ngoài.": "ອະຕອມ T ແຕ່ລະອັນໃນກົງຫາກໍມີ 3 ຂອບ. ຂອບທີສີ່ໄວ້ຕໍ່ອອກນອກ.",
+  "Mỗi chấm là một nút T (Si hoặc Al), mỗi cạnh là một cầu T–O–T. Mô hình dựng từ hình học các lồng đều; cạnh ô mạng và các đường kính theo IZA.": "ແຕ່ລະຈຸດແມ່ນອະຕອມ T (Si ຫຼື Al), ແຕ່ລະຂອບແມ່ນຂົວ T–O–T. ແບບຈຳລອງສ້າງຈາກເລຂາຄະນິດຂອງກົງສະເໝີ; ຂອບໜ່ວຍເຊວ ແລະ ເສັ້ນຜ່າສູນກາງຕາມ IZA.",
+  "Các lồng dùng chung mặt. Lối ra rộng nhất chỉ là vòng 6 cạnh.": "ກົງຕ່າງໆໃຊ້ໜ້າຮ່ວມກັນ. ທາງອອກທີ່ກວ້າງທີ່ສຸດແມ່ນພຽງວົງ 6 ຫຼ່ຽມ.",
+  "Tám lồng nối qua vòng 4 cạnh kép. Hốc lớn ở giữa mở ra sáu cửa sổ 8 cạnh.": "ແປດກົງຕໍ່ກັນຜ່ານວົງຄູ່ 4 ຫຼ່ຽມ. ໂພງໃຫຍ່ຢູ່ກາງເປີດອອກຫົກປ່ອງຢ້ຽມ 8 ຫຼ່ຽມ.",
+  "Mười lồng nối qua vòng 6 cạnh kép. Hốc lớn ở giữa mở ra bốn cửa sổ 12 cạnh.": "ສິບກົງຕໍ່ກັນຜ່ານວົງຄູ່ 6 ຫຼ່ຽມ. ໂພງໃຫຍ່ຢູ່ກາງເປີດອອກສີ່ປ່ອງຢ້ຽມ 12 ຫຼ່ຽມ.",
+  "Cách vẽ": "ແບບແຕ້ມ",
+  "Nguyên tử": "ອະຕອມ",
+  "Khối ZnO₄": "ກ້ອນ ZnO₄",
+  "Khoang": "ໂພງ",
+  "Khoang rộng": "ໂພງກວ້າງ",
+  "Khoang hẹp": "ໂພງແຄບ",
+  "Khối cầu": "ໜ່ວຍມົນ",
+  "phần rỗng": "ສ່ວນວ່າງ",
+  "Tám nút và mười hai thanh nối của MOF-5. Kéo để xoay, hoặc dùng phím mũi tên.": "ແປດຂໍ້ຕໍ່ ແລະ ສິບສອງແຂນເຊື່ອມຂອງ MOF-5. ລາກເພື່ອໝຸນ ຫຼື ໃຊ້ປຸ່ມລູກສອນ.",
+  "Mặt phẳng của các vòng benzene quay vào khoang này. Khoang rộng hơn.": "ໜ້າຮາບຂອງວົງ benzene ຫັນເຂົ້າໂພງນີ້. ໂພງກວ້າງກວ່າ.",
+  "Cạnh C–H của các vòng benzene chĩa vào khoang này. Khoang hẹp hơn.": "ຂອບ C–H ຂອງວົງ benzene ຊີ້ເຂົ້າໂພງນີ້. ໂພງແຄບກວ່າ.",
+  "Toạ độ nguyên tử từ nhiễu xạ tia X ở 160 K. Khối cầu là khối lớn nhất không chạm nguyên tử nào, tính với bán kính van der Waals.": "ພິກັດອະຕອມຈາກການລ້ຽວເບນລັງສີ X ທີ່ 160 K. ໜ່ວຍມົນແມ່ນໜ່ວຍໃຫຍ່ທີ່ສຸດທີ່ບໍ່ແຕະອະຕອມໃດ, ຄິດດ້ວຍລັດສະໝີ van der Waals.",
+  "Rây": "ເຂິງ",
+  "Rây 3A (K⁺)": "ເຂິງ 3A (K⁺)",
+  "Rây 4A (Na⁺)": "ເຂິງ 4A (Na⁺)",
+  "Rây 5A (Ca²⁺)": "ເຂິງ 5A (Ca²⁺)",
+  "Phân tử thứ nhất": "ໂມເລກຸນທີໜຶ່ງ",
+  "Phân tử thứ hai": "ໂມເລກຸນທີສອງ",
+  "ngoài": "ຂ້າງນອກ",
+  "trong hốc": "ໃນໂພງ",
+  "Tách được nhờ kích thước.": "ແຍກໄດ້ຍ້ອນຂະໜາດ.",
+  "Cả hai đều lọt: chỉ tách được nếu lực giữ khác nhau.": "ທັງສອງລອດໄດ້: ແຍກໄດ້ກໍຕໍ່ເມື່ອແຮງຈັບຕ່າງກັນເທົ່ານັ້ນ.",
+  "Cả hai đều bị chặn.": "ທັງສອງຖືກກັ້ນ.",
+  "Cửa sổ là giá trị danh nghĩa. Chỉ so kích thước, không tính tốc độ khuếch tán. Mức giữ là so sánh định tính.": "ປ່ອງຢ້ຽມແມ່ນຄ່າທີ່ລະບຸ. ທຽບແຕ່ຂະໜາດ, ບໍ່ຄິດຄວາມໄວຂອງການແຜ່. ລະດັບການຈັບແມ່ນການທຽບແບບຄຸນນະພາບ.",
+  "Bột oxide không xốp": "ຜົງອອກໄຊບໍ່ມີຮູພູນ",
+  "Silica gel, lỗ vài nm": "Silica gel, ຮູສອງສາມ nm",
+  "MOF vi xốp": "MOF ຮູນ້ອຍ",
+  "Mép trái": "ສົ້ນຊ້າຍ",
+  "Mép phải": "ສົ້ນຂວາ",
+  "Đường đẳng nhiệt hấp phụ nitrogen ở 77 K": "ເສັ້ນອຸນຫະພູມຄົງທີ່ຂອງການດູດຊັບ nitrogen ທີ່ 77 K",
+  "N₂ hấp phụ (mmol/g)": "N₂ ດູດຊັບ (mmol/g)",
+  "Đồ thị BET": "ເສັ້ນສະແດງ BET",
+  "C dương: đạt.": "C ເປັນບວກ: ຜ່ານ.",
+  "C âm: không có nghĩa vật lí.": "C ເປັນລົບ: ບໍ່ມີຄວາມໝາຍທາງຟີຊິກ.",
+  "n(1 − x) tăng suốt đoạn: đạt.": "n(1 − x) ເພີ່ມຂຶ້ນຕະຫຼອດຊ່ວງ: ຜ່ານ.",
+  "n(1 − x) có chỗ giảm: đoạn đã chọn quá rộng về bên phải.": "n(1 − x) ມີບ່ອນຫຼຸດລົງ: ຊ່ວງທີ່ເລືອກກວ້າງເກີນໄປທາງຂວາ.",
+  "Các điểm thẳng hàng: đạt.": "ຈຸດຕ່າງໆຢູ່ໃນເສັ້ນຊື່: ຜ່ານ.",
+  "Các điểm chưa thẳng hàng.": "ຈຸດຕ່າງໆຍັງບໍ່ຢູ່ໃນເສັ້ນຊື່.",
+  "Dùng được diện tích này.": "ໃຊ້ເນື້ອທີ່ນີ້ໄດ້.",
+  "Hãy dời đoạn tính rồi xem lại.": "ໃຫ້ຍ້າຍຊ່ວງຄິດໄລ່ ແລ້ວເບິ່ງຄືນ.",
+  "Ba đường đẳng nhiệt là số giả định. x = p/p₀; n là lượng N₂ hấp phụ. Nét đứt: lượng đơn lớp nₘ.": "ເສັ້ນອຸນຫະພູມຄົງທີ່ທັງສາມແມ່ນຄ່າສົມມຸດ. x = p/p₀; n ແມ່ນປະລິມານ N₂ ທີ່ຖືກດູດຊັບ. ເສັ້ນຂາດ: ປະລິມານຊັ້ນດຽວ nₘ.",
+  "Vật liệu": "ວັດສະດຸ",
+  "Zeolite giàu aluminium (giả định)": "Zeolite ທີ່ອຸດົມ aluminium (ສົມມຸດ)",
+  "Silica gel (giả định)": "Silica gel (ສົມມຸດ)",
+  "Độ ẩm ban đêm": "ຄວາມຊຸ່ມກາງຄືນ",
+  "Nhiệt độ ban đêm": "ອຸນຫະພູມກາງຄືນ",
+  "Vật liệu được nắng nung tới": "ແດດເຮັດໃຫ້ວັດສະດຸຮ້ອນເຖິງ",
+  "Nhiệt độ bộ ngưng tụ": "ອຸນຫະພູມຕົວກັ່ນ",
+  "Đường hấp phụ nước": "ເສັ້ນການດູດຊັບນ້ຳ",
+  "độ ẩm tương đối": "ຄວາມຊຸ່ມສຳພັດ",
+  "nước (kg cho mỗi kg vật liệu)": "ນ້ຳ (kg ຕໍ່ວັດສະດຸແຕ່ລະ kg)",
+  "ban đêm": "ກາງຄືນ",
+  "ban ngày": "ກາງເວັນ",
+  "Ban đêm vật liệu hút quá ít: độ ẩm chưa tới bậc thang.": "ກາງຄືນວັດສະດຸດູດນ້ຳໜ້ອຍເກີນໄປ: ຄວາມຊຸ່ມຍັງບໍ່ຮອດຂັ້ນໄດ.",
+  "Vật liệu hút được nhưng giữ quá chặt: cần nóng hơn hoặc bộ ngưng mát hơn.": "ວັດສະດຸດູດນ້ຳໄດ້ ແຕ່ຈັບແໜ້ນເກີນໄປ: ຕ້ອງໃຫ້ຮ້ອນກວ່ານີ້ ຫຼື ຕົວກັ່ນເຢັນກວ່ານີ້.",
+  "Mới nhả được một phần nước.": "ປ່ອຍນ້ຳອອກໄດ້ພຽງສ່ວນໜຶ່ງ.",
+  "Bậc thang nằm giữa hai độ ẩm: gần như toàn bộ nước được nhả ra.": "ຂັ້ນໄດຢູ່ລະຫວ່າງຄວາມຊຸ່ມສອງຄ່າ: ນ້ຳເກືອບທັງໝົດຖືກປ່ອຍອອກ.",
+  "Chấm xám: số đo ở 25 °C. Mô hình: một chu trình mỗi ngày, hấp phụ tới cân bằng, đường cong theo độ ẩm tương đối coi như không đổi theo nhiệt độ.": "ຈຸດສີເທົາ: ຄ່າທີ່ວັດທີ່ 25 °C. ແບບຈຳລອງ: ໜຶ່ງຮອບຕໍ່ມື້, ດູດຊັບຈົນສົມດຸນ, ຖືວ່າເສັ້ນໂຄ້ງຕາມຄວາມຊຸ່ມສຳພັດບໍ່ປ່ຽນຕາມອຸນຫະພູມ.",
+  "Cặp halogen": "ຄູ່ halogen",
+  "I và Br": "I ແລະ Br",
+  "Br và Cl (chỉ với Cs)": "Br ແລະ Cl (ສະເພາະກັບ Cs)",
+  "Phần halogen nhẹ hơn": "ສ່ວນ halogen ທີ່ເບົາກວ່າ",
+  "Phần FA": "ສ່ວນ FA",
+  "Phần MA": "ສ່ວນ MA",
+  "Năng lượng vùng cấm theo thành phần": "ຊ່ອງຫວ່າງພະລັງງານຕາມສ່ວນປະກອບ",
+  "phần Br trong halogen": "ສ່ວນ Br ໃນ halogen",
+  "phần Cl trong halogen": "ສ່ວນ Cl ໃນ halogen",
+  "Màu dự đoán của bột": "ສີທີ່ຄາດຄະເນຂອງຜົງ",
+  "màu dự đoán của bột": "ສີທີ່ຄາດຄະເນຂອງຜົງ",
+  "t dưới 0,9: bát diện nghiêng, kém bền (CsPbI₃ dễ chuyển sang pha vàng).": "t ຕ່ຳກວ່າ 0,9: ຮູບແປດໜ້າອຽງ, ບໍ່ຄ່ອຍໝັ້ນຄົງ (CsPbI₃ ປ່ຽນເປັນເຟສສີເຫຼືອງງ່າຍ).",
+  "t trong khoảng 0,9–1,0: thuận lợi cho perovskite.": "t ຢູ່ໃນຊ່ວງ 0,9–1,0: ເໝາະສົມສຳລັບ perovskite.",
+  "t trên 1,0: cation A quá lớn.": "t ສູງກວ່າ 1,0: ແຄຕໄອອອນ A ໃຫຍ່ເກີນໄປ.",
+  "Hấp thụ toàn bộ vùng khả kiến.": "ດູດກືນແສງທີ່ຕາເບິ່ງເຫັນທັງໝົດ.",
+  "Hấp thụ gần hết vùng khả kiến.": "ດູດກືນແສງທີ່ຕາເບິ່ງເຫັນເກືອບໝົດ.",
+  "Chỉ để lại ánh sáng đỏ.": "ເຫຼືອໄວ້ແຕ່ແສງສີແດງ.",
+  "Hấp thụ tím, lam và một phần lục.": "ດູດກືນສີມ່ວງ, ສີຟ້າ ແລະ ສີຂຽວບາງສ່ວນ.",
+  "Chỉ hấp thụ một phần tím.": "ດູດກືນສີມ່ວງພຽງບາງສ່ວນ.",
+  "Chất đầu dãy: Eg là số đo.": "ສານຢູ່ສົ້ນຊຸດ: Eg ແມ່ນຄ່າທີ່ວັດ.",
+  "Hỗn hợp: Eg là số nội suy, không phải số đo.": "ສ່ວນປະສົມ: Eg ແມ່ນຄ່າທີ່ຄິດລະຫວ່າງ, ບໍ່ແມ່ນຄ່າທີ່ວັດ.",
+  "FA = CH(NH₂)₂⁺, MA = CH₃NH₃⁺; phần còn lại là Cs⁺. Eg ở hai đầu dãy (chấm xám) là số đo khi chỉ có một cation; mọi giá trị khác là nội suy. Màu tính từ bờ hấp thụ, chỉ để hình dung.": "FA = CH(NH₂)₂⁺, MA = CH₃NH₃⁺; ສ່ວນທີ່ເຫຼືອແມ່ນ Cs⁺. Eg ຢູ່ສອງສົ້ນຂອງຊຸດ (ຈຸດສີເທົາ) ແມ່ນຄ່າທີ່ວັດເມື່ອມີແຄຕໄອອອນຊະນິດດຽວ; ຄ່າອື່ນທັງໝົດແມ່ນຄິດຄ່າລະຫວ່າງ. ສີຄິດໄລ່ຈາກຂອບການດູດກືນ, ໃຊ້ເພື່ອໃຫ້ເຫັນພາບເທົ່ານັ້ນ.",
+  "Phát thải CO₂ của xi măng đang chọn so với xi măng mốc": "ການປ່ອຍ CO₂ ຂອງຊີມັງທີ່ເລືອກ ທຽບກັບຊີມັງອ້າງອີງ",
+  "Mốc: 95% clinker, 3,1 GJ/tấn, than đá": "ອ້າງອີງ: clinker 95%, 3,1 GJ/ໂຕນ, ຖ່ານຫີນ",
+  "Xi măng đang chọn": "ຊີມັງທີ່ເລືອກ",
+  "kg CO₂ cho 1 tấn xi măng": "kg CO₂ ຕໍ່ຊີມັງ 1 ໂຕນ",
+  "Clinker trong xi măng": "Clinker ໃນຊີມັງ",
+  "Nhiên liệu chính": "ເຊື້ອໄຟຫຼັກ",
+  "Nhiệt tiêu hao": "ຄວາມຮ້ອນທີ່ໃຊ້",
+  "Nhiệt từ chất thải": "ຄວາມຮ້ອນຈາກສິ່ງເສດເຫຼືອ",
+  "Phần sinh khối trong chất thải": "ສ່ວນຊີວະມວນໃນສິ່ງເສດເຫຼືອ",
+  "từ đá vôi": "ຈາກຫີນປູນ",
+  "từ nhiên liệu chính": "ຈາກເຊື້ອໄຟຫຼັກ",
+  "từ chất thải": "ຈາກສິ່ງເສດເຫຼືອ",
+  "Clinker có 65,83% CaO. Chất thải lấy 85 kg CO₂/GJ như lốp xe; CO₂ của phần sinh khối không tính vào tổng. Chưa tính điện, vận chuyển và nung đất sét.": "Clinker ມີ CaO 65,83%. ສິ່ງເສດເຫຼືອໃຊ້ຄ່າ 85 kg CO₂/GJ ຄືຢາງລົດ; CO₂ ຂອງສ່ວນຊີວະມວນບໍ່ນັບໃສ່ຍອດລວມ. ຍັງບໍ່ນັບໄຟຟ້າ, ການຂົນສົ່ງ ແລະ ການເຜົາດິນໜຽວ.",
+  "nhiệt độ chỗ phun (°C)": "ອຸນຫະພູມບ່ອນສີດ (°C)",
+  "Phần NO bị khử và phần NH₃ còn dư theo nhiệt độ": "ສ່ວນ NO ທີ່ຖືກຣີດິວສ໌ ແລະ NH₃ ຕົກຄ້າງຕາມອຸນຫະພູມ",
+  "Quá nóng: NH₃ cháy thành NO nhiều hơn lượng NO bị khử.": "ຮ້ອນເກີນໄປ: NH₃ ໄໝ້ກາຍເປັນ NO ຫຼາຍກວ່າ NO ທີ່ຖືກຣີດິວສ໌.",
+  "NH₃ dư vượt 50 mg/Nm³: chưa phản ứng hết, theo khói ra ngoài.": "NH₃ ຕົກຄ້າງເກີນ 50 mg/Nm³: ຍັງມີປະຕິກິລິຍາບໍ່ໝົດ, ໄປກັບຄວັນອອກຂ້າງນອກ.",
+  "Trong cửa sổ nhiệt độ: khử mạnh, ít NH₃ dư.": "ຢູ່ໃນປ່ອງຢ້ຽມອຸນຫະພູມ: ຣີດິວສ໌ແຮງ, NH₃ ຕົກຄ້າງໜ້ອຍ.",
+  "Nóng hơn mức tốt nhất: một phần NH₃ bị oxi hoá thay vì khử NO.": "ຮ້ອນກວ່າລະດັບທີ່ດີທີ່ສຸດ: NH₃ ສ່ວນໜຶ່ງຖືກອົກຊີໄດ ແທນທີ່ຈະຣີດິວສ໌ NO.",
+  "Nhiệt độ chỗ phun": "ອຸນຫະພູມບ່ອນສີດ",
+  "Tỉ lệ mol NH₃ : NO": "ອັດຕາສ່ວນໂມນ NH₃ : NO",
+  "NOx ban đầu": "NOx ເບື້ອງຕົ້ນ",
+  "Thời gian lưu": "ເວລາຢູ່ໃນເຂດນັ້ນ",
+  "NO bị khử": "NO ທີ່ຖືກຣີດິວສ໌",
+  "NH₃ còn dư": "NH₃ ຕົກຄ້າງ",
+  "khoảng 830–1050 °C": "ຊ່ວງ 830–1050 °C",
+  "Mô hình hai phản ứng cạnh tranh, trộn lí tưởng, 4% O₂. Lò thật trộn không đều nên hiệu suất thấp hơn. NOx tính theo NO₂.": "ແບບຈຳລອງສອງປະຕິກິລິຍາທີ່ແຂ່ງຂັນກັນ, ປະສົມກັນສົມບູນ, O₂ 4%. ເຕົາຈິງປະສົມບໍ່ສະເໝີກັນ ປະສິດທິພາບຈຶ່ງຕ່ຳກວ່າ. NOx ຄິດເປັນ NO₂.",
+  "thời gian (ngày)": "ເວລາ (ວັນ)",
+  "Nhiệt độ lõi, mặt trên và trường hợp đoạn nhiệt theo thời gian": "ອຸນຫະພູມແກນ, ໜ້າເທິງ ແລະ ກໍລະນີອາດີອາບາຕິກຕາມເວລາ",
+  "độ sâu từ mặt trên (m)": "ຄວາມເລິກຈາກໜ້າເທິງ (m)",
+  "nhiệt độ lúc lõi nóng nhất (°C)": "ອຸນຫະພູມຕອນແກນຮ້ອນທີ່ສຸດ (°C)",
+  "Nhiệt độ theo độ sâu lúc lõi nóng nhất": "ອຸນຫະພູມຕາມຄວາມເລິກ ຕອນແກນຮ້ອນທີ່ສຸດ",
+  "Xi măng nền": "ຊີມັງພື້ນຖານ",
+  "Xi măng thường": "ຊີມັງທຳມະດາ",
+  "Ít toả nhiệt": "ຄາຍຄວາມຮ້ອນໜ້ອຍ",
+  "Mặt trên": "ໜ້າເທິງ",
+  "mặt trên": "ໜ້າເທິງ",
+  "Để trần": "ບໍ່ຄຸມ",
+  "Che phủ": "ມີຜ້າຄຸມ",
+  "Chiều dày khối": "ຄວາມໜາຂອງກ້ອນ",
+  "Xỉ lò cao thay xi măng": "ຂີ້ແຮ່ເຕົາສູງແທນຊີມັງ",
+  "Chất kết dính": "ສານຍຶດເກາະ",
+  "Nhiệt độ lúc đổ": "ອຸນຫະພູມຕອນເທ",
+  "lõi": "ແກນ",
+  "nếu đoạn nhiệt": "ຖ້າເປັນອາດີອາບາຕິກ",
+  "mốc 70 °C": "ຂີດ 70 °C",
+  "Mô hình truyền nhiệt một chiều, không khí và đất 30 °C. Tổng nhiệt về lâu dài, hệ số dẫn nhiệt 2,5 W/(m·K) và trao đổi nhiệt ở mặt là số giả định.": "ແບບຈຳລອງການຖ່າຍເທຄວາມຮ້ອນທິດດຽວ, ອາກາດ ແລະ ດິນ 30 °C. ຄວາມຮ້ອນລວມໃນໄລຍະຍາວ, ສຳປະສິດການນຳຄວາມຮ້ອນ 2,5 W/(m·K) ແລະ ການແລກປ່ຽນຄວາມຮ້ອນຢູ່ໜ້າ ແມ່ນຕົວເລກສົມມຸດ.",
+  "Không phụ gia": "ບໍ່ມີສານເພີ່ມ",
+  "30% tro bay": "ຂີ້ເທົ່າລອຍ 30%",
+  "50% xỉ lò cao": "ຂີ້ແຮ່ເຕົາສູງ 50%",
+  "70% xỉ lò cao": "ຂີ້ແຮ່ເຕົາສູງ 70%",
+  "độ sâu từ mặt bê tông (mm)": "ຄວາມເລິກຈາກໜ້າເບຕົງ (mm)",
+  "chloride (% khối lượng bê tông)": "chloride (% ໂດຍມວນຂອງເບຕົງ)",
+  "Nồng độ chloride theo độ sâu": "ຄວາມເຂັ້ມຂຸ້ນ chloride ຕາມຄວາມເລິກ",
+  "Chạm ngưỡng 0,05%: sau hơn 500 năm": "ຮອດຄ່າຂີດ 0,05%: ຫຼັງຫຼາຍກວ່າ 500 ປີ",
+  "Đạt mục tiêu 100 năm.": "ບັນລຸເປົ້າໝາຍ 100 ປີ.",
+  "Chưa đạt mục tiêu 100 năm.": "ຍັງບໍ່ບັນລຸເປົ້າໝາຍ 100 ປີ.",
+  "Tỉ lệ nước : chất kết dính": "ອັດຕາສ່ວນນ້ຳ : ສານຍຶດເກາະ",
+  "Lớp bê tông bảo vệ": "ຊັ້ນເບຕົງປ້ອງກັນ",
+  "Chloride ở mặt bê tông": "Chloride ຢູ່ໜ້າເບຕົງ",
+  "Thời gian": "ເວລາ",
+  "thời gian đang chọn": "ເວລາທີ່ເລືອກ",
+  "ngưỡng 0,05%": "ຄ່າຂີດ 0,05%",
+  "cốt thép": "ເຫຼັກເສີມ",
+  "Định luật Fick thứ hai, hệ số khuếch tán theo mô hình Life-365 ở 28 °C. Bê tông không nứt; chưa tính thời gian gỉ lan ra.": "ກົດ Fick ຂໍ້ທີສອງ, ສຳປະສິດການແຜ່ຊຶມຕາມແບບຈຳລອງ Life-365 ຢູ່ 28 °C. ເບຕົງບໍ່ແຕກ; ຍັງບໍ່ນັບເວລາທີ່ຂີ້ໝ້ຽງລາມອອກ.",
+  "thời gian (năm)": "ເວລາ (ປີ)",
+  "chiều sâu carbonate hoá (mm)": "ຄວາມເລິກຄາບອນເນຊັນ (mm)",
+  "Chiều sâu carbonate hoá theo thời gian": "ຄວາມເລິກຄາບອນເນຊັນຕາມເວລາ",
+  "Chạm cốt thép: sau hơn 1000 năm": "ຮອດເຫຼັກເສີມ: ຫຼັງຫຼາຍກວ່າ 1000 ປີ",
+  "Tỉ lệ nước : xi măng": "ອັດຕາສ່ວນນ້ຳ : ຊີມັງ",
+  "CO₂ trong không khí": "CO₂ ໃນອາກາດ",
+  "đang chọn": "ທີ່ເລືອກ",
+  "k suy từ thí nghiệm gia tốc với 4% CO₂, 27 °C, độ ẩm 65%, xi măng PC40. Ngoài trời có mưa, k thật thường nhỏ hơn.": "k ຄິດຈາກການທົດລອງເລັ່ງທີ່ CO₂ 4%, 27 °C, ຄວາມຊຸ່ມ 65%, ຊີມັງ PC40. ຂ້າງນອກມີຝົນ, k ຈິງມັກຈະນ້ອຍກວ່າ.",
+  "I. Trước cảm ứng: khoáng tan nhanh, toả nhiệt mạnh nhưng ngắn.": "I. ກ່ອນຊັກນຳ: ແຮ່ທາດລະລາຍໄວ, ຄາຍຄວາມຮ້ອນແຮງແຕ່ສັ້ນ.",
+  "II. Cảm ứng: phản ứng gần như dừng, hồ còn dẻo để đổ.": "II. ຊັກນຳ: ປະຕິກິລິຍາເກືອບຢຸດ, ແປ້ງຊີມັງປຽກຍັງອ່ອນພໍເທໄດ້.",
+  "III. Tăng tốc: C–S–H và Ca(OH)₂ mọc hàng loạt, hồ ninh kết.": "III. ເລັ່ງ: C–S–H ແລະ Ca(OH)₂ ເກີດຂຶ້ນຈຳນວນຫຼາຍ, ແປ້ງຊີມັງປຽກກໍ່ຕົວ.",
+  "IV. Giảm tốc: lớp sản phẩm dày lên, ion khuếch tán chậm dần.": "IV. ຊ້າລົງ: ຊັ້ນຜົນຜະລິດໜາຂຶ້ນ, ໄອອອນແຜ່ຊຶມຊ້າລົງເລື້ອຍໆ.",
+  "V. Chậm, ổn định: tốc độ do khuếch tán quyết định.": "V. ຊ້າ, ຄົງທີ່: ການແຜ່ຊຶມເປັນຕົວກຳນົດຄວາມໄວ.",
+  "thời gian (giờ)": "ເວລາ (ຊົ່ວໂມງ)",
+  "tốc độ toả nhiệt (W/kg)": "ຄວາມໄວຄາຍຄວາມຮ້ອນ (W/kg)",
+  "Tốc độ toả nhiệt theo thời gian": "ຄວາມໄວຄາຍຄວາມຮ້ອນຕາມເວລາ",
+  "Ít clinker nên đỉnh chính thấp; xỉ góp nhiệt muộn và kéo dài.": "Clinker ໜ້ອຍ ຍອດຫຼັກຈຶ່ງຕ່ຳ; ຂີ້ແຮ່ໃຫ້ຄວາມຮ້ອນຊ້າ ແລະ ຍາວນານ.",
+  "Thiếu thạch cao: đỉnh của C3A đến trước đỉnh của C3S, hồ cứng quá sớm.": "ຂາດຢິບຊຳ: ຍອດຂອງ C3A ມາກ່ອນຍອດຂອງ C3S, ແປ້ງຊີມັງປຽກແຂງໄວເກີນໄປ.",
+  "Loại xi măng": "ຊະນິດຊີມັງ",
+  "70% xỉ": "ຂີ້ແຮ່ 70%",
+  "Thiếu thạch cao": "ຂາດຢິບຊຳ",
+  "Thời điểm": "ເວລາ",
+  "Đường minh hoạ dựng từ các đỉnh cộng lại. Đỉnh chính và tổng nhiệt lấy cỡ theo số liệu đo ở 20 °C của xi măng Portland và xi măng 70% xỉ. Nhiệt đã toả tính từ giờ thứ 0,5.": "ເສັ້ນສະແດງປະກອບ ສ້າງຈາກການບວກຍອດຕ່າງໆເຂົ້າກັນ. ຍອດຫຼັກ ແລະ ຄວາມຮ້ອນລວມ ເອົາຂະໜາດຕາມຄ່າວັດຢູ່ 20 °C ຂອງຊີມັງ Portland ແລະ ຊີມັງທີ່ມີຂີ້ແຮ່ 70%. ຄວາມຮ້ອນທີ່ຄາຍແລ້ວນັບຈາກຊົ່ວໂມງທີ 0,5.",
+  "Than đá": "ຖ່ານຫີນ",
+  "Than nâu": "ຖ່ານຫີນ lignite",
+  "Dầu nặng": "ນ້ຳມັນໜັກ",
+  "Khí thiên nhiên": "ອາຍແກັສທຳມະຊາດ",
+  "Mô hình kaolinite. Kéo để xoay, hoặc dùng phím mũi tên.": "ແບບຈຳລອງ kaolinite. ລາກເພື່ອໝຸນ ຫຼື ໃຊ້ປຸ່ມລູກສອນ.",
+  "Mô hình montmorillonite với nước giữa hai lớp. Kéo để xoay, hoặc dùng phím mũi tên.": "ແບບຈຳລອງ montmorillonite ມີນ້ຳລະຫວ່າງສອງຊັ້ນ. ລາກເພື່ອໝຸນ ຫຼື ໃຊ້ປຸ່ມລູກສອນ.",
+  "Nhìn ngang lớp": "ເບິ່ງຈາກດ້ານຂ້າງ",
+  "Nhìn từ trên xuống": "ເບິ່ງຈາກເທິງລົງ",
+  "Nhìn chéo": "ເບິ່ງສະຫຼຽງ",
+  "Đường đứt nối H của lớp dưới với O của lớp trên: đó là liên kết hydro giữ hai lớp.": "ເສັ້ນຂີດຕໍ່ H ຂອງຊັ້ນລຸ່ມກັບ O ຂອງຊັ້ນເທິງ: ນັ້ນແມ່ນພັນທະໄຮໂດຣເຈນທີ່ຍຶດສອງຊັ້ນ.",
+  "Một lớp có hai mặt khác nhau: mặt dưới toàn O, mặt trên toàn nhóm OH.": "ຊັ້ນໜຶ່ງມີສອງໜ້າຕ່າງກັນ: ໜ້າລຸ່ມມີແຕ່ O, ໜ້າເທິງມີແຕ່ກຸ່ມ OH.",
+  "Số lớp": "ຈຳນວນຊັ້ນ",
+  "Một lớp": "ຊັ້ນດຽວ",
+  "Hai lớp": "ສອງຊັ້ນ",
+  "Đa diện": "ຮູບຫຼາຍໜ້າ",
+  "Chỉ nguyên tử": "ອະຕອມເທົ່ານັ້ນ",
+  "Thêm đa diện": "ເພີ່ມຮູບຫຼາຍໜ້າ",
+  "Hướng nhìn": "ທິດທາງເບິ່ງ",
+  "O của nhóm OH": "O ຂອງກຸ່ມ OH",
+  "Toạ độ nguyên tử: Bish (1993). Quả cầu vẽ nhỏ hơn kích thước thật.": "ພິກັດອະຕອມ: Bish (1993). ໜ່ວຍມົນແຕ້ມນ້ອຍກວ່າຂະໜາດຈິງ.",
+  "Số lớp nước giữa hai lớp sét": "ຈຳນວນຊັ້ນນ້ຳລະຫວ່າງສອງຊັ້ນດິນໜຽວ",
+  "Cation giữa lớp": "Cation ລະຫວ່າງຊັ້ນ",
+  "Lớp 2:1 vẽ theo toạ độ của pyrophyllite (Lee và Guggenheim, 1981), khoáng có cùng kiểu lớp. Vị trí Mg, cation và nước là minh hoạ.": "ຊັ້ນ 2:1 ແຕ້ມຕາມພິກັດຂອງ pyrophyllite (Lee ແລະ Guggenheim, 1981), ແຮ່ທີ່ມີຊັ້ນແບບດຽວກັນ. ຕຳແໜ່ງ Mg, cation ແລະ ນ້ຳ ເປັນພາບປະກອບ.",
+  "Đất nung": "ດິນເຜົາ",
+  "Sành": "ສະໂຕນແວ",
+  "Sứ cứng": "ພໍຊເລນແຂງ",
+  "Sứ mềm": "ພໍຊເລນອ່ອນ",
+  "Chất sét": "ທາດດິນໜຽວ",
+  "Tràng thạch": "Feldspar",
+  "Ngoài bốn vùng vẽ trên hình.": "ຢູ່ນອກສີ່ເຂດໃນຮູບ.",
+  "Ít tràng thạch: ít pha lỏng, xương xốp.": "Feldspar ໜ້ອຍ: ເຟສແຫຼວໜ້ອຍ, ເນື້ອດິນພູນ.",
+  "Nhiều tràng thạch: nhiều pha lỏng, dễ kết khối nhưng dễ biến dạng.": "Feldspar ຫຼາຍ: ເຟສແຫຼວຫຼາຍ, ຜະນຶກຕົວງ່າຍ ແຕ່ບິດຮູບງ່າຍ.",
+  "Lượng tràng thạch vừa phải.": "ປະລິມານ feldspar ພໍດີ.",
+  "Ít chất sét: kém dẻo.": "ທາດດິນໜຽວໜ້ອຍ: ບໍ່ຄ່ອຍໜຽວ.",
+  "Nhiều chất sét: dẻo, co nhiều.": "ທາດດິນໜຽວຫຼາຍ: ໜຽວ, ຫົດຕົວຫຼາຍ.",
+  "Oxide": "ອອກໄຊ",
+  "Phối liệu khô (%)": "ສ່ວນປະສົມແຫ້ງ (%)",
+  "Xương sau nung (%)": "ເນື້ອດິນຫຼັງເຜົາ (%)",
+  "Mất khi nung": "ມວນທີ່ເສຍໄປເມື່ອເຜົາ",
+  "1: đất nung. 2: sành. 3: sứ cứng. 4: sứ mềm. Ranh giới các vùng là định tính.": "1: ດິນເຜົາ. 2: ສະໂຕນແວ. 3: ພໍຊເລນແຂງ. 4: ພໍຊເລນອ່ອນ. ເສັ້ນແບ່ງເຂດເປັນແບບຄຸນນະພາບ.",
+  "Tính từ công thức: chất sét là kaolinite, tràng thạch là tràng thạch potassium.": "ຄິດໄລ່ຈາກສູດ: ທາດດິນໜຽວແມ່ນ kaolinite, feldspar ແມ່ນ feldspar potassium.",
+  "Đất sét": "ດິນໜຽວ",
+  "Phế phẩm gốm": "ເສດເຊຣາມິກ",
+  "Cát": "ຊາຍ",
+  "Tỉ lệ bốn nguyên liệu": "ອັດຕາສ່ວນວັດຖຸດິບສີ່ຢ່າງ",
+  "Chỉ có đất sét": "ມີແຕ່ດິນໜຽວ",
+  "Phối liệu này": "ສ່ວນປະສົມນີ້",
+  "K₂O + Na₂O sau nung (%)": "K₂O + Na₂O ຫຼັງເຜົາ (%)",
+  "Mất khi nung (%)": "ມວນທີ່ເສຍໄປເມື່ອເຜົາ (%)",
+  "Nguyên liệu gầy (%)": "ວັດຖຸດິບບໍ່ໜຽວ (%)",
+  "Đất phải khai thác cho 1 tấn phối liệu (kg)": "ດິນທີ່ຕ້ອງຂຸດສຳລັບສ່ວນປະສົມ 1 ໂຕນ (kg)",
+  "Quá nhiều nguyên liệu gầy: kém dẻo, khó nặn.": "ວັດຖຸດິບບໍ່ໜຽວຫຼາຍເກີນໄປ: ບໍ່ຄ່ອຍໜຽວ, ປັ້ນຍາກ.",
+  "Độ dẻo giảm rõ: hợp với ép hoặc cán lá hơn là vuốt tay.": "ຄວາມອ່ອນໜຽວຫຼຸດລົງຊັດເຈນ: ເໝາະກັບການອັດ ຫຼື ຮີດເປັນແຜ່ນ ຫຼາຍກວ່າປັ້ນດ້ວຍມື.",
+  "Độ dẻo còn tốt.": "ຄວາມອ່ອນໜຽວຍັງດີ.",
+  "Rất nhiều oxide kiềm: dễ mềm và biến dạng khi nung.": "ອອກໄຊ alkali ຫຼາຍຫຼາຍ: ອ່ອນ ແລະ ບິດຮູບງ່າຍຕອນເຜົາ.",
+  "Đủ chất chảy để có pha lỏng ở nhiệt độ thấp.": "ສານຊ່ວຍຫຼອມພຽງພໍໃຫ້ມີເຟສແຫຼວທີ່ອຸນຫະພູມຕ່ຳ.",
+  "Ít chất chảy: nung thấp thì xương vẫn xốp.": "ສານຊ່ວຍຫຼອມໜ້ອຍ: ເຜົາອຸນຫະພູມຕ່ຳ ເນື້ອດິນຍັງພູນ.",
+  "Phế phẩm gốm nghiền": "ເສດເຊຣາມິກບົດ",
+  "Cát thạch anh": "ຊາຍ quartz",
+  "Thành phần nguyên liệu và các mức nhận xét là giả định của mô phỏng.": "ອົງປະກອບວັດຖຸດິບ ແລະ ລະດັບຂອງຂໍ້ສັງເກດ ເປັນຄ່າສົມມຸດຂອງແບບຈຳລອງ.",
+  "Thuỷ tinh lỏng": "ແກ້ວນ້ຳ",
+  "Muối ăn NaCl": "ເກືອກິນ NaCl",
+  "Cách xếp của các hạt sét": "ການລຽງຕົວຂອງເມັດດິນໜຽວ",
+  "chất điện giải (% so với chất khô)": "ເອເລັກໂຕຣໄລ (% ທຽບກັບທາດແຫ້ງ)",
+  "độ nhớt so với nước (lần)": "ຄວາມໜືດທຽບກັບນ້ຳ (ເທົ່າ)",
+  "cực tiểu": "ຈຸດຕ່ຳສຸດ",
+  "độ lớn thế zeta |ζ| (mV)": "ຂະໜາດທ່າແຮງຊີຕາ |ζ| (mV)",
+  "NaCl không giữ được Ca²⁺ và không làm kiềm: hồ gần như không loãng ra.": "NaCl ຈັບ Ca²⁺ ບໍ່ໄດ້ ແລະ ບໍ່ເຮັດໃຫ້ເປັນດ່າງ: ນ້ຳດິນເກືອບບໍ່ເຫຼວອອກ.",
+  "Thiếu chất điện giải: các tấm sét còn dựng thành “nhà bài” giữ nước.": "ຂາດເອເລັກໂຕຣໄລ: ແຜ່ນດິນໜຽວຍັງຕັ້ງເປັນ “ເຮືອນໄພ້” ກັກນ້ຳໄວ້.",
+  "Thừa chất điện giải: lớp khuếch tán bị ép mỏng, hồ đặc lại.": "ເອເລັກໂຕຣໄລເກີນ: ຊັ້ນແຜ່ກະຈາຍຖືກບີບໃຫ້ບາງ, ນ້ຳດິນຂຸ້ນຄືນ.",
+  "Gần cực tiểu: các hạt đẩy nhau, hồ loãng nhất.": "ໃກ້ຈຸດຕ່ຳສຸດ: ເມັດຍູ້ກັນ, ນ້ຳດິນເຫຼວທີ່ສຸດ.",
+  "Chất điện giải": "ເອເລັກໂຕຣໄລ",
+  "Lượng thêm vào": "ປະລິມານທີ່ຕື່ມ",
+  "Độ cứng của nước": "ຄວາມກະດ້າງຂອງນ້ຳ",
+  "nước mềm": "ນ້ຳອ່ອນ",
+  "hơi cứng": "ກະດ້າງໜ້ອຍໜຶ່ງ",
+  "rất cứng": "ກະດ້າງຫຼາຍ",
+  "Chất rắn trong hồ": "ຂອງແຂງໃນນ້ຳດິນ",
+  "Mô hình minh hoạ. Số thật của mỗi loại đất phải đo bằng thí nghiệm.": "ແບບຈຳລອງປະກອບ. ຕົວເລກຈິງຂອງດິນແຕ່ລະຊະນິດຕ້ອງວັດດ້ວຍການທົດລອງ.",
+  "Tới 200 °C quá nhanh: hơi nước không kịp thoát, sản phẩm có thể nổ.": "ຮອດ 200 °C ໄວເກີນໄປ: ອາຍນ້ຳອອກບໍ່ທັນ, ຜະລິດຕະພັນອາດລະເບີດ.",
+  "Đoạn 450–600 °C quá ngắn: hơi nước từ nhóm OH không kịp thoát.": "ຊ່ວງ 450–600 °C ສັ້ນເກີນໄປ: ອາຍນ້ຳຈາກກຸ່ມ OH ອອກບໍ່ທັນ.",
+  "Khi nung qua 573 °C, mặt và lõi lệch nhau nhiều.": "ເມື່ອເຜົາຜ່ານ 573 °C, ໜ້າຜິວ ແລະ ໃຈກາງຕ່າງກັນຫຼາຍ.",
+  "Khi nguội qua 573 °C, mặt và lõi lệch nhau nhiều: dễ nứt nhất ở đây.": "ເມື່ອເຢັນຜ່ານ 573 °C, ໜ້າຜິວ ແລະ ໃຈກາງຕ່າງກັນຫຼາຍ: ຊ່ວງນີ້ແຕກງ່າຍທີ່ສຸດ.",
+  "Lõi chưa đạt nhiệt độ cao nhất: cần giữ nhiệt lâu hơn.": "ໃຈກາງຍັງບໍ່ຮອດອຸນຫະພູມສູງສຸດ: ຕ້ອງຮັກສາອຸນຫະພູມດົນກວ່ານີ້.",
+  "Mộc của lớp": "ຊິ້ນດິນດິບຂອງຫ້ອງຮຽນ",
+  "Tượng nhỏ đặc ruột": "ຮູບປັ້ນນ້ອຍຕັນ",
+  "Chén sứ trong lò con thoi": "ຖ້ວຍພໍຊເລນໃນເຕົາລໍ້ເລື່ອນ",
+  "Gạch ốp lát trong lò con lăn": "ກະເບື້ອງໃນເຕົາລູກກິ້ງ",
+  "thời gian (phút)": "ເວລາ (ນາທີ)",
+  "mặt sản phẩm": "ໜ້າຜິວຜະລິດຕະພັນ",
+  "lõi sản phẩm": "ໃຈກາງຜະລິດຕະພັນ",
+  "thạch anh đổi dạng": "quartz ປ່ຽນຮູບ",
+  "Đường cong nung": "ເສັ້ນໂຄ້ງການເຜົາ",
+  "Không có cảnh báo.": "ບໍ່ມີຄຳເຕືອນ.",
+  "Thử tăng tốc độ hoặc bề dày để xem chỗ nào hỏng trước.": "ລອງເພີ່ມອັດຕາ ຫຼື ຄວາມໜາ ເພື່ອເບິ່ງວ່າບ່ອນໃດເສຍກ່ອນ.",
+  "Bề dày": "ຄວາມໜາ",
+  "Mộc trước khi vào lò": "ຊິ້ນດິນດິບກ່ອນເຂົ້າເຕົາ",
+  "chỉ phơi khô": "ຕາກແຫ້ງເທົ່ານັ້ນ",
+  "đã sấy 110 °C": "ອົບ 110 °C ແລ້ວ",
+  "ép bột, sấy rất khô": "ອັດຜົງ, ອົບແຫ້ງຫຼາຍ",
+  "Tới 200 °C": "ຮອດ 200 °C",
+  "Trên 600 °C": "ເໜືອ 600 °C",
+  "Nhiệt độ cao nhất": "ອຸນຫະພູມສູງສຸດ",
+  "Giữ nhiệt": "ຮັກສາອຸນຫະພູມ",
+  "Làm nguội": "ເຮັດໃຫ້ເຢັນ",
+  "Bắt đầu từ": "ເລີ່ມຈາກ",
+  "Mô hình tấm phẳng, nóng đều hai mặt, độ khuếch tán nhiệt 4 × 10⁻⁷ m²/s. Các ngưỡng cảnh báo là giả định.": "ແບບຈຳລອງແຜ່ນພຽງ, ຮ້ອນສະເໝີສອງໜ້າ, ສຳປະສິດການແຜ່ຄວາມຮ້ອນ 4 × 10⁻⁷ m²/s. ຂີດຄຳເຕືອນເປັນຄ່າສົມມຸດ.",
+  "Lò con lăn nhìn ngang": "ເຕົາລູກກິ້ງເບິ່ງຈາກດ້ານຂ້າງ",
+  "nung nóng": "ໃຫ້ຮ້ອນ",
+  "nung": "ເຜົາ",
+  "làm nguội": "ເຮັດໃຫ້ເຢັນ",
+  "Nhiệt độ của viên gạch khi đi qua lò": "ອຸນຫະພູມຂອງກະເບື້ອງເມື່ອຜ່ານເຕົາ",
+  "Lõi chưa đạt nhiệt độ nung: xương kết khối không đều.": "ໃຈກາງຍັງບໍ່ຮອດອຸນຫະພູມເຜົາ: ເນື້ອດິນຜະນຶກຕົວບໍ່ສະເໝີ.",
+  "Chu kì này chạy được trong mô hình.": "ຮອບນີ້ໃຊ້ໄດ້ໃນແບບຈຳລອງ.",
+  "Thử tăng bề dày lên 20 mm.": "ລອງເພີ່ມຄວາມໜາເປັນ 20 mm.",
+  "Chu kì nung": "ຮອບການເຜົາ",
+  "Bề dày gạch": "ຄວາມໜາກະເບື້ອງ",
+  "Chiều dài lò": "ຄວາມຍາວເຕົາ",
+  "Vị trí viên gạch trong lò": "ຕຳແໜ່ງກະເບື້ອງໃນເຕົາ",
+  "Dạng đường nung, bề rộng xếp gạch 2,4 m và ngưỡng cảnh báo là giả định; truyền nhiệt như mô phỏng đường cong nung.": "ຮູບຮ່າງເສັ້ນການເຜົາ, ຄວາມກວ້າງລຽງກະເບື້ອງ 2,4 m ແລະ ຂີດຄຳເຕືອນເປັນຄ່າສົມມຸດ; ການຖ່າຍເທຄວາມຮ້ອນຄືກັບແບບຈຳລອງເສັ້ນໂຄ້ງການເຜົາ.",
+  "Bình gốm sau khi nung, chỗ đỏ là chỗ thoáng, chỗ đen là chỗ thiếu oxygen": "ໄຫຫຼັງເຜົາ, ບ່ອນແດງແມ່ນບ່ອນໂປ່ງ, ບ່ອນດຳແມ່ນບ່ອນຂາດ oxygen",
+  "nóng nhất": "ຮ້ອນທີ່ສຸດ",
+  "nguội nhất": "ເຢັນທີ່ສຸດ",
+  "đỏ: đủ oxygen; đen: thiếu oxygen": "ແດງ: oxygen ພໍ; ດຳ: ຂາດ oxygen",
+  "Nhiệt độ mặt ngoài và mặt trong của thành bình": "ອຸນຫະພູມໜ້ານອກ ແລະ ໜ້າໃນຂອງຝາໄຫ",
+  "Nguy cơ nứt cao: mặt ngoài nở nhanh, mặt trong chưa kịp.": "ຄວາມສ່ຽງແຕກສູງ: ໜ້ານອກຂະຫຍາຍໄວ, ໜ້າໃນຍັງບໍ່ທັນ.",
+  "Còn nguy cơ nứt ở chỗ thành dày.": "ຍັງສ່ຽງແຕກຢູ່ບ່ອນຝາໜາ.",
+  "Nguy cơ nứt do chênh lệch nhiệt độ thấp.": "ຄວາມສ່ຽງແຕກຍ້ອນຄວາມແຕກຕ່າງອຸນຫະພູມແມ່ນຕ່ຳ.",
+  "Chỗ nguội nhất chưa thành gốm hẳn: gặp nước có thể mềm ra.": "ບ່ອນເຢັນທີ່ສຸດຍັງບໍ່ເປັນດິນເຜົາເຕັມທີ່: ຖືກນ້ຳອາດອ່ອນລົງ.",
+  "Cả bình đã qua khoảng mất nước hoá học.": "ໄຫທັງໜ່ວຍຜ່ານຊ່ວງເສຍນ້ຳທາງເຄມີແລ້ວ.",
+  "Lộ thiên truyền thống": "ກາງແຈ້ງແບບດັ້ງເດີມ",
+  "Hơ sấy trước rồi mới đốt": "ອັງໄຟໃຫ້ແຫ້ງກ່ອນແລ້ວຈູດ",
+  "Hơ sấy, quây gạch và mảnh gốm": "ອັງໄຟ, ລ້ອມດ້ວຍດິນຈີ່ ແລະ ເສດເຄື່ອງປັ້ນ",
+  "Lò củi có buồng lửa riêng": "ເຕົາຟືນມີຫ້ອງໄຟແຍກ",
+  "Cách nung": "ວິທີເຜົາ",
+  "Nhiệt độ chỗ nóng nhất": "ອຸນຫະພູມບ່ອນຮ້ອນທີ່ສຸດ",
+  "Bề dày thành bình": "ຄວາມໜາຂອງຝາໄຫ",
+  "mặt ngoài": "ໜ້ານອກ",
+  "mặt trong": "ໜ້າໃນ",
+  "Mô hình. Thời gian, độ lệch nhiệt độ của từng cách nung là giả định, chọn trong khoảng đo được ở các mẻ nung thử.": "ແບບຈຳລອງ. ເວລາ, ຄວາມແຕກຕ່າງອຸນຫະພູມຂອງແຕ່ລະວິທີເຜົາເປັນຄ່າສົມມຸດ, ເລືອກໃນຊ່ວງທີ່ວັດໄດ້ຈາກການທົດລອງເຜົາ.",
+  "pha lỏng": "ເຟສແຫຼວ",
+  "Giản đồ SiO₂–Al₂O₃ giản lược": "ແຜນວາດ SiO₂–Al₂O₃ ແບບຫຍໍ້",
+  "% khối lượng Al₂O₃": "% ມວນ Al₂O₃",
+  "lỏng": "ແຫຼວ",
+  "mullite + lỏng": "mullite + ແຫຼວ",
+  "Phần khối lượng mỗi pha": "ເສດສ່ວນມວນຂອງແຕ່ລະເຟສ",
+  "Các pha:": "ເຟສທີ່ມີ:",
+  "Al₂O₃ trong gạch": "Al₂O₃ ໃນດິນຈີ່",
+  "Giản đồ giản lược: các điểm 1587 °C, 7,7%, 72%, 1890 °C theo Callister; dạng các đường cong là gần đúng, sai vài phần trăm.": "ແຜນວາດແບບຫຍໍ້: ຈຸດ 1587 °C, 7,7%, 72%, 1890 °C ຕາມ Callister; ຮູບຮ່າງເສັ້ນໂຄ້ງເປັນຄ່າປະມານ, ຜິດໄດ້ສອງສາມສ່ວນຮ້ອຍ.",
+  "nhiệt độ nung (°C)": "ອຸນຫະພູມເຜົາ (°C)",
+  "độ hút nước (%)": "ອັດຕາການດູດນ້ຳ (%)",
+  "lò của lớp": "ເຕົາຂອງຫ້ອງ",
+  "Hạt đất, pha lỏng và lỗ xốp": "ເມັດດິນ, ເຟສແຫຼວ ແລະ ຮູພູນ",
+  "Quá nhiều pha lỏng: sản phẩm mềm và biến dạng trong lò.": "ເຟສແຫຼວຫຼາຍເກີນໄປ: ຜະລິດຕະພັນອ່ອນ ແລະ ບິດຮູບໃນເຕົາ.",
+  "Xương còn xốp, thuộc loại đất nung.": "ເນື້ອດິນຍັງພູນ, ຢູ່ໃນປະເພດດິນເຜົາ.",
+  "Kết khối một phần.": "ຜະນຶກຕົວບາງສ່ວນ.",
+  "Kết khối tốt, gần như không hút nước.": "ຜະນຶກຕົວດີ, ເກືອບບໍ່ດູດນ້ຳ.",
+  "Nhiệt độ nung": "ອຸນຫະພູມເຜົາ",
+  "Cam: hạt rắn. Xanh: thuỷ tinh mềm. Trắng: lỗ xốp. Đường xám: không có bột thuỷ tinh. Mô hình chỉ cho xu hướng, không thay cho phép đo.": "ສົ້ມ: ເມັດແຂງ. ຟ້າ: ແກ້ວອ່ອນ. ຂາວ: ຮູພູນ. ເສັ້ນສີເທົາ: ບໍ່ມີຜົງແກ້ວ. ແບບຈຳລອງໃຫ້ພຽງແນວໂນ້ມ, ໃຊ້ແທນການວັດບໍ່ໄດ້.",
   "Vật liệu vô cơ": "ວັດສະດຸອະນົງຄະທາດ (Vật liệu vô cơ)",
   "Xi măng Portland, gốm sứ, vật liệu vô cơ tiên tiến": "ຊີມັງ Portland, ເຊຣາມິກ, ວັດສະດຸອະນົງຄະທາດກ້າວໜ້າ",
   "Clinker xi măng Portland: thành phần, giản đồ pha, KH/LSF, môđun, Bogue": "Clinker ຂອງຊີມັງ Portland: ອົງປະກອບ, ແຜນວາດເຟສ, KH/LSF, ໂມດູນ, Bogue",
@@ -192,16 +666,136 @@
   "Vì sao 1 gam MOF có thể có diện tích bề mặt hàng nghìn m²?": "ຍ້ອນຫຍັງ MOF 1 ກຣາມ ຈຶ່ງມີເນື້ອທີ່ໜ້າຜິວໄດ້ຫຼາຍພັນ m²?",
   "Vật liệu tiên tiến 2: perovskite ABX₃, hệ số dung nạp Goldschmidt, năng lượng vùng cấm từ phổ UV-Vis (đồ thị Tauc)": "ວັດສະດຸກ້າວໜ້າ 2: perovskite ABX₃, ສຳປະສິດ Goldschmidt, ຊ່ອງຫວ່າງພະລັງງານຈາກສະເປັກຕຣັມ UV-Vis (ເສັ້ນສະແດງ Tauc)",
   "Bột BaTiO₃ màu trắng, lớp CH₃NH₃PbI₃ gần như đen: vì sao cùng một kiểu cấu trúc mà màu khác nhau đến thế?": "ຜົງ BaTiO₃ ມີສີຂາວ, ຊັ້ນ CH₃NH₃PbI₃ ເກືອບດຳ: ຍ້ອນຫຍັງໂຄງສ້າງແບບດຽວກັນ ແຕ່ສີຕ່າງກັນຫຼາຍ?",
-  "Thuyết trình 1: nhóm 1–4 (xi măng)": "ການນຳສະເໜີ 1: ກຸ່ມ 1–4 (ຊີມັງ)",
-  "Đề xuất có khả thi ở cơ sở cụ thể tại Việt Nam không?": "ຂໍ້ສະເໜີນີ້ເຮັດໄດ້ແທ້ບໍ່ ຢູ່ສະຖານທີ່ໃດໜຶ່ງໃນຫວຽດນາມ?",
-  "Thuyết trình 2: nhóm 5–8 (xi măng)": "ການນຳສະເໜີ 2: ກຸ່ມ 5–8 (ຊີມັງ)",
-  "Như buổi 12": "ຄືກັບບົດທີ 12",
-  "Thuyết trình 3: nhóm 9–12 (gốm sứ)": "ການນຳສະເໜີ 3: ກຸ່ມ 9–12 (ເຊຣາມິກ)",
-  "Đề xuất có khả thi ở một cơ sở gốm sứ cụ thể không?": "ຂໍ້ສະເໜີນີ້ເຮັດໄດ້ແທ້ບໍ່ ຢູ່ໂຮງງານເຊຣາມິກແຫ່ງໃດໜຶ່ງ?",
-  "Thuyết trình 4: nhóm 13–16 (gốm sứ); tổng kết môn, giới thiệu cấu trúc đề tự luận": "ການນຳສະເໜີ 4: ກຸ່ມ 13–16 (ເຊຣາມິກ); ສະຫຼຸບວິຊາ, ແນະນຳໂຄງສ້າງຂອງຫົວບົດສອບເສັງແບບຂຽນ",
-  "Như buổi 14": "ຄືກັບບົດທີ 14"
+  "Đọc bài báo 1: xi măng và bê tông (nhóm 1–4)": "ອ່ານບົດຄົ້ນຄວ້າ 1: ຊີມັງ ແລະ ເບຕົງ (ກຸ່ມ 1–4)",
+  "Người La Mã xưa và các lò thép ngày nay gợi ý điều gì để làm xi măng bền hơn, ít CO2 hơn?": "ຊາວໂຣມັນບູຮານ ແລະ ເຕົາຫຼອມເຫຼັກກ້າໃນປັດຈຸບັນ ໃຫ້ແນວຄິດຫຍັງ ເພື່ອຜະລິດຊີມັງທີ່ທົນທານກວ່າ ແລະ ປ່ອຍ CO2 ໜ້ອຍກວ່າ?",
+  "Đọc bài báo 2: gốm sứ (nhóm 5–8)": "ອ່ານບົດຄົ້ນຄວ້າ 2: ເຊຣາມິກ (ກຸ່ມ 5–8)",
+  "Nhìn thành phần và vi cấu trúc, ta đọc được gì về một món gốm xưa và một viên gạch mới?": "ເບິ່ງອົງປະກອບ ແລະ ໂຄງສ້າງຈຸນລະພາກ, ເຮົາອ່ານຮູ້ຫຍັງແດ່ກ່ຽວກັບເຊຣາມິກບູຮານຊິ້ນໜຶ່ງ ແລະ ກະເບື້ອງໃໝ່ແຜ່ນໜຶ່ງ?",
+  "Đọc bài báo 3: zeolite và MOF (nhóm 9–12)": "ອ່ານບົດຄົ້ນຄວ້າ 3: zeolite ແລະ MOF (ກຸ່ມ 9–12)",
+  "Lỗ xốp cỡ nanomet giúp làm sạch nước và lấy nước từ không khí ra sao?": "ຮູພູນຂະໜາດນາໂນແມັດ ຊ່ວຍເຮັດໃຫ້ນ້ຳສະອາດ ແລະ ເອົານ້ຳຈາກອາກາດໄດ້ແນວໃດ?",
+  "Đọc bài báo 4: perovskite (nhóm 13–16); tổng kết môn, cấu trúc đề tự luận": "ອ່ານບົດຄົ້ນຄວ້າ 4: perovskite (ກຸ່ມ 13–16); ສະຫຼຸບວິຊາ, ໂຄງສ້າງຂໍ້ສອບອັດຕະໄນ",
+  "Vì sao đổi kích thước cation lại quyết định một perovskite có bền hay không?": "ຍ້ອນຫຍັງການປ່ຽນຂະໜາດ cation ຈຶ່ງກຳນົດວ່າ perovskite ຈະໝັ້ນຄົງຫຼືບໍ່?",
+  "Bê tông La Mã và cách trộn nóng với vôi sống": "ເບຕົງໂຣມັນ ແລະ ວິທີປະສົມຮ້ອນກັບປູນຂາວດິບ",
+  "Tái chế xi măng cũ trong lò hồ quang điện luyện thép": "ນຳຊີມັງເກົ່າກັບມາໃຊ້ຄືນໃນເຕົາອາກໄຟຟ້າຫຼອມເຫຼັກກ້າ",
+  "Nhận ra gốm hoa lam Việt Nam, Vân Nam và Cảnh Đức Trấn mà không lấy mẫu": "ຈຳແນກເຊຣາມິກລາຍຄາມຂອງຫວຽດນາມ, ຢຸນນານ ແລະ Jingdezhen ໂດຍບໍ່ຕ້ອງຕັດເອົາຕົວຢ່າງ",
+  "Gạch porcelain khổ lớn có thuỷ tinh thải: nung thấp hơn mà không võng?": "ກະເບື້ອງ porcelain ແຜ່ນໃຫຍ່ທີ່ມີແກ້ວເສດເຫຼືອ: ເຜົາອຸນຫະພູມຕ່ຳກວ່າໂດຍບໍ່ແອ່ນໄດ້ບໍ່?",
+  "Hạt zeolite NaA từ cao lanh để giữ ion Pb²⁺ trong nước": "ເມັດ zeolite NaA ຈາກດິນຂາວ ເພື່ອຈັບໄອອອນ Pb²⁺ ໃນນ້ຳ",
+  "Lấy nước từ không khí sa mạc bằng MOF-801": "ເອົານ້ຳຈາກອາກາດທະເລຊາຍດ້ວຍ MOF-801",
+  "Hệ số dung nạp mới τ dự đoán chất nào là perovskite": "ສຳປະສິດທົນຮັບໃໝ່ τ ຄາດຄະເນວ່າສານໃດແມ່ນ perovskite",
+  "Pin mặt trời perovskite ba cation: thêm caesium để bền hơn": "ເຊວແສງຕາເວັນ perovskite ສາມ cation: ຕື່ມ caesium ເພື່ອໃຫ້ໝັ້ນຄົງກວ່າ"
  },
  "mau": [
+  [
+   "Đá vôi: ([\\d.,\\u00a0 −-]+) kg",
+   "ຫີນປູນ: $1 kg"
+  ],
+  [
+   "Nhiên liệu: ([\\d.,\\u00a0 −-]+) kg",
+   "ເຊື້ອໄຟ: $1 kg"
+  ],
+  [
+   "Tổng: ([\\d.,\\u00a0 −-]+) kg",
+   "ລວມ: $1 kg"
+  ],
+  [
+   "So với mốc: tăng ([\\d.,\\u00a0 −-]+)%",
+   "ທຽບກັບອ້າງອີງ: ເພີ່ມ $1%"
+  ],
+  [
+   "So với mốc: giảm ([\\d.,\\u00a0 −-]+)%",
+   "ທຽບກັບອ້າງອີງ: ຫຼຸດ $1%"
+  ],
+  [
+   "([\\d.,\\u00a0 −-]+) GJ/tấn clinker",
+   "$1 GJ/ໂຕນ clinker"
+  ],
+  [
+   "([\\d.,\\u00a0 −-]+) giây",
+   "$1 ວິນາທີ"
+  ],
+  [
+   "([\\d.,\\u00a0 −-]+) năm",
+   "$1 ປີ"
+  ],
+  [
+   "([\\d.,\\u00a0 −-]+) giờ",
+   "$1 ຊົ່ວໂມງ"
+  ],
+  [
+   "NOx còn lại: ([\\d.,\\u00a0 −-]+) mg/Nm³",
+   "NOx ທີ່ເຫຼືອ: $1 mg/Nm³"
+  ],
+  [
+   "Đã khử: ([\\d.,\\u00a0 −-]+)%",
+   "ຣີດິວສ໌ແລ້ວ: $1%"
+  ],
+  [
+   "NOx tăng: ([\\d.,\\u00a0 −-]+)%",
+   "NOx ເພີ່ມ: $1%"
+  ],
+  [
+   "NH₃ dư: ([\\d.,\\u00a0 −-]+) mg/Nm³",
+   "NH₃ ຕົກຄ້າງ: $1 mg/Nm³"
+  ],
+  [
+   "Lõi cao nhất: ([\\d.,\\u00a0 −-]+) °C",
+   "ແກນສູງສຸດ: $1 °C"
+  ],
+  [
+   "Lúc đạt đỉnh: ngày ([\\d.,\\u00a0 −-]+)",
+   "ຮອດຍອດ: ວັນທີ່ $1"
+  ],
+  [
+   "Chênh lõi – mặt: ([\\d.,\\u00a0 −-]+) °C",
+   "ຕ່າງແກນ – ໜ້າ: $1 °C"
+  ],
+  [
+   "Lõi vượt 70 °C: có nguy cơ ettringite muộn\\. Chênh lệch vượt 20 °C: dễ nứt mặt\\.",
+   "ແກນເກີນ 70 °C: ສ່ຽງ ettringite ເກີດຊ້າ. ຄວາມຕ່າງເກີນ 20 °C: ໜ້າແຕກງ່າຍ."
+  ],
+  [
+   "Lõi vượt 70 °C: có nguy cơ ettringite muộn\\. Chênh lệch trong mức 20 °C\\.",
+   "ແກນເກີນ 70 °C: ສ່ຽງ ettringite ເກີດຊ້າ. ຄວາມຕ່າງບໍ່ເກີນ 20 °C."
+  ],
+  [
+   "Lõi dưới 70 °C\\. Chênh lệch vượt 20 °C: dễ nứt mặt\\.",
+   "ແກນຕ່ຳກວ່າ 70 °C. ຄວາມຕ່າງເກີນ 20 °C: ໜ້າແຕກງ່າຍ."
+  ],
+  [
+   "Lõi dưới 70 °C\\. Chênh lệch trong mức 20 °C\\.",
+   "ແກນຕ່ຳກວ່າ 70 °C. ຄວາມຕ່າງບໍ່ເກີນ 20 °C."
+  ],
+  [
+   "Ở cốt thép sau ([\\d.,\\u00a0 −-]+) năm: ([\\d.,\\u00a0 −-]+)%",
+   "ຢູ່ເຫຼັກເສີມຫຼັງ $1 ປີ: $2%"
+  ],
+  [
+   "Chạm ngưỡng 0,05%: sau ([\\d.,\\u00a0 −-]+) năm",
+   "ຮອດຄ່າຂີດ 0,05%: ຫຼັງ $1 ປີ"
+  ],
+  [
+   "k = ([\\d.,\\u00a0 −-]+) mm/√năm",
+   "k = $1 mm/√ປີ"
+  ],
+  [
+   "Sau ([\\d.,\\u00a0 −-]+) năm: ([\\d.,\\u00a0 −-]+) mm",
+   "ຫຼັງ $1 ປີ: $2 mm"
+  ],
+  [
+   "Chạm cốt thép: sau ([\\d.,\\u00a0 −-]+) năm",
+   "ຮອດເຫຼັກເສີມ: ຫຼັງ $1 ປີ"
+  ],
+  [
+   "nước : xi măng = ([\\d.,\\u00a0 −-]+)",
+   "ນ້ຳ : ຊີມັງ = $1"
+  ],
+  [
+   "Tốc độ: ([\\d.,\\u00a0 −-]+) W/kg",
+   "ຄວາມໄວ: $1 W/kg"
+  ],
+  [
+   "Đã toả: ([\\d.,\\u00a0 −-]+) kJ/kg",
+   "ຄາຍແລ້ວ: $1 kJ/kg"
+  ],
   [
    "Mục lục buổi (\\d+)",
    "ສາລະບານ ບົດທີ $1"
@@ -237,6 +831,74 @@
   [
    "đã làm (\\d+)/(\\d+) câu, đã mở đáp án",
    "ເຮັດແລ້ວ $1/$2 ຂໍ້, ເປີດຄຳຕອບແລ້ວ"
+  ],
+  [
+   "Nhóm của em: nhóm (\\d+)",
+   "ກຸ່ມຂອງນ້ອງ: ກຸ່ມ $1"
+  ],
+  [
+   "Nhóm (\\d+) đọc cùng bài",
+   "ກຸ່ມ $1 ອ່ານບົດດຽວກັນ"
+  ],
+  [
+   "Nhóm (\\d+), (.+)",
+   "ກຸ່ມ $1, {2}"
+  ],
+  [
+   "Nhóm (\\d+)",
+   "ກຸ່ມ $1"
+  ],
+  [
+   "Bài báo (\\d+\\.?)",
+   "ບົດຄົ້ນຄວ້າ $1"
+  ],
+  [
+   "Hạn nộp slide: trước buổi báo cáo ít nhất 2 ngày\\.",
+   "ກຳນົດສົ່ງສະໄລ໌: ກ່ອນມື້ນຳສະເໜີຢ່າງໜ້ອຍ 2 ມື້."
+  ],
+  [
+   "Hạn nộp slide: (.+)\\.",
+   "ກຳນົດສົ່ງສະໄລ໌: {1}."
+  ],
+  [
+   "Báo cáo ngày (.+)\\.",
+   "ນຳສະເໜີວັນທີ {1}."
+  ],
+  [
+   "(.+) \\((\\S+ MB)\\), nộp lúc (.+) \\(trễ hạn\\)\\.",
+   "$1 ($2), ສົ່ງເວລາ {3} (ຊ້າກວ່າກຳນົດ)."
+  ],
+  [
+   "(.+) \\((\\S+ MB)\\), nộp lúc (.+)\\.",
+   "$1 ($2), ສົ່ງເວລາ {3}."
+  ],
+  [
+   "Câu hỏi của các nhóm khác \\((\\d+)\\)",
+   "ຄຳຖາມຂອງກຸ່ມອື່ນ ($1)"
+  ],
+  [
+   "Đang nộp, đã gửi (\\d+)%\\. Đừng đóng trang\\.",
+   "ກຳລັງສົ່ງ, ສົ່ງແລ້ວ $1%. ຢ່າປິດໜ້ານີ້."
+  ],
+  [
+   "File (\\S+ MB), lớn hơn mức 15 MB\\. .+",
+   "ໄຟລ໌ $1, ໃຫຍ່ກວ່າ 15 MB. ໃນ PowerPoint: File, Compress Pictures, ເລືອກ 150 ppi ແລ້ວບັນທຶກໃໝ່."
+  ],
+  [
+   "Hạn nộp: trước buổi báo cáo ít nhất 2 ngày\\. Bản mới thay bản cũ\\.",
+   "ກຳນົດສົ່ງ: ກ່ອນມື້ນຳສະເໜີຢ່າງໜ້ອຍ 2 ມື້. ສະບັບໃໝ່ແທນສະບັບເກົ່າ."
+  ],
+  [
+   "Hạn nộp: trước buổi báo cáo ít nhất 2 ngày\\. Một bạn trong nhóm nộp là đủ\\.",
+   "ກຳນົດສົ່ງ: ກ່ອນມື້ນຳສະເໜີຢ່າງໜ້ອຍ 2 ມື້. ຄົນໜຶ່ງໃນກຸ່ມສົ່ງກໍພໍ."
+  ],
+  [
+   "Hạn nộp: (.+)\\. Bản mới thay bản cũ\\.",
+   "ກຳນົດສົ່ງ: {1}. ສະບັບໃໝ່ແທນສະບັບເກົ່າ."
+  ],
+  [
+   "Hạn nộp: (.+)\\. Một bạn trong nhóm nộp là đủ\\.",
+   "ກຳນົດສົ່ງ: {1}. ຄົນໜຶ່ງໃນກຸ່ມສົ່ງກໍພໍ."
   ],
   [
    "Bài ([\\w.]+)",
@@ -385,6 +1047,294 @@
   [
    "Mẫu 1: (.+)",
    "ຕົວຢ່າງ 1: $1"
+  ],
+  [
+   "α men: (.+)",
+   "α ນ້ຳເຄືອບ: $1"
+  ],
+  [
+   "α xương: (.+)",
+   "α ເນື້ອດິນ: $1"
+  ],
+  [
+   "Tổng số phần đã cân: (.+)\\.",
+   "ຈຳນວນສ່ວນທີ່ຊັ່ງທັງໝົດ: $1."
+  ],
+  [
+   "Mạng thuỷ tinh, mỗi tứ diện còn (\\S+) oxygen cầu nối",
+   "ໂຄງຂ່າຍແກ້ວ, ແຕ່ລະຮູບສີ່ໜ້າຍັງມີ oxygen ຂົວ $1"
+  ],
+  [
+   "O không cầu nối cho 1 tứ diện: (.+)",
+   "O ບໍ່ເປັນຂົວຕໍ່ 1 ຮູບສີ່ໜ້າ: $1"
+  ],
+  [
+   "O cầu nối cho 1 tứ diện: (.+)",
+   "O ເປັນຂົວຕໍ່ 1 ຮູບສີ່ໜ້າ: $1"
+  ],
+  [
+   "(\\d+) phút",
+   "$1 ນາທີ"
+  ],
+  [
+   "Men trượt xuống: dưới 0,001 mm",
+   "ນ້ຳເຄືອບໄຫຼລົງ: ຕ່ຳກວ່າ 0,001 mm"
+  ],
+  [
+   "Men trượt xuống: trên 100 mm",
+   "ນ້ຳເຄືອບໄຫຼລົງ: ຫຼາຍກວ່າ 100 mm"
+  ],
+  [
+   "Men trượt xuống: (.+ mm)",
+   "ນ້ຳເຄືອບໄຫຼລົງ: $1"
+  ],
+  [
+   "Ion tạo màu: (.+)",
+   "ໄອອອນທີ່ໃຫ້ສີ: $1"
+  ],
+  [
+   "giới hạn (\\d\\S*)",
+   "ຂີດຈຳກັດ $1"
+  ],
+  [
+   "đo được (\\S+ mg/L)",
+   "ວັດໄດ້ $1"
+  ],
+  [
+   "Chì ra mỗi lần ngâm: (.+)",
+   "ຕະກົ່ວທີ່ອອກແຕ່ລະເທື່ອແຊ່: $1"
+  ],
+  [
+   "(\\d+) lần mỗi ngày: (.+)",
+   "$1 ເທື່ອຕໍ່ມື້: $2"
+  ],
+  [
+   "Khối lượng còn: (.+)",
+   "ມວນທີ່ເຫຼືອ: $1"
+  ],
+  [
+   "Đã mất: (.+)",
+   "ເສຍໄປແລ້ວ: $1"
+  ],
+  [
+   "Đòn bẩy giữa (\\S+) và (\\S+)",
+   "ຄານງັດລະຫວ່າງ $1 ແລະ $2"
+  ],
+  [
+   "hỗn hợp: (.+)",
+   "ສ່ວນປະສົມ: $1"
+  ],
+  [
+   "Vòng (\\d+)",
+   "ວົງ $1"
+  ],
+  [
+   "Vòng (\\d+) cạnh: (\\d+)",
+   "ວົງ $1 ຫຼ່ຽມ: $2"
+  ],
+  [
+   "Nút T trong hình: (\\d+)",
+   "ອະຕອມ T ໃນຮູບ: $1"
+  ],
+  [
+   "Cạnh ô mạng: (\\S+) nm",
+   "ຂອບໜ່ວຍເຊວ: $1 nm"
+  ],
+  [
+   "Hốc chứa khối cầu: (\\S+) nm",
+   "ໂພງບັນຈຸໜ່ວຍມົນ: $1 nm"
+  ],
+  [
+   "Cửa cho lọt: (\\S+) nm",
+   "ປ່ອງໃຫ້ລອດ: $1 nm"
+  ],
+  [
+   "Khung (.+), tô vòng (\\d+) cạnh\\. Kéo để xoay, hoặc dùng phím mũi tên\\.",
+   "ໂຄງຮ່າງ {1}, ລະບາຍສີວົງ $2 ຫຼ່ຽມ. ລາກເພື່ອໝຸນ ຫຼື ໃຊ້ປຸ່ມລູກສອນ."
+  ],
+  [
+   "Khoảng cách hai nút: (\\S+) nm",
+   "ໄລຍະຫ່າງລະຫວ່າງສອງຂໍ້ຕໍ່: $1 nm"
+  ],
+  [
+   "Khoang đang xem: (\\S+) nm",
+   "ໂພງທີ່ກຳລັງເບິ່ງ: $1 nm"
+  ],
+  [
+   "(Rây \\dA \\(\\S+\\)|Zeolite X, Y): (.+) và (.+) đi tới cửa sổ",
+   "{1}: $2 ແລະ $3 ເຄື່ອນໄປຫາປ່ອງຢ້ຽມ"
+  ],
+  [
+   "Cửa sổ: (\\S+) nm",
+   "ປ່ອງຢ້ຽມ: $1 nm"
+  ],
+  [
+   "(.+): lọt, bị cation giữ mạnh\\.",
+   "$1: ລອດໄດ້, ຖືກ cation ຈັບແຮງ."
+  ],
+  [
+   "(.+): lọt, bị cation giữ vừa\\.",
+   "$1: ລອດໄດ້, ຖືກ cation ຈັບປານກາງ."
+  ],
+  [
+   "(.+): lọt, bị giữ yếu\\.",
+   "$1: ລອດໄດ້, ຖືກຈັບອ່ອນ."
+  ],
+  [
+   "(.+): không lọt\\.",
+   "$1: ລອດບໍ່ໄດ້."
+  ],
+  [
+   "Chênh dưới 0,035 nm: (.+)\\. Khung dao động theo nhiệt độ nên kết luận này chỉ gần đúng\\.",
+   "ຕ່າງກັນບໍ່ຮອດ 0,035 nm: $1. ໂຄງຮ່າງສັ່ນຕາມອຸນຫະພູມ ສະນັ້ນຂໍ້ສະຫຼຸບນີ້ເປັນພຽງການປະມານ."
+  ],
+  [
+   "Đêm: (\\S+) kg/kg",
+   "ກາງຄືນ: $1 kg/kg"
+  ],
+  [
+   "Ngày: (\\S+) kg/kg",
+   "ກາງເວັນ: $1 kg/kg"
+  ],
+  [
+   "Thu được: (\\S+) L cho mỗi kg",
+   "ເກັບໄດ້: $1 L ຕໍ່ແຕ່ລະ kg"
+  ],
+  [
+   "Độ ẩm trong hộp ban ngày: (\\S+)%",
+   "ຄວາມຊຸ່ມໃນກ່ອງຕອນກາງເວັນ: $1%"
+  ],
+  [
+   "Hơi nước trong không khí đêm: (\\S+) g/m³",
+   "ອາຍນ້ຳໃນອາກາດກາງຄືນ: $1 g/m³"
+  ],
+  [
+   "Bờ hấp thụ ở (\\S+) nm",
+   "ຂອບການດູດກືນທີ່ $1 nm"
+  ],
+  [
+   "bờ (\\S+) nm",
+   "ຂອບ $1 nm"
+  ],
+  [
+   "bờ ≈ (\\S+) nm",
+   "ຂອບ ≈ $1 nm"
+  ],
+  [
+   "Dày thêm (\\S+)% so với lúc khô",
+   "ໜາຂຶ້ນ $1% ທຽບກັບຕອນແຫ້ງ"
+  ],
+  [
+   "Mỗi lớp có (\\d+) ion Mg²⁺ thay Al³⁺ nên thiếu (\\d+) điện tích dương\\.",
+   "ແຕ່ລະຊັ້ນມີ Mg²⁺ $1 ໄອອອນແທນ Al³⁺ ຈຶ່ງຂາດປະຈຸບວກ $2 ໜ່ວຍ."
+  ],
+  [
+   "Giữa hai lớp có (\\d+) ion (Na⁺|Ca²⁺) bù lại\\.",
+   "ລະຫວ່າງສອງຊັ້ນມີ $2 $1 ໄອອອນຊົດເຊີຍ."
+  ],
+  [
+   "Tam giác chất sét, thạch anh, tràng thạch; điểm đang chọn (\\d+), (\\d+), (\\d+)",
+   "ຮູບສາມແຈ ທາດດິນໜຽວ, quartz, feldspar; ຈຸດທີ່ເລືອກ $1, $2, $3"
+  ],
+  [
+   "(Chất sét|Thạch anh|Tràng thạch) (\\d+)%",
+   "{1} $2%"
+  ],
+  [
+   "Vùng: (Đất nung|Sành|Sứ cứng|Sứ mềm)\\.",
+   "ເຂດ: {1}."
+  ],
+  [
+   "Độ nhớt: (.+) lần nước",
+   "ຄວາມໜືດ: $1 ເທົ່າຂອງນ້ຳ"
+  ],
+  [
+   "Cực tiểu ở (\\S+)%",
+   "ຈຸດຕ່ຳສຸດທີ່ $1%"
+  ],
+  [
+   "(\\d[\\d\\s]*) °C/giờ",
+   "$1 °C/ຊົ່ວໂມງ"
+  ],
+  [
+   "(\\d[\\d\\s,]*) phút",
+   "$1 ນາທີ"
+  ],
+  [
+   "Cả mẻ: (.+) giờ",
+   "ທັງຮອບເຜົາ: $1 ຊົ່ວໂມງ"
+  ],
+  [
+   "Cả mẻ: (.+) phút",
+   "ທັງຮອບເຜົາ: $1 ນາທີ"
+  ],
+  [
+   "Mặt và lõi lệch nhiều nhất: (.+) °C",
+   "ໜ້າຜິວ ແລະ ໃຈກາງຕ່າງກັນຫຼາຍສຸດ: $1 °C"
+  ],
+  [
+   "Nguội qua 573 °C: lệch (.+) °C",
+   "ເຢັນຜ່ານ 573 °C: ຕ່າງກັນ $1 °C"
+  ],
+  [
+   "mặt (.+) °C, lõi (.+) °C",
+   "ໜ້າ $1 °C, ໃຈກາງ $2 °C"
+  ],
+  [
+   "Gạch đi (\\S+) m/phút",
+   "ກະເບື້ອງໄປ $1 m/ນາທີ"
+  ],
+  [
+   "Khoảng (.+) m² gạch mỗi giờ",
+   "ກະເບື້ອງປະມານ $1 m² ຕໍ່ຊົ່ວໂມງ"
+  ],
+  [
+   "Lệch nhiều nhất (.+) °C",
+   "ຕ່າງກັນຫຼາຍສຸດ $1 °C"
+  ],
+  [
+   "Lúc đốt: (.+) °C mỗi phút",
+   "ຕອນຈູດ: $1 °C ຕໍ່ນາທີ"
+  ],
+  [
+   "Hai mặt thành bình lệch tới (.+) °C",
+   "ສອງໜ້າຂອງຝາໄຫຕ່າງກັນເຖິງ $1 °C"
+  ],
+  [
+   "Kaolinite mất OH ở chỗ nguội nhất: (\\S+)%",
+   "Kaolinite ເສຍ OH ຢູ່ບ່ອນເຢັນທີ່ສຸດ: $1%"
+  ],
+  [
+   "Đường nối từ (\\S+)% đến (\\S+)% Al₂O₃\\. Phần (pha lỏng|mullite|cristobalite|alumina) = (.+) = (\\S+)\\. Phần (pha lỏng|mullite|cristobalite|alumina) = (\\S+)\\.",
+   "ເສັ້ນເຊື່ອມຈາກ $1% ຫາ $2% Al₂O₃. ເສດສ່ວນ {3} = $4 = $5. ເສດສ່ວນ {6} = $7."
+  ],
+  [
+   "(pha lỏng|mullite|cristobalite|alumina) \\+ (pha lỏng|mullite|cristobalite|alumina)",
+   "{1} + {2}"
+  ],
+  [
+   "pha lỏng (\\d+)%",
+   "ເຟສແຫຼວ $1%"
+  ],
+  [
+   "Độ hút nước (\\S+)%",
+   "ອັດຕາການດູດນ້ຳ $1%"
+  ],
+  [
+   "Độ xốp toàn phần (\\S+)%",
+   "ຄວາມພູນທັງໝົດ $1%"
+  ],
+  [
+   "Độ bền còn (\\S+)% so với xương đặc",
+   "ຄວາມທົນທານເຫຼືອ $1% ທຽບກັບເນື້ອດິນແໜ້ນ"
+  ],
+  [
+   "Co nung khoảng (\\S+)%",
+   "ຫົດຕົວຕອນເຜົາປະມານ $1%"
+  ],
+  [
+   "Đồ thị (.+) theo (.+)",
+   "ເສັ້ນສະແດງ {1} ຕາມ {2}"
   ]
  ]
 }

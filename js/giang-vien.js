@@ -5,6 +5,7 @@ import { hanMacDinh } from './cai-dat.js';
 import { docDanhSach } from './danh-sach.js';
 import { nganHang, noiDungBuoi, cacKi, monCuaLop } from './kho-chung.js';
 import { trangPhien } from './man-chieu.js';
+import { gvTT } from './thuyet-trinh.js';
 import { TRANG_THAI } from './diem-danh.js';
 
 const caoNhat = ds => Math.max(...ds.map(x => x.diem));
@@ -15,9 +16,9 @@ export async function trangGV(kho, trang, veLai) {
   const tenMon = Object.fromEntries(await Promise.all(ki.lop.map(async x => [x.id, (await monCuaLop(x))?.ten || x.hocPhan])));
   const doi = async (n, id) => { await kho.chonLop(n, id); veLai(); };
   if (!kh) return [h('h1', {}, 'Bảng điều khiển giảng viên'), h('p', {}, `Lớp ${lop.id} (${lop.hocPhan}) thuộc học phần chưa có trên web.`), h('a', { class: 'nut', href: '#/' }, 'Chọn lớp khác')];
-  const cac = [['', 'Cài đặt'], ...(that ? [['diem-danh', 'Điểm danh'], ['diem', 'Bảng điểm'], ['thong-ke', 'Thống kê']] : []), ['lop', 'Danh sách lớp']];
+  const cac = [['', 'Cài đặt'], ...(that ? [['diem-danh', 'Điểm danh'], ['diem', 'Bảng điểm'], ['thong-ke', 'Thống kê']] : []), ...(kh.thuyetTrinh ? [['thuyet-trinh', 'Thuyết trình']] : []), ['lop', 'Danh sách lớp']];
   if (!cac.some(([k]) => k === (trang || ''))) trang = '';
-  const ve = { '': caiDatTuan, 'diem-danh': trangPhien, diem: bangDiem, 'thong-ke': thongKe, lop: danhSach }[trang || ''] || caiDatTuan;
+  const ve = { '': caiDatTuan, 'diem-danh': trangPhien, diem: bangDiem, 'thong-ke': thongKe, 'thuyet-trinh': gvTT, lop: danhSach }[trang || ''] || caiDatTuan;
   return [h('h1', {}, 'Bảng điều khiển giảng viên'), !that && h('div', { class: 'bao' }, h('p', {}, 'Bản chạy thử trên máy, chưa có đăng nhập. Lớp chọn ở đây cũng là lớp mà các trang sinh viên đang hiện.')),
     h('div', { class: 'o', style: 'max-width:620px' },
       h('label', {}, 'Học kì', h('select', { onchange: e => { const k = KI[e.target.value]; doi(k.lop[0].nam, k.lop[0].id); } }, KI.map((k, i) => h('option', { value: i, selected: k === ki }, k.ten)))),

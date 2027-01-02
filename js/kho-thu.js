@@ -1,4 +1,5 @@
 // Lớp dữ liệu chạy thử: cài đặt nằm ở máy chủ trên máy, bài làm nằm trong trình duyệt, không đăng nhập.
+import { kieuTep, tenGon } from './tep-slide.js';
 import { caiDatMacDinh, duBuoi } from './cai-dat.js';
 import { svTrong, docMay, ghiMay, lopMacDinh, cham, monCuaLop } from './kho-chung.js';
 
@@ -28,3 +29,15 @@ export const sv = () => ({ ...svTrong(), ...docMay(khoaSV()) });
 export function suaSV(f) { const d = sv(); f(d); ghiMay(khoaSV(), d); return d; }
 export async function nopBai(t, tl) { const k = await cham(monNay.id, t, tl); suaSV(d => { (d.nop[t] ||= []).push({ luc: new Date().toISOString(), tl, ...k }); delete d.nhap[t]; }); }
 export async function luuBaiLam(t, tl) { suaSV(d => { d.lam[t] = { tl, luc: new Date().toISOString() }; }); }
+
+// Thuyết trình: bản chạy thử giữ trong trình duyệt, chỉ nhận file nhỏ. Thêm &nhom=3 để xem như sinh viên nhóm 3.
+const khoaTT = () => 'hh:tt:' + duongLop(), dTT = () => ({ slide: {}, hoi: [], gv: {}, nhom: {}, ...docMay(khoaTT()) }), suaTT = f => { const d = dTT(); f(d); ghiMay(khoaTT(), d); };
+export const nhomCuaToi = () => trangThai().laGV ? null : +new URLSearchParams(location.search).get('nhom') || null;
+export const docTT = async () => { const d = dTT(), la = trangThai().laGV; return { slide: d.slide, hoi: d.hoi.map(x => ({ ...x, cuaToi: !la && +x.tu === nhomCuaToi(), ...(la ? { ten: 'Sinh viên thử' } : {}) })) }; };
+export async function nopSlide(n, f, tien) { tien(0); const du = await new Promise(x => { const r = new FileReader(); r.onload = () => x(r.result); r.readAsDataURL(f); }); suaTT(d => { d.slide[n] = { ten: tenGon(f.name), co: f.size, phan: 1, ban: 'thu', luc: new Date().toISOString(), du }; }); tien(100); }
+export const taiSlide = async (n, s) => new Blob([await (await fetch(s.du)).arrayBuffer()], { type: kieuTep(s.ten) });
+export const datHoi = async (den, chu) => suaTT(d => { d.hoi.push({ id: String(Date.now()), den: String(den), tu: String(nhomCuaToi()), chu, luc: new Date().toISOString() }); });
+export const xoaHoi = async id => suaTT(d => { d.hoi = d.hoi.filter(x => x.id !== id); });
+export const hoiGV = async n => { const x = dTT().gv[n] || null; return trangThai().laGV || x?.mo ? x : null; };
+export const luuHoiGV = async (n, x) => suaTT(d => { d.gv[n] = x; });
+export const datNhom = async nhom => suaTT(d => { d.nhom = nhom; });

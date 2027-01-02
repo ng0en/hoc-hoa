@@ -2,7 +2,7 @@
 import { h } from '../../dom.js';
 const R = 8.314462618, so = (x, n = 0) => x.toFixed(n).replace('-', '−').replace('.', ',');
 const mau = ten => getComputedStyle(document.documentElement).getPropertyValue(ten).trim();
-const keo = (ten, min, max, step, value, viet, doi) => { const o = h('output', {}, viet(value)), i = h('input', { type: 'range', min, max, step, value, oninput: () => { o.textContent = viet(+i.value); doi(); } }); return { e: h('label', {}, h('span', {}, ten, ' ', o), i), get v() { return +i.value; } }; };
+const keo = (ten, min, max, step, value, viet, doi) => { const o = h('output', {}, viet(value)), i = h('input', { type: 'range', 'aria-label': ten.textContent ?? ten, min, max, step, value, oninput: () => { o.textContent = viet(+i.value); doi(); } }); return { e: h('label', {}, h('span', {}, ten, ' ', o), i), get v() { return +i.value; } }; };
 const chon = (ten, ds, doi) => { const s = h('select', { onchange: doi }, ds.map((d, i) => h('option', { value: i }, d.ten))); return { e: h('label', {}, ten, s), get v() { return ds[s.value]; } }; };
 
 function toan(cv, cao) { // canvas nét trên màn hình mật độ cao; trả về hàm vẽ
