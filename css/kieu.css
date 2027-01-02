@@ -138,7 +138,8 @@ nav.chinh a{max-width:22ch;overflow:hidden;text-overflow:ellipsis;white-space:no
 .noi-dung textarea{width:100%;font:inherit;padding:10px;border:1px solid var(--vien);border-radius:8px;background:var(--mat);color:var(--muc)}
 .hop.ghi-nho,.hop.cach-lam{border-left:4px solid var(--mau)}.hop.nham-lan{border-left:4px solid var(--sai)}.hop.vi-sao{border-left:4px solid var(--m2)}
 .hop>.nhan{margin:0 0 6px}
-.ct.toan{overflow-x:auto;overflow-y:hidden;padding:4px 0;margin:0 0 .9em;text-align:center}.katex{font-size:1.08em}
+.ct.toan{overflow-x:auto;overflow-y:hidden;padding:4px 16px;margin:0 0 .9em;text-align:center}.ct.toan .katex-display{display:inline-block;margin:.6em 1em;vertical-align:middle}.ct.toan .katex-display:only-child{margin-inline:0}.katex{font-size:1.08em}
+@media(max-width:600px){.ct.toan{padding-inline:10px}.ct.toan .katex{font-size:.94em}}
 .noi-dung .cuon{overflow-x:auto}.noi-dung figure{margin:1.4em 0}.noi-dung figcaption{font-size:.9rem;color:var(--mo);margin-top:8px;font-family:var(--ui)}
 .noi-dung figure svg{display:block;max-width:100%;height:auto}.noi-dung figure.hinh img{max-width:100%;height:auto;display:block;margin:auto}
 figure.hinh3d{border:1px solid var(--vien);border-radius:12px;padding:14px;background:var(--mat);container-type:inline-size;font-family:var(--ui)}
