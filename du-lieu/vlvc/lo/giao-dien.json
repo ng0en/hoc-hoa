@@ -645,6 +645,17 @@
   "Kết khối tốt, gần như không hút nước.": "ຜະນຶກຕົວດີ, ເກືອບບໍ່ດູດນ້ຳ.",
   "Nhiệt độ nung": "ອຸນຫະພູມເຜົາ",
   "Cam: hạt rắn. Xanh: thuỷ tinh mềm. Trắng: lỗ xốp. Đường xám: không có bột thuỷ tinh. Mô hình chỉ cho xu hướng, không thay cho phép đo.": "ສົ້ມ: ເມັດແຂງ. ຟ້າ: ແກ້ວອ່ອນ. ຂາວ: ຮູພູນ. ເສັ້ນສີເທົາ: ບໍ່ມີຜົງແກ້ວ. ແບບຈຳລອງໃຫ້ພຽງແນວໂນ້ມ, ໃຊ້ແທນການວັດບໍ່ໄດ້.",
+  "Bình chọn bài thuyết trình": "ລົງຄະແນນການນຳສະເໜີ",
+  "Bài trình bày của nhóm giúp em hiểu bài báo đến mức nào?": "ການນຳສະເໜີຂອງກຸ່ມຊ່ວຍໃຫ້ນ້ອງເຂົ້າໃຈບົດຄົ້ນຄວ້າໄດ້ລະດັບໃດ?",
+  "1: khó hiểu": "1: ເຂົ້າໃຈຍາກ",
+  "2: hiểu được ít": "2: ເຂົ້າໃຈໄດ້ໜ້ອຍ",
+  "3: tạm hiểu": "3: ພໍເຂົ້າໃຈ",
+  "4: hiểu rõ": "4: ເຂົ້າໃຈດີ",
+  "5: hiểu rõ và muốn tìm hiểu thêm": "5: ເຂົ້າໃຈດີ ແລະ ຢາກຮຽນຮູ້ເພີ່ມ",
+  "Phiếu bí mật: không hiện tên em, các bạn và giảng viên không xem được em chấm mức nào. Em không chấm nhóm của mình.": "ການລົງຄະແນນເປັນຄວາມລັບ: ບໍ່ສະແດງຊື່ຂອງນ້ອງ, ໝູ່ ແລະ ອາຈານເບິ່ງບໍ່ໄດ້ວ່ານ້ອງໃຫ້ລະດັບໃດ. ນ້ອງບໍ່ໃຫ້ຄະແນນກຸ່ມຂອງຕົນເອງ.",
+  "Gửi phiếu": "ສົ່ງຄະແນນ",
+  "Chọn mức cho ít nhất một nhóm.": "ເລືອກລະດັບໃຫ້ຢ່າງໜ້ອຍໜຶ່ງກຸ່ມ.",
+  "Đã gửi phiếu. Em sửa được cho tới khi giảng viên đóng bình chọn.": "ສົ່ງແລ້ວ. ນ້ອງແກ້ໄຂໄດ້ຈົນກວ່າອາຈານປິດການລົງຄະແນນ.",
   "Vật liệu vô cơ": "ວັດສະດຸອະນົງຄະທາດ (Vật liệu vô cơ)",
   "Xi măng Portland, gốm sứ, vật liệu vô cơ tiên tiến": "ຊີມັງ Portland, ເຊຣາມິກ, ວັດສະດຸອະນົງຄະທາດກ້າວໜ້າ",
   "Clinker xi măng Portland: thành phần, giản đồ pha, KH/LSF, môđun, Bogue": "Clinker ຂອງຊີມັງ Portland: ອົງປະກອບ, ແຜນວາດເຟສ, KH/LSF, ໂມດູນ, Bogue",
@@ -687,6 +698,10 @@
   "Pin mặt trời perovskite ba cation: thêm caesium để bền hơn": "ເຊວແສງຕາເວັນ perovskite ສາມ cation: ຕື່ມ caesium ເພື່ອໃຫ້ໝັ້ນຄົງກວ່າ"
  },
  "mau": [
+  [
+   "^Đã gửi\\. Còn chưa chấm: nhóm (.+)\\.$",
+   "ສົ່ງແລ້ວ. ຍັງບໍ່ໄດ້ໃຫ້ຄະແນນ: ກຸ່ມ $1."
+  ],
   [
    "Đá vôi: ([\\d.,\\u00a0 −-]+) kg",
    "ຫີນປູນ: $1 kg"

@@ -19,3 +19,6 @@ export function chiaNhom(nhom, ds, ngau = Math.random) {
   for (const k of con) { const it = Math.min(...ds.map(n => dem[n])), ung = ds.filter(n => dem[n] === it), n = ung[Math.floor(ngau() * ung.length)]; ra[k] = n; dem[n]++; }
   return ra;
 }
+
+// Điểm bình chọn (thang 1–5): bỏ 10% phiếu cao nhất và 10% thấp nhất rồi lấy trung bình; quy ra thang 10 bằng cách nhân 2.
+export const diemBC = ds => { if (!ds?.length) return null; const x = [...ds].sort((a, b) => a - b), c = Math.floor(x.length / 10), y = x.slice(c, x.length - c); return y.reduce((a, b) => a + b, 0) / y.length; };

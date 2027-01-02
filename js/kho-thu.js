@@ -18,7 +18,7 @@ export async function chonLop(nam, id) { lop = { nam, id }; ghiMay('hh:lop', lop
 const duongLop = () => `${lop.nam}/${lop.id}`, dsBuoi = () => (monNay?.buoi || []).map(b => b.so);
 export const caiDat = async () => duBuoi(await api('cai-dat/' + duongLop()).catch(() => caiDatMacDinh(dsBuoi())), dsBuoi());
 export const luuCaiDat = d => api('cai-dat/' + duongLop(), { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify(d) });
-export const danhSach = () => api('danh-sach/' + duongLop());
+export const danhSach = async () => { const n = dTT().nhom; return (await api('danh-sach/' + duongLop())).map(s => ({ ...s, nhom: n[s.ma || s.mssv] || null })); };
 export const dapAn = t => api(`dap-an/${duongLop()}/${t}`).catch(e => { if (e.ma === 403 || e.ma === 404) return null; throw e; });
 // Câu đào sâu, thảo luận: lời giải do giảng viên mở từng câu trong buổi học.
 export const cauKin = t => api(`cau-kin/${duongLop()}/${t}`).catch(() => ({}));
@@ -41,3 +41,8 @@ export const xoaHoi = async id => suaTT(d => { d.hoi = d.hoi.filter(x => x.id !=
 export const hoiGV = async n => { const x = dTT().gv[n] || null; return trangThai().laGV || x?.mo ? x : null; };
 export const luuHoiGV = async (n, x) => suaTT(d => { d.gv[n] = x; });
 export const datNhom = async nhom => suaTT(d => { d.nhom = nhom; });
+export const docBC = async () => { const d = dTT().bc || {}, mo = d.mo || [], ph = d.phieu || {}; return trangThai().laGV ? { mo, phieu: Object.fromEntries(Object.entries(ph).map(([n, x]) => [n, Object.values(x)])) } : { mo, cuaToi: Object.fromEntries(mo.filter(n => ph[n]?.[nhomCuaToi()]).map(n => [n, ph[n][nhomCuaToi()]])) }; };
+export const guiBC = async diem => suaTT(d => { const ph = (d.bc ||= {}).phieu ||= {}; for (const [n, x] of Object.entries(diem)) (ph[n] ||= {})[nhomCuaToi()] = x; });
+export const moBC = async mo => suaTT(d => { (d.bc ||= {}).mo = mo.map(String); });
+export const docCham = async () => dTT().cham || {};
+export const luuCham = async (n, x) => suaTT(d => { (d.cham ||= {})[n] = { c: x.c, r: x.r }; });

@@ -240,6 +240,27 @@ export async function datHoi(den, chu) {
 export async function xoaHoi(id) { const b = writeBatch(db); b.delete(r('hoi', id)); b.delete(r('hoiAi', id)); await b.commit(); }
 export const hoiGV = n => docHoacNull(r('hoiGV', n)).catch(e => { if (tt.loai === 'sv' && biChan(e)) return null; throw e; });
 export const luuHoiGV = (n, d) => setDoc(r('hoiGV', n), d);
+
+// ---------- Bình chọn: phieu không có MSSV; daBau/{mssv}_{nhóm} trỏ tới phiếu, chỉ em đó đọc được ----------
+export async function docBC() {
+  const la = tt.loai === 'gv', c = await docHoacNull(r('binhChon', 'chung')), mo = c?.mo || [];
+  if (la) { const phieu = {}; for (const x of (await getDocs(collection(db, 'lop', L(), 'phieu'))).docs) (phieu[x.data().den] ||= []).push(x.data().diem); return { mo, phieu }; }
+  const cuaToi = {}; await Promise.all(mo.filter(n => +n !== +nhomCuaToi()).map(async n => { const b = await docHoacNull(r('daBau', `${tt.mssv}_${n}`)); if (b) cuaToi[n] = (await docHoacNull(r('phieu', b.p)))?.diem; }));
+  return { mo, cuaToi };
+}
+export async function guiBC(diem) { // mỗi lượt ghi 3 nhóm: quy tắc Firestore giới hạn số lần tra cứu trong một lượt
+  const ds = Object.entries(diem); for (let i = 0; i < ds.length; i += 3) await guiBC3(ds.slice(i, i + 3));
+}
+async function guiBC3(ds) {
+  const b = writeBatch(db);
+  await Promise.all(ds.map(async ([n, x]) => { const k = r('daBau', `${tt.mssv}_${n}`), cu = await docHoacNull(k);
+    if (cu) b.update(r('phieu', cu.p), { diem: x }); else { const p = doc(collection(db, 'lop', L(), 'phieu')); b.set(p, { den: String(n), diem: x }); b.set(k, { p: p.id }); } }));
+  await b.commit();
+}
+// Điểm chấm theo tiêu chí: cham/{nhóm} = { c: của nhóm, r: { mssv: của riêng em } }.
+export const docCham = async () => Object.fromEntries((await getDocs(collection(db, 'lop', L(), 'cham'))).docs.map(x => [x.id, { c: {}, r: {}, ...x.data() }]));
+export const luuCham = (n, d) => setDoc(r('cham', n), { c: d.c, r: d.r, luc: serverTimestamp() });
+export const moBC = mo => setDoc(r('binhChon', 'chung'), { mo: mo.map(String) });
 export async function datNhom(nhom) { const b = writeBatch(db); for (const [m, n] of Object.entries(nhom)) b.set(r('sv', m), { nhom: n || null }, { merge: true }); await b.commit(); }
 
 // ---------- Điểm danh ----------
