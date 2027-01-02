@@ -14,7 +14,8 @@ const nutTai = (kho, n, s) => { const bao = h('span', { class: 'loi', role: 'ale
     try { const u = URL.createObjectURL(await kho.taiSlide(n, s)); h('a', { href: u, download: s.ten }).click(); setTimeout(() => URL.revokeObjectURL(u), 60000); } catch (e) { bao.textContent = loiMang(e); }
     b.textContent = cu; b.disabled = false; } }, 'Tải slide');
   return [b, bao]; };
-const theBai = b => h('div', { class: 'bao' }, h('p', {}, h('strong', {}, `Bài báo ${b.so}. `), tho(b.viet)), h('p', { class: 'mo nho' }, `${b.tacGia}. `, h('em', { lang: 'en' }, b.ten), `. ${b.tapChi}, ${b.nam}.`), h('p', {}, h('a', { href: b.link, target: '_blank', rel: 'noopener' }, 'Mở bài báo (miễn phí)')));
+const theBai = b => h('div', { class: 'bao' }, h('p', {}, h('strong', {}, `Bài báo ${b.so}. `), tho(b.viet)), h('p', { class: 'mo nho' }, `${b.tacGia}. `, h('em', { lang: 'en' }, b.ten), `. ${b.tapChi}, ${b.nam}.`), h('p', {}, b.pdf && h('a', { class: 'nut', href: b.pdf, target: '_blank', rel: 'noopener' }, 'Đọc bài báo (PDF)'), b.pdf && ' ', h('a', { href: b.link, target: '_blank', rel: 'noopener' }, b.pdf ? 'Trang gốc của bài báo' : 'Mở bài báo (miễn phí)')),
+  b.pdf && h('p', { class: 'mo nho' }, 'Bài đăng nguyên văn theo giấy phép ', h('a', { href: `https://creativecommons.org/licenses/${b.giayPhep.slice(3, -4).toLowerCase()}/4.0/`, target: '_blank', rel: 'noopener' }, b.giayPhep), '.'));
 
 export async function trangTT(kho, p) {
   const tt = kho.mon().thuyetTrinh, cd = await kho.caiDat(), gv = kho.trangThai().laGV, toi = kho.nhomCuaToi();

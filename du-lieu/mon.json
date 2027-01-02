@@ -363,6 +363,9 @@
      "tacGia": "L. M. Seymour và cộng sự",
      "tapChi": "Science Advances",
      "nam": 2023,
+     "pdf": "bai-bao/bai-1-seymour-2023.pdf",
+     "sha256": "b00f21c1c1b20cc7b465132911b3d549765a1f11649f212d6bdfa22052c17979",
+     "giayPhep": "CC BY-NC 4.0",
      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821858/"
     },
     {
@@ -377,6 +380,9 @@
      "tacGia": "C. F. Dunant và cộng sự",
      "tapChi": "Nature",
      "nam": 2024,
+     "pdf": "bai-bao/bai-2-dunant-2024.pdf",
+     "sha256": "8cb8eb6f951b2d86dab9b996844217e18274ff65bcb700d066fce8929b954f6f",
+     "giayPhep": "CC BY 4.0",
      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11136652/"
     },
     {
@@ -391,6 +397,9 @@
      "tacGia": "P. Colomban và cộng sự",
      "tapChi": "Heritage",
      "nam": 2026,
+     "pdf": "bai-bao/bai-3-colomban-2026.pdf",
+     "sha256": "373f7471795c5743a344f5f7bfeaa8b3064ef57fd963a8a52de7969c1d5fa785",
+     "giayPhep": "CC BY 4.0",
      "link": "https://doi.org/10.3390/heritage9090362"
     },
     {
@@ -419,6 +428,9 @@
      "tacGia": "H. Nguyen Phuoc và cộng sự",
      "tapChi": "ACS Omega",
      "nam": 2021,
+     "pdf": "bai-bao/bai-5-nguyen-phuoc-2021.pdf",
+     "sha256": "7bfbf5af3dc8f59e3d52ca3219304034e87d34fffb7b3a9d810233369a92f0c2",
+     "giayPhep": "CC BY-NC-ND 4.0",
      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8375085/"
     },
     {
@@ -433,6 +445,9 @@
      "tacGia": "F. Fathieh và cộng sự",
      "tapChi": "Science Advances",
      "nam": 2018,
+     "pdf": "bai-bao/bai-6-fathieh-2018.pdf",
+     "sha256": "93ae88f0654e3fbd03c707fa6a6422b4487b54cbe517ec36848ba4d9c658e3fe",
+     "giayPhep": "CC BY-NC 4.0",
      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5993474/"
     },
     {
@@ -447,6 +462,9 @@
      "tacGia": "C. J. Bartel và cộng sự",
      "tapChi": "Science Advances",
      "nam": 2019,
+     "pdf": "bai-bao/bai-7-bartel-2019.pdf",
+     "sha256": "10e762be67be7975c2cffe12c6f779a1704b535ba9f7add6c21e34e438381f2e",
+     "giayPhep": "CC BY 4.0",
      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368436/"
     },
     {
