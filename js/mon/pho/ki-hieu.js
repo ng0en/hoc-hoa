@@ -13,6 +13,9 @@ const LUAT = [
   [`${TRUOC}(I)(h)${SAU}`, m => [m[1], { duoi: m[2] }]],
   [`${TRUOC}(C)([si])${SAU}(?![${S}${M}⁺⁻\\[(])`, m => [m[1], { duoi: m[2] }]],
   // mặt gương
+  // dấu phẩy thuộc về cả kí hiệu, xếp thẳng trên chỉ số: σv′, C₂″, A₁′
+  [`(σ)([hvd₁₂₃])([′″])`, m => [m[1], { lop: 'kh-chong', con: [/[hvd]/.test(m[2]) ? { duoi: m[2] } : m[2], m[3]] }]],
+  [`${TRUOC}([CABET])([₁-₆])([′″])`, m => [m[1], { lop: 'kh-chong', con: [m[2], m[3]] }]],
   [`(σ)([hvd])${SAU}`, m => [m[1], { duoi: m[2] }]],
   // biểu diễn: A₁g, Eu, T₂g, t₂g, eg, Σg⁺, Πu (Eu³⁺, Ag⁺ là ion nên bỏ qua)
   [`${TRUOC}([ABET][₁₂₃]?)([gu])${SAU}(?![${S}${M}⁺⁻\\[(])`, m => [m[1], { duoi: m[2] }]],
@@ -21,6 +24,7 @@ const LUAT = [
   [`([ΣΠ])([gu])${SAU}`, m => [m[1], { duoi: m[2] }]],
   // phép quay cả phân tử, orbital, đại lượng
   [`${TRUOC}(R)([xyz])${SAU}`, m => [m[1], { duoi: m[2] }]],
+  [`${TRUOC}(d)_(x²−y²)`, m => [m[1], { an: '_' }, { duoi: m[2] }]],
   [`${TRUOC}([pdM])_([a-zA-Z]{1,2}[²]?)${SAU}`, m => [m[1], { an: '_' }, { duoi: m[2] }]],
   [`${TRUOC}(g)(R)${SAU}`, m => [m[1], { duoi: m[2] }]],
   [`(χ)(Γ)`, m => [m[1], { duoi: m[2] }]],
@@ -29,11 +33,14 @@ const LUAT = [
   [`(ψ)(f)${SAU}`, m => [m[1], { duoi: m[2] }]],
   [`(μ)([xyz])${SAU}`, m => [m[1], { duoi: m[2] }]],
 ].map(([r, f]) => [new RegExp(r, 'gu'), f]);
+// Tiền tố chỉ cấu hình in nghiêng theo quy ước của IUPAC (dùng cho cả ba môn); "anti-Stokes" không phải cấu hình nên giữ chữ đứng
+const NGHIENG = [[new RegExp(`${TRUOC}(?:[Cc]is|[Tt]rans|[Ff]ac|[Mm]er|meso|syn|gauche|anti(?!-[Ss])|tert(?=-)|n(?=-(?:hex|hept|pent|but|prop)))(?![\\p{L}\\p{M}.])`, 'gu'), m => [{ ng: m[0] }]]];
 
+const TAT = [...LUAT, ...NGHIENG];
 /** Tách chữ thành các mảnh: chuỗi thường, { duoi }, { an } hoặc { lop, con }. */
-export function tach(chu) {
+export function tach(chu, luat = TAT) {
   const cho = [];
-  for (const [r, f] of LUAT) for (const m of chu.matchAll(r)) cho.push({ i: m.index, dai: m[0].length, manh: f(m) });
+  for (const [r, f] of luat) for (const m of chu.matchAll(r)) cho.push({ i: m.index, dai: m[0].length, manh: f(m) });
   if (!cho.length) return [chu];
   const ra = []; let vt = 0;
   for (const c of cho.sort((a, b) => a.i - b.i || b.dai - a.dai)) {
@@ -50,18 +57,19 @@ const the = (ten, lop, ...con) => { const e = document.createElement(ten); e.cla
 function nutHtml(m) {
   if (typeof m === 'string') return document.createTextNode(m);
   if (m.duoi) return the('sub', 'kh', m.duoi);
+  if (m.ng) return the('i', 'kh', m.ng);
   if (m.an) return the('span', 'kh kh-an', m.an);
   return the('span', 'kh ' + m.lop, ...m.con.map(c => the('span', 'kh', nutHtml(c))));
 }
 // Trong SVG: hạ chữ bằng dy rồi trả dòng về chỗ cũ ở mảnh kế tiếp.
 function nutSvg(manh) {
   let ha = 0; const ra = [], t = (chu, nho, dy) => { const e = document.createElementNS(NS, 'tspan'); e.setAttribute('class', 'kh'); if (nho) e.setAttribute('font-size', '72%'); if (dy) e.setAttribute('dy', dy); e.textContent = chu; ra.push(e); };
-  const mot = m => { if (typeof m === 'string') { t(m, false, ha ? '-.14em' : null); ha = 0; } else if (m.duoi) { t(m.duoi, true, ha ? null : '.2em'); ha = 1; } else if (m.con) m.con.forEach(mot); };
+  const mot = m => { if (m.ng) { t(m.ng, false, ha ? '-.14em' : null); ha = 0; ra.at(-1).setAttribute('font-style', 'italic'); return; } if (typeof m === 'string') { t(m, false, ha ? '-.14em' : null); ha = 0; } else if (m.duoi) { t(m.duoi, true, ha ? null : '.2em'); ha = 1; } else if (m.con) m.con.forEach(mot); };
   manh.forEach(mot); return ra;
 }
 function doi(nut) {
   const cha = nut.parentElement; if (!cha || cha.closest(BO)) return;
-  const manh = tach(nut.data); if (manh.length === 1) return;
+  const manh = tach(nut.data, luatDung); if (manh.length === 1) return;
   nut.replaceWith(...(cha.namespaceURI === NS ? nutSvg(manh) : manh.map(nutHtml)));
 }
 function quet(goc) {
@@ -69,9 +77,10 @@ function quet(goc) {
   if (goc.nodeType !== 1 && goc.nodeType !== 11) return;
   const w = document.createTreeWalker(goc, NodeFilter.SHOW_TEXT), ds = []; while (w.nextNode()) ds.push(w.currentNode); ds.forEach(doi);
 }
-let mat;
+let mat, luatDung = TAT;
 /** Viết lại mọi kí hiệu trong khung, kể cả phần được vẽ thêm về sau (mô hình 3D, mô phỏng, lời giải). */
-export function ganKiHieu(khung) {
+export function ganKiHieu(khung, chiNghieng = false) {
+  luatDung = chiNghieng ? NGHIENG : TAT;
   mat?.disconnect(); quet(khung);
   mat = new MutationObserver(ds => { for (const d of ds) if (d.type === 'characterData') doi(d.target); else d.addedNodes.forEach(quet); mat.takeRecords(); });
   mat.observe(khung, { childList: true, characterData: true, subtree: true });

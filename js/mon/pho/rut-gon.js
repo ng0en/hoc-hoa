@@ -11,7 +11,7 @@ async function may(cho) {
   function doiNhom(dau) {
     const b = B[chon.value];
     o = b.classes.map((c, i) => h('input', { type: 'text', inputmode: 'decimal', autocomplete: 'off', value: dau?.[i] ?? '', 'aria-label': `χ của lớp ${kiHieu(c)}`, oninput: ve }));
-    oNhap.replaceChildren(...b.classes.map((c, i) => h('label', {}, `χ(${kiHieu(c)})`, o[i]))); ve();
+    oNhap.replaceChildren(...b.classes.map((c, i) => h('label', {}, h('span', {}, `χ(${kiHieu(c)})`), o[i]))); ve();
   }
   function ve() {
     const b = B[chon.value], chi = o.map(x => docSo(x.value));

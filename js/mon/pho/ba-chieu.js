@@ -4,7 +4,7 @@ import { timPT, dungNhom, hoanVi, daoDong, gamma3N, timPhep, nhan, ap, quay, pha
 import { esc, kiHieu, rutGon } from './lib.js';
 import { bangDT, soAm } from './ui.js';
 
-const MAU = { H: ['#f4f6f7', 0.26], B: ['#e7a58f', 0.36], C: ['#4b555b', 0.36], N: ['#3b62cf', 0.36], O: ['#d6352b', 0.36], F: ['#58b947', 0.34], P: ['#e8861c', 0.43], S: ['#e3bf1d', 0.43], Cl: ['#2a9a55', 0.45], Co: ['#c6638f', 0.47], Pt: ['#7d93a5', 0.52], 'NH₃': ['#3b62cf', 0.45] };
+const MAU = { H: ['#f4f6f7', 0.26], B: ['#e7a58f', 0.36], C: ['#4b555b', 0.36], N: ['#3b62cf', 0.36], O: ['#d6352b', 0.36], F: ['#58b947', 0.34], P: ['#e8861c', 0.43], S: ['#e3bf1d', 0.43], Cl: ['#2a9a55', 0.45], Co: ['#c6638f', 0.47], Pt: ['#7d93a5', 0.52], Ti: ['#8a7fb8', 0.5], V: ['#7e8aa0', 0.5], Cr: ['#5f8f7f', 0.5], Mn: ['#9c6fb0', 0.5], Fe: ['#c0703a', 0.5], Ni: ['#4f9a72', 0.5], As: ['#a06fb8', 0.46], Sn: ['#6f8890', 0.5], Br: ['#9a3b2a', 0.48], I: ['#6b3f8f', 0.56], Xe: ['#3f93a8', 0.52], Hg: ['#8b97a3', 0.55], Cu: ['#c77b45', 0.5], Tc: ['#6e9aa8', 0.5], Os: ['#6d7fa0', 0.5], Ru: ['#4f8f95', 0.5], M: ['#8795a1', 0.5], L: ['#b08a3c', 0.42], 'CH₃': ['#4b555b', 0.45], 'H₂O': ['#d6352b', 0.45], 'NH₃': ['#3b62cf', 0.45] };
 const I3 = [[1, 0, 0], [0, 1, 0], [0, 0, 1]];
 const TRUC = '#c2410c', MAT = '#0d7a99';
 const giamCD = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -13,10 +13,11 @@ const em = t => t * t * (3 - 2 * t);
 const tich = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 
 export async function gan3D(g, { pt: id, che = 'phep', lop, gon = false, laKhoa = () => false }) {
-  const pt = timPT(id); if (!pt || (pt.an && laKhoa({ khoa: pt.an }))) { g.textContent = `Không có mô hình "${id}".`; return () => {}; }
-  if (pt.chiPhep) che = 'phep';
+  const pt = timPT(id), xem = che === 'xem', orb = che === 'orbital', hienTruc = lop?.includes('trục'); lop = lop?.filter(x => x !== 'trục'); if (!pt || (pt.an && laKhoa({ khoa: pt.an }))) { g.textContent = `Không có mô hình "${id}".`; return () => {}; }
+  if (xem || orb || pt.chiPhep) che = 'phep';
   const T = await bangDT(), { ops, lops } = dungNhom(pt), khoa = laKhoa(pt);
-  const dd = che === 'daodong' ? daoDong(pt, T) : [];
+  let dd = che === 'daodong' ? daoDong(pt, T) : [];
+  const sm = +lop?.[0]; if (sm) { let n = 0; dd = dd.filter(d => (n += d.suy) <= sm); } // [[3d: …; daodong; 4]]: chỉ giữ 4 dao động năng lượng cao nhất (các liên kết CO)
   const lopHien = lop?.length ? lops.filter(L => lop.includes(L[0].nhanLop) || lop.includes(L[0].cot)) : lops.filter(L => L[0].loai !== 'E');
   g.classList.add('m3d'); g.innerHTML = `<canvas tabindex="0" role="img" aria-label="Mô hình 3D của ${esc(pt.ten)}. Dùng phím mũi tên để xoay."></canvas><div class="m3d-dk"></div>`;
   const cv = g.querySelector('canvas'), dk = g.querySelector('.m3d-dk'), c = cv.getContext('2d');
@@ -25,6 +26,19 @@ export async function gan3D(g, { pt: id, che = 'phep', lop, gon = false, laKhoa 
   const phang = k => pt.nt.every(a => Math.abs(a[1][k]) < .01) && !pt.thang;
   let cam = nhan(quay([1, 0, 0], pt.nhin?.[0] ?? (phang(2) ? -.8 : -1.25)), quay([0, 0, 1], pt.nhin?.[1] ?? (phang(0) ? -1.15 : -.55))); // z hướng lên; phân tử phẳng thì nhìn vào mặt phân tử
   let M = I3, chay = null, yt = null, lichSu = [], so = true, muiTen = true, md = 0, tp = 0, dao = !giamCD, t0 = performance.now(), thay = true, raf = 0, huy = false;
+
+  // các trục quay, mỗi đường thẳng giữ tên bậc cao nhất; bậc cao nhất của cả phân tử là trục chính
+  const truc = []; if (hienTruc) for (const o of lopHien.flat()) if (o.loai === 'C') { const t = truc.find(t => Math.abs(tich(t.u, o.truc)) > .999); if (!t) truc.push({ u: o.truc, n: o.n, ten: o.nhanLop.replace(/^\d+/, '') }); else if (o.n > t.n) { t.n = o.n; t.ten = o.nhanLop.replace(/^\d+/, ''); } }
+  const nMax = Math.max(0, ...truc.map(t => t.n)); truc.forEach(t => { t.chinh = t.n === nMax; });
+  // orbital d: mặt r = |Y(hướng)|, hai màu cho hai dấu
+  let oi = 0;
+  const ORB = [['d_z²', ([x, y, z]) => (3 * z * z - 1) / 2], ['d_x²−y²', ([x, y]) => x * x - y * y], ['d_xy', ([x, y]) => 2 * x * y], ['d_xz', ([x, , z]) => 2 * x * z], ['d_yz', ([, y, z]) => 2 * y * z]];
+  const nho = new Map();
+  function matOrbital(f) {
+    if (!nho.has(f)) { const ds = [], A = 20, B = 32, d = (i, j) => { const t = Math.PI * i / A, p = 2 * Math.PI * j / B, u = [Math.sin(t) * Math.cos(p), Math.sin(t) * Math.sin(p), Math.cos(t)], r = f(u) * 1.85; return [u.map(x => x * Math.abs(r)), r]; };
+      for (let i = 0; i < A; i++) for (let j = 0; j < B; j++) { const q = [d(i, j), d(i + 1, j), d(i + 1, j + 1), d(i, j + 1)]; ds.push([q.map(x => x[0]), q.reduce((s, x) => s + x[1], 0) >= 0]); } nho.set(f, ds); }
+    return nho.get(f).map(([q, duong]) => { const m = [0, 1, 2].map(k => q.reduce((s, p) => s + p[k], 0) / 4); return [m, () => { c.beginPath(); q.forEach((p, i) => { const a = chieu(p); i ? c.lineTo(a[0], a[1]) : c.moveTo(a[0], a[1]); }); c.closePath(); c.fillStyle = (duong ? '#2f7fc1' : '#d9822b') + 'b0'; c.fill(); }]; });
+  }
 
   /* ---------- Vẽ ---------- */
   const chieu = p => { const [x, y, z] = ap(cam, p), W = cv.clientWidth, H = cv.clientHeight, s = Math.min(W, H) / (2.5 * (Rm + .75)), f = 1 / (1 - z * .045); return [W / 2 + x * s * f, H / 2 - y * s * f, z, s * f]; };
@@ -37,8 +51,14 @@ export async function gan3D(g, { pt: id, che = 'phep', lop, gon = false, laKhoa 
     let vt = pt.nt.map(a => ap(M, a[1])), d = null;
     if (chay) vt = vt.map(chay.f);
     if (che === 'daodong' && dd[md]) { d = dd[md].dv[tp]; const a = dao ? .34 * Math.sin((performance.now() - t0) / 1000 * 5) : 0; vt = vt.map((p, i) => p.map((x, k) => x + a * d[i][k])); }
-    const vat = [], L = Rm + .55;
-    if (che === 'phep') pt.nt.forEach(([k, p]) => vat.push([p, () => { const [x, y, , s] = chieu(p); c.beginPath(); c.arc(x, y, (MAU[k][1] + .05) * s, 0, 7); c.setLineDash([3, 3]); c.strokeStyle = '#8a9aa1'; c.lineWidth = 1.2; c.stroke(); c.setLineDash([]); }, -.01]));
+    const vat = [], L = Rm + .55, nhanTruc = [];
+    if (hienTruc) truc.forEach(t => {
+      const mau = t.chinh ? TRUC : '#5b7f95';
+      for (let s = -10; s < 10; s++) { const a = t.u.map(x => x * L * 1.08 * s / 10), e = t.u.map(x => x * L * 1.08 * (s + 1) / 10); vat.push([a, () => doan(a, e, mau, t.chinh ? .06 : .03, t.chinh ? null : [5, 3])]); }
+      nhanTruc.push(() => { const [x, y] = chieu(t.u.map(v => v * L * 1.2)); c.font = `600 ${t.chinh ? 16 : 13}px system-ui, sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = mau; c.fillText(t.ten, x, y); });
+    });
+    if (orb) vat.push(...matOrbital(ORB[oi][1]));
+    if (che === 'phep' && !xem && !orb) pt.nt.forEach(([k, p]) => vat.push([p, () => { const [x, y, , s] = chieu(p); c.beginPath(); c.arc(x, y, (MAU[k][1] + .05) * s, 0, 7); c.setLineDash([3, 3]); c.strokeStyle = '#8a9aa1'; c.lineWidth = 1.2; c.stroke(); c.setLineDash([]); }, -.01]));
     for (const [i, j, b = 1] of pt.lk) {
       const X0 = vt[i], X1 = vt[j], dl = Math.hypot(...X0.map((x, k) => X1[k] - x)) || 1, cat = (p, q, h) => p.map((x, k) => x + (q[k] - x) * Math.min(.45, .85 * h / dl)); // chỉ vẽ phần nằm ngoài hai quả cầu
       const A = cat(X0, X1, MAU[pt.nt[i][0]][1]), B = cat(X1, X0, MAU[pt.nt[j][0]][1]), lech = b > 1 ? .1 : 0, ng = ap(cam.map((_, k) => cam.map(r => r[k])), [0, 0, 1]);
@@ -49,11 +69,11 @@ export async function gan3D(g, { pt: id, che = 'phep', lop, gon = false, laKhoa 
       }
     }
     pt.nt.forEach(([k], i) => vat.push([vt[i], () => {
-      const [x, y, , s] = chieu(vt[i]), R = MAU[k][1] * s, h = c.createRadialGradient(x - R * .35, y - R * .4, R * .1, x, y, R);
+      const [x, y, , s] = chieu(vt[i]), R = MAU[k][1] * s * (orb && !i ? .4 : 1), h = c.createRadialGradient(x - R * .35, y - R * .4, R * .1, x, y, R);
       h.addColorStop(0, sang(MAU[k][0], .55)); h.addColorStop(.55, MAU[k][0]); h.addColorStop(1, sang(MAU[k][0], -.35));
       c.beginPath(); c.arc(x, y, R, 0, 7); c.fillStyle = h; c.fill(); c.lineWidth = .8; c.strokeStyle = '#00000055'; c.stroke();
-      const cung = pt.nt.filter(a => a[0] === k).length > 1, chu = k + (so && cung && che === 'phep' ? String(pt.nt.slice(0, i + 1).filter(a => a[0] === k).length).replace(/\d/g, t => '₀₁₂₃₄₅₆₇₈₉'[t]) : '');
-      c.font = `600 ${Math.max(10, Math.min(R * (chu.length > 2 ? .72 : .95), 19))}px system-ui, sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = k === 'H' || k === 'S' || k === 'B' ? '#1c2a30' : '#fff'; c.fillText(chu, x, y + .5);
+      const cung = pt.nt.filter(a => a[0] === k).length > 1, chu = k + (so && cung && che === 'phep' && !orb && !/[₀-₉]/.test(k) ? String(pt.nt.slice(0, i + 1).filter(a => a[0] === k).length).replace(/\d/g, t => '₀₁₂₃₄₅₆₇₈₉'[t]) : '');
+      c.font = `600 ${Math.max(10, Math.min(R * (chu.length > 2 ? .72 : .95), 19))}px system-ui, sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = k === 'H' || k === 'S' || k === 'B' ? '#1c2a30' : '#fff'; if (!orb || i) c.fillText(chu, x, y + .5);
     }]));
     if (d && muiTen) pt.nt.forEach((_, i) => { const l = Math.hypot(...d[i]); if (l < .06) return; const R = MAU[pt.nt[i][0]][1] * .9, p = pt.nt[i][1].map((x, k) => x + d[i][k] / l * R), e = p.map((x, k) => x + d[i][k] * .8), m = p;
       vat.push([m, () => { const A = chieu(p), B = chieu(e), a = Math.atan2(B[1] - A[1], B[0] - A[0]), q = Math.min(9, Math.hypot(B[0] - A[0], B[1] - A[1]) * .45 + 2); c.strokeStyle = c.fillStyle = TRUC; c.lineWidth = 2.4; c.beginPath(); c.moveTo(A[0], A[1]); c.lineTo(B[0], B[1]); c.stroke(); c.beginPath(); c.moveTo(B[0] + 3 * Math.cos(a), B[1] + 3 * Math.sin(a)); c.lineTo(B[0] - q * Math.cos(a - .5), B[1] - q * Math.sin(a - .5)); c.lineTo(B[0] - q * Math.cos(a + .5), B[1] - q * Math.sin(a + .5)); c.fill(); }, 9]); });
@@ -68,6 +88,7 @@ export async function gan3D(g, { pt: id, che = 'phep', lop, gon = false, laKhoa 
       c.beginPath(); [[1, 1], [1, -1], [-1, -1], [-1, 1]].forEach(([a, b], i) => { const p = chieu(u.map((x, k) => (a * x + b * v[k]) * L)); i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]); }); c.closePath(); c.fillStyle = MAT + '38'; c.fill(); c.strokeStyle = MAT; c.lineWidth = 1.5; c.stroke();
       vat.filter(o => tich(o[0], n) * huongN >= -1e-3).forEach(o => o[1]());
     } else vat.forEach(o => o[1]());
+    nhanTruc.forEach(f => f());
     // hệ trục nhỏ ở góc
     const X = 34, Y = H - 34; c.font = '12px system-ui, sans-serif'; c.lineWidth = 1.5; c.textAlign = 'center';
     'xyz'.split('').map((k, i) => [k, ap(cam, I3[i])]).sort((a, b) => a[1][2] - b[1][2]).forEach(([k, p]) => { c.strokeStyle = c.fillStyle = '#66777e'; c.beginPath(); c.moveTo(X, Y); c.lineTo(X + p[0] * 18, Y - p[1] * 18); c.stroke(); c.fillText(k, X + p[0] * 26, Y - p[1] * 26); });
@@ -106,7 +127,7 @@ export async function gan3D(g, { pt: id, che = 'phep', lop, gon = false, laKhoa 
   function cap(o) {
     const tt = dk.querySelector('.tt'); if (!tt) return;
     dk.querySelectorAll('[data-o]').forEach(b => b.classList.toggle('chon', yt?.ten === b.dataset.o));
-    let h = o ? `<p><b>${o.ten}</b> ${TA[o.loai](o)}</p>` : '<p class="mo">Bấm một phép để xem nó tác dụng lên phân tử. Vòng nét đứt là vị trí ban đầu.</p>';
+    let h = o ? `<p><b>${o.ten}</b> ${TA[o.loai](o)}</p>` : `<p class="mo">${hienTruc ? 'Trục chính màu cam, các trục khác vẽ nét đứt. ' : ''}Bấm một phép để xem nó tác dụng lên phân tử. Vòng nét đứt là vị trí ban đầu.</p>`;
     if (o && !o.loi) { const P = hoanVi(pt, o.M), k = P.filter((p, i) => p === i).length; h += `<p class="mo nho">${k} trên ${P.length} nguyên tử đứng yên.</p>`; }
     if (lichSu.length && !chay) {
       const e = timPhep(ops, M);
@@ -115,9 +136,18 @@ export async function gan3D(g, { pt: id, che = 'phep', lop, gon = false, laKhoa 
     }
     tt.innerHTML = h;
   }
+  const soNT = '<label class="nho"><input type="checkbox" data-so checked>Đánh số nguyên tử</label>';
   const nutPhep = o => `<button type="button" class="phu gon" data-o="${esc(o.ten)}">${esc(o.ten)}</button>`;
   function dungDK() {
-    if (che === 'phep') {
+    if (xem) {
+      dk.innerHTML = `<div class="hang">${soNT}</div>`; dk.onchange = e => { so = e.target.checked; lai(); };
+    } else if (orb) {
+      const TD = pt.nhom === 'Td', bo = i => (i < 2 ? (TD ? 'e' : 'eg') : TD ? 't₂' : 't₂g');
+      dk.innerHTML = [[0, 1], [2, 3, 4]].map(ds => `<div class="lop"><span class="mo">${bo(ds[0])}</span>${ds.map(i => `<button type="button" class="phu gon" data-orb="${i}">${ORB[i][0]}</button>`).join('')}</div>`).join('') + '<div class="tt" aria-live="polite"></div>';
+      const chon = i => { oi = i; dk.querySelectorAll('[data-orb]').forEach(b => b.classList.toggle('chon', +b.dataset.orb === i));
+        dk.querySelector('.tt').innerHTML = TD ? (i < 2 ? '<p>Các thuỳ đi <b>giữa</b> hai phối tử: bị đẩy ít, năng lượng thấp.</p>' : '<p>Các thuỳ hướng <b>gần</b> các phối tử hơn (nhưng không chỉ thẳng vào): bị đẩy nhiều hơn, năng lượng cao.</p>') : (i < 2 ? '<p>Các thuỳ chỉ <b>thẳng vào</b> phối tử: bị đẩy mạnh, năng lượng cao.</p>' : '<p>Các thuỳ đi <b>xen giữa</b> các phối tử: bị đẩy ít, năng lượng thấp.</p>'); lai(); };
+      dk.onclick = e => { const b = e.target.closest('[data-orb]'); if (b) chon(+b.dataset.orb); }; chon(0);
+    } else if (che === 'phep') {
       const thu = lop?.length ? (pt.thu || []).filter(x => lop.includes(x.ten)) : pt.thu || [];
       const nut = [...lopHien.flat(), ...thu.map(x => ({ loai: 'C', truc: [0, 0, 1], goc: 90, n: 4, k: 1, ...x }))];
       dk.innerHTML = `${lopHien.map(L => `<div class="lop"><span class="mo">${esc(L[0].nhanLop)}</span>${L.length > 9 ? `<select data-l aria-label="Chọn phép trong lớp ${esc(L[0].nhanLop)}"><option value="">chọn phép…</option>${L.map(o => `<option>${esc(o.ten)}</option>`).join('')}</select>` : L.map(nutPhep).join('')}</div>`).join('')}

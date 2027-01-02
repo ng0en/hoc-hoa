@@ -18,7 +18,7 @@ export function veCau(q, tt) {
       h('div', { class: 'de' }, `${'abcd'[i]}) `, H(y)),
       h('div', { class: 'chon2' }, [true, false].map(v => h('label', {}, h('input', { type: 'radio', name: `${ten}-${i}`, checked: tl?.[i] === v, disabled: tt.khoa,
         onchange: () => { const m = [0, 1, 2, 3].map(j => tl?.[j] ?? null); m[i] = v; doi(m); } }), h('span', {}, DS(v))))),
-      kq && h('div', { class: 'kq' }, nhanKQ(kq.y[i]), ` Nhận định này ${DS(q.dap_an[i]).toLowerCase()}. `, Array.isArray(gt) ? H(gt[i] === 'Đúng.' ? '' : gt[i]) : null))));
+      kq && h('div', { class: 'kq' }, nhanKQ(kq.y[i]), ` Nhận định này ${DS(q.dap_an[i]).toLowerCase()}. `, Array.isArray(gt) ? H(gt[i].replace(/^(Đúng|Sai)\.\s*/, '')) : null))));
   } else if (q.loai === 'trac_nghiem') {
     (tt.thuTu || q.phuong_an.map((_, i) => i)).forEach((goc, i) => than.push(h('label', { class: 'pa' },
       h('input', { type: 'radio', name: ten, checked: tl === goc, disabled: tt.khoa, onchange: () => doi(goc) }),
