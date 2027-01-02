@@ -119,6 +119,7 @@ async function trangChu() {
 const LOAI = { 'cau-chuyen': 'Câu chuyện', 'li-thuyet': 'Lí thuyết', meo: 'Dành cho người dạy', 'thi-nghiem': 'Thí nghiệm' };
 // Công cụ riêng của từng môn, dùng được trong mọi bài: chỉ tải khi bài có dùng.
 const CONG_CU = { '[data-mo-phong^="vlvc-"]': () => import('./mon/vlvc/cong-cu.js').then(m => m.ganMoPhong), '[data-mo-phong="pho-rut-gon"]': () => import('./mon/pho/rut-gon.js').then(m => m.ganMoPhong),
+  '[data-mo-phong^="pho-mp-"]': () => import('./mon/pho/mo-phong.js').then(m => m.ganMP),
   '[data-mo-phong^="pho-do-"]': () => import('./mon/pho/pho-do.js').then(m => m.ganPhoDo),
   '[data-mo-phong]:not([data-mo-phong^="vlvc-"]):not([data-mo-phong^="pho-"])': () => import('./mon/hdc2/mo-phong.js').then(m => m.ganMoPhong), '[data-3d]': () => import('./mon/pho/gan.js').then(m => m.ganHinh) };
 function ganCongCu(goc) { for (const [s, tai] of Object.entries(CONG_CU)) if (goc.querySelector(s)) tai().then(f => f(goc)).catch(console.error); }

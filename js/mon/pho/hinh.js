@@ -467,3 +467,39 @@ function t6Job() {
     + chu((X0 + X1) / 2, Y0 + 46, 'phần mol của phối tử, x = n(L) : [n(M) + n(L)]', 'font-size="14"') + `<text transform="translate(26 ${(Y0 + Y1) / 2}) rotate(-90)" text-anchor="middle" font-size="14">A (đã hiệu chỉnh)</text>`);
 }
 Object.assign(HINH, { 't6-chuyen-muc-huu-co': t6ChuyenMucHuuCo, 't6-orgel-d': t6OrgelD, 't6-orgel-f': t6OrgelF, 't6-ts-d2': t6TSd2, 't6-ts-d3': t6TSd3, 't6-ts-d8': t6TSd8, 't6-job': t6Job });
+
+/* ---------- Sơ đồ bổ sung ---------- */
+const bsHop = (x, y, w, h, dong, nen = '#e8f2f5', vien = XANH) => o(x - w / 2, y - h / 2, w, h, nen, vien, 'rx="7"') + dong.map((t, i) => chu(x, y + 5 + (i - (dong.length - 1) / 2) * 17, t, 'font-size="13.5"' + (i ? '' : ' font-weight="600"'))).join('');
+// Máy quang phổ Raman
+function t2MayRaman() {
+  return svg(720, 300, 'Sơ đồ khối của máy quang phổ Raman',
+    mui(122, 215, 155, 215, CAM) + mui(265, 215, 308, 215, CAM) + mui(412, 215, 470, 215, CAM) + mui(360, 186, 360, 142, XANH) + mui(360, 92, 360, 58, XANH, 2.5) + mui(416, 36, 458, 36, XANH) + mui(562, 36, 598, 36, XANH)
+    + bsHop(66, 215, 108, 54, ['Laser', 'đơn sắc, ν̃₀'], '#fdeee6', CAM) + bsHop(210, 215, 108, 54, ['Kính lọc', 'làm sạch vạch']) + bsHop(360, 215, 102, 58, ['Mẫu', 'rắn, lỏng, khí'], '#fff7e0', '#b98900') + bsHop(526, 215, 110, 54, ['Bẫy sáng', 'chặn tia thẳng'], '#f1f4f5', XAM)
+    + bsHop(360, 117, 196, 48, ['Kính lọc chặn vạch Rayleigh', 'giữ lại ν̃₀ ± ν̃']) + bsHop(360, 36, 110, 44, ['Cách tử', 'tách số sóng']) + bsHop(510, 36, 102, 44, ['Đầu dò', 'CCD']) + bsHop(655, 36, 112, 44, ['Máy tính', 'vẽ phổ'])
+    + t6Chu(372, 170, 'ánh sáng tán xạ thu ở góc 90°', 'start', `font-size="13" fill="${XAM}"`) + chu(360, 284, 'Ánh sáng tán xạ Raman yếu hơn vạch Rayleigh rất nhiều, nên bộ lọc chặn vạch Rayleigh là bộ phận quyết định.', `font-size="13" fill="${XAM}"`));
+}
+// CO đầu mạch, cầu μ₂, cầu μ₃
+function t3CauCO() {
+  const nt = (x, y, t, m, r = 17) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="${m}" stroke-width="2"/>` + chu(x, y + 5, t, `font-weight="600" fill="${m}"`), lk = (a, b, c, d, n = 1, m = XAM) => Array.from({ length: n }, (_, i) => { const e = (i - (n - 1) / 2) * 5, L = Math.hypot(c - a, d - b), u = -(d - b) / L * e, v = (c - a) / L * e; return doan(a + u, b + v, c + u, d + v, m, 'stroke-width="1.8"'); }).join('');
+  const ve = (cx, kl, n, ten, kh, so) => { let t = ''; for (const [x, y] of kl) t += lk(cx + x, y, cx, 118, 1, CAM); if (kl.length === 3) t += doan(cx - 48, 176, cx + 48, 176, '#cbd5d9') + doan(cx - 48, 176, cx, 200, '#cbd5d9') + doan(cx + 48, 176, cx, 200, '#cbd5d9'); else if (kl.length === 2) t += doan(cx - 42, 182, cx + 42, 182, '#cbd5d9');
+    t += lk(cx, 118, cx, 52, n); for (const [x, y] of kl) t += nt(cx + x, y, 'M', CAM); return t + nt(cx, 118, 'C', DEN, 15) + nt(cx, 52, 'O', XANH, 15) + chu(cx, 240, ten, 'font-weight="600" font-size="14.5"') + chu(cx, 260, kh, `font-size="13" fill="${XAM}"`) + chu(cx, 282, so, `font-size="14" font-weight="600" fill="${XANH}"`); };
+  return svg(700, 300, 'Ba kiểu liên kết của CO với kim loại: đầu mạch, cầu nối hai kim loại, cầu nối ba kim loại',
+    ve(120, [[0, 190]], 3, 'Đầu mạch', 'gắn với một M', '1850–2120 cm⁻¹') + ve(350, [[-42, 182], [42, 182]], 2, 'Cầu nối μ₂', 'bắc giữa hai M', '1700–1860 cm⁻¹') + ve(580, [[-48, 176], [48, 176], [0, 200]], 2, 'Cầu nối μ₃', 'úp trên mặt ba M', '1600–1700 cm⁻¹'));
+}
+// Kiểu phối trí của nitrate, cyanide và thiocyanate
+function t3PhoiTriAnion() {
+  const c = (x, y, t, m = DEN) => chu(x, y + 5, t, `font-size="15" font-weight="600" fill="${m}"`), l = (a, b, d, e, m = XAM) => { const L = Math.hypot(d - a, e - b), k = 13 / L; return doan(a + (d - a) * k, b + (e - b) * k, d - (d - a) * k, e - (e - b) * k, m, 'stroke-width="1.8"'); };
+  const no3 = (cx, kl, ten, nhom) => { const cy = 84, O = [[0, -40], [-36, 22], [36, 22]].map(([x, y]) => [cx + x, cy + y]); return O.map(q => l(cx, cy, ...q) + c(...q, 'O', XANH)).join('') + c(cx, cy, 'N') + kl.map(([x, y, ds]) => ds.map(i => l(...O[i], cx + x, cy + y, CAM)).join('') + c(cx + x, cy + y, 'M', CAM)).join('') + chu(cx, 196, ten, 'font-size="13.5" font-weight="600"') + chu(cx, 214, nhom, `font-size="13" fill="${XAM}"`); };
+  const day = (x0, y, nt, ten) => nt.map((t, i) => (i ? l(x0 + (i - 1) * 42, y, x0 + i * 42, y, nt[i - 1] === 'M' || t === 'M' ? CAM : XAM) : '') + c(x0 + i * 42, y, t, t === 'M' ? CAM : DEN)).join('') + t6Chu(x0 + nt.length * 42 - 8, y + 5, ten, 'start', 'font-size="13.5"');
+  return svg(760, 400, 'Các kiểu phối trí của ion nitrate, cyanide và thiocyanate',
+    no3(85, [], 'Nitrate tự do', 'D₃h') + no3(275, [[-72, 44, [1]]], 'Một càng', 'C₂v hoặc thấp hơn') + no3(470, [[0, 74, [1, 2]]], 'Hai càng, vòng càng', 'C₂v') + no3(660, [[-62, 62, [1]], [62, 62, [2]]], 'Cầu nối hai kim loại', 'C₂v')
+    + doan(20, 236, 740, 236, '#cfd8dc') + day(40, 270, ['M', 'C', 'N'], 'cyanide đầu mạch') + day(40, 314, ['M', 'C', 'N', 'M'], 'cyanide cầu nối') + day(400, 270, ['M', 'S', 'C', 'N'], 'thiocyanato-κS') + day(400, 314, ['M', 'N', 'C', 'S'], 'thiocyanato-κN') + day(400, 358, ['M', 'N', 'C', 'S', 'M'], 'cầu nối N, S'));
+}
+// Từ công thức đến số vân: tám bước
+function t4QuyTrinh() {
+  const B = [['1', 'Hình học', 'Lewis, VSEPR'], ['2', 'Nhóm điểm', 'bảng đặc trưng'], ['3', 'Chọn cơ sở', '3N hoặc tập liên kết'], ['4', 'Đặc trưng χ', 'đếm phần đứng yên'], ['5', 'Rút gọn', 'nᵢ nguyên, không âm'], ['6', 'Trừ tịnh tiến, quay', 'chỉ khi dùng Γ₃N'], ['7', 'Quy tắc lọc lựa', 'đọc hai cột hàm'], ['8', 'Đối chiếu với phổ', 'số vân, rồi vị trí vân']];
+  const P = i => i < 4 ? [95 + i * 180, 60] : [95 + (7 - i) * 180, 170]; let t = '';
+  B.forEach((b, i) => { const [x, y] = P(i); if (i < 7) { const [u, v] = P(i + 1); t += i === 3 ? mui(x, y + 32, u, v - 34, DEN, 2) : mui(x + (u > x ? 78 : -78), y, u + (u > x ? -79 : 79), v, DEN, 2); } const m = i === 7; t += o(x - 76, y - 31, 152, 62, m ? '#fdeee6' : '#e8f2f5', m ? CAM : XANH, 'rx="8"') + chu(x, y - 5, b[0] + '. ' + b[1], 'font-size="13.5" font-weight="600"') + chu(x, y + 15, b[2], `font-size="${b[2].length > 24 ? 11.3 : 12.3}" fill="${XAM}"`); });
+  return svg(730, 262, 'Tám bước từ công thức phân tử đến số vân IR và Raman', t + chu(365, 240, 'Không khớp với phổ? Quay lại bước 1 với cấu trúc khác.', `font-size="13.5" fill="${CAM}"`));
+}
+Object.assign(HINH, { 't2-may-raman': t2MayRaman, 't3-cau-co': t3CauCO, 't3-phoi-tri-anion': t3PhoiTriAnion, 't4-quy-trinh': t4QuyTrinh });

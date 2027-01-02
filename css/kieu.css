@@ -178,3 +178,11 @@ figure.hinh3d{border:1px solid var(--vien);border-radius:12px;padding:14px;backg
 .pd-lua{display:flex;flex-wrap:wrap;gap:8px}.pd-lua button,.pho-do p button{font:600 .88rem/1.2 var(--ui);min-height:38px;padding:7px 12px;border-radius:8px;border:1.5px solid var(--vien);background:transparent;color:var(--muc);cursor:pointer}
 .pd-lua button.dung{border-color:var(--dung);color:var(--dung)}.pd-lua button.sai{border-color:var(--sai);color:var(--sai)}
 .pho-do input[type=range]{margin-left:0;margin-right:0;min-width:0;box-sizing:border-box}
+.mp-nut{font:600 .88rem/1.2 var(--ui);min-height:38px;padding:7px 12px;border-radius:8px;border:1.5px solid var(--vien);background:transparent;color:var(--muc);cursor:pointer}.mp-nut:hover{border-color:var(--mau)}
+.pho-do .hang{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.mp-to{font-size:1.2rem;margin:.4em 0}
+.mp-cuvet{display:inline-block;width:38px;height:20px;border:1px solid var(--mo);border-radius:4px;vertical-align:middle}.mp-cuvet.to{width:64px;height:28px}
+.mp-o{min-width:36px;min-height:32px;border:1px dashed var(--vien);border-radius:6px;background:transparent;color:var(--mo);cursor:pointer}
+.mp-vtt td,.mp-vtt th{text-align:center}.mp-vtt td.chon{background:color-mix(in srgb,var(--pd2) 24%,transparent);font-weight:700}
+.mp-dk input[type=text]{width:100%;min-width:0;min-height:42px;box-sizing:border-box;padding:6px 10px;border:1.5px solid var(--vien);border-radius:8px;background:var(--mat);color:var(--muc);font:inherit}
+.pho-do [hidden]{display:none!important}.pho-do .mp-dk label[hidden]{display:none}
+.pho-do .pd-khung{margin-bottom:8px}.pho-do .pd-lua{margin-bottom:10px}
