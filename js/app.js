@@ -6,6 +6,7 @@ import { sangISO } from './danh-sach.js';
 import { h, tho, so, ngayGio, ngay } from './dom.js';
 import { veCau } from './cau.js';
 import { chamCau, chamBaiTap, daTraLoi, xao } from './cham.js';
+import * as lao from './lao.js';
 import { quizNhanBai, quizCongBo, quizHetHan, daMoDapAn } from './cai-dat.js';
 
 export const TEN_WEB = 'Hoá học ĐHSP';
@@ -22,9 +23,12 @@ function veDau(trang) {
   const m = (d, t, k) => h('a', { href: d, 'aria-current': trang === k && 'page' }, t), tt = kho.trangThai(), trong = !CAN_VAO.includes(tt.loai);
   dau.replaceChildren(h('div', { class: 'dau-trong' }, h('a', { class: 'ten-web', href: '#/' }, TEN_WEB),
     trong && h('nav', { class: 'chinh', 'aria-label': 'Mục chính' }, m('#/', 'Môn học', 'nha'), M() && m('#/mon', M().ten, 'mon'), M() && coQuiz() && m('#/on-tap', 'Ôn tập', 'on'),
-      tt.loai === 'sv' && M() ? m('#/diem-danh', 'Điểm danh', 'dd') : null, tt.laGV ? m('#/giang-vien', 'Giảng viên', 'gv') : null)));
+      tt.loai === 'sv' && M() ? m('#/diem-danh', 'Điểm danh', 'dd') : null, tt.laGV ? m('#/giang-vien', 'Giảng viên', 'gv') : null), trong && trang === 'mon' && coLao() && h('button', { type: 'button', class: 'nut phu be doi-tieng', lang: lao.dangBat() ? 'vi' : 'lo', onclick: doiTieng }, lao.dangBat() ? 'Tiếng Việt' : 'ພາສາລາວ')));
   chan.replaceChildren(...(tt.email ? [h('p', {}, tt.ten ? `${tt.ten}, ` : '', tt.email), h('button', { type: 'button', class: 'nut phu be', onclick: () => kho.dangXuat() }, 'Đăng xuất')] : []));
 }
+// Bản tiếng Lào: học phần có bản dịch, và người xem là giảng viên hoặc sinh viên được bật.
+const coLao = () => !!M()?.ngonNgu?.includes('lo') && kho.coLao();
+async function doiTieng() { lao.chon(!lao.dangBat()); const k = scrollY / document.documentElement.scrollHeight; await dinhTuyen(); scrollTo(0, k * document.documentElement.scrollHeight); }
 const CAN_VAO = ['chua-dang-nhap', 'chua-ghep'];
 
 // ---------- Đăng nhập ----------
@@ -180,8 +184,8 @@ function ganMoLoi(goc, t) {
 }
 async function trangDoc(t, p) {
   if (!buoi(t)?.coLiThuyet) return h('div', {}, h('h1', {}, `${dv()} ${t}`), h('p', {}, 'Bài này đang được soạn.'), h('a', { class: 'nut', href: '#/mon' }, 'Về trang môn học'));
-  const [nd, cd] = [await noiDungBuoi(M().id, t), await kho.caiDat()];
-  const da = daMoDapAn(cd[t]) || kho.trangThai().laGV ? await kho.dapAn(t) : null, daMo = daMoDapAn(cd[t]);
+  const [nd, cd] = [await (lao.dangBat() ? lao.noiDung : noiDungBuoi)(M().id, t), await kho.caiDat()];
+  const da = lao.dapAn(daMoDapAn(cd[t]) || kho.trangThai().laGV ? await kho.dapAn(t) : null), daMo = daMoDapAn(cd[t]);
   chinh.dataset.tuan = (t - 1) % 4 + 1;
   const ds = [{ so: null, ten: 'Mở đầu' }, ...nd.phan], baiTap = p === 'bai-tap';
   const i = baiTap ? -1 : Math.max(0, ds.findIndex(x => x.so === (p || null))), ph = ds[i];
@@ -304,6 +308,7 @@ async function dinhTuyen() {
     const t = +b, loai = kho.trangThai().loai, laGV = kho.trangThai().laGV, ve = () => veDau({ mon: 'mon', tuan: 'mon', quiz: 'mon', 'on-tap': 'on', 'giang-vien': 'gv', 'diem-danh': 'dd' }[a] || (a ? '' : 'nha'));
     // #/mon/<năm học>/<mã lớp>: chọn lớp rồi vào trang môn.
     if (a === 'mon' && b && c && !CAN_VAO.includes(loai)) { await kho.chonLop(b, c); history.replaceState(null, '', location.pathname + location.search + '#/mon'); }
+    await lao.dat(['mon', 'tuan', 'quiz', 'on-tap', 'diem-danh'].includes(a) && !CAN_VAO.includes(loai) && coLao() && lao.laChon() ? M().id : null);
     ve();
     const canLop = h('div', {}, h('h1', {}, 'Chọn môn học trước'), h('a', { class: 'nut', href: '#/' }, 'Xem các môn'));
     ra = loai === 'chua-dang-nhap' ? trangDangNhap() : loai === 'chua-ghep' ? trangGhep()
@@ -315,7 +320,7 @@ async function dinhTuyen() {
       : h('p', {}, 'Không có trang này. ', h('a', { href: '#/' }, 'Về trang chủ'));
   } catch (e) { console.error(e); ra = h('div', {}, h('h1', {}, 'Chưa tải được trang'), h('p', {}, 'Kiểm tra kết nối mạng rồi tải lại trang.'), h('a', { href: '#/' }, 'Về trang chủ')); }
   if (l !== luot) return;
-  chinh.replaceChildren(...[ra].flat(3).filter(Boolean));
+  chinh.replaceChildren(...[ra].flat(3).filter(Boolean)); lao.quet(document.body);
   import('./mon/pho/ki-hieu.js').then(m => m.ganKiHieu(chinh, M()?.id !== 'pho'));
   sauKhiGan.forEach(f => f());
   document.title = (chinh.querySelector('h1')?.textContent || 'Trang') + ' | ' + TEN_WEB;

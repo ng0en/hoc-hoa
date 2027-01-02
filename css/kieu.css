@@ -191,3 +191,7 @@ figure.hinh3d{border:1px solid var(--vien);border-radius:12px;padding:14px;backg
 .mp-ba{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:8px}.pho-do canvas{display:block;width:100%}
 /* Kí hiệu đối xứng (js/mon/pho/ki-hieu.js): số mũ thẳng trên chỉ số */
 .kh-chong{display:inline-grid;justify-items:start}.kh-chong>*{grid-area:1/1}.kh-chong>:last-child{position:relative;top:-.16em}.kh-an{display:none}sub.kh{font-size:.68em;vertical-align:-.17em}
+/* Bản tiếng Lào: phông có chữ Lào, dòng thoáng hơn vì dấu nằm trên và dưới chữ. */
+:root:lang(lo){--ui:"Ki hieu","Be Vietnam Pro","Noto Sans Lao","Leelawadee UI","Lao UI","Lao Sangam MN",system-ui,sans-serif;--doc:"Ki hieu","Noto Serif","Noto Sans Lao","Leelawadee UI","Lao UI","Lao Sangam MN",serif}
+:root:lang(lo) main{line-height:1.8}:root:lang(lo) main svg text{font-family:var(--ui)}
+.doi-tieng{min-height:36px;padding:4px 12px;font-family:"Noto Sans Lao","Leelawadee UI","Lao UI",var(--ui)}

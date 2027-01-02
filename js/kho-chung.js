@@ -2,7 +2,7 @@
 // Hai file phải có cùng bộ hàm; giao diện không cần biết đang dùng cái nào.
 import { chamBai } from './cham.js';
 const nho = new Map();
-const tep = u => { if (!nho.has(u)) nho.set(u, fetch(u).then(r => { if (!r.ok) throw new Error('Không tải được ' + u); return r.json(); }).catch(e => { nho.delete(u); throw e; })); return nho.get(u); };
+export const tep = u => { if (!nho.has(u)) nho.set(u, fetch(u).then(r => { if (!r.ok) throw new Error('Không tải được ' + u); return r.json(); }).catch(e => { nho.delete(u); throw e; })); return nho.get(u); };
 
 // ---------- Học phần và nội dung ----------
 export const cacMon = () => tep('du-lieu/mon.json');

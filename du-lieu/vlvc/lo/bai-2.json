@@ -1,0 +1,837 @@
+{
+ "buoi": 2,
+ "tieuDe": "ການຜະລິດ clinker ແລະ ຊີມັງ Portland",
+ "moDau": "",
+ "phan": [
+  {
+   "so": "p1",
+   "ten": "ຈຸດປະສົງຂອງບົດຮຽນ",
+   "muc": [
+    {
+     "ma": "p1",
+     "ten": null,
+     "loai": "mo-dau",
+     "html": "<p>ວິຊາ CHEM1458 – ວັດສະດຸອະນົງຄະທາດ · ພາກທີ 1: ຊີມັງ Portland · ຫົວຂໍ້ 1.3–1.6 ແລະ 1.8 ຂອງໂຄງຮ່າງວິຊາ.</p>\n<p>ຫຼັງຈາກຮຽນບົດນີ້ ນັກສຶກສາສາມາດ:</p>\n<ol>\n<li>ບອກບົດບາດຂອງຫີນປູນ, ດິນໜຽວ ແລະ ສານເພີ່ມສຳລັບປັບສ່ວນປະສົມ (ແຮ່ເຫຼັກ, ຊາຍ, bauxite); ອ່ານຕາຕະລາງສ່ວນປະກອບອອກໄຊຂອງວັດຖຸດິບ ແລະ ຄິດໄລ່ປ່ຽນຄ່າຜ່ານມວນທີ່ເສຍໄປເມື່ອເຜົາ.</li>\n<li>ຄິດໄລ່ສ່ວນປະສົມວັດຖຸດິບແບບສອງອົງປະກອບ ແລະ ສາມອົງປະກອບ ເພື່ອໃຫ້ clinker ໄດ້ LSF (ຫຼື KH) ແລະ ໂມດູນຕາມທີ່ກຳນົດ; ຄິດໄລ່ອັດຕາສ່ວນຄືນໃໝ່ເມື່ອຄຸນນະພາບຫີນປູນປ່ຽນ; ພິຈາລະນາຜົນກະທົບຂອງຂີ້ເຖົ່າຖ່ານຫີນ.</li>\n<li>ເຊື່ອມໂຍງອຸປະກອນແຕ່ລະຢ່າງຂອງລະບົບເຕົາ (ຫໍແລກປ່ຽນຄວາມຮ້ອນ, calciner, ເຕົາໝຸນ, ເຄື່ອງເຮັດໃຫ້ເຢັນ) ກັບປະຕິກິລິຍາທີ່ໄດ້ຮຽນໃນບົດທີ 1; ອະທິບາຍວ່າຍ້ອນຫຍັງການບົດ clinker ຕ້ອງເພີ່ມຢິບຊຳ ແລະ ຕ້ອງຄວບຄຸມ SO<sub>3</sub>.</li>\n<li>ສ້າງຄວາມສົມດຸນ CO<sub>2</sub> ສຳລັບ clinker 1 ໂຕນ, ບອກແຫຼ່ງທີ່ມາຂອງຝຸ່ນ, NOx, SO<sub>2</sub> ແລະ ພື້ນຖານທາງເຄມີຂອງການກຳຈັດສິ່ງເສດເຫຼືອຮ່ວມໃນເຕົາຊີມັງ.</li>\n</ol>\n<p><strong>ຄຳຖາມເປີດບົດ.</strong> ໂຮງງານແຫ່ງໜຶ່ງກຳລັງເດີນເຄື່ອງຢ່າງໝັ້ນຄົງ ດ້ວຍສ່ວນປະສົມຫີນປູນ – ດິນໜຽວ ທີ່ມີ LSF = 0,95. ບໍ່ແຮ່ຍ້າຍໄປຂຸດຊັ້ນຫີນປູນໃໝ່ ເຊິ່ງມີດິນໜຽວປົນຫຼາຍກວ່າ: CaO ຫຼຸດຈາກ 52,5% ລົງເຫຼືອ 49,5%, SiO<sub>2</sub> ເພີ່ມຈາກ 3,0% ຂຶ້ນເປັນ 6,5%. ຕ້ອງປັບອັດຕາສ່ວນດິນໜຽວແນວໃດເພື່ອຮັກສາ LSF ໄວ້? ຖ້າບໍ່ປັບ clinker ຈະເປັນແນວໃດ?</p>\n<section class=\"hop cach-lam\"><p class=\"nhan\">ວິທີຮຽນ</p>\n<p>ບົດນີ້ໃຊ້ສັນຍະລັກ ແລະ ສູດທັງໝົດຂອງບົດທີ 1 ຄືນອີກ: C, S, A, F ແມ່ນ % ໂດຍມວນຂອງ CaO, SiO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub>, Fe<sub>2</sub>O<sub>3</sub>; KH, LSF, ໂມດູນ silica n, ໂມດູນ alumina p ແລະ ສູດ Bogue. ຈຸດສຳຄັນແມ່ນຫົວຂໍ້ 3 (ການຄິດໄລ່ສ່ວນປະສົມວັດຖຸດິບ). ຈົ່ງລອງຄິດໄລ່ແຕ່ລະຕົວຢ່າງດ້ວຍຕົນເອງໂດຍໃຊ້ເຄື່ອງຄິດເລກ ກ່ອນອ່ານວິທີແກ້. ຕາຕະລາງສ່ວນປະກອບຂອງຫີນປູນ, ດິນໜຽວ, ແຮ່ເຫຼັກ, ຊາຍ, ຂີ້ເຖົ່າຖ່ານຫີນ ທຸກຕາຕະລາງໃນບົດນີ້ແມ່ນ <strong>ຂໍ້ມູນສົມມຸດຂອງບົດຮຽນ</strong> ທີ່ເລືອກໃຫ້ຢູ່ໃນຂອບເຂດຄວາມເປັນຈິງ; ຂໍ້ມູນອຸດສາຫະກຳມີບອກແຫຼ່ງທີ່ມາ.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "1",
+   "ten": "ວັດຖຸດິບ",
+   "muc": [
+    {
+     "ma": "1.1",
+     "ten": "ຈາກບໍ່ແຮ່ຮອດຊີມັງ",
+     "loai": "li-thuyet",
+     "html": "<p>ບົດທີ 1 ບອກແລ້ວວ່າ clinker ຕ້ອງມີອອກໄຊຫຼັກສີ່ຊະນິດ ໃນອັດຕາສ່ວນທີ່ເຄັ່ງຄັດຫຼາຍ: CaO 62–67%, SiO<sub>2</sub> 20–24%, Al<sub>2</sub>O<sub>3</sub> 4–7%, Fe<sub>2</sub>O<sub>3</sub> 2–5%. ໃນທຳມະຊາດບໍ່ມີຫີນຊະນິດໃດທີ່ມີອັດຕາສ່ວນຖືກຕ້ອງແບບນັ້ນຢູ່ແລ້ວ. ໂຮງງານຕ້ອງປະສົມວັດຖຸດິບຢ່າງໜ້ອຍສອງຊະນິດ: ຊະນິດໜຶ່ງ <strong>ມີປູນຂາວຫຼາຍ</strong> (ຫີນປູນ) ແລະ ອີກຊະນິດໜຶ່ງ <strong>ມີ silicon, aluminium, ເຫຼັກຫຼາຍ</strong> (ດິນໜຽວ), ຈາກນັ້ນເພີ່ມສານເພີ່ມປະລິມານໜ້ອຍໜຶ່ງເພື່ອປັບໃຫ້ຖືກຕ້ອງ.</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 520\" role=\"img\" aria-label=\"ແຜນຜັງສາຍການຜະລິດຊີມັງ ເລີ່ມຈາກບໍ່ວັດຖຸດິບ, ການບົດສ່ວນປະສົມວັດຖຸດິບ, ລະບົບເຕົາເຜົາ, ການເຮັດໃຫ້ເຢັນ ຈົນເຖິງການບົດຊີມັງ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"532\" rx=\"8\" fill=\"#ffffff\"/>\n<rect x=\"4\" y=\"4\" width=\"112\" height=\"40\" fill=\"#eef1f7\" rx=\"6\"/>\n<text x=\"60\" y=\"21\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ຫີນປູນ</text>\n<text x=\"60\" y=\"36\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ໃຫ້ CaO</text>\n<rect x=\"124\" y=\"4\" width=\"112\" height=\"40\" fill=\"#eef1f7\" rx=\"6\"/>\n<text x=\"180\" y=\"21\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ດິນໜຽວ</text>\n<text x=\"180\" y=\"36\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ໃຫ້ SiO₂, Al₂O₃</text>\n<rect x=\"244\" y=\"4\" width=\"112\" height=\"40\" fill=\"#eef1f7\" rx=\"6\"/>\n<text x=\"300\" y=\"21\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ສານເພີ່ມ</text>\n<text x=\"300\" y=\"36\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ແຮ່ເຫຼັກ, ຊາຍ, bauxite</text>\n<path d=\"M60 46L140 62M135.4 58.1L140 62L134.3 63.8\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M180 46L180 62M182.9 56.7L180 62L177.1 56.7\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M300 46L220 62M225.7 63.8L220 62L224.6 58.1\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<rect x=\"60\" y=\"66\" width=\"240\" height=\"40\" fill=\"#eef1f7\" rx=\"6\"/>\n<text x=\"180\" y=\"83\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ທຸບ, ປະສົມໃຫ້ສະເໝີກັນ, ຊັ່ງ</text>\n<text x=\"180\" y=\"98\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ອັດຕາສ່ວນອົງປະກອບກຳນົດ LSF, n, p</text>\n<path d=\"M180 108L180 122M182.9 116.7L180 122L177.1 116.7\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<rect x=\"60\" y=\"126\" width=\"240\" height=\"40\" fill=\"#eef1f7\" rx=\"6\"/>\n<text x=\"180\" y=\"143\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ບົດ ແລະ ອົບແຫ້ງສ່ວນປະສົມ</text>\n<text x=\"180\" y=\"158\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ເປັນຜົງລະອຽດ, ເກັບໃນ silo</text>\n<path d=\"M180 168L180 182M182.9 176.7L180 182L177.1 176.7\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<rect x=\"60\" y=\"186\" width=\"240\" height=\"40\" fill=\"#f9eae5\" rx=\"6\"/>\n<text x=\"180\" y=\"203\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ຫໍແລກປ່ຽນຄວາມຮ້ອນ ແລະ calciner</text>\n<text x=\"180\" y=\"218\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ອົບໃຫ້ຮ້ອນ; CaCO₃ → CaO + CO₂</text>\n<path d=\"M180 228L180 242M182.9 236.7L180 242L177.1 236.7\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<rect x=\"60\" y=\"246\" width=\"240\" height=\"40\" fill=\"#f9eae5\" rx=\"6\"/>\n<text x=\"180\" y=\"263\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ເຕົາໝຸນ</text>\n<text x=\"180\" y=\"278\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ເກີດ C2S, C3A, C4AF ແລ້ວ C3S</text>\n<path d=\"M180 288L180 302M182.9 296.7L180 302L177.1 296.7\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<rect x=\"60\" y=\"306\" width=\"240\" height=\"40\" fill=\"#e6ebf8\" rx=\"6\"/>\n<text x=\"180\" y=\"323\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ເຄື່ອງເຮັດໃຫ້ເຢັນ</text>\n<text x=\"180\" y=\"338\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ລົມຮ້ອນກັບຄືນເຕົາ ແລະ calciner</text>\n<path d=\"M180 348L180 362M182.9 356.7L180 362L177.1 356.7\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<rect x=\"60\" y=\"366\" width=\"240\" height=\"28\" fill=\"#e6ebf8\" rx=\"6\"/>\n<text x=\"180\" y=\"384\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">Silo CLINKER (ຖັງເກັບ)</text>\n<path d=\"M180 396L180 410M182.9 404.7L180 410L177.1 404.7\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<rect x=\"2\" y=\"182\" width=\"50\" height=\"110\" fill=\"#fff\"/>\n<text x=\"27\" y=\"226\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#18213a\">Than,</text>\n<text x=\"27\" y=\"239\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#18213a\">ເຊື້ອ</text>\n<text x=\"27\" y=\"252\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#18213a\">ໄຟ</text>\n<path d=\"M44 222L58 210M52.1 211.2L58 210L55.9 215.6\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M44 252L58 264M55.9 258.4L58 264L52.1 262.8\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<rect x=\"4\" y=\"414\" width=\"92\" height=\"40\" fill=\"#eef1f7\" rx=\"6\"/>\n<text x=\"50\" y=\"431\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ຢິບຊຳ</text>\n<text x=\"50\" y=\"446\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ປັບ SO₃</text>\n<path d=\"M98 434L114 434M108.7 431.1L114 434L108.7 436.9\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<rect x=\"118\" y=\"414\" width=\"238\" height=\"40\" fill=\"#e6ebf8\" rx=\"6\"/>\n<text x=\"237\" y=\"431\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ບົດຊີມັງ</text>\n<text x=\"237\" y=\"446\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">clinker + ຢິບຊຳ (+ ສານເພີ່ມແຮ່ທາດ)</text>\n<path d=\"M237 456L237 470M239.9 464.7L237 470L234.1 464.7\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<rect x=\"118\" y=\"474\" width=\"238\" height=\"28\" fill=\"#eef1f7\" rx=\"6\"/>\n<text x=\"237\" y=\"492\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ຊີມັງ: silo, ບັນຈຸເປົາ, ສົ່ງແບບບໍ່ໃສ່ເປົາ</text>\n<path d=\"M310 186V394\" style=\"fill:none;stroke:#eb6834;stroke-width:2;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"2 5\"/>\n<text x=\"322\" y=\"280\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#eb6834\">ລະບົບເຕົາ</text>\n<text x=\"322\" y=\"293\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#eb6834\">ເຜົາ</text>\n<text x=\"4\" y=\"512\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ສະຖານີບົດຊີມັງມີແຕ່ສ່ວນທີ່ນັບຈາກ silo clinker ລົງໄປ.</text>\n</svg>\n<figcaption><strong>ຮູບ 1.</strong> ສາຍການຜະລິດຊີມັງດ້ວຍວິທີແຫ້ງ. ອັດຕາສ່ວນຂອງອົງປະກອບຖືກກຳນົດຕັ້ງແຕ່ຂັ້ນຕອນຊັ່ງປະລິມານ ກ່ອນການບົດ.</figcaption></figure>\n\n<p>ວັດຖຸດິບທີ່ບົດລະອຽດ ແລະ ປະສົມເຂົ້າກັນດີແລ້ວ ເອີ້ນວ່າ <strong>ສ່ວນປະສົມວັດຖຸດິບ (phối liệu)</strong> (ຫຼື ຜົງວັດຖຸດິບ). ບົດຮຽນທັງໝົດນີ້ເດີນຕາມເສັ້ນທາງຂອງວັດສະດຸໃນຮູບ 1: ເລືອກວັດຖຸດິບ ແລະ ເຊື້ອໄຟ (ຫົວຂໍ້ 1, 2), ຄິດໄລ່ອັດຕາສ່ວນປະສົມ (ຫົວຂໍ້ 3), ເຜົາ ແລະ ເຮັດໃຫ້ເຢັນ (ຫົວຂໍ້ 4), ບົດພ້ອມກັບຢິບຊຳ (ຫົວຂໍ້ 5), ແລ້ວຫຼຽວກັບມາເບິ່ງສິ່ງທີ່ອອກຈາກປ່ອງຄວັນ (ຫົວຂໍ້ 6, 7).</p>\n"
+    },
+    {
+     "ma": "1.2",
+     "ten": "ຫີນປູນ",
+     "loai": "li-thuyet",
+     "html": "<p>ຫີນປູນແມ່ນວັດຖຸດິບຫຼັກ ທີ່ໃຫ້ CaO ໃນຮູບຂອງ calcite CaCO<sub>3</sub>. ຫີນປູນທີ່ໃຊ້ເຮັດຊີມັງມັກມີ CaCO<sub>3</sub> ຫຼາຍກວ່າ 90% [6, tr.87]; ສ່ວນທີ່ເຫຼືອແມ່ນດິນໜຽວ, ຊາຍ, dolomite ທີ່ປົນຢູ່ໃນຫີນຕອນຕົກຕະກອນ. ສະນັ້ນ ຫີນປູນຈຶ່ງນຳ SiO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub>, Fe<sub>2</sub>O<sub>3</sub> ແລະ MgO ມານຳໜ້ອຍໜຶ່ງ, ແລະ ປະລິມານສິ່ງເຈືອປົນນີ້ປ່ຽນໄປຕາມແຕ່ລະຊັ້ນຫີນໃນບໍ່ດຽວກັນ.</p>\n<p>ຕົວຢ່າງຫີນປູນເຈັດຕົວຢ່າງທີ່ກຳລັງໃຊ້ຜະລິດ clinker ເຊິ່ງບອກໄວ້ໃນ [6, Bảng 4.1, tr.89] ມີ CaO ປະມານ 41 ຫາ 54%, SiO<sub>2</sub> ປະມານ 2 ຫາ 14% ແລະ ມວນທີ່ເສຍໄປເມື່ອເຜົາ 33 ຫາ 43%. ຫີນຍິ່ງມີດິນໜຽວ ແລະ ຊາຍປົນຫຼາຍ CaO ຍິ່ງຕ່ຳ, SiO<sub>2</sub> ຍິ່ງສູງ.</p>\n<section class=\"hop vi-sao\"><p class=\"nhan\">ຍ້ອນຫຍັງ?</p>\n<p><strong>ຍ້ອນຫຍັງຫີນປູນ &quot;ບໍລິສຸດ&quot; ຈຶ່ງມີ CaO ພຽງປະມານ 56%?</strong> CaCO<sub>3</sub> ທຸກໆ 100,09 g ມີ CaO 56,08 g ແລະ CO<sub>2</sub> 44,01 g, ສະນັ້ນ CaCO<sub>3</sub> ບໍລິສຸດມີ CaO 56,08 : 100,09 × 100 = 56,0%. ສ່ວນ 44,0% ທີ່ເຫຼືອແມ່ນ CO<sub>2</sub> ເຊິ່ງລະເຫີຍອອກໄປເມື່ອເຜົາ. ຕົວເລກ CaO 52,5% ຂອງຕົວຢ່າງຫີນປູນໜຶ່ງ ໝາຍຄວາມວ່າຫີນນັ້ນມີ CaCO<sub>3</sub> ປະມານ 52,5 : 56,0 × 100 = 94%.</p>\n</section>\n"
+    },
+    {
+     "ma": "1.3",
+     "ten": "ດິນໜຽວ ແລະ ສານເພີ່ມສຳລັບປັບສ່ວນປະສົມ",
+     "loai": "li-thuyet",
+     "html": "<p><strong>ດິນໜຽວ (đất sét)</strong> (ຫຼື ຫີນດິນໜຽວ, ຫີນດິນດານ) ໃຫ້ SiO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub> ແລະ Fe<sub>2</sub>O<sub>3</sub>. ແຮ່ດິນໜຽວ (kaolinite, illite, montmorillonite) ແມ່ນ aluminosilicate ທີ່ມີນ້ຳໃນໂຄງສ້າງແບບເປັນຊັ້ນ, ເກີດຂຶ້ນເມື່ອ feldspar ໃນຫີນອັກຄີຜຸພັງ [6, tr.90]. ດິນໜຽວມັກມີຊາຍ quartz ລະອຽດ ແລະ iron oxide ປົນຢູ່ ແລະ ນຳດ່າງ (K<sub>2</sub>O, Na<sub>2</sub>O) ສ່ວນໃຫຍ່ເຂົ້າມາໃນສ່ວນປະສົມວັດຖຸດິບ.</p>\n<p>ສອງອົງປະກອບ ຄື ຫີນປູນ ແລະ ດິນໜຽວ ເຮັດໃຫ້ເຮົາຕັ້ງສຳປະສິດໃຫ້ຖືກຕ້ອງໄດ້ພຽງ <strong>ໜຶ່ງ</strong> ຄ່າເທົ່ານັ້ນ (ປົກກະຕິແມ່ນ LSF). ຕອນນັ້ນໂມດູນ n ແລະ p ຂຶ້ນກັບສ່ວນປະກອບຂອງດິນໜຽວ, ຢາກໄດ້ຫຼືບໍ່ກໍຕ້ອງຍອມຮັບ. ເພື່ອປັບເພີ່ມ, ໂຮງງານໃຊ້ <strong>ສານເພີ່ມສຳລັບປັບ (phụ gia điều chỉnh)</strong>, ແຕ່ລະຊະນິດມີອອກໄຊໜຶ່ງສູງຫຼາຍ [6, Bảng 4.2, tr.90]:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ຄວາມບ່ຽງເບນຂອງສ່ວນປະສົມ</th>\n<th>ສາເຫດ</th>\n<th>ສານທີ່ເພີ່ມ</th>\n<th>ອອກໄຊທີ່ເສີມ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>p ສູງ (C3A ຫຼາຍ)</td>\n<td>ຂາດ Fe<sub>2</sub>O<sub>3</sub></td>\n<td>ແຮ່ເຫຼັກ, laterite, ຂີ້ແຮ່ເຫຼັກ</td>\n<td>Fe<sub>2</sub>O<sub>3</sub></td>\n</tr>\n<tr>\n<td>n ຕ່ຳ (ເຟສແຫຼວຫຼາຍ)</td>\n<td>ຂາດ SiO<sub>2</sub></td>\n<td>ຊາຍ quartz, ດິນທີ່ມີ silicon ຫຼາຍ</td>\n<td>SiO<sub>2</sub></td>\n</tr>\n<tr>\n<td>p ຕ່ຳ (ຂາດ C3A, ເຟສແຫຼວບໍ່ໜືດ)</td>\n<td>ຂາດ Al<sub>2</sub>O<sub>3</sub></td>\n<td>Bauxite</td>\n<td>Al<sub>2</sub>O<sub>3</sub></td>\n</tr>\n</tbody>\n</table></div>\n<p>ຊາຍມີຂໍ້ເສຍຢ່າງໜຶ່ງ: quartz ແຂງ, ບົດຍາກ ແລະ ເກີດປະຕິກິລິຍາຍາກ. ເມັດ quartz ຫຍາບໃນສ່ວນປະສົມວັດຖຸດິບ ເຮັດໃຫ້ເກີດກຸ່ມ belite ອ້ອມຮອບມັນ ເຊິ່ງປ່ຽນຕໍ່ໄປເປັນ alite ໄດ້ຍາກ [6, tr.34]. ສະນັ້ນ ດິນໜຽວທີ່ມີ n ສູງຢູ່ແລ້ວຈຶ່ງເປັນທີ່ນິຍົມ ຫຼາຍກວ່າການຕ້ອງເພີ່ມຊາຍຫຼາຍໆ.</p>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">ຈົດຈຳ</p>\n<p>ຈຳນວນອົງປະກອບກຳນົດຈຳນວນສຳປະສິດທີ່ຄວບຄຸມໄດ້: <strong>ສອງອົງປະກອບປັບໄດ້ໜຶ່ງສຳປະສິດ, ສາມອົງປະກອບປັບໄດ້ສອງສຳປະສິດ, ສີ່ອົງປະກອບປັບໄດ້ສາມສຳປະສິດ</strong> [6, tr.32]. ເຫດຜົນ: ຜົນບວກຂອງອັດຕາສ່ວນທັງໝົດຕ້ອງເທົ່າກັບ 100%, ດັ່ງນັ້ນ k ອົງປະກອບຈຶ່ງເຫຼືອພຽງ k – 1 ອັດຕາສ່ວນທີ່ເລືອກໄດ້ຢ່າງອິດສະຫຼະ.</p>\n</section>\n<div data-cau=\"t2-vd-phugia\"></div>\n"
+    },
+    {
+     "ma": "1.4",
+     "ten": "ມວນທີ່ເສຍໄປເມື່ອເຜົາ (mất khi nung)",
+     "loai": "li-thuyet",
+     "html": "<p>ຫ້ອງທົດລອງເຜົາຕົວຢ່າງວັດຖຸດິບຢູ່ປະມານ 1000 °C ຈົນມວນບໍ່ປ່ຽນແປງ. ສ່ວນມວນທີ່ຫຼຸດລົງເອີ້ນວ່າ <strong>ມວນທີ່ເສຍໄປເມື່ອເຜົາ (mất khi nung, MKN)</strong>: ສຳລັບຫີນປູນ, ສ່ວນໃຫຍ່ແມ່ນ CO<sub>2</sub> ຂອງ CaCO<sub>3</sub>; ສຳລັບດິນໜຽວ, ແມ່ນນ້ຳໃນໂຄງສ້າງຂອງແຮ່ດິນໜຽວ ແລະ ສານອິນຊີ.</p>\n<p>ຊຸດວັດຖຸດິບທີ່ໃຊ້ຕະຫຼອດຫົວຂໍ້ 3 ແລະ ໃນຕົວຢ່າງຕ່າງໆ (% ໂດຍມວນຂອງຕົວຢ່າງທີ່ອົບແຫ້ງແລ້ວ, ຂໍ້ມູນສົມມຸດ):</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ວັດຖຸດິບ</th>\n<th>SiO<sub>2</sub></th>\n<th>Al<sub>2</sub>O<sub>3</sub></th>\n<th>Fe<sub>2</sub>O<sub>3</sub></th>\n<th>CaO</th>\n<th>MKN</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ຫີນປູນ A</td>\n<td>3,0</td>\n<td>0,8</td>\n<td>0,4</td>\n<td>52,5</td>\n<td>41,8</td>\n</tr>\n<tr>\n<td>ຫີນປູນ B</td>\n<td>6,5</td>\n<td>1,6</td>\n<td>0,7</td>\n<td>49,5</td>\n<td>39,8</td>\n</tr>\n<tr>\n<td>ດິນໜຽວ</td>\n<td>62,0</td>\n<td>17,0</td>\n<td>7,0</td>\n<td>1,5</td>\n<td>8,0</td>\n</tr>\n<tr>\n<td>ແຮ່ເຫຼັກ</td>\n<td>12,0</td>\n<td>6,0</td>\n<td>70,0</td>\n<td>1,0</td>\n<td>8,0</td>\n</tr>\n<tr>\n<td>ຊາຍ</td>\n<td>92,0</td>\n<td>3,0</td>\n<td>1,5</td>\n<td>0,5</td>\n<td>1,0</td>\n</tr>\n</tbody>\n</table></div>\n<p>ຜົນບວກຂອງແຕ່ລະແຖວບໍ່ຮອດ 100% ເພາະຍັງມີ MgO, ດ່າງ, SO<sub>3</sub> ແລະ ອອກໄຊຍ່ອຍອື່ນໆ.</p>\n<p>MKN ເຮັດໃຫ້ສ່ວນປະກອບຂອງ <strong>ສ່ວນປະສົມວັດຖຸດິບ</strong> ແລະ ສ່ວນປະກອບຂອງ <strong>clinker</strong> ຕ່າງກັນ. ເມື່ອເຜົາ, ມວນຫຼຸດລົງ ແຕ່ປະລິມານ CaO, SiO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub>, Fe<sub>2</sub>O<sub>3</sub> ຍັງຄືເກົ່າ, ດັ່ງນັ້ນ % ຂອງພວກມັນຈຶ່ງເພີ່ມຂຶ້ນ:</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">%</mi><mtext> </mtext><msub><mtext>oxide</mtext><mtext>clinker</mtext></msub><mo>=</mo><mi mathvariant=\"normal\">%</mi><mtext> </mtext><msub><mtext>oxide</mtext><mtext>PL</mtext></msub><mo>×</mo><mfrac><mn>100</mn><mrow><mn>100</mn><mo>−</mo><mi>M</mi><mi>K</mi><mi>N</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\%\\,\\text{oxide}_{\\text{clinker}} = \\%\\,\\text{oxide}_{\\text{PL}} \\times \\frac{100}{100 - MKN}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.9em;vertical-align:-0.15em;\"></span><span class=\"mord\">%</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord\"><span class=\"mord text\"><span class=\"mord\">oxide</span></span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3361em;\"><span style=\"top:-2.55em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">clinker</span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.9em;vertical-align:-0.15em;\"></span><span class=\"mord\">%</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord\"><span class=\"mord text\"><span class=\"mord\">oxide</span></span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">PL</span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.0908em;vertical-align:-0.7693em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.3214em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\">100</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.109em;\">M</span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">K</span><span class=\"mord mathnormal\" style=\"margin-right:0.109em;\">N</span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\">100</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7693em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span></span></div>\n<p>(PL ແມ່ນສ່ວນປະສົມວັດຖຸດິບແຫ້ງ, MKN ຄິດເປັນ %.)</p>\n<p>ຕົວຢ່າງ ສ່ວນປະສົມວັດຖຸດິບມີ CaO 42,6% ແລະ MKN = 35,3%: ສ່ວນປະສົມແຫ້ງທຸກໆ 100 kg ຈະເຫຼືອ 100 – 35,3 = 64,7 kg clinker ທີ່ມີ CaO 42,6 kg, ສະນັ້ນ clinker ມີ CaO 42,6 : 64,7 × 100 = 65,8%. ຈາກນັ້ນກໍໄດ້ວ່າ clinker ທຸກໆ 64,7 kg ຕ້ອງໃຊ້ສ່ວນປະສົມແຫ້ງ 100 kg, ສະນັ້ນ clinker 1 ໂຕນ ຕ້ອງໃຊ້ສ່ວນປະສົມແຫ້ງ 100 : 64,7 = 1,55 ໂຕນ.</p>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">ຈົດຈຳ</p>\n<p><strong>LSF, KH, n, p ບໍ່ປ່ຽນເມື່ອເຜົາ.</strong> ທັງສີ່ສຳປະສິດລ້ວນແຕ່ເປັນອັດຕາສ່ວນລະຫວ່າງອອກໄຊ. ເມື່ອເຜົາ, ທຸກອອກໄຊຖືກຄູນດ້ວຍສຳປະສິດດຽວກັນ 100 : (100 – MKN), ດັ່ງນັ້ນອັດຕາສ່ວນຈຶ່ງຄືເກົ່າ. ຍ້ອນແນວນັ້ນ ເຮົາຈຶ່ງຄິດໄລ່ສ່ວນປະສົມໄດ້ໂດຍກົງຈາກສ່ວນປະກອບຂອງວັດຖຸດິບທີ່ຍັງບໍ່ໄດ້ເຜົາ; MKN ຈຳເປັນກໍຕໍ່ເມື່ອຢາກຮູ້ % ອອກໄຊຂອງ clinker ຫຼື ປະລິມານສ່ວນປະສົມວັດຖຸດິບສຳລັບ clinker 1 ໂຕນ. (ສຳລັບ KH, ຂໍ້ນີ້ຖືກຕ້ອງເມື່ອຖືວ່າ CaO ອິດສະຫຼະ ແລະ SO<sub>3</sub> ເທົ່າກັບ 0, ຄືໃນບົດຄິດໄລ່ສ່ວນປະສົມຕ່າງໆ.)</p>\n</section>\n<div data-cau=\"t2-vd-mkn\"></div>\n"
+    },
+    {
+     "ma": "1.5",
+     "ten": "ສິ່ງເຈືອປົນທີ່ຕ້ອງຄວບຄຸມ",
+     "loai": "li-thuyet",
+     "html": "<p>ວັດຖຸດິບຍັງນຳສ່ວນປະກອບທີ່ໂຮງງານຕ້ອງຕິດຕາມມານຳ, ເພາະພວກມັນສົ່ງຜົນຕໍ່ຄຸນນະພາບຊີມັງ, ການເດີນເຕົາ ຫຼື ອາຍເສຍ [6, tr.31–32]:</p>\n<ul>\n<li><strong>MgO</strong> ມາຈາກ dolomite CaMg(CO<sub>3</sub>)<sub>2</sub> ທີ່ປົນໃນຫີນປູນ, ກະຈາຍຕົວບໍ່ສະເໝີກັນຫຼາຍໃນບໍ່ແຮ່. MgO ສ່ວນເກີນຕົກຜລຶກເປັນ periclase ເຮັດໃຫ້ເກີດການຂະຫຍາຍຕົວຊ້າ (ບົດທີ 1); ມາດຕະຖານ EN 197 ຈຳກັດ MgO ≤ 5,0%, ASTM C150 ອະນຸຍາດໃຫ້ເຖິງ 6%.</li>\n<li><strong>ດ່າງ (kiềm: K<sub>2</sub>O, Na<sub>2</sub>O)</strong> ສ່ວນໃຫຍ່ມາຈາກດິນໜຽວ. ສາມາດຫຼຸດໄດ້ໂດຍເລືອກດິນໜຽວທີ່ມີດ່າງໜ້ອຍ, ຫຼື ເພີ່ມຊາຍເພື່ອຫຼຸດອັດຕາສ່ວນດິນໜຽວໃນສ່ວນປະສົມວັດຖຸດິບ.</li>\n<li><strong>Chloride</strong> ມີຢູ່ໃນຫີນປູນພູນທີ່ຢູ່ໃກ້ທະເລ ແລະ ໃນເຊື້ອໄຟຫຼາຍຊະນິດທີ່ໄດ້ຈາກສິ່ງເສດເຫຼືອ. Chloride ລະເຫີຍຢູ່ເຂດຮ້ອນ ແລ້ວກັ່ນຕົວຢູ່ເຂດເຢັນຂອງລະບົບເຕົາ, ເຮັດໃຫ້ເກີດການເກາະຕິດ (ຫົວຂໍ້ 7.3).</li>\n<li><strong>Sulfur (ມາດ) ໃນຮູບ sulfide</strong> (pyrite FeS<sub>2</sub>) ໃນຫີນປູນສີເຂັ້ມ ແລະ ໃນດິນໜຽວ ແມ່ນແຫຼ່ງຫຼັກຂອງ SO<sub>2</sub> ໃນອາຍເສຍ (ຫົວຂໍ້ 7.3).</li>\n</ul>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ຕົວຢ່າງຫີນປູນໜຶ່ງມີ CaO 49,5%. ຖ້າຖືວ່າ CaO ທັງໝົດຢູ່ໃນ CaCO<sub>3</sub>, ຫີນນີ້ມີ CaCO<sub>3</sub> ຈັກ %, ແລະ ສະເພາະສ່ວນ CaCO<sub>3</sub> ນີ້ເຮັດໃຫ້ເກີດ MKN ຈັກ %?</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>CaO ທຸກໆ 56,08 g ກົງກັບ CaCO<sub>3</sub> 100,09 g, ສະນັ້ນ CaO 49,5% ກົງກັບ CaCO<sub>3</sub> 49,5 × 100,09 : 56,08 = 88,3%. CaO ທຸກໆ 56,08 g ມາພ້ອມກັບ CO<sub>2</sub> 44,01 g, ສະນັ້ນ CO<sub>2</sub> ທີ່ອອກມາແມ່ນ 49,5 × 44,01 : 56,08 = 38,8%. MKN ທີ່ວັດໄດ້ (39,8% ສຳລັບຫີນປູນ B) ຫຼາຍກວ່ານີ້ໜ້ອຍໜຶ່ງ ເພາະຍັງມີ CO<sub>2</sub> ຂອງ MgCO<sub>3</sub> ແລະ ນ້ຳຂອງດິນໜຽວທີ່ປົນໃນຫີນ.</p>\n</details></section>\n"
+    }
+   ]
+  },
+  {
+   "so": "2",
+   "ten": "ເຊື້ອໄຟ",
+   "muc": [
+    {
+     "ma": "2.1",
+     "ten": "ຖ່ານຫີນ ແລະ ຄວາມຮ້ອນທີ່ໃຊ້",
+     "loai": "li-thuyet",
+     "html": "<p>ການເຜົາ clinker ຕ້ອງໃຊ້ຄວາມຮ້ອນຫຼາຍ ຍ້ອນສອງເຫດຜົນ: ປະຕິກິລິຍາແຍກສະຫຼາຍ CaCO<sub>3</sub> ດູດຄວາມຮ້ອນຫຼາຍ, ແລະ ວັດສະດຸຕ້ອງຖືກເຮັດໃຫ້ຮ້ອນເຖິງປະມານ 1450 °C. ເຊື້ອໄຟດັ້ງເດີມແມ່ນ <strong>ຖ່ານຫີນບົດລະອຽດ</strong>; ບ່ອນທີ່ມີຢູ່ແລ້ວກໍໃຊ້ນ້ຳມັນ ຫຼື ອາຍແກັສທຳມະຊາດ [6, tr.39]. ນັບມື້ນັບມີໂຮງງານຫຼາຍຂຶ້ນ ທີ່ປ່ຽນຖ່ານຫີນສ່ວນໜຶ່ງເປັນເຊື້ອໄຟຈາກສິ່ງເສດເຫຼືອ (ຫົວຂໍ້ 7.4).</p>\n<p>ສອງຕົວເລກທີ່ຕ້ອງແຍກໃຫ້ອອກ:</p>\n<ul>\n<li><strong>ຄວາມຮ້ອນທາງທິດສະດີເພື່ອສ້າງ clinker (nhiệt lí thuyết)</strong> ຈາກສ່ວນປະສົມວັດຖຸດິບແຫ້ງ: ປະມານ 1,75 GJ ຕໍ່ clinker 1 ໂຕນ [6, tr.51]. ນີ້ແມ່ນຜົນຕ່າງລະຫວ່າງຄວາມຮ້ອນທີ່ດູດເຂົ້າ (ສ່ວນໃຫຍ່ເພື່ອແຍກສະຫຼາຍ CaCO<sub>3</sub>) ແລະ ຄວາມຮ້ອນທີ່ຄາຍອອກເມື່ອແຮ່ທາດຂອງ clinker ເກີດຂຶ້ນ.</li>\n<li><strong>ຄວາມຮ້ອນທີ່ໃຊ້ຕົວຈິງ (nhiệt tiêu hao thực tế)</strong>: ປະລິມານຄວາມຮ້ອນທີ່ເຊື້ອໄຟຕ້ອງໃຫ້ຕໍ່ clinker 1 ໂຕນ. ມັນຫຼາຍກວ່າຄວາມຮ້ອນທາງທິດສະດີສະເໝີ ເພາະຄວາມຮ້ອນເສຍໄປກັບອາຍເສຍ, ກັບ clinker ທີ່ຍັງຮ້ອນ ແລະ ຜ່ານເປືອກອຸປະກອນ.</li>\n</ul>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 306\" role=\"img\" aria-label=\"ຄວາມຮ້ອນທີ່ໃຊ້ເຜົາ clinker ໜຶ່ງໂຕນ ຫຼຸດຈາກປະມານຫົກຈິກາຈູນໃນເຕົາປຽກ ລົງເຫຼືອປະມານສາມຈິກາຈູນໃນເຕົາທີ່ມີຫໍແລກປ່ຽນຄວາມຮ້ອນຫ້າຊັ້ນ ແລະ calciner\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"318\" rx=\"8\" fill=\"#ffffff\"/>\n<text x=\"4\" y=\"14\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ຄວາມຮ້ອນທີ່ໃຊ້ (GJ ຕໍ່ clinker 1 ໂຕນ)</text>\n<text x=\"4\" y=\"43\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ເຕົາປຽກ</text>\n<rect x=\"136\" y=\"28\" width=\"151.71428571428572\" height=\"20\" fill=\"#2a78d6\" rx=\"3\"/>\n<rect x=\"287.7142857142857\" y=\"28\" width=\"20.571428571428612\" height=\"20\" fill=\"#a9c6ee\" rx=\"3\"/>\n<text x=\"313.28571428571433\" y=\"43\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">5,9–6,7</text>\n<text x=\"4\" y=\"73\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ເຕົາແຫ້ງຍາວ</text>\n<rect x=\"136\" y=\"58\" width=\"118.28571428571428\" height=\"20\" fill=\"#2a78d6\" rx=\"3\"/>\n\n<text x=\"259.2857142857143\" y=\"73\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">4,6</text>\n<text x=\"4\" y=\"103\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ຫໍ cyclone 1 ຊັ້ນ</text>\n<rect x=\"136\" y=\"88\" width=\"108\" height=\"20\" fill=\"#2a78d6\" rx=\"3\"/>\n\n<text x=\"249\" y=\"103\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">4,2</text>\n<text x=\"4\" y=\"133\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ຫໍ cyclone 2 ຊັ້ນ</text>\n<rect x=\"136\" y=\"118\" width=\"97.71428571428572\" height=\"20\" fill=\"#2a78d6\" rx=\"3\"/>\n\n<text x=\"238.71428571428572\" y=\"133\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">3,8</text>\n<text x=\"4\" y=\"163\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ຫໍ cyclone 4 ຊັ້ນ</text>\n<rect x=\"136\" y=\"148\" width=\"84.85714285714286\" height=\"20\" fill=\"#2a78d6\" rx=\"3\"/>\n\n<text x=\"225.85714285714286\" y=\"163\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">3,3</text>\n<text x=\"4\" y=\"193\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ຫໍ 4 ຊັ້ນ + calciner</text>\n<rect x=\"136\" y=\"178\" width=\"79.71428571428572\" height=\"20\" fill=\"#2a78d6\" rx=\"3\"/>\n\n<text x=\"220.71428571428572\" y=\"193\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">3,1</text>\n<text x=\"4\" y=\"223\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ຫໍ 5 ຊັ້ນ + calciner</text>\n<rect x=\"136\" y=\"208\" width=\"77.14285714285714\" height=\"20\" fill=\"#2a78d6\" rx=\"3\"/>\n<rect x=\"213.14285714285714\" y=\"208\" width=\"2.5714285714285836\" height=\"20\" fill=\"#a9c6ee\" rx=\"3\"/>\n<text x=\"220.71428571428572\" y=\"223\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">3,0–3,1</text>\n<path d=\"M181 22V240\" style=\"fill:none;stroke:#eb6834;stroke-width:2;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"6 4\"/>\n<path d=\"M8 256h16\" style=\"fill:none;stroke:#eb6834;stroke-width:2;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"6 4\"/>\n<text x=\"30\" y=\"260\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">ຄວາມຮ້ອນທາງທິດສະດີ, ປະມານ 1,75 GJ/ໂຕນ</text>\n<text x=\"4\" y=\"280\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ສ່ວນທີ່ເກີນເສັ້ນຂີດຂາດ ແມ່ນຄວາມຮ້ອນທີ່ເສຍໄປກັບອາຍເສຍ,</text>\n<text x=\"4\" y=\"293\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ກັບ clinker ຮ້ອນ ແລະ ຜ່ານເປືອກອຸປະກອນ. ແຫຼ່ງ: [6], Bảng 8.2 ແລະ ຫົວຂໍ້ 2.9.</text>\n</svg>\n<figcaption><strong>ຮູບ 2.</strong> ຄວາມຮ້ອນທີ່ໃຊ້ຂອງເຕັກໂນໂລຊີເຕົາຕ່າງໆ. ເຕົາປຽກຕ້ອງລະເຫີຍນ້ຳອອກຈາກຕົມວັດຖຸດິບ ຈຶ່ງໃຊ້ຄວາມຮ້ອນຫຼາຍເປັນສອງເທົ່າຂອງເຕົາແຫ້ງທັນສະໄໝ. ຂໍ້ມູນ: [6, Bảng 8.2].</figcaption></figure>\n\n<p>ເຕົາທັນສະໄໝທີ່ມີຫໍແລກປ່ຽນຄວາມຮ້ອນ ແລະ calciner ຕ້ອງການພຽງປະມານ 3,0–3,1 GJ/ໂຕນ clinker. ຄ່າສະເລ່ຍທົ່ວໂລກແມ່ນປະມານ 3,7 GJ/ໂຕນ [6, tr.343].</p>\n<p>ຈາກຄວາມຮ້ອນທີ່ໃຊ້ ແລະ ຄ່າຄວາມຮ້ອນຂອງເຊື້ອໄຟ (nhiệt trị) ເຮົາຄິດໄລ່ປະລິມານເຊື້ອໄຟໄດ້. ຕົວຢ່າງ ເຕົາໃຊ້ຄວາມຮ້ອນ 3,1 GJ = 3100 MJ ຕໍ່ clinker 1 ໂຕນ, ເຜົາຖ່ານຫີນທີ່ມີຄ່າຄວາມຮ້ອນ 27 MJ/kg (ຖ່ານຫີນ bitum ທີ່ມີຂີ້ເຖົ່າໜ້ອຍ, [6, Bảng 8.3]): ທຸກໆ 27 MJ ຕ້ອງໃຊ້ຖ່ານຫີນ 1 kg, ສະນັ້ນ 3100 MJ ຕ້ອງໃຊ້ຖ່ານຫີນ 3100 : 27 = 115 kg. ເວົ້າສັ້ນໆ, ເພື່ອໃຫ້ໄດ້ clinker 1 ໂຕນ ຕ້ອງເຜົາຖ່ານຫີນຫຼາຍກວ່າ 100 kg.</p>\n"
+    },
+    {
+     "ma": "2.2",
+     "ten": "ຂີ້ເຖົ່າຖ່ານຫີນເຂົ້າໄປໃນ clinker",
+     "loai": "li-thuyet",
+     "html": "<p>ຖ່ານຫີນທີ່ໄໝ້ແລ້ວຈະເຫຼືອ <strong>ຂີ້ເຖົ່າ (tro)</strong>. ໃນເຕົາຊີມັງ, ຂີ້ເຖົ່າບໍ່ໄດ້ຖືກປ່ອຍອອກນອກ ແຕ່ຕົກລົງໃສ່ວັດສະດຸທີ່ກຳລັງເຜົາ ແລະ ກາຍເປັນສ່ວນໜຶ່ງຂອງ clinker. ຂີ້ເຖົ່າຖ່ານຫີນມີສ່ວນປະກອບໃກ້ຄຽງກັບດິນໜຽວ: SiO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub> ຫຼາຍ, CaO ໜ້ອຍ (ຕົວຢ່າງຂີ້ເຖົ່າລອຍໃນ [6, Bảng 4.3, tr.92] ມີ SiO<sub>2</sub> ປະມານ 46–52%, Al<sub>2</sub>O<sub>3</sub> 26–30%, Fe<sub>2</sub>O<sub>3</sub> 6–11% ແລະ CaO ພຽງ 2–4%).</p>\n<p>ຜົນທີ່ຕາມມາ: ຂີ້ເຖົ່າເຮັດໜ້າທີ່ຄືກັບ &quot;ດິນໜຽວ&quot; ທີ່ເພີ່ມເຂົ້າໄປໃນຕອນທ້າຍ, ເຮັດໃຫ້ <strong>LSF ຂອງ clinker ຕ່ຳກວ່າ LSF ຂອງສ່ວນປະສົມວັດຖຸດິບ</strong>. ຕາມ [6, tr.32], ປົກກະຕິຈະຫຼຸດລົງແຕ່ 2 ຈຸດເປີເຊັນຂຶ້ນໄປ. ສະນັ້ນ ຫ້ອງທົດລອງຈຶ່ງຕັ້ງເປົ້າໝາຍ LSF ຂອງສ່ວນປະສົມວັດຖຸດິບໃຫ້ສູງກວ່າ LSF ທີ່ຕ້ອງການຂອງ clinker ໃນລະດັບທີ່ເທົ່າກັນນັ້ນ. ວິທີຄິດໄລ່ລະດັບທີ່ຫຼຸດລົງ ຢູ່ໃນຫົວຂໍ້ 3.5 ແລະ ຕົວຢ່າງ 3.</p>\n<p>ຖ່ານຫີນຍັງນຳ sulfur ມານຳ (ໃນທາດປະສົມອິນຊີ ຫຼື pyrite) [6, tr.40]; sulfur ສ່ວນໃຫຍ່ນີ້ຖືກປູນຂາວໃນເຕົາຈັບໄວ້ (ຫົວຂໍ້ 7.3).</p>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ໂຮງງານສອງແຫ່ງໃຊ້ສ່ວນປະສົມວັດຖຸດິບດຽວກັນ. ໂຮງງານ X ເຜົາຖ່ານຫີນທີ່ມີຂີ້ເຖົ່າຫຼາຍ, ໂຮງງານ Y ເຜົາອາຍແກັສທຳມະຊາດ (ບໍ່ມີຂີ້ເຖົ່າ). Clinker ຂອງໂຮງງານໃດມີ LSF ສູງກວ່າ? ໂຮງງານ X ຕ້ອງເຮັດແນວໃດເພື່ອໃຫ້ໄດ້ clinker ຄືກັບ Y?</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>Clinker ຂອງ Y ມີ LSF ສູງກວ່າ, ເທົ່າກັບ LSF ຂອງສ່ວນປະສົມວັດຖຸດິບພໍດີ. ຢູ່ X, ຂີ້ເຖົ່າຖ່ານຫີນທີ່ມີ SiO<sub>2</sub> ແລະ Al<sub>2</sub>O<sub>3</sub> ຫຼາຍເຂົ້າໄປໃນ clinker ເຮັດໃຫ້ LSF ຫຼຸດລົງ. X ຕ້ອງເພີ່ມ LSF ຂອງສ່ວນປະສົມວັດຖຸດິບ (ຫຼຸດອັດຕາສ່ວນດິນໜຽວ) ເພື່ອຊົດເຊີຍ silicon, aluminium ທີ່ຂີ້ເຖົ່ານຳເຂົ້າມາ.</p>\n</details></section>\n"
+    }
+   ]
+  },
+  {
+   "so": "3",
+   "ten": "ການຄິດໄລ່ສ່ວນປະສົມວັດຖຸດິບ",
+   "muc": [
+    {
+     "ma": "3",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>ໂຈດບັນຫາ: ຮູ້ສ່ວນປະກອບອອກໄຊຂອງວັດຖຸດິບແຕ່ລະຊະນິດ, ຊອກຫາ <strong>ອັດຕາສ່ວນໂດຍມວນ</strong> ຂອງວັດຖຸດິບຕ່າງໆ ເພື່ອໃຫ້ clinker ໄດ້ສຳປະສິດຕາມທີ່ກຳນົດ. ໂຮງງານແກ້ໂຈດນີ້ທຸກຊົ່ວໂມງ, ທຸກຄັ້ງທີ່ຜົນວິເຄາະວັດຖຸດິບປ່ຽນ.</p>\n"
+    },
+    {
+     "ma": "3.1",
+     "ten": "ປູນຂາວເກີນ ແລະ ປູນຂາວຂາດ",
+     "loai": "li-thuyet",
+     "html": "<p>ທວນຄືນສູດຂອງບົດທີ 1 (ຕັດ SO<sub>3</sub> ອອກ ເພາະວັດຖຸດິບຍັງບໍ່ມີຢິບຊຳ):</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>L</mi><mi>S</mi><mi>F</mi><mo>=</mo><mfrac><mi>C</mi><mrow><mn>2,8</mn><mi>S</mi><mo>+</mo><mn>1,18</mn><mi>A</mi><mo>+</mo><mn>0,65</mn><mi>F</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">LSF = \\frac{C}{2{,}8S + 1{,}18A + 0{,}65F}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\">L</span><span class=\"mord mathnormal\" style=\"margin-right:0.0576em;\">S</span><span class=\"mord mathnormal\" style=\"margin-right:0.1389em;\">F</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.2408em;vertical-align:-0.8804em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.3603em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\">2</span><span class=\"mord\"><span class=\"mpunct\">,</span></span><span class=\"mord\">8</span><span class=\"mord mathnormal\" style=\"margin-right:0.0576em;\">S</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\">1</span><span class=\"mord\"><span class=\"mpunct\">,</span></span><span class=\"mord\">18</span><span class=\"mord mathnormal\">A</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\">0</span><span class=\"mord\"><span class=\"mpunct\">,</span></span><span class=\"mord\">65</span><span class=\"mord mathnormal\" style=\"margin-right:0.1389em;\">F</span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8804em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span></span></div>\n<p>ຕົວຫານແມ່ນປະລິມານ CaO ທີ່ acidic oxide &quot;ຮຽກຮ້ອງ&quot; ເພື່ອໃຫ້ອີ່ມຕົວດ້ວຍປູນຂາວຢ່າງສົມບູນ. ໃນບົດນີ້ເອີ້ນມັນວ່າ <strong>ປູນຂາວທີ່ຕ້ອງການ (vôi cần)</strong>:</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mtext>vôi cần</mtext><mo>=</mo><mn>2,8</mn><mi>S</mi><mo>+</mo><mn>1,18</mn><mi>A</mi><mo>+</mo><mn>0,65</mn><mi>F</mi></mrow><annotation encoding=\"application/x-tex\">\\text{vôi cần} = 2{,}8S + 1{,}18A + 0{,}65F</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6833em;\"></span><span class=\"mord text\"><span class=\"mord\">v</span><span class=\"mord cjk_fallback\">ô</span><span class=\"mord\">i c</span><span class=\"mord cjk_fallback\">ầ</span><span class=\"mord\">n</span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.8778em;vertical-align:-0.1944em;\"></span><span class=\"mord\">2</span><span class=\"mord\"><span class=\"mpunct\">,</span></span><span class=\"mord\">8</span><span class=\"mord mathnormal\" style=\"margin-right:0.0576em;\">S</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.8778em;vertical-align:-0.1944em;\"></span><span class=\"mord\">1</span><span class=\"mord\"><span class=\"mpunct\">,</span></span><span class=\"mord\">18</span><span class=\"mord mathnormal\">A</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.8778em;vertical-align:-0.1944em;\"></span><span class=\"mord\">0</span><span class=\"mord\"><span class=\"mpunct\">,</span></span><span class=\"mord\">65</span><span class=\"mord mathnormal\" style=\"margin-right:0.1389em;\">F</span></span></span></span></span></div>\n<p>ສຳລັບວັດຖຸດິບແຕ່ລະຊະນິດ, ໃຫ້ທຽບປະລິມານ CaO ທີ່ມັນມີ ກັບປະລິມານ CaO ທີ່ມັນຕ້ອງການຢູ່ລະດັບ LSF ເປົ້າໝາຍ:</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mtext>dư vôi</mtext><mo>=</mo><mi>C</mi><mo>−</mo><mi>L</mi><mi>S</mi><msub><mi>F</mi><mrow><mi>m</mi><mi>t</mi></mrow></msub><mo>×</mo><mtext>vôi cần</mtext></mrow><annotation encoding=\"application/x-tex\">\\text{dư vôi} = C - LSF_{mt} \\times \\text{vôi cần}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6944em;\"></span><span class=\"mord text\"><span class=\"mord\">d</span><span class=\"mord cjk_fallback\">ư</span><span class=\"mord\"> v</span><span class=\"mord cjk_fallback\">ô</span><span class=\"mord\">i</span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.7667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">C</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.8333em;vertical-align:-0.15em;\"></span><span class=\"mord mathnormal\">L</span><span class=\"mord mathnormal\" style=\"margin-right:0.0576em;\">S</span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.1389em;\">F</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.2806em;\"><span style=\"top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mathnormal mtight\">m</span><span class=\"mord mathnormal mtight\">t</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.6833em;\"></span><span class=\"mord text\"><span class=\"mord\">v</span><span class=\"mord cjk_fallback\">ô</span><span class=\"mord\">i c</span><span class=\"mord cjk_fallback\">ầ</span><span class=\"mord\">n</span></span></span></span></span></span></div>\n<p>(LSF ທີ່ມີດັດຊະນີ mt ແມ່ນ LSF ເປົ້າໝາຍ.)</p>\n<p>ຖ້າຜົນໄດ້ຮັບເປັນບວກ, ວັດຖຸດິບ <strong>ມີປູນຂາວເກີນ (dư vôi)</strong> (ຫີນປູນ). ຖ້າຜົນໄດ້ຮັບເປັນລົບ, ວັດຖຸດິບ <strong>ຂາດປູນຂາວ (thiếu vôi)</strong> (ດິນໜຽວ, ຊາຍ, ແຮ່ເຫຼັກ), ແລະ ຄ່າສົມບູນແມ່ນປະລິມານປູນຂາວທີ່ຂາດ. ຫົວໜ່ວຍແມ່ນ kg CaO ຕໍ່ວັດຖຸດິບ 100 kg.</p>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">ຈົດຈຳ</p>\n<p>ສ່ວນປະສົມວັດຖຸດິບໄດ້ LSF ເປົ້າໝາຍພໍດີ ເມື່ອ <strong>ຜົນບວກປູນຂາວເກີນຂອງວັດຖຸດິບທີ່ມີປູນຂາວຫຼາຍ ເທົ່າກັບຜົນບວກປູນຂາວຂາດຂອງວັດຖຸດິບທີ່ເຫຼືອ</strong>. ຕາມຈິງແລ້ວ ການຄິດໄລ່ສ່ວນປະສົມກໍຄືການຊັ່ງໃຫ້ດຸ່ນດ່ຽງ: ຂ້າງນີ້ເກີນເທົ່າໃດ, ຂ້າງນັ້ນກໍຂາດເທົ່ານັ້ນ.</p>\n</section>\n<p>ຂໍ້ນີ້ໄດ້ມາຈາກສູດໂດຍກົງ: LSF ຂອງສ່ວນປະສົມເທົ່າກັບເປົ້າໝາຍ ເມື່ອ C ຂອງສ່ວນປະສົມເທົ່າກັບ LSF ເປົ້າໝາຍຄູນກັບປູນຂາວທີ່ຕ້ອງການຂອງສ່ວນປະສົມ, ໝາຍຄວາມວ່າ &quot;ປູນຂາວເກີນ&quot; ຂອງສ່ວນປະສົມເທົ່າກັບ 0. ສ່ວນ C ແລະ ປູນຂາວທີ່ຕ້ອງການຂອງສ່ວນປະສົມ ລ້ວນແຕ່ເປັນຄ່າສະເລ່ຍຕາມມວນຂອງວັດຖຸດິບ, ດັ່ງນັ້ນປູນຂາວເກີນຂອງສ່ວນປະສົມກໍເປັນຄ່າສະເລ່ຍຕາມມວນຄືກັນ.</p>\n<p>ຄິດໄລ່ໄວ້ໃຫ້ແລ້ວສຳລັບຊຸດວັດຖຸດິບໃນຫົວຂໍ້ 1.4, ໂດຍມີ LSF ເປົ້າໝາຍ 0,95:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ວັດຖຸດິບ</th>\n<th>ປູນຂາວທີ່ຕ້ອງການ = 2,8S + 1,18A + 0,65F</th>\n<th>0,95 × ປູນຂາວທີ່ຕ້ອງການ</th>\n<th>CaO ທີ່ມີ</th>\n<th>ສະຫຼຸບ (ຕໍ່ 100 kg)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ຫີນປູນ A</td>\n<td>8,40 + 0,94 + 0,26 = 9,60</td>\n<td>9,12</td>\n<td>52,5</td>\n<td>ເກີນ 43,38 kg CaO</td>\n</tr>\n<tr>\n<td>ຫີນປູນ B</td>\n<td>18,20 + 1,888 + 0,455 = 20,54</td>\n<td>19,52</td>\n<td>49,5</td>\n<td>ເກີນ 29,98 kg CaO</td>\n</tr>\n<tr>\n<td>ດິນໜຽວ</td>\n<td>173,60 + 20,06 + 4,55 = 198,21</td>\n<td>188,30</td>\n<td>1,5</td>\n<td>ຂາດ 186,80 kg CaO</td>\n</tr>\n<tr>\n<td>ແຮ່ເຫຼັກ</td>\n<td>33,60 + 7,08 + 45,50 = 86,18</td>\n<td>81,87</td>\n<td>1,0</td>\n<td>ຂາດ 80,87 kg CaO</td>\n</tr>\n<tr>\n<td>ຊາຍ</td>\n<td>257,60 + 3,54 + 0,975 = 262,12</td>\n<td>249,01</td>\n<td>0,5</td>\n<td>ຂາດ 248,51 kg CaO</td>\n</tr>\n</tbody>\n</table></div>\n<p>ເບິ່ງຕາຕະລາງກໍເຫັນໄດ້ທັນທີ: ຊາຍ &quot;ກິນ&quot; ປູນຂາວຫຼາຍທີ່ສຸດ, ເພາະ SiO<sub>2</sub> ທຸກໆ 1% ຕ້ອງການ CaO ເຖິງ 2,8%.</p>\n<div data-cau=\"t2-vd-duvoi\"></div>\n"
+    },
+    {
+     "ma": "3.2",
+     "ten": "ສ່ວນປະສົມວັດຖຸດິບແບບສອງອົງປະກອບ",
+     "loai": "li-thuyet",
+     "html": "<section class=\"hop cach-lam\"><p class=\"nhan\">ວິທີຮຽນ</p>\n<p><strong>ສາມຂັ້ນຕອນຄິດໄລ່ສ່ວນປະສົມແບບສອງອົງປະກອບ</strong></p>\n<ol>\n<li>ຄິດໄລ່ປູນຂາວທີ່ຕ້ອງການຂອງວັດຖຸດິບແຕ່ລະຊະນິດ, ຈາກນັ້ນຄິດໄລ່ປູນຂາວເກີນ (ຫີນປູນ) ແລະ ປູນຂາວຂາດ (ດິນໜຽວ) ຢູ່ LSF ເປົ້າໝາຍ.</li>\n<li>ໃຊ້ກົດໄຕຍາງ (tam suất): ຫີນປູນທຸກໆ 100 kg ມີ CaO ເກີນ a kg, ສ່ວນດິນໜຽວ 100 kg ຂາດ CaO b kg, ສະນັ້ນດິນໜຽວ 100 kg ຕ້ອງໃຊ້ຫີນປູນ b : a × 100 kg.</li>\n<li>ປ່ຽນເປັນເປີເຊັນ, ແລ້ວ <strong>ກວດຄືນ</strong> ໂດຍຄິດໄລ່ LSF ຂອງສ່ວນປະສົມ.</li>\n</ol>\n</section>\n<p><strong>ນຳໃຊ້.</strong> ຫີນປູນ A ແລະ ດິນໜຽວ, LSF ເປົ້າໝາຍ 0,95.</p>\n<ol>\n<li>ຕາມຕາຕະລາງໃນຫົວຂໍ້ 3.1: ຫີນປູນ A 100 kg ມີ CaO ເກີນ 43,38 kg; ດິນໜຽວ 100 kg ຂາດ CaO 186,80 kg.</li>\n<li>CaO ເກີນທຸກໆ 43,38 kg ກົງກັບຫີນປູນ A 100 kg, ສະນັ້ນເພື່ອຊົດເຊີຍ CaO ທີ່ຂາດ 186,80 kg ຕ້ອງໃຊ້ຫີນປູນ A 186,80 : 43,38 × 100 = 430,6 kg.</li>\n<li>ສ່ວນປະສົມມີດິນໜຽວ 100 kg ແລະ ຫີນປູນ 430,6 kg, ລວມ 530,6 kg. ດິນໜຽວກວມ 100 : 530,6 × 100 = 18,8%; ຫີນປູນ A ກວມ 81,2%.</li>\n</ol>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" role=\"img\" aria-label=\"ດິນໜຽວໜຶ່ງຮ້ອຍກິໂລກຣາມທີ່ຂາດປູນຂາວ ຖືກຊົດເຊີຍດ້ວຍຫີນປູນປະມານສີ່ຮ້ອຍສາມສິບກິໂລກຣາມທີ່ມີປູນຂາວເກີນ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"262\" rx=\"8\" fill=\"#ffffff\"/>\n<text x=\"4\" y=\"14\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ເປົ້າໝາຍ LSF = 0,95</text>\n<text x=\"4\" y=\"42\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ດິນໜຽວ 100 kg: ຂາດປູນຂາວ</text>\n<rect x=\"14\" y=\"50\" width=\"308.21917499999995\" height=\"30\" fill=\"#eb6834\" rx=\"3\"/>\n<text x=\"168.10958749999998\" y=\"70\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#fff\">ຂາດ 186,8 kg CaO</text>\n<text x=\"4\" y=\"112\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ຫີນປູນ A 100 kg: ປູນຂາວເກີນ</text>\n<text x=\"4\" y=\"127\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ແຕ່ລະຫ້ອງແມ່ນຫີນປູນ 100 kg, ເກີນ 43,4 kg CaO</text>\n<rect x=\"14\" y=\"150\" width=\"69.57073000000001\" height=\"30\" fill=\"#2a78d6\" rx=\"3\"/>\n<rect x=\"85.57073000000001\" y=\"150\" width=\"69.57073000000001\" height=\"30\" fill=\"#2a78d6\" rx=\"3\"/>\n<rect x=\"157.14146000000002\" y=\"150\" width=\"69.57073000000001\" height=\"30\" fill=\"#2a78d6\" rx=\"3\"/>\n<rect x=\"228.71219000000002\" y=\"150\" width=\"69.57073000000001\" height=\"30\" fill=\"#2a78d6\" rx=\"3\"/>\n<rect x=\"300.28292000000005\" y=\"150\" width=\"19.936254999999953\" height=\"30\" fill=\"#2a78d6\" rx=\"3\"/>\n<text x=\"49.785365000000006\" y=\"170\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#fff\">1</text>\n<text x=\"121.35609500000001\" y=\"170\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#fff\">2</text>\n<text x=\"192.926825\" y=\"170\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#fff\">3</text>\n<text x=\"264.49755500000003\" y=\"170\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#fff\">4</text>\n<path d=\"M322.21917499999995 44V190\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"6 4\"/>\n<text x=\"4\" y=\"212\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">ຕ້ອງການ 186,8 : 43,4 = 4,31 ເທົ່າຂອງ 100 kg, ຄືຫີນປູນ 430,6 kg.</text>\n<text x=\"4\" y=\"230\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">ດິນໜຽວກວມ 100 : (100 + 430,6) = 18,8% ຂອງສ່ວນປະສົມ.</text>\n<text x=\"4\" y=\"246\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ຂໍ້ມູນສົມມຸດຂອງບົດຮຽນ (ຫົວຂໍ້ 3.2).</text>\n</svg>\n<figcaption><strong>ຮູບ 3.</strong> ການຊັ່ງດຸ່ນດ່ຽງປູນຂາວຂອງໂຈດສອງອົງປະກອບ. ສ່ວນທີ່ຂາດຂອງດິນໜຽວ 100 kg ຕ້ອງຖືກຕື່ມໃຫ້ເຕັມ ດ້ວຍສ່ວນເກີນຂອງຫີນປູນ A ຫຼາຍກວ່າສີ່ເທົ່າຂອງ 100 kg.</figcaption></figure>\n\n<p><strong>ກວດຄືນ.</strong> ໃນສ່ວນປະສົມວັດຖຸດິບ 100 kg ມີຫີນປູນ A 81,2 kg ແລະ ດິນໜຽວ 18,8 kg:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Oxide</th>\n<th>ຈາກຫີນປູນ A (81,2 kg)</th>\n<th>ຈາກດິນໜຽວ (18,8 kg)</th>\n<th>ສ່ວນປະສົມ (%)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>CaO</td>\n<td>0,812 × 52,5 = 42,630</td>\n<td>0,188 × 1,5 = 0,282</td>\n<td>42,91</td>\n</tr>\n<tr>\n<td>SiO<sub>2</sub></td>\n<td>0,812 × 3,0 = 2,436</td>\n<td>0,188 × 62,0 = 11,656</td>\n<td>14,09</td>\n</tr>\n<tr>\n<td>Al<sub>2</sub>O<sub>3</sub></td>\n<td>0,812 × 0,8 = 0,650</td>\n<td>0,188 × 17,0 = 3,196</td>\n<td>3,85</td>\n</tr>\n<tr>\n<td>Fe<sub>2</sub>O<sub>3</sub></td>\n<td>0,812 × 0,4 = 0,325</td>\n<td>0,188 × 7,0 = 1,316</td>\n<td>1,64</td>\n</tr>\n</tbody>\n</table></div>\n<p>LSF = 42,91 : (2,8 × 14,09 + 1,18 × 3,85 + 0,65 × 1,64) = 42,91 : 45,06 = 0,952. ຜົນໄດ້ຮັບຕ່າງຈາກເປົ້າໝາຍ 0,002 ພຽງແຕ່ຍ້ອນອັດຕາສ່ວນຖືກປັດເສດຮອດ 0,1%. ໂມດູນສອງຄ່າທີ່ຄິດໄລ່ໄດ້ແມ່ນ n = 14,09 : (3,85 + 1,64) = 2,57 ແລະ p = 3,846 : 1,641 = 2,34 (ໃຊ້ຕົວເລກເພີ່ມອີກໜຶ່ງຕົວ ເພື່ອບໍ່ໃຫ້ອັດຕາສ່ວນຄາດເຄື່ອນຍ້ອນການປັດເສດ).</p>\n<p>ຂໍ້ສັງເກດ: LSF ໄດ້ຕາມທີ່ຕ້ອງການ, n ຢູ່ໃນຊ່ວງ 2–3, ແຕ່ p = 2,34 ຂ້ອນຂ້າງສູງ. ສອງອົງປະກອບບໍ່ໃຫ້ສິດເຮົາເລືອກ p: ມັນໃກ້ຄຽງກັບອັດຕາສ່ວນ A : F ຂອງດິນໜຽວ (17,0 : 7,0 = 2,43). ຢາກຫຼຸດ p ຕ້ອງເພີ່ມອົງປະກອບທີສາມ (ຫົວຂໍ້ 3.4).</p>\n"
+    },
+    {
+     "ma": "3.3",
+     "ten": "ຕອບຄຳຖາມເປີດບົດ: ເມື່ອບໍ່ຫີນປູນປ່ຽນຄຸນນະພາບ",
+     "loai": "li-thuyet",
+     "html": "<p>ບໍ່ແຮ່ປ່ຽນຈາກຫີນປູນ A ໄປເປັນຫີນປູນ B (CaO 49,5%; SiO<sub>2</sub> 6,5%). ຫີນປູນ B ມີ SiO<sub>2</sub> ແລະ Al<sub>2</sub>O<sub>3</sub> ໃນຕົວມັນເອງຫຼາຍກວ່າ, ດັ່ງນັ້ນປູນຂາວເກີນຂອງມັນຈຶ່ງໜ້ອຍກວ່າຢ່າງຊັດເຈນ: CaO 29,98 kg ແທນທີ່ຈະເປັນ 43,38 kg ຕໍ່ທຸກໆ 100 kg.</p>\n<p><strong>ຄິດໄລ່ອັດຕາສ່ວນຄືນໃໝ່.</strong> CaO ເກີນທຸກໆ 29,98 kg ກົງກັບຫີນປູນ B 100 kg, ສະນັ້ນເພື່ອຊົດເຊີຍ CaO 186,80 kg ທີ່ດິນໜຽວ 100 kg ຂາດ ຕ້ອງໃຊ້ຫີນປູນ B 186,80 : 29,98 × 100 = 623,1 kg. ດິນໜຽວກວມ 100 : 723,1 × 100 = 13,8%; ຫີນປູນ B ກວມ 86,2%.</p>\n<p><strong>ຖ້າບໍ່ປັບ.</strong> ຮັກສາດິນໜຽວ 18,8% ຄືເກົ່າ ແຕ່ໃຊ້ຫີນປູນ B:</p>\n<ul>\n<li>CaO = 0,812 × 49,5 + 0,188 × 1,5 = 40,194 + 0,282 = 40,48%.</li>\n<li>ປູນຂາວທີ່ຕ້ອງການ = 0,812 × 20,543 + 0,188 × 198,21 = 16,68 + 37,26 = 53,94.</li>\n<li>LSF = 40,48 : 53,94 = 0,750.</li>\n</ul>\n<p>LSF ຕົກຈາກ 0,95 ລົງເຫຼືອ 0,75, ຕ່ຳກວ່າຊ່ວງ 0,90–0,98 ຂອງ clinker ທົ່ວໄປຢ່າງຊັດເຈນ. ຄິດໄລ່ຕາມ Bogue, clinker ຈາກສ່ວນປະສົມນີ້ເຫຼືອ C3S ພຽງປະມານ 5%: silicate ເກືອບທັງໝົດແມ່ນ C2S, ຊີມັງເສຍຄວາມທົນແຮງໄລຍະຕົ້ນ.</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 326\" role=\"img\" aria-label=\"LSF ຂອງສ່ວນປະສົມວັດຖຸດິບຫຼຸດລົງໄວເມື່ອເພີ່ມອັດຕາສ່ວນດິນໜຽວ; ສຳລັບຫີນປູນ B ທີ່ບໍລິສຸດໜ້ອຍກວ່າ, ເສັ້ນໂຄ້ງຢູ່ຕ່ຳກວ່າ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"338\" rx=\"8\" fill=\"#ffffff\"/>\n<rect x=\"44\" y=\"158.46153846153845\" width=\"304\" height=\"12.923076923076934\" fill=\"#1baf7a33\"/>\n<path d=\"M44 219.84615384615384H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"39\" y=\"223.84615384615384\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#56607a\">0,6</text>\n<path d=\"M44 187.53846153846155H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"39\" y=\"191.53846153846155\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#56607a\">0,8</text>\n<path d=\"M44 155.23076923076923H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"39\" y=\"159.23076923076923\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#56607a\">1,0</text>\n<path d=\"M44 122.92307692307693H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"39\" y=\"126.92307692307693\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#56607a\">1,2</text>\n<path d=\"M44 90.61538461538464H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"39\" y=\"94.61538461538464\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#56607a\">1,4</text>\n<path d=\"M44 58.30769230769232H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"39\" y=\"62.30769230769232\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#56607a\">1,6</text>\n<path d=\"M44 26H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"39\" y=\"30\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#56607a\">1,8</text>\n<text x=\"44\" y=\"250\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">8</text>\n<text x=\"94.66666666666666\" y=\"250\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">11</text>\n<text x=\"145.33333333333331\" y=\"250\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">14</text>\n<text x=\"196\" y=\"250\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">17</text>\n<text x=\"246.66666666666666\" y=\"250\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">20</text>\n<text x=\"297.33333333333337\" y=\"250\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">23</text>\n<text x=\"348\" y=\"250\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">26</text>\n<path d=\"M44 26V236H348\" style=\"fill:none;stroke:#56607a;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M44 163.30769230769232H348\" style=\"fill:none;stroke:#1baf7a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"6 4\"/>\n<path d=\"M69.3 37.1L77.8 47.8L86.2 57.8L94.7 67.2L103.1 76.0L111.6 84.4L120.0 92.2L128.4 99.6L136.9 106.6L145.3 113.3L153.8 119.6L162.2 125.6L170.7 131.3L179.1 136.7L187.6 141.9L196.0 146.8L204.4 151.6L212.9 156.1L221.3 160.4L229.8 164.6L238.2 168.6L246.7 172.4L255.1 176.1L263.6 179.6L272.0 183.0L280.4 186.3L288.9 189.4L297.3 192.5L305.8 195.4L314.2 198.2L322.7 201.0L331.1 203.6L339.6 206.2L348.0 208.7\" style=\"fill:none;stroke:#2a78d6;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M44.0 104.6L52.4 110.9L60.9 117.0L69.3 122.8L77.8 128.3L86.2 133.5L94.7 138.6L103.1 143.4L111.6 148.0L120.0 152.4L128.4 156.6L136.9 160.7L145.3 164.6L153.8 168.4L162.2 172.0L170.7 175.5L179.1 178.8L187.6 182.1L196.0 185.2L204.4 188.2L212.9 191.1L221.3 193.9L229.8 196.6L238.2 199.3L246.7 201.8L255.1 204.3L263.6 206.7L272.0 209.0L280.4 211.3L288.9 213.5L297.3 215.6L305.8 217.7L314.2 219.7L322.7 221.6L331.1 223.5L339.6 225.4L348.0 227.2\" style=\"fill:none;stroke:#eb6834;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M227.1569867907188 163.30769230769232V236M142.4853698863155 163.30769230769232V236\" style=\"fill:none;stroke:#56607a;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"3 3\"/>\n<circle cx=\"227.1569867907188\" cy=\"163.30769230769232\" r=\"5\" fill=\"#2a78d6\" stroke=\"#fff\" stroke-width=\"2\"/>\n<circle cx=\"142.4853698863155\" cy=\"163.30769230769232\" r=\"5\" fill=\"#eb6834\" stroke=\"#fff\" stroke-width=\"2\"/>\n<circle cx=\"227.1569867907188\" cy=\"195.8053657435759\" r=\"5\" fill=\"#eb6834\" stroke=\"#fff\" stroke-width=\"2\"/>\n<path d=\"M219.1569867907188 216.6153846153846L150.4853698863155 216.6153846153846M155.8 219.5L150.4853698863155 216.6153846153846L155.8 213.7\" style=\"fill:none;stroke:#18213a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"138.57777777777778\" y=\"80.92307692307693\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#2a78d6\">ຫີນປູນ A</text>\n<text x=\"49.06666666666668\" y=\"87.38461538461539\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">ຫີນປູນ B</text>\n<text x=\"348\" y=\"154.46153846153845\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#12805a\">LSF ທີ່ພົບທົ່ວໄປ 0,90–0,98</text>\n<text x=\"235.1569867907188\" y=\"199.8053657435759\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ບໍ່ປັບ: 0,75</text>\n<text x=\"196\" y=\"266\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:400;fill:#56607a\">ອັດຕາສ່ວນດິນໜຽວໃນສ່ວນປະສົມ (%)</text>\n<text x=\"4\" y=\"14\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">LSF ຂອງສ່ວນປະສົມ</text>\n<text x=\"4\" y=\"288\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">LSF = 0,95: ຫີນປູນ A ໃຊ້ດິນໜຽວ 18,8%, ຫີນປູນ B ໃຊ້ 13,8%.</text>\n<text x=\"4\" y=\"304\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">ປ່ຽນເປັນຫີນປູນ B ໂດຍບໍ່ປັບ (ຍັງ 18,8%): LSF ເຫຼືອ 0,75.</text>\n<text x=\"4\" y=\"320\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ລູກສອນ: ທິດທາງປັບອັດຕາສ່ວນດິນໜຽວ. ຂໍ້ມູນສົມມຸດ (ຫົວຂໍ້ 3.2, 3.3).</text>\n</svg>\n<figcaption><strong>ຮູບ 4.</strong> LSF ຂອງສ່ວນປະສົມວັດຖຸດິບຕາມອັດຕາສ່ວນດິນໜຽວ, ກັບຫີນປູນສອງຊະນິດ. ທັງສອງເສັ້ນຊັນຫຼາຍ: ດິນໜຽວຜິດໄປພຽງ 1% ກໍເຮັດໃຫ້ LSF ຜິດໄປປະມານ 0,05 ແລ້ວ.</figcaption></figure>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">ຈົດຈຳ</p>\n<p><strong>ຕອບຄຳຖາມເປີດບົດ.</strong> ຫີນປູນທີ່ບໍລິສຸດໜ້ອຍກວ່າ ມີ &quot;ດິນໜຽວ&quot; (SiO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub>) ສ່ວນໜຶ່ງຢູ່ໃນຕົວແລ້ວ, ດັ່ງນັ້ນຕ້ອງ <strong>ຫຼຸດ</strong> ອັດຕາສ່ວນດິນໜຽວ: ໃນຕົວຢ່າງນີ້, ຈາກ 18,8% ລົງເຫຼືອ 13,8%. ວິທີຄິດໄລ່ບໍ່ປ່ຽນ: ຄິດໄລ່ປູນຂາວເກີນຂອງຫີນປູນໃໝ່ຄືນ, ແລ້ວດຸ່ນດ່ຽງກັບປູນຂາວທີ່ດິນໜຽວຂາດ. ຖ້າບໍ່ປັບ, LSF ຕົກຈາກ 0,95 ລົງເຫຼືອ 0,75 ແລະ clinker ເກືອບບໍ່ເຫຼືອ C3S.</p>\n</section>\n<p>ຮູບ 4 ຍັງສະແດງໃຫ້ເຫັນວ່າຍ້ອນຫຍັງໂຮງງານຕ້ອງລົງທຶນສູງເພື່ອ <strong>ເຮັດໃຫ້ວັດຖຸດິບສະເໝີກັນ (đồng nhất)</strong> (ສາງປູເປັນຊັ້ນ, silo ປະສົມຜົງວັດຖຸດິບ) ແລະ ວິເຄາະຢ່າງຕໍ່ເນື່ອງ. ສ່ວນປະກອບຂອງສ່ວນປະສົມວັດຖຸດິບທີ່ຂຶ້ນໆລົງໆ ເຮັດໃຫ້ເຕົາເດີນບໍ່ໝັ້ນຄົງ ແລະ ຄຸນນະພາບ clinker ປ່ຽນໄປຕາມ [6, tr.32]. ໂຮງງານຫຼາຍແຫ່ງຕິດຕັ້ງເຄື່ອງວິເຄາະໄວ້ເທິງສາຍພານລຳລຽງເລີຍ ເພື່ອກວດພົບຄວາມຜິດດ່ຽງພາຍໃນບໍ່ເທົ່າໃດນາທີ ແລະ ປັບການຊັ່ງແບບອັດຕະໂນມັດ [6, tr.32].</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">ງ່າຍທີ່ຈະສັບສົນ</p>\n<p>ຫຼາຍຄົນຄິດວ່າ &quot;ຫີນປູນບໍ່ດີລົງ, CaO ໜ້ອຍລົງ ກໍຕ້ອງ <strong>ເພີ່ມ</strong> ສິ່ງໃດໜຶ່ງທີ່ມີປູນຂາວຫຼາຍ&quot;. ຕາມຈິງແລ້ວ ໂຮງງານມີແຫຼ່ງປູນຂາວແຫຼ່ງດຽວ ຄືຫີນປູນອັນນັ້ນເອງ. ສິ່ງທີ່ປັບໄດ້ແມ່ນອົງປະກອບທີ່ເຫຼືອ: ຫຼຸດດິນໜຽວລົງ, ເຊິ່ງກໍຄືເພີ່ມອັດຕາສ່ວນຫີນປູນໃນສ່ວນປະສົມວັດຖຸດິບ.</p>\n</section>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ຕາມ [6, tr.31], ຫີນປູນທີ່ມີ LSF ຂອງຕົວມັນເອງສູງກວ່າປະມານ 2 ແມ່ນກຳນົດສ່ວນປະສົມໄດ້ງ່າຍ; ຕ່ຳກວ່ານັ້ນ ກໍຍາກທີ່ຈະຫາອົງປະກອບທີສອງທີ່ເໝາະສົມ. ຈົ່ງຄິດໄລ່ LSF ຂອງຫີນປູນ A ແລະ ຫີນປູນ B ເອງ, ແລ້ວອະທິບາຍຄຳກ່າວຂ້າງເທິງ.</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>ຫີນປູນ A: 52,5 : 9,60 = 5,47. ຫີນປູນ B: 49,5 : 20,54 = 2,41. ຫີນປູນທີ່ມີ LSF ຂອງຕົວມັນເອງຍິ່ງໃກ້ 1 ກໍຍິ່ງມີປູນຂາວເກີນໜ້ອຍ, &quot;ແບກ&quot; ດິນໜຽວໄດ້ໜ້ອຍຫຼາຍ. ຕອນນັ້ນ SiO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub>, Fe<sub>2</sub>O<sub>3</sub> ຂອງ clinker ເກືອບທັງໝົດມາຈາກສິ່ງເຈືອປົນໃນຫີນປູນເອງ, ດັ່ງນັ້ນ n ແລະ p ຈຶ່ງຂຶ້ນກັບຫີນປູນ, ໂຮງງານເກືອບບໍ່ເຫຼືອຫຍັງໃຫ້ປັບ.</p>\n</details></section>\n"
+    },
+    {
+     "ma": "3.4",
+     "ten": "ສ່ວນປະສົມວັດຖຸດິບແບບສາມອົງປະກອບ",
+     "loai": "li-thuyet",
+     "html": "<p>ເມື່ອເພີ່ມແຮ່ເຫຼັກເປັນອົງປະກອບທີສາມ, ເຮົາຕັ້ງໄດ້ສອງເປົ້າໝາຍພ້ອມກັນ, ຕົວຢ່າງ LSF = 0,95 ແລະ p = 1,60.</p>\n<p>ແນວຄິດ: ເຮັດກັບ p ຄືກັບທີ່ໄດ້ເຮັດກັບ LSF. ເງື່ອນໄຂ p = A : F = 1,60 ທຽບເທົ່າກັບ A – 1,60F = 0. ສຳລັບວັດຖຸດິບແຕ່ລະຊະນິດ, ຄິດໄລ່ປະລິມານ</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mtext>dư nhôm</mtext><mo>=</mo><mi>A</mi><mo>−</mo><msub><mi>p</mi><mrow><mi>m</mi><mi>t</mi></mrow></msub><mo>×</mo><mi>F</mi></mrow><annotation encoding=\"application/x-tex\">\\text{dư nhôm} = A - p_{mt} \\times F</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6944em;\"></span><span class=\"mord text\"><span class=\"mord\">d</span><span class=\"mord cjk_fallback\">ư</span><span class=\"mord\"> nh</span><span class=\"mord cjk_fallback\">ô</span><span class=\"mord\">m</span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.7667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">A</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.7778em;vertical-align:-0.1944em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">p</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.2806em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mathnormal mtight\">m</span><span class=\"mord mathnormal mtight\">t</span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.1389em;\">F</span></span></span></span></span></div>\n<p>(p ທີ່ມີດັດຊະນີ mt ແມ່ນ p ເປົ້າໝາຍ.)</p>\n<p>ວັດຖຸດິບທີ່ໃຫ້ຜົນເປັນບວກ ແມ່ນມີ aluminium ເກີນເມື່ອທຽບກັບເຫຼັກ (ຫີນປູນ, ດິນໜຽວ); ແຮ່ເຫຼັກໃຫ້ຜົນເປັນລົບ, ຄືຂາດ aluminium (ຫຼື ມີເຫຼັກເກີນ). ສ່ວນປະສົມໄດ້ p ຖືກຕ້ອງ ເມື່ອຜົນບວກ aluminium ເກີນ ເທົ່າກັບຜົນບວກ aluminium ຂາດ.</p>\n<section class=\"hop cach-lam\"><p class=\"nhan\">ວິທີຮຽນ</p>\n<p><strong>ປ່ຽນໂຈດສາມອົງປະກອບໃຫ້ເປັນໂຈດສອງອົງປະກອບ</strong></p>\n<ol>\n<li><strong>ປັບ p ກ່ອນ.</strong> ຄິດໄລ່ປະລິມານແຮ່ເຫຼັກທີ່ຕ້ອງໃສ່ຄູ່ກັບຫີນປູນທຸກໆ 100 kg ແລະ ດິນໜຽວທຸກໆ 100 kg ເພື່ອໃຫ້ແຕ່ລະສ່ວນປະສົມຍ່ອຍມີ p ຕາມເປົ້າໝາຍ. ເອີ້ນພວກມັນວ່າ &quot;ຫີນປູນທີ່ປັບແລ້ວ&quot; ແລະ &quot;ດິນໜຽວທີ່ປັບແລ້ວ&quot;. ປະສົມສອງຢ່າງນີ້ໃນອັດຕາສ່ວນໃດກໍຕາມ p ຍັງຖືກຕ້ອງຢູ່.</li>\n<li><strong>ດຸ່ນດ່ຽງປູນຂາວ.</strong> ຄິດໄລ່ປູນຂາວເກີນຂອງ &quot;ຫີນປູນທີ່ປັບແລ້ວ&quot; ແລະ ປູນຂາວຂາດຂອງ &quot;ດິນໜຽວທີ່ປັບແລ້ວ&quot; (ລວມທັງແຮ່ທີ່ໃສ່ຄູ່ນຳ), ແລ້ວເຮັດຄືກັບໂຈດສອງອົງປະກອບ.</li>\n<li>ບວກມວນ, ປ່ຽນເປັນເປີເຊັນ ແລະ ກວດຄືນທັງສອງສຳປະສິດ.</li>\n</ol>\n</section>\n<p><strong>ນຳໃຊ້.</strong> ຫີນປູນ A, ດິນໜຽວ, ແຮ່ເຫຼັກ; LSF = 0,95 ແລະ p = 1,60. ຍ້ອນແຮ່ເຫຼັກກວມພຽງປະມານ 1%, ອັດຕາສ່ວນຕ່າງໆຈຶ່ງໃຊ້ທົດສະນິຍົມສອງຕົວເລກ.</p>\n<ol>\n<li>Aluminium ເກີນຂອງວັດຖຸດິບແຕ່ລະຊະນິດ (ຕໍ່ 100 kg):\n<ul>\n<li>ຫີນປູນ A: 0,8 – 1,60 × 0,4 = 0,16 kg (ເກີນ).</li>\n<li>ດິນໜຽວ: 17,0 – 1,60 × 7,0 = 5,80 kg (ເກີນ).</li>\n<li>ແຮ່ເຫຼັກ: 6,0 – 1,60 × 70,0 = –106 kg (ຂາດ 106 kg).</li>\n</ul>\n</li>\n<li>ປະລິມານແຮ່ເຫຼັກທີ່ໃສ່ຄູ່: aluminium ຂາດທຸກໆ 106 kg ກົງກັບແຮ່ 100 kg, ສະນັ້ນຫີນປູນ A 100 kg (ເກີນ 0,16 kg) ຕ້ອງໃຊ້ແຮ່ 0,16 : 106 × 100 = 0,151 kg; ດິນໜຽວ 100 kg (ເກີນ 5,80 kg) ຕ້ອງໃຊ້ແຮ່ 5,80 : 106 × 100 = 5,472 kg.</li>\n<li>ດຸ່ນດ່ຽງປູນຂາວຢູ່ LSF 0,95. ແຮ່ເຫຼັກທຸກໆ 100 kg ຂາດ CaO 80,87 kg, ຄືແຮ່ 1 kg ຂາດ CaO 0,8087 kg.\n<ul>\n<li>&quot;ຫີນປູນທີ່ປັບແລ້ວ&quot; (ຫີນປູນ A 100 kg + ແຮ່ 0,151 kg): ເກີນ 43,376 – 0,151 × 0,8087 = 43,376 – 0,122 = 43,25 kg CaO (43,376 ແມ່ນຄ່າທີ່ຍັງບໍ່ໄດ້ປັດເສດຂອງ 43,38).</li>\n<li>&quot;ດິນໜຽວທີ່ປັບແລ້ວ&quot; (ດິນໜຽວ 100 kg + ແຮ່ 5,472 kg): ຂາດ 186,80 + 5,472 × 0,8087 = 186,80 + 4,42 = 191,22 kg CaO.</li>\n</ul>\n</li>\n<li>CaO ເກີນທຸກໆ 43,25 kg ກົງກັບຫີນປູນ A 100 kg, ສະນັ້ນເພື່ອຊົດເຊີຍ 191,22 kg ຕ້ອງໃຊ້ຫີນປູນ A 191,22 : 43,25 × 100 = 442,1 kg; ປະລິມານນີ້ມີແຮ່ຕິດມານຳ 442,1 × 0,151 : 100 = 0,67 kg.</li>\n<li>ມວນລວມ: 100 (ດິນໜຽວ) + 442,1 (ຫີນປູນ A) + 5,47 + 0,67 (ແຮ່ເຫຼັກ) = 548,24 kg.\n<ul>\n<li>ຫີນປູນ A: 442,1 : 548,24 × 100 = 80,64%.</li>\n<li>ດິນໜຽວ: 100 : 548,24 × 100 = 18,24%.</li>\n<li>ແຮ່ເຫຼັກ: 6,14 : 548,24 × 100 = 1,12%.</li>\n</ul>\n</li>\n</ol>\n<p><strong>ກວດຄືນ.</strong> ສ່ວນປະກອບຂອງສ່ວນປະສົມວັດຖຸດິບ:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Oxide</th>\n<th>ຫີນປູນ A (80,64%)</th>\n<th>ດິນໜຽວ (18,24%)</th>\n<th>ແຮ່ເຫຼັກ (1,12%)</th>\n<th>ສ່ວນປະສົມ (%)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>CaO</td>\n<td>42,336</td>\n<td>0,274</td>\n<td>0,011</td>\n<td>42,62</td>\n</tr>\n<tr>\n<td>SiO<sub>2</sub></td>\n<td>2,419</td>\n<td>11,309</td>\n<td>0,134</td>\n<td>13,86</td>\n</tr>\n<tr>\n<td>Al<sub>2</sub>O<sub>3</sub></td>\n<td>0,645</td>\n<td>3,101</td>\n<td>0,067</td>\n<td>3,81</td>\n</tr>\n<tr>\n<td>Fe<sub>2</sub>O<sub>3</sub></td>\n<td>0,323</td>\n<td>1,277</td>\n<td>0,784</td>\n<td>2,38</td>\n</tr>\n<tr>\n<td>MKN</td>\n<td>33,708</td>\n<td>1,459</td>\n<td>0,090</td>\n<td>35,26</td>\n</tr>\n</tbody>\n</table></div>\n<p>LSF = 42,62 : (2,8 × 13,86 + 1,18 × 3,81 + 0,65 × 2,38) = 42,62 : 44,85 = 0,950; p = 3,81 : 2,38 = 1,60; n = 13,86 : (3,81 + 2,38) = 2,24. ໄດ້ຕາມເປົ້າໝາຍທັງສອງ. ສ່ວນໂມດູນ n ເລືອກບໍ່ໄດ້ອີກແລ້ວ; ມັນຫຼຸດຈາກ 2,57 ລົງເຫຼືອ 2,24 ເພາະແຮ່ເຫຼັກເຮັດໃຫ້ຕົວຫານ A + F ເພີ່ມຂຶ້ນ.</p>\n<p>ແຮ່ເຫຼັກພຽງ 1,12% ກໍດຶງ p ຈາກ 2,34 ລົງມາເປັນ 1,60. ສານເພີ່ມສຳລັບປັບໃຊ້ໜ້ອຍຫຼາຍ ແຕ່ໄດ້ຜົນໃຫຍ່, ເພາະມັນເກືອບມີແຕ່ອອກໄຊທີ່ກຳລັງຂາດພໍດີ.</p>\n<section class=\"hop vi-sao\"><p class=\"nhan\">ຍ້ອນຫຍັງ?</p>\n<p><strong>ຍ້ອນຫຍັງຈຶ່ງປັບ p ກ່ອນ ແລ້ວຄ່ອຍດຸ່ນດ່ຽງປູນຂາວໄດ້?</strong> ເງື່ອນໄຂ A – 1,60F = 0 ແມ່ນຜົນບວກຕາມມວນ. ສ່ວນປະສົມຍ່ອຍທັງສອງມີ &quot;aluminium ເກີນ&quot; ເທົ່າກັບ 0, ດັ່ງນັ້ນປະສົມພວກມັນໃນອັດຕາສ່ວນໃດກໍຕາມ ຜົນບວກກໍຍັງເທົ່າກັບ 0, ຄື p ຍັງເທົ່າກັບ 1,60. ຂັ້ນຕອນດຸ່ນດ່ຽງປູນຂາວຫຼັງຈາກນັ້ນ ເຫຼືອຕົວບໍ່ຮູ້ຄ່າພຽງຕົວດຽວ ຄືອັດຕາສ່ວນລະຫວ່າງສອງສ່ວນປະສົມຍ່ອຍ, ເຊິ່ງເປັນຮູບແບບຂອງໂຈດສອງອົງປະກອບພໍດີ.</p>\n</section>\n<p>ຖ້າເປົ້າໝາຍທີສອງແມ່ນໂມດູນ silica n (ເພີ່ມຊາຍ), ວິທີເຮັດກໍຄືກັນທຸກຢ່າງ, ພຽງແຕ່ປ່ຽນ &quot;aluminium ເກີນ&quot; ເປັນ &quot;silicon ເກີນ&quot; = S – n × (A + F); ເບິ່ງຕົວຢ່າງ 2. ດ້ວຍສີ່ອົງປະກອບ (ຫີນປູນ, ດິນໜຽວ, ຊາຍ, ແຮ່ເຫຼັກ) ຕັ້ງໄດ້ທັງ LSF, n ແລະ p; ຕອນນັ້ນຫ້ອງທົດລອງແກ້ລະບົບສົມຜົນດ້ວຍຕາຕະລາງຄິດໄລ່ [6, tr.32].</p>\n"
+    },
+    {
+     "ma": "3.5",
+     "ten": "ຈາກສ່ວນປະສົມວັດຖຸດິບຮອດ clinker",
+     "loai": "li-thuyet",
+     "html": "<p>ສ່ວນປະສົມວັດຖຸດິບແບບສາມອົງປະກອບໃນຫົວຂໍ້ 3.4 ມີ MKN = 35,26%. ຕາມຫົວຂໍ້ 1.4:</p>\n<ul>\n<li>ສ່ວນປະສົມແຫ້ງທຸກໆ 100 kg ເຫຼືອ clinker 100 – 35,26 = 64,74 kg, ສະນັ້ນ clinker 1 ໂຕນ ຕ້ອງໃຊ້ສ່ວນປະສົມແຫ້ງ 100 : 64,74 = 1,545 ໂຕນ.</li>\n<li>ແຕ່ລະອອກໄຊຖືກຫານໃຫ້ 64,74 ແລ້ວຄູນກັບ 100. Clinker (ຍັງບໍ່ຄິດຂີ້ເຖົ່າຖ່ານຫີນ) ມີ CaO = 42,62 : 64,74 × 100 = 65,83%; ຄ້າຍຄືກັນ SiO<sub>2</sub> 21,41%; Al<sub>2</sub>O<sub>3</sub> 5,89%; Fe<sub>2</sub>O<sub>3</sub> 3,68%. ຜົນບວກຂອງສີ່ອອກໄຊແມ່ນ 96,8%; ສ່ວນທີ່ເຫຼືອແມ່ນ MgO, ດ່າງ, SO<sub>3</sub>.</li>\n</ul>\n<p>ຕາມສູດຕ່າງໆຂອງບົດທີ 1, clinker ນີ້ມີ LSF = 0,950; KH = 0,914; n = 2,24; p = 1,60 ແລະ ສ່ວນປະກອບແຮ່ທາດທີ່ຄາດຄະເນ (thành phần khoáng tiềm năng): C3S 60,4%; C2S 15,8%; C3A 9,4%; C4AF 11,2%. ຖ້າໃຊ້ພຽງສອງອົງປະກອບຄືໃນຫົວຂໍ້ 3.2 (p = 2,34) C3A ຈະຂຶ້ນເຖິງປະມານ 11,5%.</p>\n<figure class=\"hinh mo-phong\"><div data-mo-phong=\"vlvc-he-so\"></div><figcaption><strong>ເຄື່ອງຄິດໄລ່ clinker (ໄດ້ໃຊ້ໃນບົດທີ 1).</strong> ປ້ອນສ່ວນປະກອບ clinker ທີ່ຫາກໍຄິດໄລ່ໄດ້ (CaO 65,83; SiO<sub>2</sub> 21,41; Al<sub>2</sub>O<sub>3</sub> 5,89; Fe<sub>2</sub>O<sub>3</sub> 3,68; ຊ່ອງທີ່ເຫຼືອໃສ່ 0) ເພື່ອກວດ LSF, KH, n, p ແລະ ສ່ວນປະກອບແຮ່ທາດ. ຈາກນັ້ນລອງປ່ຽນເປັນສ່ວນປະກອບທີ່ມີຂີ້ເຖົ່າຖ່ານຫີນໃນຕົວຢ່າງ 3 ເພື່ອເບິ່ງ C3S ຫຼຸດລົງ.</figcaption></figure>\n\n<p><strong>ຄິດໄລ່ລວມຂີ້ເຖົ່າຖ່ານຫີນ.</strong> ຖ້າ clinker ແຕ່ລະໂຕນໄດ້ຮັບຂີ້ເຖົ່າ t kg, clinker 1000 kg ຈະມີ (1000 – t) kg ຈາກສ່ວນປະສົມວັດຖຸດິບທີ່ເຜົາແລ້ວ ແລະ ຂີ້ເຖົ່າ t kg. ແຕ່ລະອອກໄຊຂອງ clinker ແມ່ນຄ່າສະເລ່ຍຕາມມວນຂອງສອງສ່ວນນັ້ນ:</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">%</mi><mtext> </mtext><msub><mtext>oxide</mtext><mtext>clinker</mtext></msub><mo>=</mo><mfrac><mrow><mo stretchy=\"false\">(</mo><mn>1000</mn><mo>−</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>×</mo><mi mathvariant=\"normal\">%</mi><mtext> </mtext><msub><mtext>oxide</mtext><mtext>PL nung</mtext></msub><mo>+</mo><mi>t</mi><mo>×</mo><mi mathvariant=\"normal\">%</mi><mtext> </mtext><msub><mtext>oxide</mtext><mtext>tro</mtext></msub></mrow><mn>1000</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">\\%\\,\\text{oxide}_{\\text{clinker}} = \\frac{(1000 - t)\\times\\%\\,\\text{oxide}_{\\text{PL nung}} + t\\times\\%\\,\\text{oxide}_{\\text{tro}}}{1000}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.9em;vertical-align:-0.15em;\"></span><span class=\"mord\">%</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord\"><span class=\"mord text\"><span class=\"mord\">oxide</span></span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3361em;\"><span style=\"top:-2.55em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">clinker</span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.113em;vertical-align:-0.686em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.427em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\">1000</span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mopen\">(</span><span class=\"mord\">1000</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord mathnormal\">t</span><span class=\"mclose\">)</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\">%</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord\"><span class=\"mord text\"><span class=\"mord\">oxide</span></span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">PL nung</span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.2861em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord mathnormal\">t</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\">%</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord\"><span class=\"mord text\"><span class=\"mord\">oxide</span></span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.2806em;\"><span style=\"top:-2.55em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">tro</span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.686em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span></span></div>\n<p>(PL nung ແມ່ນສ່ວນປະສົມວັດຖຸດິບທີ່ເຜົາແລ້ວ, ຍັງບໍ່ມີຂີ້ເຖົ່າ.)</p>\n<p>ຕົວຢ່າງ 3 ສະແດງວ່າ ຂີ້ເຖົ່າພຽງປະມານ 14 kg ຕໍ່ clinker 1 ໂຕນ ກໍເຮັດໃຫ້ LSF ຫຼຸດຈາກ 0,950 ລົງເຫຼືອ 0,918 ແລະ C3S ຈາກ 60,4% ລົງເຫຼືອ 51,9%. ນັ້ນແມ່ນເຫດຜົນທີ່ LSF ເປົ້າໝາຍຂອງສ່ວນປະສົມວັດຖຸດິບຕ້ອງຕັ້ງໃຫ້ສູງກວ່າ LSF ທີ່ຕ້ອງການຂອງ clinker.</p>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ຫ້ອງທົດລອງລາຍງານວ່າສ່ວນປະສົມວັດຖຸດິບໄດ້ LSF 0,95 ພໍດີ, ແຕ່ clinker ທີ່ອອກຈາກເຕົາມີ LSF 0,92 ແລະ CaO ອິດສະຫຼະປົກກະຕິ. ຈົ່ງບອກສາເຫດທີ່ສົມເຫດສົມຜົນໜຶ່ງຢ່າງ ແລະ ວິທີແກ້ໄຂ.</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>ສາເຫດທີ່ສົມເຫດສົມຜົນທີ່ສຸດແມ່ນຂີ້ເຖົ່າຖ່ານຫີນ: ຂີ້ເຖົ່າທີ່ມີ SiO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub> ຫຼາຍເຂົ້າໄປໃນ clinker ເຮັດໃຫ້ LSF ຫຼຸດລົງປະມານ 3 ຈຸດ. ວິທີແກ້ໄຂ: ເພີ່ມ LSF ເປົ້າໝາຍຂອງສ່ວນປະສົມວັດຖຸດິບ (ຫຼຸດດິນໜຽວ) ຈົນກວ່າ clinker ຈະໄດ້ 0,95, ແລະ ຕິດຕາມປະລິມານຂີ້ເຖົ່າຂອງຖ່ານຫີນແຕ່ລະຊຸດ.</p>\n</details></section>\n"
+    }
+   ]
+  },
+  {
+   "so": "4",
+   "ten": "ລະບົບເຕົາເຜົາ clinker",
+   "muc": [
+    {
+     "ma": "4",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>ສ່ວນນີ້ພຽງແຕ່ສະຫຼຸບອຸປະກອນ; ລາຍລະອຽດການປະກອບໃຫ້ເບິ່ງວິດີໂອ ແລະ ເອກະສານອ່ານເພີ່ມ. ສິ່ງທີ່ຕ້ອງເຂົ້າໃຈແມ່ນ <strong>ປະຕິກິລິຍາໃດຂອງບົດທີ 1 ເກີດຢູ່ອຸປະກອນໃດ</strong>.</p>\n"
+    },
+    {
+     "ma": "4.1",
+     "ten": "ການບົດສ່ວນປະສົມວັດຖຸດິບ",
+     "loai": "li-thuyet",
+     "html": "<p>ວັດຖຸດິບຫຼັງຈາກຊັ່ງແລ້ວ ຖືກບົດໃຫ້ລະອຽດ ແລະ ອົບແຫ້ງດ້ວຍອາຍແກັສຮ້ອນທີ່ອອກຈາກຫໍແລກປ່ຽນຄວາມຮ້ອນເລີຍ. ຄວາມລະອຽດທີ່ໃຊ້ທົ່ວໄປແມ່ນເຫຼືອຄ້າງ 10–15% ເທິງຕະແກງ 90 µm [6, tr.34]. ຢາກໃຫ້ປະຕິກິລິຍາໃນເຕົາເກີດສົມບູນ, ເມັດ calcite ຄວນນ້ອຍກວ່າ 125 µm ແລະ ເມັດ quartz ນ້ອຍກວ່າ 45 µm [6, tr.34]: ປະຕິກິລິຍາລະຫວ່າງເມັດແຂງເກີດສະເພາະຢູ່ບ່ອນທີ່ສຳຜັດກັນ, ເມັດຍິ່ງໃຫຍ່ ໄລຍະທາງການແຜ່ຊຶມຍິ່ງຍາວ.</p>\n<p>ແຕ່ການບົດລະອຽດເກີນຄວາມຈຳເປັນກໍເປັນຜົນເສຍ: ເປືອງໄຟຟ້າ, ແລະ ຜົງທີ່ລະອຽດເກີນໄປຖືກອາຍແກັສພັດກັບຂຶ້ນຫໍຫຼາຍຂຶ້ນ [6, tr.34]. ຄວາມລະອຽດແມ່ນການປະນີປະນອມ.</p>\n"
+    },
+    {
+     "ma": "4.2",
+     "ten": "ຫໍແລກປ່ຽນຄວາມຮ້ອນ ແລະ calciner",
+     "loai": "li-thuyet",
+     "html": "<p><strong>ຫໍແລກປ່ຽນຄວາມຮ້ອນ (tháp trao đổi nhiệt)</strong> ປະກອບດ້ວຍ cyclone 4 ຫາ 6 ຊັ້ນວາງຊ້ອນກັນ [6, tr.34]. ຜົງວັດຖຸດິບປ້ອນເຂົ້າຢູ່ຍອດຫໍ, ຄ່ອຍໆຕົກລົງລຸ່ມ; ອາຍແກັສຮ້ອນຈາກເຕົາໄຫຼສວນທາງຂຶ້ນເທິງ. ໃນແຕ່ລະຊັ້ນ, ຜົງລອຍຢູ່ໃນກະແສອາຍແກັສ ຈຶ່ງຮັບຄວາມຮ້ອນໄດ້ໄວຫຼາຍ. ໃນລະຫວ່າງທາງລົງ, ຜົງວັດຖຸດິບຖືກອົບແຫ້ງ, ແຮ່ດິນໜຽວເສຍນ້ຳໃນໂຄງສ້າງ (400–600 °C, ບົດທີ 1), pyrite ແລະ ສານອິນຊີຖືກອົກຊີໄດ.</p>\n<p><strong>Calciner</strong> ແມ່ນຫ້ອງເຜົາໄໝ້ທີ່ຕັ້ງຢູ່ລະຫວ່າງຫໍ ແລະ ເຕົາໝຸນ. ເຊື້ອໄຟໄໝ້ຢູ່ໃນກະແສຜົງວັດຖຸດິບທີ່ລອຍຢູ່ເລີຍ, ໃຫ້ຄວາມຮ້ອນແກ່ປະຕິກິລິຍາທີ່ດູດຄວາມຮ້ອນຫຼາຍທີ່ສຸດຂອງຂະບວນການທັງໝົດ:</p>\n<p>CaCO<sub>3</sub> → CaO + CO<sub>2</sub></p>\n<p>ສະເພາະປະຕິກິລິຍານີ້ໃຊ້ຄວາມຮ້ອນເກືອບເຄິ່ງໜຶ່ງຂອງຄວາມຮ້ອນທີ່ໃຫ້ລະບົບເຕົາ [6, tr.34]. ອຸນຫະພູມໃນ calciner ຮັກສາຕົວເອງຢູ່ປະມານ 800–900 °C, ເພາະຕາບໃດທີ່ຍັງມີ CaCO<sub>3</sub> ຄວາມຮ້ອນທີ່ໃຫ້ເຂົ້າໄປກໍຍັງຖືກປະຕິກິລິຍາແຍກສະຫຼາຍ &quot;ດູດ&quot; ໝົດ. ເມື່ອອອກຈາກ cyclone ຊັ້ນສຸດທ້າຍເພື່ອເຂົ້າເຕົາໝຸນ, CaCO<sub>3</sub> 95–97% ແຍກສະຫຼາຍແລ້ວ [6, tr.34]. ໃນເຕົາທີ່ມີແຕ່ຫໍແລກປ່ຽນຄວາມຮ້ອນ ແຕ່ບໍ່ມີ calciner, ຕົວເລກນີ້ມີພຽງປະມານ 50% [6, tr.35], ສ່ວນທີ່ເຫຼືອຕ້ອງແຍກສະຫຼາຍໃນເຕົາໝຸນ.</p>\n<section class=\"hop vi-sao\"><p class=\"nhan\">ຍ້ອນຫຍັງ?</p>\n<p><strong>ຍ້ອນຫຍັງຈຶ່ງແຍກຂັ້ນຕອນແຍກສະຫຼາຍຫີນປູນອອກຈາກເຕົາໝຸນ?</strong> ໃນ calciner, ຜົງທີ່ລອຍຢູ່ສຳຜັດໂດຍກົງກັບອາຍແກັສຮ້ອນ ຈຶ່ງຖ່າຍເທຄວາມຮ້ອນໄວກວ່າຊັ້ນວັດສະດຸທີ່ນອນຢູ່ພື້ນເຕົາໝຸນຫຼາຍ. ຕອນນັ້ນເຕົາໝຸນເຫຼືອແຕ່ວຽກທີ່ມີແຕ່ມັນເຮັດໄດ້: ເຮັດໃຫ້ວັດສະດຸຮ້ອນເຖິງ 1450 °C ເພື່ອສ້າງ C3S. ຍ້ອນແນວນັ້ນເຕົາຈຶ່ງສັ້ນລົງ, ຜົນຜະລິດສູງຂຶ້ນ. ນອກຈາກນັ້ນ calciner ຕ້ອງການພຽງ 800–900 °C ຈຶ່ງເຜົາເຊື້ອໄຟທີ່ໄໝ້ຊ້າ, ຄ່າຄວາມຮ້ອນຕ່ຳໄດ້ນຳ (ຫົວຂໍ້ 7.4).</p>\n</section>\n"
+    },
+    {
+     "ma": "4.3",
+     "ten": "ເຕົາໝຸນ",
+     "loai": "li-thuyet",
+     "html": "<p>ເຕົາໝຸນແມ່ນທໍ່ເຫຼັກກ້າຍາວ, ປູດິນຈີ່ທົນໄຟຢູ່ດ້ານໃນ, ວາງອຽງໜ້ອຍໜຶ່ງ ແລະ ໝຸນຊ້າໆ. ວັດສະດຸເຂົ້າທາງສົ້ນທີ່ສູງ, ກິ້ງລົງໄປຫາສົ້ນທີ່ຕ່ຳ ບ່ອນທີ່ມີຫົວເຜົາຫຼັກ. ອາຍແກັສຮ້ອນໄຫຼສວນທາງກັບວັດສະດຸ.</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 392\" role=\"img\" aria-label=\"ອຸນຫະພູມຂອງວັດສະດຸຄ່ອຍໆເພີ່ມຂຶ້ນຜ່ານຫໍແລກປ່ຽນຄວາມຮ້ອນ, calciner, ເຕົາໝຸນ ແລ້ວຫຼຸດລົງໄວໃນເຄື່ອງເຮັດໃຫ້ເຢັນ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"404\" rx=\"8\" fill=\"#ffffff\"/>\n<rect x=\"30\" y=\"36\" width=\"78\" height=\"200\" fill=\"#e8eefb\"/>\n<text x=\"69\" y=\"50\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#18213a\">ຫໍແລກປ່ຽນ</text>\n<text x=\"69\" y=\"62\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#18213a\">ຄວາມຮ້ອນ</text>\n<rect x=\"108\" y=\"36\" width=\"56\" height=\"200\" fill=\"#f9eae5\"/>\n<text x=\"136\" y=\"50\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#18213a\">Calciner</text>\n\n<rect x=\"164\" y=\"36\" width=\"118\" height=\"200\" fill=\"#fbe3d8\"/>\n<text x=\"223\" y=\"50\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#18213a\">ເຕົາໝຸນ</text>\n\n<rect x=\"282\" y=\"36\" width=\"68\" height=\"200\" fill=\"#e6ebf8\"/>\n<text x=\"316\" y=\"50\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#18213a\">ເຮັດໃຫ້</text>\n<text x=\"316\" y=\"62\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#18213a\">ເຢັນ</text>\n<path d=\"M30 236H350\" style=\"fill:none;stroke:#ffffff;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"26\" y=\"240\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#56607a\">0</text>\n<path d=\"M30 196H350\" style=\"fill:none;stroke:#ffffff;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"26\" y=\"200\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#56607a\">300</text>\n<path d=\"M30 156H350\" style=\"fill:none;stroke:#ffffff;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"26\" y=\"160\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#56607a\">600</text>\n<path d=\"M30 116H350\" style=\"fill:none;stroke:#ffffff;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"26\" y=\"120\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#56607a\">900</text>\n<path d=\"M30 76H350\" style=\"fill:none;stroke:#ffffff;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"26\" y=\"80\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#56607a\">1200</text>\n<path d=\"M30 36H350\" style=\"fill:none;stroke:#ffffff;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"26\" y=\"40\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#56607a\">1500</text>\n<path d=\"M30 36V236H350\" style=\"fill:none;stroke:#56607a;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M30.0 229.3L108.0 129.3L164.0 117.3L262.0 42.7L282.0 42.7L300.0 82.7L350.0 220.0\" style=\"fill:none;stroke:#18213a;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M282 76H350\" style=\"fill:none;stroke:#2a78d6;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"5 4\"/>\n<text x=\"348\" y=\"89\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#2a78d6\">1200 °C</text>\n<text x=\"4\" y=\"14\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ອຸນຫະພູມວັດສະດຸ (°C)</text>\n<text x=\"190\" y=\"252\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:400;fill:#56607a\">ເສັ້ນທາງຂອງວັດສະດຸ (ບໍ່ຕາມມາດຕາສ່ວນ)</text>\n<circle cx=\"69\" cy=\"178.66666666666666\" r=\"4\" fill=\"#4a3aa7\" stroke=\"#fff\" stroke-width=\"2\"/>\n<circle cx=\"136\" cy=\"123.33333333333333\" r=\"4\" fill=\"#eb6834\" stroke=\"#fff\" stroke-width=\"2\"/>\n<circle cx=\"205\" cy=\"86.66666666666666\" r=\"4\" fill=\"#1baf7a\" stroke=\"#fff\" stroke-width=\"2\"/>\n<circle cx=\"272\" cy=\"42.66666666666666\" r=\"4\" fill=\"#2a78d6\" stroke=\"#fff\" stroke-width=\"2\"/>\n<circle cx=\"10\" cy=\"272\" r=\"4\" fill=\"#4a3aa7\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"20\" y=\"276\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">ອົບແຫ້ງ, ດິນໜຽວເສຍນ້ຳໃນໂຄງສ້າງ</text>\n<circle cx=\"10\" cy=\"292\" r=\"4\" fill=\"#eb6834\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"20\" y=\"296\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">ປະມານ 800–900 °C: CaCO₃ → CaO + CO₂ (ສຳເລັດ 95–97%)</text>\n<circle cx=\"10\" cy=\"312\" r=\"4\" fill=\"#1baf7a\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"20\" y=\"316\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">900–1300 °C: ເກີດ C2S ສຳເລັດ; ເກີດ C3A, C4AF</text>\n<circle cx=\"10\" cy=\"332\" r=\"4\" fill=\"#2a78d6\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"20\" y=\"336\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">ສູງກວ່າ 1300 °C, ຍອດ 1350–1450 °C: C2S + CaO → C3S</text>\n<path d=\"M5 352h10\" style=\"fill:none;stroke:#2a78d6;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"5 4\"/>\n<text x=\"20\" y=\"356\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">ເຮັດໃຫ້ເຢັນໄວລົງຕ່ຳກວ່າ 1200 °C ເພື່ອຮັກສາ C3S</text>\n<text x=\"4\" y=\"374\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ເສັ້ນອຸນຫະພູມເປັນພຽງພາບປະກອບ. ຄ່າອຸນຫະພູມຕາມ [6],</text>\n<text x=\"4\" y=\"387\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ບົດ 2, Hình 2.3–2.4 ແລະ ຫົວຂໍ້ 2.3.2, 2.8.</text>\n</svg>\n<figcaption><strong>ຮູບ 5.</strong> ອຸນຫະພູມຂອງວັດສະດຸຕາມລະບົບເຕົາ ແລະ ປະຕິກິລິຍາຫຼັກໃນແຕ່ລະຊ່ວງ. ຄ່າອຸນຫະພູມຕາມ [6, Hình 2.3–2.4, tr.34–37]; ຊ່ວງອຸນຫະພູມຕ່າງໆຊ້ອນທັບກັນ ແລະ ປ່ຽນໄປຕາມວັດຖຸດິບ, ຄືກັບຮູບ 8 ຂອງບົດທີ 1.</figcaption></figure>\n\n<p>ປະຕິກິລິຍາໃນເຕົາໝຸນ, ຕາມທິດທາງທີ່ວັດສະດຸຮ້ອນຂຶ້ນ [6, Hình 2.4, tr.37]:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ຊ່ວງ</th>\n<th>ອຸນຫະພູມວັດສະດຸ</th>\n<th>ປະຕິກິລິຍາຫຼັກ</th>\n<th>ເຊື່ອມກັບບົດທີ 1</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ຕົ້ນເຕົາ</td>\n<td>ປະມານ 900 °C</td>\n<td>ແຍກສະຫຼາຍ CaCO<sub>3</sub> ທີ່ຍັງເຫຼືອ; CaO + SiO<sub>2</sub> → C2S</td>\n<td>ປະຕິກິລິຍາເຟສແຂງ, ຫົວຂໍ້ 2.3</td>\n</tr>\n<tr>\n<td>ກາງເຕົາ</td>\n<td>900–1300 °C</td>\n<td>ເກີດ C3A, C4AF; C2S ເກີດຕໍ່ໄປ</td>\n<td>&quot;ສານຊ່ວຍຫຼອມ&quot; Al<sub>2</sub>O<sub>3</sub>, Fe<sub>2</sub>O<sub>3</sub></td>\n</tr>\n<tr>\n<td>ເຂດເຜົາ</td>\n<td>ສູງກວ່າ 1300 °C, ຍອດ 1350–1450 °C</td>\n<td>ເຟສແຫຼວປາກົດ; C2S + CaO → C3S; ວັດສະດຸຈັບຕົວເປັນເມັດ clinker</td>\n<td>ເຟສແຫຼວປະມານ 20–30%, ສູດ L1450</td>\n</tr>\n</tbody>\n</table></div>\n<p>ປະຕິກິລິຍາສ້າງ C3S ບໍ່ດຳເນີນໄປຈົນສຸດ: clinker ທີ່ອອກຈາກເຕົາມັກຍັງມີ CaO ອິດສະຫຼະ 1–2% [6, tr.35]. ສ່ວນປະສົມວັດຖຸດິບທີ່ &quot;ເຜົາຍາກ&quot; (LSF ສູງ, n ສູງ, quartz ຫຍາບ) ຕ້ອງໃຊ້ອຸນຫະພູມເຂດເຜົາສູງກວ່າ 1400 °C ຈຶ່ງໄດ້ລະດັບນັ້ນ.</p>\n<p>ເຟສແຫຼວຍັງສ້າງ <strong>ຊັ້ນເກາະ (lớp bám)</strong> ຂອງ clinker ເທິງໜ້າດິນຈີ່ໃນເຂດເຜົາ. ຊັ້ນນີ້ປົກປ້ອງດິນຈີ່ທົນໄຟ. ເມື່ອ LSF ຂອງສ່ວນປະສົມວັດຖຸດິບປ່ຽນແປງແຮງ, ຊັ້ນເກາະອາດລອກອອກເປັນແຜ່ນໃຫຍ່ໆ, ເຮັດໃຫ້ດິນຈີ່ເສຍຫາຍ ແລະ ເກີດການອຸດຕັນຢູ່ເຄື່ອງເຮັດໃຫ້ເຢັນ [6, tr.37]. ນີ້ແມ່ນອີກເຫດຜົນໜຶ່ງທີ່ຕ້ອງຮັກສາ LSF ໃຫ້ໝັ້ນຄົງແທ້ໆ.</p>\n<div data-cau=\"t2-vd-lo\"></div>\n"
+    },
+    {
+     "ma": "4.4",
+     "ten": "ການເຮັດໃຫ້ເຢັນ",
+     "loai": "li-thuyet",
+     "html": "<p>Clinker ຕົກອອກຈາກເຕົາລົງສູ່ <strong>ເຄື່ອງເຮັດໃຫ້ເຢັນ (thiết bị làm nguội)</strong>, ບ່ອນທີ່ອາກາດເຢັນຖືກເປົ່າຜ່ານຊັ້ນ clinker ຮ້ອນ. ຂໍ້ຮຽກຮ້ອງທາງເຄມີຊັດເຈນແລ້ວຕັ້ງແຕ່ບົດທີ 1: ຕ້ອງເຮັດໃຫ້ clinker ລົງຕ່ຳກວ່າປະມານ 1200 °C ໄວທີ່ສຸດ ເພື່ອບໍ່ໃຫ້ C3S ທັນແຍກສະຫຼາຍກັບຄືນເປັນ C2S ແລະ CaO [6, tr.37, 49–50].</p>\n<p>ເຄື່ອງເຮັດໃຫ້ເຢັນຍັງເປັນເຄື່ອງເກັບຄວາມຮ້ອນກັບຄືນພ້ອມ. ອາກາດຫຼັງຈາກຜ່ານ clinker ຈະຮ້ອນເຖິງປະມານ 1000 °C ແລະ ຖືກສົ່ງເຂົ້າເຕົາໝຸນເປັນລົມເຜົາໄໝ້ສຳລັບຫົວເຜົາຫຼັກ [6, tr.40]; ອີກສ່ວນໜຶ່ງໄປຕາມທໍ່ສະເພາະຂຶ້ນ calciner. ແປວໄຟຕ້ອງການລົມເຜົາໄໝ້ທີ່ຮ້ອນແບບນັ້ນ ຈຶ່ງມີອຸນຫະພູມສູງພໍເພື່ອເຜົາ clinker.</p>\n"
+    },
+    {
+     "ma": "4.5",
+     "ten": "ຄວາມຮ້ອນໄປໃສ",
+     "loai": "li-thuyet",
+     "html": "<p>ທຽບສອງຕົວເລກໃນຫົວຂໍ້ 2.1: ຄວາມຮ້ອນທາງທິດສະດີ 1,75 GJ/ໂຕນ ແລະ ຄວາມຮ້ອນທີ່ໃຊ້ຕົວຈິງ 3,0–3,1 GJ/ໂຕນ ຂອງເຕົາທັນສະໄໝ. ອັດຕາສ່ວນ 1,75 : 3,1 = 56% ກໍຄືປະສິດທິພາບຄວາມຮ້ອນທີ່ບອກໄວ້ໃນ [6, Bảng 8.2]. ສ່ວນຕ່າງນັ້ນເສຍໄປຫຼາຍທີ່ສຸດກັບອາຍເສຍຢູ່ຍອດຫໍ (ປະມານໜຶ່ງສ່ວນສາມຂອງຄວາມຮ້ອນທີ່ອອກຈາກລະບົບເຕົາ ໃນຕົວຢ່າງຄວາມສົມດຸນຄວາມຮ້ອນທີ່ [6, tr.51]); ສ່ວນທີ່ເຫຼືອເສຍໄປກັບອາຍເສຍຂອງເຄື່ອງເຮັດໃຫ້ເຢັນ, ກັບ clinker ແລະ ຜ່ານເປືອກອຸປະກອນ. ອາຍແກັສຮ້ອນຢູ່ຍອດຫໍບໍ່ໄດ້ເສຍໄປລ້າໆທັງໝົດ: ມັນຖືກໃຊ້ເພື່ອອົບແຫ້ງວັດຖຸດິບ ແລະ ຖ່ານຫີນໃນເຄື່ອງບົດ [6, tr.51].</p>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ວັດຖຸດິບຂອງໂຮງງານແຫ່ງໜຶ່ງປຽກຊຸ່ມຫຼາຍ. ຍ້ອນຫຍັງໂຮງງານນີ້ຈຶ່ງເລືອກຫໍແລກປ່ຽນຄວາມຮ້ອນທີ່ມີຊັ້ນໜ້ອຍກວ່າ, ເຖິງວ່າຮູ້ວ່າຈະເປືອງເຊື້ອໄຟຫຼາຍກວ່າ?</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>cyclone ແຕ່ລະຊັ້ນດຶງຄວາມຮ້ອນຈາກອາຍແກັສເພີ່ມ, ດັ່ງນັ້ນຍິ່ງມີຫຼາຍຊັ້ນ ອາຍແກັສທີ່ອອກຈາກຍອດຫໍຍິ່ງເຢັນ. ວັດຖຸດິບທີ່ຊຸ່ມຕ້ອງການອາຍແກັສທີ່ຮ້ອນພໍເພື່ອອົບແຫ້ງໃນເຄື່ອງບົດ. ການຫຼຸດຈຳນວນຊັ້ນໃຫ້ອາຍແກັສອອກມາຮ້ອນຂຶ້ນ ແມ່ນວິທີເອົາຄວາມຮ້ອນມາອົບແຫ້ງ, ແຕ່ກໍແລກກັບຄວາມຮ້ອນທີ່ໃຊ້ຕໍ່ clinker 1 ໂຕນ ເພີ່ມຂຶ້ນ [6, tr.51].</p>\n</details></section>\n"
+    }
+   ]
+  },
+  {
+   "so": "5",
+   "ten": "ການບົດ clinker ກັບຢິບຊຳ",
+   "muc": [
+    {
+     "ma": "5.1",
+     "ten": "ເຄື່ອງບົດ",
+     "loai": "li-thuyet",
+     "html": "<p>Clinker ແມ່ນເມັດແຂງ, ຍັງບໍ່ມີຄຸນສົມບັດຍຶດຕິດເມື່ອພົບນ້ຳ ເພາະເນື້ອທີ່ໜ້າຜິວສຳຜັດໜ້ອຍເກີນໄປ. ມັນຕ້ອງຖືກບົດເປັນຜົງລະອຽດພ້ອມກັບຢິບຊຳ; ຜົນທີ່ໄດ້ແມ່ນຊີມັງ.</p>\n<ul>\n<li><strong>ເຄື່ອງບົດແບບລູກເຫຼັກ (máy nghiền bi)</strong> ແມ່ນທໍ່ເຫຼັກກ້າໝຸນທີ່ບັນຈຸລູກເຫຼັກ, ມັກແບ່ງເປັນສອງຫ້ອງ: ຫ້ອງທຳອິດໃຊ້ລູກໃຫຍ່ (ປະມານ 90 mm) ເພື່ອທຸບເມັດ clinker ໃຫ້ແຕກ, ຫ້ອງຕໍ່ໄປໃຊ້ລູກທີ່ນ້ອຍລົງເລື້ອຍໆ (60 ລົງເຖິງ 15 mm) ເພື່ອບົດໃຫ້ລະອຽດ [6, tr.52].</li>\n<li><strong>ເຄື່ອງບົດແບບຕັ້ງ (máy nghiền đứng)</strong> (ລູກກິ້ງກົດວັດສະດຸເທິງໂຕະບົດ) ໃຊ້ໄຟຟ້າໜ້ອຍກວ່າ ແລະ ນັບມື້ນັບຖືກໃຊ້ຫຼາຍຂຶ້ນສຳລັບຊີມັງ [6, tr.52].</li>\n<li>ເຄື່ອງແຍກຂະໜາດ ແຍກຜົງທີ່ລະອຽດພໍແລ້ວອອກຈາກກະແສ, ສົ່ງເມັດຫຍາບກັບໄປບົດຕໍ່, ເພື່ອຫຼີກເວັ້ນການບົດລະອຽດເກີນໄປ.</li>\n</ul>\n<p>ການບົດແມ່ນຂັ້ນຕອນທີ່ເປືອງໄຟຟ້າທີ່ສຸດ. ໂຮງງານຊີມັງໜຶ່ງໃຊ້ໄຟຟ້າສະເລ່ຍປະມານ 111 kWh ຕໍ່ຊີມັງ 1 ໂຕນ, ໃນນັ້ນການບົດຊີມັງກວມປະມານ 38% ແລະ ການບົດສ່ວນປະສົມວັດຖຸດິບປະມານ 24% [6, tr.343]. ພະລັງງານໄຟຟ້າສ່ວນໃຫຍ່ນັ້ນກາຍເປັນຄວາມຮ້ອນ ເຮັດໃຫ້ຊີມັງຮ້ອນຂຶ້ນ, ດັ່ງນັ້ນເຄື່ອງບົດແບບລູກເຫຼັກຕ້ອງຖືກເຮັດໃຫ້ເຢັນດ້ວຍການສີດນ້ຳເຂົ້າຫ້ອງຫຼັງ [6, tr.52].</p>\n<p>Clinker ແບບເມັດດູດຄວາມຊຸ່ມໜ້ອຍ ຈຶ່ງເກັບຮັກສາ ແລະ ຂົນສົ່ງງ່າຍກວ່າຊີມັງຜົງ. ສະນັ້ນ ຫຼາຍບໍລິສັດເຜົາ clinker ຢູ່ໃກ້ບໍ່ຫີນປູນ ແລ້ວຂົນ clinker ໄປຫາ <strong>ສະຖານີບົດ (trạm nghiền)</strong> ທີ່ຕັ້ງຢູ່ໃກ້ບ່ອນຊົມໃຊ້. ສະຖານີບົດມີແຕ່ສ່ວນທ້າຍຂອງຮູບ 1: silo clinker, ສາງຢິບຊຳ ແລະ ສານເພີ່ມ, ເຄື່ອງບົດ, silo ຊີມັງ, ການບັນຈຸເປົາ. ນີ້ແມ່ນສະຖານທີ່ປະເພດທີ່ຫ້ອງຮຽນຈະໄປທັດສະນະສຶກສາໃນບົດທີ 4.</p>\n"
+    },
+    {
+     "ma": "5.2",
+     "ten": "ຍ້ອນຫຍັງຕ້ອງມີຢິບຊຳ ແລະ ຍ້ອນຫຍັງຕ້ອງຄວບຄຸມ SO<sub>3</sub>",
+     "loai": "li-thuyet",
+     "html": "<p>ຖ້າບົດສະເພາະ clinker ແລ້ວປະສົມກັບນ້ຳ, C3A ຈະເກີດປະຕິກິລິຍາເກືອບທັນທີ, ແປ້ງຊີມັງປຽກແຂງຂຶ້ນເລີຍ ແລະ ເຮັດວຽກກໍ່ສ້າງບໍ່ໄດ້ (ການກໍ່ຕົວທັນທີ, ninh kết tức thời). ໄອອອນ sulfate ທີ່ໄດ້ຈາກຢິບຊຳລະລາຍ ຊ່ວຍຢັບຢັ້ງປະຕິກິລິຍາຂອງ C3A ໃນໄລຍະຕົ້ນ, ພໍໃຫ້ມີເວລາປະສົມ, ຂົນສົ່ງ ແລະ ເທເບຕົງ. ກົນໄກຈະຮຽນໃນບົດທີ 3; ຢູ່ນີ້ພຽງແຕ່ຈື່ວ່າຢິບຊຳແມ່ນ <strong>ສານປັບເວລາກໍ່ຕົວ (chất điều chỉnh thời gian ninh kết)</strong>.</p>\n<p>ປະລິມານຢິບຊຳຖືກຄຸ້ມຄອງຜ່ານ <strong>ປະລິມານ SO<sub>3</sub> ຂອງຊີມັງ</strong>, ຍ້ອນສາມເຫດຜົນ:</p>\n<ol>\n<li><strong>ຂາດ SO<sub>3</sub>:</strong> sulfate ບໍ່ພໍທີ່ຈະຢັບຢັ້ງ C3A, ຊີມັງກໍ່ຕົວໄວເກີນໄປ.</li>\n<li><strong>SO<sub>3</sub> ເກີນ:</strong> sulfate ທີ່ຍັງເຫຼືອຫຼັງຈາກເບຕົງແຂງແລ້ວ ສືບຕໍ່ເກີດປະຕິກິລິຍາກັບ aluminate ສ້າງຜະລິດຕະພັນທີ່ມີບໍລິມາດໃຫຍ່, ເຮັດໃຫ້ຂະຫຍາຍຕົວ ແລະ ແຕກ (ບົດທີ 1, ຫົວຂໍ້ 1.3). ສະນັ້ນ ມາດຕະຖານຈຶ່ງຕັ້ງຂີດຈຳກັດເທິງ: EN 197-1 ກຳນົດ SO<sub>3</sub> ≤ 3,5% ສຳລັບຊັ້ນຄວາມທົນແຮງທົ່ວໄປ ແລະ ≤ 4,0% ສຳລັບຊັ້ນທີ່ສູງກວ່າ [6, tr.147]; ASTM C150 ຈຳກັດປະມານ 3% (ບົດທີ 1).</li>\n<li><strong>ມີລະດັບທີ່ເໝາະສົມທີ່ສຸດ:</strong> ລະຫວ່າງສອງຂີດຈຳກັດນັ້ນ, ຄວາມທົນແຮງສູງສຸດຢູ່ປະລິມານ SO<sub>3</sub> ຄ່າໜຶ່ງ. ລະດັບນີ້ຂຶ້ນກັບປະລິມານ C3A, ປະລິມານດ່າງ ແລະ ຄວາມລະອຽດຂອງຊີມັງ, ດັ່ງນັ້ນແຕ່ລະໂຮງງານຕ້ອງຊອກຫາເອງດ້ວຍການທົດສອບ: ບົດກັບຢິບຊຳໃນປະລິມານທີ່ເພີ່ມຂຶ້ນເທື່ອລະໜ້ອຍ, ວັດເວລາກໍ່ຕົວ ແລະ ຄວາມທົນແຮງຂອງແຕ່ລະຕົວຢ່າງ [6, tr.133].</li>\n</ol>\n<p><strong>ຄິດໄລ່ SO<sub>3</sub>.</strong> ຢິບຊຳບໍລິສຸດ CaSO<sub>4</sub>·2H<sub>2</sub>O ມີ M = 56,08 + 80,06 + 2 × 18,02 = 172,17 g/mol. ຢິບຊຳທຸກໆ 172,17 g ມີ SO<sub>3</sub> 80,06 g, ສະນັ້ນຢິບຊຳບໍລິສຸດມີ SO<sub>3</sub> 80,06 : 172,17 × 100 = 46,5%. ຫີນຢິບຊຳຕົວຈິງມີສິ່ງເຈືອປົນ ຈຶ່ງຕ່ຳກວ່ານີ້. SO<sub>3</sub> ຂອງຊີມັງແມ່ນຄ່າສະເລ່ຍຕາມມວນຂອງ SO<sub>3</sub> ໃນ clinker ແລະ ໃນຢິບຊຳ (ຕົວຢ່າງ 4).</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">ງ່າຍທີ່ຈະສັບສົນ</p>\n<p>ຂີດຈຳກັດໃນມາດຕະຖານແມ່ນຂີດຈຳກັດຂອງ <strong>SO<sub>3</sub> ຂອງຊີມັງ</strong>, ບໍ່ແມ່ນ &quot;% ຢິບຊຳ&quot;. ຫີນຢິບຊຳສອງຊະນິດທີ່ມີຄວາມບໍລິສຸດຕ່າງກັນ ໃຫ້ປະລິມານ SO<sub>3</sub> ເທົ່າກັນ ໃນອັດຕາສ່ວນປະສົມທີ່ຕ່າງກັນ. ນອກຈາກນັ້ນ clinker ເອງກໍມີ SO<sub>3</sub> ຢູ່ໜ້ອຍໜຶ່ງ (ຈາກເຊື້ອໄຟ ແລະ ວັດຖຸດິບ), ຕ້ອງບວກເຂົ້ານຳ.</p>\n</section>\n"
+    },
+    {
+     "ma": "5.3",
+     "ten": "ອຸນຫະພູມການບົດ ແລະ ການກໍ່ຕົວປອມ",
+     "loai": "li-thuyet",
+     "html": "<p>ຢິບຊຳທົນຄວາມຮ້ອນບໍ່ດີ. ເມື່ອວັດສະດຸໃນເຄື່ອງບົດຮ້ອນກວ່າປະມານ 105 °C, ຢິບຊຳເລີ່ມເສຍນ້ຳກາຍເປັນຮູບເຄິ່ງນ້ຳ (hemihydrate) [6, tr.133]:</p>\n<p>CaSO<sub>4</sub>·2H<sub>2</sub>O → CaSO<sub>4</sub>·0,5H<sub>2</sub>O + 1,5H<sub>2</sub>O</p>\n<p>hemihydrate ໜ້ອຍໜຶ່ງແມ່ນເປັນປະໂຫຍດ ເພາະມັນລະລາຍໄວ, ໃຫ້ sulfate ທັນເວລາສຳລັບ C3A. ແຕ່ຖ້າຫຼາຍເກີນໄປ, ເມື່ອປະສົມນ້ຳ ມັນຈະຕົກຜລຶກກັບຄືນເປັນຢິບຊຳ (ຄືກັບຢິບຊຳກໍ່ສ້າງແຂງຕົວ), ເຮັດໃຫ້ແປ້ງຊີມັງປຽກແຂງຂຶ້ນກ່ອນເວລາ. ປະກົດການນີ້ເອີ້ນວ່າ <strong>ການກໍ່ຕົວປອມ (ninh kết giả)</strong>: ຕ່າງຈາກການກໍ່ຕົວທັນທີຍ້ອນ C3A, ແປ້ງຊີມັງປຽກຈະກັບມາອ່ອນຕົວຄືນ ຖ້າສືບຕໍ່ປະສົມແຮງໆ. ວິທີປ້ອງກັນແມ່ນເຮັດໃຫ້ເຄື່ອງບົດເຢັນ ແລະ ໃຊ້ຢິບຊຳປະສົມກັບ anhydrite (CaSO<sub>4</sub> ທີ່ບໍ່ມີນ້ຳ, ເສຍນ້ຳອີກບໍ່ໄດ້ແລ້ວ); ອັດຕາສ່ວນເຄິ່ງຕໍ່ເຄິ່ງມັກໃຫ້ຜົນດີ [6, tr.133].</p>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ຊີມັງຊຸດໜຶ່ງຖືກລູກຄ້າຕິຊົມວ່າ &quot;ຫາກໍປະສົມກໍແຂງແລ້ວ, ແຕ່ປະສົມຕໍ່ອີກບຶດໜຶ່ງກໍອ່ອນຄືນ&quot;. ໃນກະບົດມື້ນັ້ນ ລະບົບສີດນ້ຳເພື່ອເຮັດໃຫ້ເຢັນເສຍ. ຈົ່ງອະທິບາຍ.</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>ເມື່ອບໍ່ມີນ້ຳເຮັດໃຫ້ເຢັນ, ຊີມັງໃນເຄື່ອງບົດຮ້ອນເກີນ 105 °C, ຢິບຊຳສ່ວນໃຫຍ່ເສຍນ້ຳກາຍເປັນ hemihydrate. ເມື່ອພົບນ້ຳ, hemihydrate ຕົກຜລຶກກັບຄືນເປັນຢິບຊຳ, ສ້າງໂຄງຜລຶກທີ່ເຮັດໃຫ້ແປ້ງຊີມັງປຽກແຂງກ່ອນເວລາ (ການກໍ່ຕົວປອມ). ໂຄງນີ້ອ່ອນແອ ດັ່ງນັ້ນປະສົມຕໍ່ໄປມັນກໍແຕກ ແລະ ແປ້ງຊີມັງປຽກກໍອ່ອນຄືນ. ຖ້າເປັນການກໍ່ຕົວທັນທີຍ້ອນຂາດ sulfate, ແປ້ງຊີມັງປຽກຈະອ່ອນຄືນບໍ່ໄດ້.</p>\n</details></section>\n"
+    }
+   ]
+  },
+  {
+   "so": "6",
+   "ten": "ການປ່ອຍ CO<sub>2</sub>",
+   "muc": [
+    {
+     "ma": "6.1",
+     "ten": "ສອງແຫຼ່ງຂອງ CO<sub>2</sub>",
+     "loai": "li-thuyet",
+     "html": "<p>ການຜະລິດ clinker ປ່ອຍ CO<sub>2</sub> ຈາກສອງແຫຼ່ງທີ່ມີລັກສະນະຕ່າງກັນ:</p>\n<ul>\n<li><strong>CO<sub>2</sub> ຈາກວັດຖຸດິບ</strong> (ເອີ້ນອີກຢ່າງວ່າ ການປ່ອຍຈາກຂະບວນການ): ເກີດຈາກປະຕິກິລິຍາ CaCO<sub>3</sub> → CaO + CO<sub>2</sub>. ປະລິມານນີ້ຖືກກຳນົດໂດຍສັດສ່ວນທາງເຄມີ (hoá học lượng pháp), ບໍ່ຂຶ້ນກັບວ່າເຕົາດີຫຼືບໍ່ດີ.</li>\n<li><strong>CO<sub>2</sub> ຈາກເຊື້ອໄຟ</strong>: ເກີດເມື່ອເຜົາຖ່ານຫີນ, ນ້ຳມັນ, ອາຍແກັສ ເພື່ອໃຫ້ຄວາມຮ້ອນ. ປະລິມານນີ້ຂຶ້ນກັບຄວາມຮ້ອນທີ່ເຕົາໃຊ້ ແລະ ຊະນິດຂອງເຊື້ອໄຟ.</li>\n</ul>\n<p>ນອກຈາກນັ້ນຍັງມີ CO<sub>2</sub> ທາງອ້ອມຈາກການຜະລິດໄຟຟ້າໃຫ້ໂຮງງານ; ສ່ວນນີ້ບໍ່ໄດ້ຄິດໃນຄວາມສົມດຸນຂ້າງລຸ່ມນີ້.</p>\n<div data-cau=\"t2-vd-co2\"></div>\n"
+    },
+    {
+     "ma": "6.2",
+     "ten": "ຄວາມສົມດຸນ CO<sub>2</sub> ສຳລັບ clinker 1 ໂຕນ",
+     "loai": "li-thuyet",
+     "html": "<section class=\"hop cach-lam\"><p class=\"nhan\">ວິທີຮຽນ</p>\n<p><strong>ສາມການຄິດໄລ່</strong></p>\n<ol>\n<li><strong>ຈາກວັດຖຸດິບ.</strong> ເອົາມວນຂອງ CaO ໃນ clinker 1 ໂຕນ. CaO ທຸກໆ 56,08 kg ທີ່ເກີດຈາກ CaCO<sub>3</sub> ຈະປ່ອຍ CO<sub>2</sub> 44,01 kg, ຄື CaO 1 kg ກົງກັບ CO<sub>2</sub> 0,785 kg.</li>\n<li><strong>ຈາກເຊື້ອໄຟ.</strong> ເອົາຄວາມຮ້ອນທີ່ໃຊ້ (GJ/ໂຕນ clinker) ຄູນກັບສຳປະສິດການປ່ອຍຂອງເຊື້ອໄຟ (kg CO<sub>2</sub>/GJ).</li>\n<li>ບວກສອງສ່ວນເຂົ້າກັນ ແລະ ຄິດໄລ່ອັດຕາສ່ວນຂອງແຕ່ລະສ່ວນ.</li>\n</ol>\n</section>\n<p>ສຳປະສິດການປ່ອຍຂອງເຊື້ອໄຟບາງຊະນິດ [6, tr.344]:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ເຊື້ອໄຟ</th>\n<th>ຖ່ານຫີນສີນ້ຳຕານ</th>\n<th>ຖ່ານຫີນ</th>\n<th>ນ້ຳມັນໜັກ</th>\n<th>ອາຍແກັສທຳມະຊາດ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>kg CO<sub>2</sub> ຕໍ່ຄວາມຮ້ອນ 1 GJ</td>\n<td>98</td>\n<td>95</td>\n<td>78</td>\n<td>56</td>\n</tr>\n</tbody>\n</table></div>\n<p>ສຳລັບຄວາມຮ້ອນປະລິມານເທົ່າກັນ, ອາຍແກັສທຳມະຊາດປ່ອຍ CO<sub>2</sub> ໜ້ອຍກວ່າຖ່ານຫີນ, ເພາະໂມເລກຸນ CH₄ ມີ hydrogen ຫຼາຍ: ຄວາມຮ້ອນສ່ວນໜຶ່ງມາຈາກການເກີດ H<sub>2</sub>O ບໍ່ແມ່ນ CO<sub>2</sub>.</p>\n<p>ສຳລັບ clinker ໃນຫົວຂໍ້ 3.5 (CaO 65,83%), ເຕົາໃຊ້ຄວາມຮ້ອນ 3,1 GJ/ໂຕນ ແລະ ເຜົາຖ່ານຫີນ, ຕົວຢ່າງ 5 ຄິດໄລ່ໄດ້: CO<sub>2</sub> 517 kg ຈາກຫີນປູນ ແລະ CO<sub>2</sub> 295 kg ຈາກຖ່ານຫີນ, ລວມປະມານ 811 kg CO<sub>2</sub> ຕໍ່ clinker 1 ໂຕນ. ສ່ວນທີ່ມາຈາກຫີນປູນກວມເກືອບ 64%. ຜົນນີ້ສອດຄ່ອງກັບຕົວເລກໃນ [6]: CO<sub>2</sub> ປະມານ 0,5 ໂຕນ ຈາກສ່ວນປະສົມວັດຖຸດິບ ຕໍ່ clinker 1 ໂຕນ [6, tr.93], ແລະ CO<sub>2</sub> ຫຼາຍກວ່າເຄິ່ງໜຶ່ງຂອງການຜະລິດຊີມັງ Portland ມາຈາກການແຍກສະຫຼາຍວັດຖຸດິບ [6, tr.344].</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" role=\"img\" aria-label=\"ການປ່ອຍ CO2 ໃນການຜະລິດ clinker ໜຶ່ງໂຕນ: ສ່ວນຈາກການແຍກສະຫຼາຍຫີນປູນຫຼາຍກວ່າສ່ວນຈາກເຊື້ອໄຟ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"222\" rx=\"8\" fill=\"#ffffff\"/>\n<text x=\"4\" y=\"14\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">kg CO₂ ຕໍ່ clinker 1 ໂຕນ (clinker ມີ CaO 65,83%)</text>\n<text x=\"4\" y=\"38\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ເຜົາຖ່ານຫີນ</text>\n<rect x=\"4\" y=\"44\" width=\"172.2050820256776\" height=\"34\" fill=\"#6b7690\" rx=\"3\"/>\n<text x=\"90.1025410128388\" y=\"65\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#fff\">ຫີນປູນ 517</text>\n<rect x=\"178.2050820256776\" y=\"44\" width=\"98.16666666666667\" height=\"34\" fill=\"#eb6834\" rx=\"3\"/>\n<text x=\"227.28841535901094\" y=\"65\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#fff\">295</text>\n<text x=\"282.3717486923443\" y=\"65\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#18213a\">= 811</text>\n<text x=\"4\" y=\"106\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ເຜົາອາຍແກັສທຳມະຊາດ</text>\n<rect x=\"4\" y=\"112\" width=\"172.2050820256776\" height=\"34\" fill=\"#6b7690\" rx=\"3\"/>\n<text x=\"90.1025410128388\" y=\"133\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#fff\">ຫີນປູນ 517</text>\n<rect x=\"178.2050820256776\" y=\"112\" width=\"57.86666666666667\" height=\"34\" fill=\"#f0a07c\" rx=\"3\"/>\n<text x=\"207.13841535901093\" y=\"133\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#fff\">174</text>\n<text x=\"242.07174869234427\" y=\"133\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#18213a\">= 690</text>\n<rect x=\"4\" y=\"162\" width=\"12\" height=\"12\" fill=\"#6b7690\" rx=\"2\"/>\n<text x=\"21\" y=\"172\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">ຈາກ CaCO₃ → CaO + CO₂</text>\n<rect x=\"184\" y=\"162\" width=\"12\" height=\"12\" fill=\"#eb6834\" rx=\"2\"/>\n<text x=\"201\" y=\"172\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">ຈາກເຊື້ອໄຟ</text>\n<text x=\"4\" y=\"192\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ຄວາມຮ້ອນທີ່ໃຊ້ 3,1 GJ/ໂຕນ; ຖ່ານຫີນ 95, ອາຍແກັສທຳມະຊາດ 56 kg CO₂/GJ</text>\n<text x=\"4\" y=\"205\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">(ແຫຼ່ງ: [6], Bảng 8.2 ແລະ ຫົວຂໍ້ 8.3). ສ່ວນຫີນປູນຄິດໄລ່ຢູ່ຕົວຢ່າງ 5.</text>\n</svg>\n<figcaption><strong>ຮູບ 6.</strong> CO<sub>2</sub> ທີ່ປ່ອຍອອກເມື່ອຜະລິດ clinker 1 ໂຕນ ໃນຕົວຢ່າງ 5. ປ່ຽນຖ່ານຫີນເປັນອາຍແກັສທຳມະຊາດ ຫຼຸດໄດ້ແຕ່ສ່ວນສີສົ້ມ; ສ່ວນຈາກຫີນປູນຍັງຄືເກົ່າ.</figcaption></figure>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">ຈົດຈຳ</p>\n<p>CO<sub>2</sub> ຂອງ clinker ປະມານ <strong>ສອງສ່ວນສາມ</strong> ມາຈາກປະຕິກິລິຍາ CaCO<sub>3</sub> → CaO + CO<sub>2</sub> ນັ້ນເອງ. ເຖິງວ່າເຕົາຈະມີປະສິດທິພາບສົມບູນແບບ ຫຼື ເຜົາດ້ວຍເຊື້ອໄຟທີ່ບໍ່ມີ carbon ທັງໝົດ, ສ່ວນນີ້ກໍຍັງຢູ່ຄົບຄືເກົ່າ. ນັ້ນແມ່ນເຫດຜົນທີ່ຊີມັງຢູ່ໃນກຸ່ມອຸດສາຫະກຳທີ່ຫຼຸດການປ່ອຍໄດ້ຍາກທີ່ສຸດ.</p>\n</section>\n"
+    },
+    {
+     "ma": "6.3",
+     "ten": "ແນວທາງຫຼຸດການປ່ອຍອາຍເສຍ",
+     "loai": "li-thuyet",
+     "html": "<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ແນວທາງ</th>\n<th>ມີຜົນຕໍ່</th>\n<th>ພື້ນຖານ</th>\n<th>ຂໍ້ຈຳກັດ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ຫຼຸດຄວາມຮ້ອນທີ່ໃຊ້ (ເຕົາແຫ້ງທີ່ມີຫໍຫຼາຍຊັ້ນ, calciner, ການເກັບຄວາມຮ້ອນກັບຄືນ)</td>\n<td>ສ່ວນເຊື້ອໄຟ</td>\n<td>ຮູບ 2: ຈາກປະມານ 6 ລົງເຫຼືອ 3 GJ/ໂຕນ</td>\n<td>ຕ່ຳກວ່າຄວາມຮ້ອນທາງທິດສະດີ 1,75 GJ/ໂຕນ ບໍ່ໄດ້</td>\n</tr>\n<tr>\n<td>ປ່ຽນເຊື້ອໄຟ (ອາຍແກັສທຳມະຊາດ; ຊີວະມວນ ແລະ ສິ່ງເສດເຫຼືອ, ຫົວຂໍ້ 7.4)</td>\n<td>ສ່ວນເຊື້ອໄຟ</td>\n<td>ສຳປະສິດການປ່ອຍຕ່ຳກວ່າຖ່ານຫີນ</td>\n<td>ແຫຼ່ງສະໜອງ, ລາຄາ, chloride ໃນສິ່ງເສດເຫຼືອ</td>\n</tr>\n<tr>\n<td>ໃຊ້ວັດຖຸດິບທີ່ເສຍ CO<sub>2</sub> ໄປແລ້ວ (ຂີ້ແຮ່ເຕົາຫຼອມເຫຼັກ, ຂີ້ເຖົ່າ) ແທນຫີນປູນສ່ວນໜຶ່ງ</td>\n<td>ສ່ວນວັດຖຸດິບ</td>\n<td>ຂີ້ແຮ່ເຕົາຫຼອມເຫຼັກ (xỉ lò cao) ມີ CaO ປະມານ 40% ທີ່ບໍ່ຢູ່ໃນຮູບ carbonate [6, tr.93]</td>\n<td>ມີສະເພາະຢູ່ໃກ້ໂຮງງານຫຼອມເຫຼັກ</td>\n</tr>\n<tr>\n<td>ຫຼຸດ CaO ຂອງ clinker (LSF ຕ່ຳລົງ, clinker ມີ belite ຫຼາຍ)</td>\n<td>ທັງສອງສ່ວນ</td>\n<td>C2S ຕ້ອງການ CaO ໜ້ອຍກວ່າ C3S (ບົດຝຶກຫັດ 1, ບົດທີ 1)</td>\n<td>Belite ເກີດປະຕິກິລິຍາຊ້າ, ຄວາມທົນແຮງໄລຍະຕົ້ນຕ່ຳ</td>\n</tr>\n<tr>\n<td>ຫຼຸດອັດຕາສ່ວນ clinker ໃນຊີມັງ (ສານເພີ່ມແຮ່ທາດ: ຂີ້ແຮ່, ຂີ້ເຖົ່າລອຍ, ດິນໜຽວເຜົາ, ຫີນປູນ)</td>\n<td>ທັງສອງສ່ວນ</td>\n<td>ຊີມັງແຕ່ລະໂຕນມີ clinker ໜ້ອຍລົງ</td>\n<td>ຮຽນໃນບົດທີ 3</td>\n</tr>\n<tr>\n<td>ດັກເກັບ CO<sub>2</sub> ຈາກອາຍແກັສຂອງເຕົາ</td>\n<td>ທັງສອງສ່ວນ</td>\n<td>ແຍກ CO<sub>2</sub> ອອກຈາກອາຍເສຍ ແລ້ວເກັບຮັກສາ ຫຼື ນຳໃຊ້</td>\n<td>ແພງ, ໃຊ້ພະລັງງານເພີ່ມອີກຫຼາຍ [6, tr.344]</td>\n</tr>\n</tbody>\n</table></div>\n<p>ແນວທາງທີ່ໄດ້ຜົນໄວ ແລະ ຖືກທີ່ສຸດໃນປັດຈຸບັນ ແມ່ນຫຼຸດອັດຕາສ່ວນ clinker ໃນຊີມັງ. ແມ່ນແຕ່ຊີມັງ Portland ທຳມະດາ (CEM I) ກໍມີຢິບຊຳປະມານ 5% ແລະ ສານເພີ່ມອື່ນເຖິງ 5% ຢູ່ແລ້ວ, ມັກແມ່ນຫີນປູນບົດ [6, tr.343].</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "7",
+   "ten": "ຝຸ່ນ, NOx, SO<sub>2</sub> ແລະ ການກຳຈັດສິ່ງເສດເຫຼືອຮ່ວມ",
+   "muc": [
+    {
+     "ma": "7.1",
+     "ten": "ຝຸ່ນ",
+     "loai": "li-thuyet",
+     "html": "<p>ໂຮງງານຊີມັງຈັດການຜົງລະອຽດໃນປະລິມານຫຼວງຫຼາຍ, ດັ່ງນັ້ນຝຸ່ນຈຶ່ງເກີດໃນທຸກຂັ້ນຕອນ: ທຸບ, ບົດ, ຂົນສົ່ງ, ເຕົາ, ເຮັດໃຫ້ເຢັນ, ບັນຈຸເປົາ. ແຫຼ່ງທີ່ລວມຕົວແມ່ນປ່ອງຄວັນຂອງເຕົາ, ຂອງເຄື່ອງເຮັດໃຫ້ເຢັນ ແລະ ຂອງເຄື່ອງບົດຖ່ານຫີນ; ແຕ່ລະປ່ອງຄວັນມີເຄື່ອງກອງຝຸ່ນສະເພາະ [6, Hình 2.1, tr.35]. ເຄື່ອງດັກຝຸ່ນຫຼັກມີສອງປະເພດ ຄື <strong>ເຄື່ອງດັກຝຸ່ນໄຟຟ້າສະຖິດ (lọc bụi tĩnh điện)</strong> (ເມັດຝຸ່ນຖືກເຮັດໃຫ້ມີປະຈຸໄຟຟ້າ ແລ້ວຖືກດູດໄປຫາແຜ່ນຂົ້ວໄຟຟ້າ) ແລະ <strong>ເຄື່ອງກອງຝຸ່ນແບບຖົງຜ້າ (lọc bụi túi vải)</strong> (ອາຍແກັສຜ່ານຜ້າກອງ). ການປ່ຽນມາໃຊ້ເຄື່ອງກອງແບບຖົງສຳລັບອາຍເສຍຫຼັກຂອງເຕົາ ໄດ້ຫຼຸດການປ່ອຍຝຸ່ນລົງຮອດລະດັບທີ່ມີຜົນກະທົບຕໍ່ສິ່ງແວດລ້ອມໜ້ອຍຫຼາຍ [6, tr.43].</p>\n<p>ຝຸ່ນທີ່ດັກໄດ້ບໍ່ແມ່ນສິ່ງເສດເຫຼືອ: ມັນກໍຄືຜົງວັດຖຸດິບ ຫຼື ຊີມັງນັ້ນເອງ, ດັ່ງນັ້ນຈຶ່ງຖືກສົ່ງກັບເຂົ້າສາຍການຜະລິດ. ຍົກເວັ້ນຝຸ່ນທີ່ມີ chloride ແລະ ດ່າງຫຼາຍ ເຊິ່ງເອົາອອກຈາກທໍ່ດຶງອາຍແກັສຢູ່ຕົ້ນເຕົາ (ຫົວຂໍ້ 7.3).</p>\n"
+    },
+    {
+     "ma": "7.2",
+     "ten": "NOx",
+     "loai": "li-thuyet",
+     "html": "<p>NOx ແມ່ນຊື່ລວມຂອງອອກໄຊຕ່າງໆຂອງ nitrogen, ສ່ວນໃຫຍ່ແມ່ນ NO. ພວກມັນເກີດເມື່ອ N<sub>2</sub> ຂອງອາກາດ ແລະ nitrogen ໃນເຊື້ອໄຟຖືກອົກຊີໄດ ຢູ່ອຸນຫະພູມສູງຫຼາຍຂອງແປວໄຟຈາກຫົວເຜົາຫຼັກ [6, tr.43]:</p>\n<p>N<sub>2</sub> + O<sub>2</sub> → 2NO</p>\n<p>ປະຕິກິລິຍານີ້ດູດຄວາມຮ້ອນ ແລະ ເກີດຫຼາຍພໍສົມຄວນສະເພາະຢູ່ອຸນຫະພູມຂອງແປວໄຟ. ເຕົາຊີມັງຈຳເປັນຕ້ອງມີແປວໄຟທີ່ຮ້ອນຫຼາຍ (ອຸນຫະພູມເຜົາໄໝ້ແບບ adiabatic ຂອງຖ່ານຫີນສູງກວ່າ 2000 °C [6, tr.40]) ເພື່ອຖ່າຍເທຄວາມຮ້ອນດ້ວຍການແຜ່ລັງສີໃຫ້ clinker, ດັ່ງນັ້ນ NOx ຈຶ່ງເປັນ &quot;ລາຄາ&quot; ທີ່ຫຼີກເວັ້ນໄດ້ຍາກຂອງການສ້າງ C3S. ໃນບັນຍາກາດ, NO ຖືກອົກຊີໄດເປັນ NO<sub>2</sub> ແລ້ວເປັນ nitric acid, ເຊິ່ງມີສ່ວນເຮັດໃຫ້ເກີດຝົນອາຊິດ.</p>\n<p>ວິທີທີ່ໃຊ້ທົ່ວໄປແມ່ນ <strong>ການຣີດິວສ໌ແບບເລືອກເຟັ້ນໂດຍບໍ່ໃຊ້ຕົວເລັ່ງປະຕິກິລິຍາ (khử chọn lọc không xúc tác)</strong>: ສີດ ammonia ເຂົ້າ calciner [6, tr.43], ບ່ອນທີ່ອຸນຫະພູມເໝາະສົມໃຫ້ NH₃ ຣີດິວສ໌ NO ເປັນ nitrogen:</p>\n<p>4NO + 4NH₃ + O<sub>2</sub> → 4N<sub>2</sub> + 6H<sub>2</sub>O</p>\n"
+    },
+    {
+     "ma": "7.3",
+     "ten": "SO<sub>2</sub> ແລະ ວົງຈອນໝູນວຽນໃນເຕົາ",
+     "loai": "li-thuyet",
+     "html": "<p>Sulfur ເຂົ້າເຕົາຈາກສອງແຫຼ່ງ, ແລະ ຊະຕາກຳຂອງພວກມັນຕ່າງກັນໝົດ.</p>\n<p><strong>Sulfur ໃນເຊື້ອໄຟ</strong> ໄໝ້ເປັນ SO<sub>2</sub> ໃນເຕົາໝຸນ ແລະ calciner, ບ່ອນທີ່ມີ CaO ຫາກໍເກີດໃໝ່ຫຼາຍ ຢູ່ 800–900 °C ພໍດີ. CaO ດູດກືນ SO<sub>2</sub> ໄດ້ດີຫຼາຍ [6, tr.44]:</p>\n<p>CaO + SO<sub>2</sub> + ½O<sub>2</sub> → CaSO<sub>4</sub></p>\n<p>Sulfate ທີ່ເກີດຂຶ້ນໄປກັບວັດສະດຸ ແລະ ອອກຈາກເຕົາໃນ clinker (ສ່ວນໃຫຍ່ໃນຮູບ sulfate ຂອງດ່າງ). ເວົ້າອີກຢ່າງໜຶ່ງ, ເຕົາຊີມັງ &quot;ລ້າງ&quot; ອາຍແກັສຂອງຕົນເອງດ້ວຍປູນຂາວ.</p>\n<p><strong>Sulfur ໃນຮູບ pyrite ໃນວັດຖຸດິບ</strong> ແມ່ນຕ່າງອອກໄປ. Pyrite ຖືກອົກຊີໄດຢູ່ຊັ້ນເທິງໆຂອງຫໍແລກປ່ຽນຄວາມຮ້ອນເລີຍ:</p>\n<p>4FeS<sub>2</sub> + 11O<sub>2</sub> → 2Fe<sub>2</sub>O<sub>3</sub> + 8SO<sub>2</sub></p>\n<p>ຢູ່ບ່ອນນັ້ນອຸນຫະພູມຍັງຕ່ຳ, ຍັງບໍ່ມີ CaO ອິດສະຫຼະ, ດັ່ງນັ້ນ SO<sub>2</sub> ໄປກັບອາຍແກັສອອກທາງປ່ອງຄວັນໂດຍກົງ [6, tr.43]. ສະນັ້ນ ການປ່ອຍ SO<sub>2</sub> ຂອງໂຮງງານຊີມັງຈຶ່ງຂຶ້ນກັບປະລິມານ pyrite ໃນຫີນປູນ ແລະ ດິນໜຽວເປັນຫຼັກ, ຂຶ້ນກັບ sulfur ຂອງຖ່ານຫີນໜ້ອຍ. ຖ້າເກີນຂີດຈຳກັດ, ໂຮງງານຕ້ອງຕິດຕັ້ງຫໍລ້າງອາຍແກັສ ເຊິ່ງມີຄ່າໃຊ້ຈ່າຍສູງຫຼາຍ.</p>\n<p><strong>ວົງຈອນໝູນວຽນ (vòng tuần hoàn).</strong> ໃນເຂດເຜົາ, CaSO<sub>4</sub> ສ່ວນໜຶ່ງແຍກສະຫຼາຍກັບຄືນເປັນ SO<sub>2</sub>, ແລະ chloride ຂອງດ່າງ (KCl) ລະເຫີຍເກືອບໝົດ. ສານເຫຼົ່ານີ້ໄປກັບອາຍແກັສກັບຄືນຫາເຂດເຢັນ, ກັ່ນຕົວເທິງຜົງວັດຖຸດິບຢູ່ calciner ແລະ ຫໍ, ແລ້ວກໍໄປກັບຜົງວັດຖຸດິບເຂົ້າເຕົາອີກ. ພວກມັນສະສົມຂຶ້ນເລື້ອຍໆໃນລະບົບ, ເຮັດໃຫ້ຜົງວັດຖຸດິບຮ້ອນໜຽວຕິດ ແລະ ເກາະຝາ cyclone, ອາດເຮັດໃຫ້ອຸດຕັນ [6, tr.44–47]. ເມື່ອປະລິມານ chloride ທີ່ເຂົ້າມາຫຼາຍເກີນໄປ (ຂີດຈຳກັດ chloride ໃນຊີມັງທົ່ວໄປແມ່ນ 0,1%), ໂຮງງານຕ້ອງດຶງອາຍແກັສສ່ວນໜຶ່ງອອກຢູ່ຕົ້ນເຕົາ, ເຮັດໃຫ້ເຢັນໄວເພື່ອໃຫ້ KCl ກັ່ນຕົວເທິງຝຸ່ນ ແລ້ວກຳຈັດຝຸ່ນນີ້ອອກຈາກລະບົບ [6, tr.47].</p>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ໂຮງງານ P ເຜົາຖ່ານຫີນທີ່ມີ sulfur 3% ແຕ່ວັດຖຸດິບບໍ່ມີ pyrite. ໂຮງງານ Q ເຜົາຖ່ານຫີນທີ່ມີ sulfur ໜ້ອຍ ແຕ່ຫີນປູນມີ pyrite. ປ່ອງຄວັນຂອງໂຮງງານໃດມີແນວໂນ້ມປ່ອຍ SO<sub>2</sub> ຫຼາຍກວ່າ?</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>ໂຮງງານ Q. SO<sub>2</sub> ຈາກຖ່ານຫີນເກີດໃນເຕົາ ແລະ calciner, ບ່ອນທີ່ CaO ຮ້ອນດູດກືນເກືອບໝົດກາຍເປັນ CaSO<sub>4</sub>. SO<sub>2</sub> ຈາກ pyrite ເກີດຢູ່ຊັ້ນເທິງໆຂອງຫໍ, ບ່ອນທີ່ຍັງບໍ່ມີ CaO ອິດສະຫຼະ ແລະ ອຸນຫະພູມຕ່ຳ, ດັ່ງນັ້ນສ່ວນໃຫຍ່ຈຶ່ງອອກໄປຂ້າງນອກ.</p>\n</details></section>\n"
+    },
+    {
+     "ma": "7.4",
+     "ten": "ການກຳຈັດສິ່ງເສດເຫຼືອຮ່ວມ",
+     "loai": "li-thuyet",
+     "html": "<p><strong>ການກຳຈັດຮ່ວມ (đồng xử lí)</strong> ແມ່ນການໃຊ້ສິ່ງເສດເຫຼືອເປັນເຊື້ອໄຟ ຫຼື ວັດຖຸດິບທົດແທນໃນເຕົາຊີມັງ: ທັງຜະລິດ clinker, ທັງທຳລາຍສິ່ງເສດເຫຼືອ. ຊະນິດທີ່ໃຊ້ທົ່ວໄປ: ຢາງລົດ, ນ້ຳມັນ ແລະ ຕົວທຳລະລາຍທີ່ໃຊ້ແລ້ວ, ພລາສຕິກ ແລະ ເຈ້ຍທີ່ນຳກັບມາໃຊ້ໃໝ່ບໍ່ໄດ້, ຂີ້ຕົມເສດເຫຼືອແຫ້ງ, ຂີ້ເຫຍື້ອຄົວເຮືອນທີ່ຄັດແຍກແລ້ວ, ແກບ ແລະ ເສດໄມ້, ຜົງກະດູກປົນຊີ້ນ [6, tr.40, 342].</p>\n<p>ເຕົາຊີມັງເໝາະກັບວຽກນີ້ ຍ້ອນສີ່ເຫດຜົນທາງເຄມີ:</p>\n<ol>\n<li><strong>ອຸນຫະພູມສູງ.</strong> ແປວໄຟ ແລະ ເຂດເຜົາຮ້ອນກວ່າເຕົາເຜົາຂີ້ເຫຍື້ອທົ່ວໄປຫຼາຍ, ດັ່ງນັ້ນສານອິນຊີ, ລວມທັງທາດປະສົມທີ່ທົນທານຄື dioxin, ຖືກແຍກສະຫຼາຍຢ່າງສົມບູນ [6, tr.344].</li>\n<li><strong>ສະພາບແວດລ້ອມເປັນດ່າງ.</strong> ກະແສອາຍແກັສສຳຜັດກັບ CaO ປະລິມານຫຼາຍຢູ່ສະເໝີ, ເຊິ່ງດູດກືນອາຍແກັສອາຊິດ (SO<sub>2</sub>, HCl) ທີ່ເກີດຂຶ້ນເວລາເຜົາ.</li>\n<li><strong>ບໍ່ເຫຼືອຂີ້ເຖົ່າ.</strong> ຂີ້ເຖົ່າຂອງເຊື້ອໄຟເຂົ້າໄປລວມໃນ clinker [6, tr.342]. ຕົວຢ່າງ ຢາງລົດມີເສັ້ນລວດເຫຼັກ: ສ່ວນເຫຼັກກາຍເປັນ Fe<sub>2</sub>O<sub>3</sub> ຂອງ clinker, ແທນແຮ່ເຫຼັກໄດ້ສ່ວນໜຶ່ງ [6, tr.343].</li>\n<li><strong>ແທນເຊື້ອໄຟຟອດຊິລ.</strong> ສິ່ງເສດເຫຼືອອິນຊີຖ້າຝັງກົບໄວ້ ທ້າຍທີ່ສຸດກໍແຍກສະຫຼາຍເປັນ CO<sub>2</sub> ແລະ CH₄. ເຜົາມັນໃນເຕົາແທນຖ່ານຫີນ ກໍເຮັດໃຫ້ການປ່ອຍທັງໝົດຫຼຸດລົງ [6, tr.40, 343].</li>\n</ol>\n<p>ຄ່າຄວາມຮ້ອນຂອງເຊື້ອໄຟທົດແທນບາງຊະນິດ [6, Bảng 8.3]:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ເຊື້ອໄຟ</th>\n<th>ຄ່າຄວາມຮ້ອນ (MJ/kg)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ຖ່ານຫີນ bitum ຂີ້ເຖົ່າໜ້ອຍ (ເພື່ອປຽບທຽບ)</td>\n<td>27</td>\n</tr>\n<tr>\n<td>ຢາງລົດເກົ່າ</td>\n<td>28–32</td>\n</tr>\n<tr>\n<td>ນ້ຳມັນໃຊ້ແລ້ວ</td>\n<td>30–40</td>\n</tr>\n<tr>\n<td>ເສດພລາສຕິກ</td>\n<td>18–22</td>\n</tr>\n<tr>\n<td>ໄມ້ແຫ້ງ, ແກບ (ນ້ຳ 10%)</td>\n<td>16</td>\n</tr>\n<tr>\n<td>ຂີ້ຕົມເສດເຫຼືອອົບແຫ້ງ (ນ້ຳ 10%)</td>\n<td>10</td>\n</tr>\n<tr>\n<td>ຂີ້ເຫຍື້ອຄົວເຮືອນບໍ່ຄັດແຍກ (ນ້ຳ 30%)</td>\n<td>8,5</td>\n</tr>\n</tbody>\n</table></div>\n<p>ຂໍ້ຈຳກັດຂອງການກຳຈັດຮ່ວມກໍເປັນຂໍ້ຈຳກັດທາງເຄມີຄືກັນ:</p>\n<ul>\n<li>ເຊື້ອໄຟທີ່ມີຄ່າຄວາມຮ້ອນຕ່ຳ, ຊຸ່ມ, ເມັດໃຫຍ່ ຈະໄໝ້ຊ້າ ແລະ ໃຫ້ແປວໄຟທີ່ເຢັນກວ່າ, ດັ່ງນັ້ນຈຶ່ງໃຊ້ຢູ່ຫົວເຜົາຫຼັກໄດ້ຍາກ; ພວກມັນສ່ວນໃຫຍ່ຖືກເຜົາຢູ່ calciner [6, tr.41].</li>\n<li><strong>Chloride</strong> (ຈາກພລາສຕິກ PVC) ເຮັດໃຫ້ວົງຈອນໝູນວຽນໃນຫົວຂໍ້ 7.3 ແຮງຂຶ້ນ ແລະ ຖືກຈຳກັດໃນຊີມັງ.</li>\n<li><strong>ໂລຫະໜັກທີ່ລະເຫີຍງ່າຍ</strong> (Hg, Cd, Tl) ບໍ່ຖືກກັກໄວ້ໃນ clinker ແຕ່ໄປກັບອາຍແກັສອອກຂ້າງນອກ, ດັ່ງນັ້ນສິ່ງເສດເຫຼືອທີ່ມີໂລຫະເຫຼົ່ານີ້ຕ້ອງຖືກຄັດອອກຕັ້ງແຕ່ຕົ້ນ [6, tr.43].</li>\n<li>ບາງທາດມີຜົນຕໍ່ຄຸນນະພາບ clinker ຖ້າມີຫຼາຍເກີນໄປ, ຕົວຢ່າງ phosphate ຈາກຜົງກະດູກປົນຊີ້ນຕ້ອງຮັກສາໃຫ້ຕ່ຳກວ່າປະມານ 2% ໃນ clinker [6, tr.43].</li>\n</ul>\n<p>ຕາມ [6, tr.343], ເຊື້ອໄຟຈາກສິ່ງເສດເຫຼືອກວມປະມານ 7% ແລະ ຊີວະມວນປະມານ 3% ຂອງພະລັງງານຄວາມຮ້ອນໃນອຸດສາຫະກຳຊີມັງທົ່ວໂລກ; ໃນບາງປະເທດເອີຣົບ ອັດຕາການທົດແທນສະເລ່ຍສູງເຖິງ 50%.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "p9",
+   "ten": "ສະຫຼຸບຫຍໍ້",
+   "muc": [
+    {
+     "ma": "p9",
+     "ten": null,
+     "loai": "tom-tat",
+     "html": "<ul>\n<li>ສ່ວນປະສົມວັດຖຸດິບປະກອບດ້ວຍ <strong>ຫີນປູນ</strong> (ໃຫ້ CaO), <strong>ດິນໜຽວ</strong> (ໃຫ້ SiO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub>, Fe<sub>2</sub>O<sub>3</sub>) ແລະ <strong>ສານເພີ່ມສຳລັບປັບ</strong>: ແຮ່ເຫຼັກຫຼຸດ p, ຊາຍເພີ່ມ n, bauxite ເພີ່ມ p. k ອົງປະກອບ ຄວບຄຸມໄດ້ k – 1 ສຳປະສິດ.</li>\n<li><strong>LSF, KH, n, p ບໍ່ປ່ຽນເມື່ອເຜົາ</strong>; ມວນທີ່ເສຍໄປເມື່ອເຜົາ ໃຊ້ພຽງເພື່ອປ່ຽນເປັນ % ອອກໄຊຂອງ clinker ແລະ ປະລິມານສ່ວນປະສົມວັດຖຸດິບສຳລັບ clinker 1 ໂຕນ (ປະມານ 1,55 ໂຕນ).</li>\n<li><strong>ການຄິດໄລ່ສ່ວນປະສົມແມ່ນການດຸ່ນດ່ຽງປູນຂາວ</strong>: ປູນຂາວເກີນ = C – LSF ເປົ້າໝາຍ × (2,8S + 1,18A + 0,65F). ສ່ວນເກີນຂອງຫີນປູນຕ້ອງເທົ່າກັບສ່ວນຂາດຂອງອົງປະກອບທີ່ເຫຼືອ. ໂຈດສາມອົງປະກອບປ່ຽນເປັນໂຈດສອງອົງປະກອບ ໂດຍປັບໂມດູນກ່ອນ.</li>\n<li>ຫີນປູນທີ່ບໍລິສຸດໜ້ອຍລົງ ຕ້ອງ <strong>ຫຼຸດດິນໜຽວ</strong>. LSF ໄວຕໍ່ອັດຕາສ່ວນປະສົມຫຼາຍ, ດັ່ງນັ້ນຕ້ອງເຮັດໃຫ້ວັດຖຸດິບສະເໝີກັນ ແລະ ວິເຄາະຢ່າງຕໍ່ເນື່ອງ. <strong>ຂີ້ເຖົ່າຖ່ານຫີນ</strong> ເຮັດໃຫ້ LSF ຂອງ clinker ຕ່ຳກວ່າ LSF ຂອງສ່ວນປະສົມວັດຖຸດິບ.</li>\n<li>ລະບົບເຕົາ: ຫໍແລກປ່ຽນຄວາມຮ້ອນ (ອົບແຫ້ງ, ໄລ່ນ້ຳອອກ), <strong>calciner</strong> (800–900 °C, ແຍກສະຫຼາຍ CaCO<sub>3</sub> 95–97%), <strong>ເຕົາໝຸນ</strong> (ສ້າງ C2S, C3A, C4AF ແລ້ວ C3S ຢູ່ 1350–1450 °C), <strong>ເຮັດໃຫ້ເຢັນໄວ</strong> ລົງຕ່ຳກວ່າ 1200 °C ແລະ ເກັບຄວາມຮ້ອນກັບຄືນ.</li>\n<li><strong>ຢິບຊຳ</strong> ປັບເວລາກໍ່ຕົວ; SO<sub>3</sub> ຂອງຊີມັງຖືກຈຳກັດ (3–4% ແລ້ວແຕ່ມາດຕະຖານ) ເພາະຖ້າເກີນຈະເຮັດໃຫ້ຂະຫຍາຍຕົວ. ບົດຮ້ອນເກີນໄປຈະເກີດ hemihydrate, ເຮັດໃຫ້ກໍ່ຕົວປອມ.</li>\n<li>Clinker 1 ໂຕນ ປ່ອຍປະມານ <strong>0,8 ໂຕນ CO<sub>2</sub></strong>, ເກືອບສອງສ່ວນສາມມາຈາກການແຍກສະຫຼາຍ CaCO<sub>3</sub>. ຝຸ່ນຖືກດັກດ້ວຍເຄື່ອງກອງແບບຖົງ; NOx ເກີດຈາກແປວໄຟທີ່ຮ້ອນ, ຣີດິວສ໌ດ້ວຍ NH₃; SO<sub>2</sub> ສ່ວນໃຫຍ່ມາຈາກ pyrite ໃນວັດຖຸດິບ. ເຕົາຊີມັງກຳຈັດສິ່ງເສດເຫຼືອຮ່ວມໄດ້ ຍ້ອນອຸນຫະພູມສູງ, ສະພາບແວດລ້ອມເປັນດ່າງ ແລະ ຂີ້ເຖົ່າເຂົ້າໄປລວມໃນ clinker.</li>\n</ul>\n"
+    }
+   ]
+  },
+  {
+   "so": "8",
+   "ten": "ຕົວຢ່າງປະກອບ",
+   "muc": [
+    {
+     "ma": "8",
+     "ten": null,
+     "loai": "vi-du",
+     "html": "<p>ຕົວຢ່າງຕ່າງໆໃຊ້ຕາຕະລາງວັດຖຸດິບໃນຫົວຂໍ້ 1.4 (ຂໍ້ມູນສົມມຸດ).</p>\n"
+    },
+    {
+     "ma": "8.1",
+     "ten": "ຕົວຢ່າງ 1 – ສ່ວນປະສົມວັດຖຸດິບແບບສອງອົງປະກອບຕາມ KH",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> ຄິດໄລ່ອັດຕາສ່ວນຫີນປູນ A ແລະ ດິນໜຽວ ເພື່ອໃຫ້ clinker ມີ KH = 0,90 (ຖືວ່າ CaO ອິດສະຫຼະ ແລະ SO<sub>3</sub> ເທົ່າກັບ 0). LSF ຂອງສ່ວນປະສົມນີ້ເທົ່າກັບເທົ່າໃດ?</p>\n<p><strong>ວິທີແກ້.</strong> ສຳລັບ KH, ປະລິມານ CaO ທີ່ວັດຖຸດິບໜຶ່ງຕ້ອງການແມ່ນ KH × 2,8S + 1,65A + 0,35F (ໄດ້ມາຈາກສູດ KH ຂອງບົດທີ 1). ວິທີດຸ່ນດ່ຽງປູນຂາວຍັງຄືເກົ່າ.</p>\n<ol>\n<li>ຫີນປູນ A: ປູນຂາວທີ່ຕ້ອງການ = 0,90 × 2,8 × 3,0 + 1,65 × 0,8 + 0,35 × 0,4 = 7,56 + 1,32 + 0,14 = 9,02. ປູນຂາວເກີນ = 52,5 – 9,02 = 43,48 kg CaO ຕໍ່ 100 kg.</li>\n<li>ດິນໜຽວ: ປູນຂາວທີ່ຕ້ອງການ = 0,90 × 2,8 × 62,0 + 1,65 × 17,0 + 0,35 × 7,0 = 156,24 + 28,05 + 2,45 = 186,74. ປູນຂາວຂາດ = 186,74 – 1,5 = 185,24 kg CaO ຕໍ່ 100 kg.</li>\n<li>CaO ເກີນທຸກໆ 43,48 kg ກົງກັບຫີນປູນ A 100 kg, ສະນັ້ນເພື່ອຊົດເຊີຍ 185,24 kg ຕ້ອງໃຊ້ຫີນປູນ A 185,24 : 43,48 × 100 = 426,0 kg.</li>\n<li>ດິນໜຽວກວມ 100 : 526,0 × 100 = 19,0%; ຫີນປູນ A ກວມ 81,0%.</li>\n<li>ກວດຄືນ: CaO = 0,810 × 52,5 + 0,190 × 1,5 = 42,81; SiO<sub>2</sub> = 0,810 × 3,0 + 0,190 × 62,0 = 14,21; Al<sub>2</sub>O<sub>3</sub> = 3,88; Fe<sub>2</sub>O<sub>3</sub> = 1,65. ໄດ້ KH = (42,81 – 1,65 × 3,88 – 0,35 × 1,65) : (2,8 × 14,21) = 35,83 : 39,79 = 0,900.</li>\n<li>LSF = 42,81 : (2,8 × 14,21 + 1,18 × 3,88 + 0,65 × 1,65) = 42,81 : 45,44 = 0,942.</li>\n</ol>\n<p>ຂໍ້ສັງເກດ: ດ້ວຍຊຸດວັດຖຸດິບດຽວກັນ, KH = 0,90 ກົງກັບ LSF = 0,942. ອັດຕາສ່ວນດິນໜຽວ (19,0%) ໃກ້ຄຽງກັບຜົນໃນຫົວຂໍ້ 3.2 (18,8% ສຳລັບ LSF 0,95); ດິນໜຽວຕ່າງກັນ 0,2% ກໍພຽງພໍເຮັດໃຫ້ LSF ຕ່າງກັນເກືອບ 0,01.</p>\n"
+    },
+    {
+     "ma": "8.2",
+     "ten": "ຕົວຢ່າງ 2 – ສ່ວນປະສົມວັດຖຸດິບແບບສາມອົງປະກອບກັບຊາຍ",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> ໂຮງງານໃຊ້ຫີນປູນ B, ດິນໜຽວ ແລະ ຊາຍ. ຄິດໄລ່ອັດຕາສ່ວນສາມອົງປະກອບ ເພື່ອໃຫ້ສ່ວນປະສົມວັດຖຸດິບມີ LSF = 0,95 ແລະ n = 2,90.</p>\n<p><strong>ວິທີແກ້.</strong> ປັບ n ກ່ອນ ດ້ວຍປະລິມານ silicon ເກີນ = S – 2,90 × (A + F), ແລ້ວດຸ່ນດ່ຽງປູນຂາວ.</p>\n<ol>\n<li>Silicon ເກີນ (ຕໍ່ 100 kg): ຫີນປູນ B: 6,5 – 2,90 × (1,6 + 0,7) = 6,5 – 6,67 = –0,17 (ຂາດ 0,17 kg). ດິນໜຽວ: 62,0 – 2,90 × 24,0 = –7,60 (ຂາດ 7,60 kg). ຊາຍ: 92,0 – 2,90 × 4,5 = 78,95 (ເກີນ 78,95 kg).</li>\n<li>Silicon ເກີນທຸກໆ 78,95 kg ກົງກັບຊາຍ 100 kg, ສະນັ້ນຫີນປູນ B 100 kg ຕ້ອງໃຊ້ຊາຍ 0,17 : 78,95 × 100 = 0,215 kg; ດິນໜຽວ 100 kg ຕ້ອງໃຊ້ຊາຍ 7,60 : 78,95 × 100 = 9,626 kg.</li>\n<li>ດຸ່ນດ່ຽງປູນຂາວຢູ່ LSF 0,95 (ຕາຕະລາງໃນຫົວຂໍ້ 3.1): ຊາຍ 1 kg ຂາດ CaO 2,4851 kg.\n<ul>\n<li>&quot;ຫີນປູນ B ທີ່ປັບແລ້ວ&quot;: ເກີນ 29,98 – 0,215 × 2,4851 = 29,98 – 0,53 = 29,45 kg CaO.</li>\n<li>&quot;ດິນໜຽວທີ່ປັບແລ້ວ&quot;: ຂາດ 186,80 + 9,626 × 2,4851 = 186,80 + 23,92 = 210,72 kg CaO.</li>\n</ul>\n</li>\n<li>CaO ເກີນທຸກໆ 29,45 kg ກົງກັບຫີນປູນ B 100 kg, ສະນັ້ນຕ້ອງໃຊ້ຫີນປູນ B 210,72 : 29,45 × 100 = 715,5 kg, ພ້ອມກັບຊາຍ 715,5 × 0,215 : 100 = 1,54 kg.</li>\n<li>ລວມ: 100 + 715,5 + 9,63 + 1,54 = 826,7 kg. ຫີນປູນ B 86,55%; ດິນໜຽວ 12,10%; ຊາຍ 1,35%.</li>\n<li>ກວດຄືນ: ສ່ວນປະສົມວັດຖຸດິບມີ CaO 43,03%; SiO<sub>2</sub> 14,37%; Al<sub>2</sub>O<sub>3</sub> 3,48%; Fe<sub>2</sub>O<sub>3</sub> 1,47%. LSF = 43,03 : (40,24 + 4,11 + 0,96) = 43,03 : 45,31 = 0,950; n = 14,37 : 4,95 = 2,90.</li>\n</ol>\n<p>ຂໍ້ສັງເກດ: ເມື່ອທຽບກັບສ່ວນປະສົມສອງອົງປະກອບ ຫີນປູນ B – ດິນໜຽວ ໃນຫົວຂໍ້ 3.3 (ດິນໜຽວ 13,8%), ການເພີ່ມຊາຍ 1,35% ເຮັດໃຫ້ຕ້ອງຫຼຸດດິນໜຽວລົງເຫຼືອ 12,1%, ເພາະຊາຍຂາດປູນຂາວຫຼາຍກວ່າດິນໜຽວອີກ.</p>\n"
+    },
+    {
+     "ma": "8.3",
+     "ten": "ຕົວຢ່າງ 3 – ຂີ້ເຖົ່າຖ່ານຫີນເຮັດໃຫ້ LSF ຫຼຸດລົງ",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> ເຕົາໃຊ້ຄວາມຮ້ອນ 3,1 GJ ຕໍ່ clinker 1 ໂຕນ, ເຜົາຖ່ານຫີນທີ່ມີຄ່າຄວາມຮ້ອນ 27 MJ/kg ແລະ ຂີ້ເຖົ່າ 12% (ສົມມຸດ). ຂີ້ເຖົ່າມີ SiO<sub>2</sub> 50%; Al<sub>2</sub>O<sub>3</sub> 27%; Fe<sub>2</sub>O<sub>3</sub> 8%; CaO 3% (ສົມມຸດ) ແລະ ເຂົ້າໄປໃນ clinker ທັງໝົດ. ສ່ວນປະສົມວັດຖຸດິບແມ່ນສ່ວນປະສົມສາມອົງປະກອບໃນຫົວຂໍ້ 3.4, ຫຼັງຈາກເຜົາມີ CaO 65,83%; SiO<sub>2</sub> 21,41%; Al<sub>2</sub>O<sub>3</sub> 5,89%; Fe<sub>2</sub>O<sub>3</sub> 3,68%. ຄິດໄລ່ LSF ແລະ C3S ຂອງ clinker ຕົວຈິງ.</p>\n<p><strong>ວິທີແກ້.</strong></p>\n<ol>\n<li>ປະລິມານຖ່ານຫີນ: ທຸກໆ 27 MJ ຕ້ອງໃຊ້ຖ່ານຫີນ 1 kg, ສະນັ້ນ 3100 MJ ຕ້ອງໃຊ້ຖ່ານຫີນ 3100 : 27 = 114,8 kg ຕໍ່ clinker 1 ໂຕນ.</li>\n<li>ປະລິມານຂີ້ເຖົ່າ: ຖ່ານຫີນທຸກໆ 100 kg ມີຂີ້ເຖົ່າ 12 kg, ສະນັ້ນຖ່ານຫີນ 114,8 kg ມີຂີ້ເຖົ່າ 114,8 × 12 : 100 = 13,8 kg.</li>\n<li>ໃນ clinker 1000 kg ມີຂີ້ເຖົ່າ 13,8 kg ແລະ 1000 – 13,8 = 986,2 kg ຈາກສ່ວນປະສົມວັດຖຸດິບທີ່ເຜົາແລ້ວ.\n<ul>\n<li>CaO = (986,2 × 65,83 + 13,8 × 3) : 1000 = 64,92 + 0,04 = 64,96%.</li>\n<li>SiO<sub>2</sub> = (986,2 × 21,41 + 13,8 × 50) : 1000 = 21,11 + 0,69 = 21,80%.</li>\n<li>Al<sub>2</sub>O<sub>3</sub> = (986,2 × 5,89 + 13,8 × 27) : 1000 = 5,81 + 0,37 = 6,18%.</li>\n<li>Fe<sub>2</sub>O<sub>3</sub> = (986,2 × 3,68 + 13,8 × 8) : 1000 = 3,63 + 0,11 = 3,74%.</li>\n</ul>\n</li>\n<li>LSF = 64,96 : (2,8 × 21,80 + 1,18 × 6,18 + 0,65 × 3,74) = 64,96 : 70,76 = 0,918.</li>\n<li>C3S = 4,071 × 64,96 – 7,600 × 21,80 – 6,718 × 6,18 – 1,430 × 3,74 = 264,45 – 165,68 – 41,52 – 5,35 = 51,9%.</li>\n</ol>\n<p>ຂໍ້ສັງເກດ: ຂີ້ເຖົ່າກວມພຽງ 1,4% ຂອງມວນ clinker ແຕ່ເຮັດໃຫ້ LSF ຫຼຸດຈາກ 0,950 ລົງເຫຼືອ 0,918 ແລະ C3S ຈາກ 60,4% ລົງເຫຼືອ 51,9%. ເຫດຜົນຄືກັບຄວາມໄວຕໍ່ການປ່ຽນແປງຂອງ Bogue ໃນບົດທີ 1: ຂີ້ເຖົ່າທັງຫຼຸດ CaO ທັງເພີ່ມ SiO<sub>2</sub>, ເຊິ່ງສອງອອກໄຊນີ້ມີສຳປະສິດໃຫຍ່ທີ່ສຸດ. ໂຮງງານຕ້ອງຕັ້ງ LSF ເປົ້າໝາຍຂອງສ່ວນປະສົມວັດຖຸດິບໃຫ້ສູງຂຶ້ນເພື່ອຊົດເຊີຍ.</p>\n"
+    },
+    {
+     "ma": "8.4",
+     "ten": "ຕົວຢ່າງ 4 – ຢິບຊຳ ແລະ SO<sub>3</sub> ຂອງຊີມັງ",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> Clinker ມີ SO<sub>3</sub> 0,5%. ຫີນຢິບຊຳມີ SO<sub>3</sub> 42,0%. (a) ຊີມັງທີ່ປະກອບດ້ວຍ clinker 95% ແລະ ຫີນຢິບຊຳ 5% ມີ SO<sub>3</sub> ຈັກ %? (b) ອັດຕາສ່ວນຫີນຢິບຊຳສູງສຸດແມ່ນເທົ່າໃດ ເພື່ອບໍ່ໃຫ້ SO<sub>3</sub> ຂອງຊີມັງເກີນ 3,5%?</p>\n<p><strong>ວິທີແກ້.</strong></p>\n<p>(a) ໃນຊີມັງ 100 kg ມີ clinker 95 kg ແລະ ຫີນຢິບຊຳ 5 kg. SO<sub>3</sub> ຈາກ clinker: 95 × 0,5 : 100 = 0,475 kg. SO<sub>3</sub> ຈາກຢິບຊຳ: 5 × 42,0 : 100 = 2,10 kg. ລວມ 2,575 kg, ຄືຊີມັງມີ SO<sub>3</sub> 2,58%.</p>\n<p>(b) ຊີມັງທີ່ບໍ່ມີຢິບຊຳມີ SO<sub>3</sub> 0,5%. ທຸກຄັ້ງທີ່ແທນ clinker 1 kg ດ້ວຍຫີນຢິບຊຳ 1 kg ໃນຊີມັງ 100 kg, SO<sub>3</sub> ເພີ່ມຂຶ້ນ 0,420 – 0,005 = 0,415 kg. ຕ້ອງເພີ່ມຈາກ 0,5 ຂຶ້ນເປັນ 3,5, ຄື 3,0 kg. SO<sub>3</sub> ທີ່ເພີ່ມຂຶ້ນທຸກໆ 0,415 kg ກົງກັບຫີນຢິບຊຳ 1 kg, ສະນັ້ນ 3,0 kg ກົງກັບ 3,0 : 0,415 = 7,2 kg. ອັດຕາສ່ວນສູງສຸດແມ່ນ 7,2%.</p>\n<p>ຂໍ້ສັງເກດ: ດ້ວຍຫີນຢິບຊຳນີ້, ຢິບຊຳປະມານ 3–5% (ບົດທີ 1) ໃຫ້ SO<sub>3</sub> ປະມານ 1,7–2,6%, ຢູ່ລຸ່ມຂີດຈຳກັດຂອງມາດຕະຖານ. ລະດັບທີ່ໃຊ້ຕົວຈິງແມ່ນກຳນົດໂດຍການທົດສອບຫາ SO<sub>3</sub> ທີ່ເໝາະສົມທີ່ສຸດ, ບໍ່ແມ່ນໂດຍຂີດຈຳກັດເທິງ.</p>\n"
+    },
+    {
+     "ma": "8.5",
+     "ten": "ຕົວຢ່າງ 5 – ຄວາມສົມດຸນ CO<sub>2</sub> ສຳລັບ clinker 1 ໂຕນ",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> Clinker ມີ CaO 65,83%, ຖືວ່າ CaO ທັງໝົດມາຈາກ CaCO<sub>3</sub>. ເຕົາໃຊ້ຄວາມຮ້ອນ 3,1 GJ/ໂຕນ clinker, ເຜົາຖ່ານຫີນ (95 kg CO<sub>2</sub>/GJ). ຄິດໄລ່ CO<sub>2</sub> ຈາກວັດຖຸດິບ, ຈາກເຊື້ອໄຟ, ຜົນລວມ ແລະ ອັດຕາສ່ວນທີ່ມາຈາກວັດຖຸດິບ. ຖ້າປ່ຽນເປັນອາຍແກັສທຳມະຊາດ (56 kg CO<sub>2</sub>/GJ) ຜົນລວມຫຼຸດລົງຈັກເປີເຊັນ?</p>\n<p><strong>ວິທີແກ້.</strong></p>\n<ol>\n<li>Clinker 1 ໂຕນ ມີ CaO 1000 × 65,83 : 100 = 658,3 kg.</li>\n<li>CaO ທຸກໆ 56,08 kg ທີ່ເກີດຈາກ CaCO<sub>3</sub> ຈະປ່ອຍ CO<sub>2</sub> 44,01 kg, ສະນັ້ນ CaO 658,3 kg ກົງກັບ CO<sub>2</sub> 658,3 × 44,01 : 56,08 = 516,6 kg. (ປະລິມານ CaCO<sub>3</sub> ທີ່ແຍກສະຫຼາຍແລ້ວ: 658,3 × 100,09 : 56,08 = 1175 kg.)</li>\n<li>ຄວາມຮ້ອນຈາກຖ່ານຫີນທຸກໆ 1 GJ ປ່ອຍ CO<sub>2</sub> 95 kg, ສະນັ້ນ 3,1 GJ ປ່ອຍ CO<sub>2</sub> 3,1 × 95 = 294,5 kg.</li>\n<li>ລວມ: 516,6 + 294,5 = 811,1 kg CO<sub>2</sub> ຕໍ່ clinker 1 ໂຕນ. ສ່ວນຈາກວັດຖຸດິບກວມ 516,6 : 811,1 × 100 = 63,7%.</li>\n<li>ກັບອາຍແກັສທຳມະຊາດ: 3,1 × 56 = 173,6 kg CO<sub>2</sub> ຈາກເຊື້ອໄຟ; ລວມ 516,6 + 173,6 = 690,2 kg. ລະດັບທີ່ຫຼຸດລົງ: (811,1 – 690,2) : 811,1 × 100 = 14,9%.</li>\n</ol>\n<p>ຂໍ້ສັງເກດ: ເຖິງປ່ຽນໄປໃຊ້ເຊື້ອໄຟທີ່ສະອາດກວ່າທັງໝົດ ກໍຫຼຸດການປ່ອຍທັງໝົດໄດ້ພຽງປະມານ 15%, ເພາະ CO<sub>2</sub> ເກືອບສອງສ່ວນສາມມາຈາກຫີນປູນ. ການຄິດໄລ່ນີ້ບໍ່ໄດ້ນັບ CO<sub>2</sub> ຂອງ MgCO<sub>3</sub> ແລະ CaO ສ່ວນທີ່ຂີ້ເຖົ່າຖ່ານຫີນນຳເຂົ້າມາ, ເຊິ່ງທັງສອງຢ່າງແມ່ນໜ້ອຍ.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "9",
+   "ten": "ບົດຝຶກຫັດ ແລະ ຄຳຕອບ",
+   "muc": [
+    {
+     "ma": "9",
+     "ten": null,
+     "loai": "bai-tap",
+     "html": "<p>ໃຊ້ສູດຂອງບົດທີ 1 ແລະ ຂອງຫົວຂໍ້ 1.4, 3, 6. ມວນໂມລ: CaO 56,08; CO<sub>2</sub> 44,01; CaCO<sub>3</sub> 100,09; MgO 40,30; SO<sub>3</sub> 80,06; CaSO<sub>4</sub>·2H<sub>2</sub>O 172,17 g/mol. ປັດເສດຜົນໄດ້ຮັບຮອດ 0,1 (ປະລິມານເປັນ %, ມວນ) ຫຼື 0,001 (ສຳປະສິດ), ເວັ້ນເສຍແຕ່ໂຈດຮຽກຮ້ອງຢ່າງອື່ນ. ສ່ວນປະກອບຂອງວັດຖຸດິບ, ຖ່ານຫີນ, ຂີ້ເຖົ່າທັງໝົດໃນບົດຝຶກຫັດ ແມ່ນຂໍ້ມູນສົມມຸດ.</p>\n<p>ບົດຝຶກຫັດ 1 ຫາ ບົດຝຶກຫັດ 5 ໃຊ້ຕາຕະລາງວັດຖຸດິບຕໍ່ໄປນີ້ຮ່ວມກັນ (% ໂດຍມວນແຫ້ງ):</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ວັດຖຸດິບ</th>\n<th>SiO<sub>2</sub></th>\n<th>Al<sub>2</sub>O<sub>3</sub></th>\n<th>Fe<sub>2</sub>O<sub>3</sub></th>\n<th>CaO</th>\n<th>MKN</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ຫີນປູນ C</td>\n<td>4,2</td>\n<td>1,1</td>\n<td>0,5</td>\n<td>51,6</td>\n<td>41,0</td>\n</tr>\n<tr>\n<td>ຫີນປູນ C′ (ຊັ້ນຫີນໃໝ່)</td>\n<td>8,0</td>\n<td>2,0</td>\n<td>0,9</td>\n<td>48,0</td>\n<td>38,6</td>\n</tr>\n<tr>\n<td>ດິນໜຽວ D</td>\n<td>62,5</td>\n<td>16,5</td>\n<td>7,0</td>\n<td>2,0</td>\n<td>8,5</td>\n</tr>\n<tr>\n<td>ແຮ່ເຫຼັກ E</td>\n<td>15,0</td>\n<td>10,0</td>\n<td>62,0</td>\n<td>0,8</td>\n<td>9,5</td>\n</tr>\n</tbody>\n</table></div>\n",
+     "bai": [
+      {
+       "id": "t2-b1",
+       "ma": "1",
+       "muc": null,
+       "ten": "",
+       "html": "<p>(a) ຄິດໄລ່ປູນຂາວທີ່ຕ້ອງການ (2,8S + 1,18A + 0,65F) ແລະ LSF ຂອງຫີນປູນ C ເອງ. (b) ດ້ວຍ LSF ເປົ້າໝາຍ 0,96, ຫີນປູນ C ທຸກໆ 100 kg ມີ CaO ເກີນຈັກ kg, ແລະ ດິນໜຽວ D ທຸກໆ 100 kg ຂາດ CaO ຈັກ kg? (c) ສ່ວນປະສົມວັດຖຸດິບໜຶ່ງໄດ້ LSF ແລະ p ຕາມທີ່ຕ້ອງການແລ້ວ ແຕ່ n ເທົ່າກັບພຽງ 1,8. ຄວນເພີ່ມອົງປະກອບໃດ? (d) ອະທິບາຍວ່າຍ້ອນຫຍັງ ດ້ວຍສາມອົງປະກອບ ຈຶ່ງຕັ້ງໄດ້ພຽງສອງໃນສາມສຳປະສິດ LSF, n, p.</p>\n<div data-cau=\"t2-b1-voican\"></div>\n<div data-cau=\"t2-b1-lsf\"></div>\n<div data-cau=\"t2-b1-du\"></div>\n<div data-cau=\"t2-b1-thieu\"></div>\n<div data-cau=\"t2-b1-chon\"></div>\n<div data-cau=\"t2-b1-gt\"></div>\n",
+       "cau": "t2-b1-gt"
+      },
+      {
+       "id": "t2-b2",
+       "ma": "2",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ຄິດໄລ່ອັດຕາສ່ວນ (%) ຂອງຫີນປູນ C ແລະ ດິນໜຽວ D ໃນສ່ວນປະສົມສອງອົງປະກອບທີ່ມີ LSF = 0,96. ກວດຄືນໂດຍຄິດໄລ່ LSF ຂອງສ່ວນປະສົມ.</p>\n<div data-cau=\"t2-b2-set\"></div>\n<div data-cau=\"t2-b2-voi\"></div>\n",
+       "cau": "t2-b2-voi"
+      },
+      {
+       "id": "t2-b3",
+       "ma": "3",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ບໍ່ແຮ່ຍ້າຍໄປຂຸດຊັ້ນຫີນປູນ C′. (a) ຢູ່ LSF 0,96, ຫີນປູນ C′ ທຸກໆ 100 kg ມີ CaO ເກີນຈັກ kg? (b) ຄິດໄລ່ອັດຕາສ່ວນດິນໜຽວ D ໃໝ່ ເພື່ອຮັກສາ LSF = 0,96. (c) ຖ້າຍັງຮັກສາອັດຕາສ່ວນຫີນປູນ 83,0% ແລະ ດິນໜຽວ 17,0% ຄືໃນບົດຝຶກຫັດ 2, LSF ຂອງສ່ວນປະສົມວັດຖຸດິບແມ່ນເທົ່າໃດ? (d) Clinker ທີ່ເຜົາຈາກສ່ວນປະສົມໃນຂໍ້ (c) ຈະຕ່າງຈາກ clinker ທົ່ວໄປແນວໃດ?</p>\n<div data-cau=\"t2-b3-du\"></div>\n<div data-cau=\"t2-b3-set\"></div>\n<div data-cau=\"t2-b3-lsf\"></div>\n<div data-cau=\"t2-b3-hq\"></div>\n",
+       "cau": "t2-b3-hq"
+      },
+      {
+       "id": "t2-b4",
+       "ma": "4",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ໃຊ້ຫີນປູນ C, ດິນໜຽວ D ແລະ ແຮ່ເຫຼັກ E. ຄິດໄລ່ອັດຕາສ່ວນສາມອົງປະກອບ ເພື່ອໃຫ້ສ່ວນປະສົມວັດຖຸດິບມີ LSF = 0,96 ແລະ p = 1,50 (ອັດຕາສ່ວນແຮ່ເຫຼັກປັດເສດຮອດ 0,01%). ຄິດໄລ່ໂມດູນ n ຂອງສ່ວນປະສົມທີ່ໄດ້.</p>\n<div data-cau=\"t2-b4-voi\"></div>\n<div data-cau=\"t2-b4-set\"></div>\n<div data-cau=\"t2-b4-quang\"></div>\n<div data-cau=\"t2-b4-n\"></div>\n",
+       "cau": "t2-b4-n"
+      },
+      {
+       "id": "t2-b5",
+       "ma": "5",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ພິຈາລະນາສ່ວນປະສົມສອງອົງປະກອບໃນບົດຝຶກຫັດ 2 (ຫີນປູນ C 83,0%, ດິນໜຽວ D 17,0%). (a) ຄິດໄລ່ MKN ຂອງສ່ວນປະສົມ. (b) ຕ້ອງໃຊ້ສ່ວນປະສົມແຫ້ງຈັກໂຕນ ຕໍ່ clinker 1 ໂຕນ? (c) ຄິດໄລ່ % CaO ແລະ % SiO<sub>2</sub> ຂອງ clinker (ບໍ່ນັບຂີ້ເຖົ່າຖ່ານຫີນ). (d) ຄຳກ່າວກ່ຽວກັບຂະບວນການເຜົາ ຖືກຫຼືຜິດ?</p>\n<div data-cau=\"t2-b5-mkn\"></div>\n<div data-cau=\"t2-b5-tan\"></div>\n<div data-cau=\"t2-b5-cao\"></div>\n<div data-cau=\"t2-b5-sio2\"></div>\n<div data-cau=\"t2-b5-ds\"></div>\n",
+       "cau": "t2-b5-ds"
+      },
+      {
+       "id": "t2-b6",
+       "ma": "6",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ເຕົາໜຶ່ງໃຊ້ຄວາມຮ້ອນ 3,3 GJ ຕໍ່ clinker 1 ໂຕນ, ເຜົາຖ່ານຫີນທີ່ມີຄ່າຄວາມຮ້ອນ 25 MJ/kg ແລະ ຂີ້ເຖົ່າ 15%. ຂີ້ເຖົ່າມີ SiO<sub>2</sub> 52%; Al<sub>2</sub>O<sub>3</sub> 26%; Fe<sub>2</sub>O<sub>3</sub> 9%; CaO 4% ແລະ ເຂົ້າໄປໃນ clinker ທັງໝົດ. ສ່ວນປະສົມວັດຖຸດິບຫຼັງຈາກເຜົາ (ຍັງບໍ່ມີຂີ້ເຖົ່າ) ມີ CaO 66,3%; SiO<sub>2</sub> 21,6%; Al<sub>2</sub>O<sub>3</sub> 5,6%; Fe<sub>2</sub>O<sub>3</sub> 3,5%. (a) ຄິດໄລ່ປະລິມານຖ່ານຫີນ ແລະ ຂີ້ເຖົ່າ ຕໍ່ clinker 1 ໂຕນ. (b) ຄິດໄລ່ LSF ກ່ອນ ແລະ ຫຼັງຄິດລວມຂີ້ເຖົ່າ. (c) ຄິດໄລ່ C3S ຕາມ Bogue ກ່ອນ ແລະ ຫຼັງຄິດລວມຂີ້ເຖົ່າ (ຖືວ່າ CaO ອິດສະຫຼະ ແລະ SO<sub>3</sub> ເທົ່າກັບ 0). (d) ຫ້ອງທົດລອງຄວນປັບສ່ວນປະສົມວັດຖຸດິບໄປໃນທິດທາງໃດ?</p>\n<div data-cau=\"t2-b6-than\"></div>\n<div data-cau=\"t2-b6-tro\"></div>\n<div data-cau=\"t2-b6-lsf0\"></div>\n<div data-cau=\"t2-b6-lsf1\"></div>\n<div data-cau=\"t2-b6-c3s0\"></div>\n<div data-cau=\"t2-b6-c3s1\"></div>\n<div data-cau=\"t2-b6-gt\"></div>\n",
+       "cau": "t2-b6-gt"
+      },
+      {
+       "id": "t2-b7",
+       "ma": "7",
+       "muc": null,
+       "ten": "",
+       "html": "<p>Clinker ມີ SO<sub>3</sub> 0,6%. ໂຮງງານໃຊ້ຫີນຢິບຊຳທີ່ມີ SO<sub>3</sub> 40,0%. (a) ຢິບຊຳ CaSO<sub>4</sub>·2H<sub>2</sub>O ບໍລິສຸດມີ SO<sub>3</sub> ຈັກ %? (b) ຫີນຢິບຊຳຂອງໂຮງງານມີ CaSO<sub>4</sub>·2H<sub>2</sub>O ຈັກ % (ຖືວ່າ SO<sub>3</sub> ທັງໝົດຢູ່ໃນຢິບຊຳ)? (c) ຊີມັງທີ່ປະກອບດ້ວຍ clinker 95,5% ແລະ ຫີນຢິບຊຳ 4,5% ມີ SO<sub>3</sub> ຈັກ % (ປັດເສດຮອດ 0,01)? (d) ອັດຕາສ່ວນຫີນຢິບຊຳສູງສຸດແມ່ນເທົ່າໃດ ເພື່ອບໍ່ໃຫ້ SO<sub>3</sub> ຂອງຊີມັງເກີນ 3,5% (ປັດເສດຮອດ 0,01)? (e) ຈະເກີດຫຍັງຂຶ້ນຖ້າຊີມັງມີ SO<sub>3</sub> ໜ້ອຍເກີນໄປ ຫຼື ຫຼາຍເກີນໄປ?</p>\n<div data-cau=\"t2-b7-tk\"></div>\n<div data-cau=\"t2-b7-dtk\"></div>\n<div data-cau=\"t2-b7-so3\"></div>\n<div data-cau=\"t2-b7-max\"></div>\n<div data-cau=\"t2-b7-gt\"></div>\n",
+       "cau": "t2-b7-gt"
+      },
+      {
+       "id": "t2-b8",
+       "ma": "8",
+       "muc": null,
+       "ten": "",
+       "html": "<p>Clinker ໜຶ່ງມີ CaO 65,0% ແລະ MgO 1,5%; ຖືວ່າ CaO ແລະ MgO ທັງໝົດມາຈາກ CaCO<sub>3</sub> ແລະ MgCO<sub>3</sub>. ເຕົາໃຊ້ຄວາມຮ້ອນ 3,3 GJ/ໂຕນ clinker, ເຜົາຖ່ານຫີນ (95 kg CO<sub>2</sub>/GJ). ຄິດໄລ່ສຳລັບ clinker 1 ໂຕນ: (a) CO<sub>2</sub> ຈາກ CaCO<sub>3</sub>; (b) CO<sub>2</sub> ຈາກ MgCO<sub>3</sub>; (c) CO<sub>2</sub> ຈາກເຊື້ອໄຟ; (d) CO<sub>2</sub> ທັງໝົດ ແລະ ອັດຕາສ່ວນທີ່ມາຈາກວັດຖຸດິບ; (e) ປະລິມານ CO<sub>2</sub> ທີ່ຫຼຸດໄດ້ ຖ້າປ່ຽນເປັນອາຍແກັສທຳມະຊາດ (56 kg CO<sub>2</sub>/GJ). (f) ວິທີໃດຫຼຸດ CO<sub>2</sub> ສ່ວນທີ່ມາຈາກວັດຖຸດິບໄດ້?</p>\n<div data-cau=\"t2-b8-caco3\"></div>\n<div data-cau=\"t2-b8-mgco3\"></div>\n<div data-cau=\"t2-b8-nl\"></div>\n<div data-cau=\"t2-b8-tong\"></div>\n<div data-cau=\"t2-b8-tile\"></div>\n<div data-cau=\"t2-b8-giam\"></div>\n<div data-cau=\"t2-b8-chon\"></div>\n",
+       "cau": "t2-b8-chon"
+      },
+      {
+       "id": "t2-b9",
+       "ma": "9",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ເຕົາໜຶ່ງຜະລິດ clinker 5000 ໂຕນຕໍ່ມື້ (ສົມມຸດ), ໃຊ້ຄວາມຮ້ອນ 3,1 GJ/ໂຕນ clinker, ກຳລັງເຜົາຖ່ານຫີນ 27 MJ/kg. ໂຮງງານຢາກແທນຄວາມຮ້ອນ 20% ດ້ວຍຢາງລົດເກົ່າທີ່ມີຄ່າຄວາມຮ້ອນ 30 MJ/kg. (a) ຕ້ອງໃຊ້ຢາງລົດຈັກ kg ຕໍ່ clinker 1 ໂຕນ? (b) Clinker ແຕ່ລະໂຕນປະຢັດຖ່ານຫີນໄດ້ຈັກ kg? (c) ແຕ່ລະມື້ເຕົາທຳລາຍຢາງລົດໄດ້ຈັກໂຕນ? (d) ຄຳກ່າວກ່ຽວກັບອາຍເສຍ ແລະ ການກຳຈັດຮ່ວມ ຖືກຫຼືຜິດ? (e) ຍ້ອນຫຍັງຢາງລົດຈຶ່ງມັກຖືກໃສ່ເຂົ້າ calciner ຫຼື ຕົ້ນເຕົາ ແຕ່ບໍ່ສີດຜ່ານຫົວເຜົາຫຼັກຄືກັບຖ່ານຫີນລະອຽດ?</p>\n<div data-cau=\"t2-b9-lop\"></div>\n<div data-cau=\"t2-b9-than\"></div>\n<div data-cau=\"t2-b9-ngay\"></div>\n<div data-cau=\"t2-b9-ds\"></div>\n<div data-cau=\"t2-b9-gt\"></div>\n",
+       "cau": "t2-b9-gt"
+      },
+      {
+       "id": "t2-b10",
+       "ma": "10",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ແຕ່ລະທ່ອນອຸໂມງຈົມນ້ຳ (đốt hầm dìm) ຂອງອຸໂມງ Thủ Thiêm ໜັກປະມານ 27 000 ໂຕນ. ຈົ່ງປະເມີນປະລິມານ CO<sub>2</sub> &quot;ທີ່ເຊື່ອງຢູ່&quot; ໃນທ່ອນອຸໂມງໜຶ່ງ ດ້ວຍຂໍ້ສົມມຸດຕໍ່ໄປນີ້ (ບໍ່ແມ່ນຂໍ້ມູນການອອກແບບ): ມວນທັງໝົດແມ່ນເບຕົງທີ່ມີຄວາມໜາແໜ້ນ 2,4 ໂຕນ/m³; ເບຕົງແຕ່ລະ m³ ໃຊ້ຊີມັງ 350 kg; ຊີມັງມີ clinker 90%; ການຜະລິດ clinker 1 ໂຕນ ປ່ອຍ CO<sub>2</sub> 0,81 ໂຕນ (ຜົນຂອງຕົວຢ່າງ 5). (a) ຄິດໄລ່ບໍລິມາດເບຕົງ. (b) ຄິດໄລ່ມວນຂອງຊີມັງ ແລະ clinker. (c) ຄິດໄລ່ປະລິມານ CO<sub>2</sub> ຈາກການຜະລິດ clinker. (d) ຖ້າໃຊ້ຊີມັງທີ່ມີ clinker ພຽງ 60% (ສ່ວນທີ່ເຫຼືອແມ່ນຂີ້ແຮ່ເຕົາຫຼອມເຫຼັກ (xỉ lò cao) ແລະ ຢິບຊຳ, ຖືວ່າບໍ່ປ່ອຍ) ຈະຫຼຸດ CO<sub>2</sub> ໄດ້ຈັກໂຕນ? (e) ຍ້ອນຫຍັງແນວທາງໃນຂໍ້ (d) ຈຶ່ງຫຼຸດໄດ້ທັງ CO<sub>2</sub> ຈາກວັດຖຸດິບ ແລະ CO<sub>2</sub> ຈາກເຊື້ອໄຟ?</p>\n<div data-cau=\"t2-b10-v\"></div>\n<div data-cau=\"t2-b10-xm\"></div>\n<div data-cau=\"t2-b10-clk\"></div>\n<div data-cau=\"t2-b10-co2\"></div>\n<div data-cau=\"t2-b10-giam\"></div>\n<div data-cau=\"t2-b10-gt\"></div>\n",
+       "cau": "t2-b10-gt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "p12",
+   "ten": "ເອກະສານອ່ານເພີ່ມ",
+   "muc": [
+    {
+     "ma": "p12",
+     "ten": null,
+     "loai": "tham-khao",
+     "html": "<p>ບໍ່ບັງຄັບ. ບົດຮຽນນີ້ພຽງພໍແລ້ວສຳລັບບົດຝຶກຫັດ ແລະ ພາກສອບເສັງຂອງບົດທີ 2; ເອກະສານຕໍ່ໄປນີ້ສຳລັບຜູ້ທີ່ຢາກສຶກສາໃຫ້ເລິກກວ່າ.</p>\n<ul>\n<li>[1] Đỗ Quang Minh, Trần Bá Việt (2017). <em>Công nghệ sản xuất xi măng Portland và các chất kết dính vô cơ</em>. NXB ĐHQG TP.HCM: ບົດຕ່າງໆກ່ຽວກັບວັດຖຸດິບ ແລະ ສ່ວນປະສົມວັດຖຸດິບ, ເຕົາເຜົາ clinker, ສິ່ງແວດລ້ອມ (ຕາມຫຼັກສູດ: tr.33, tr.87, tr.270).</li>\n<li>[3] Bruce O'Hare (2020). <em>Inorganic materials</em>. Oxford and Cambridge (ຕາມຫຼັກສູດ: tr.30, tr.60).</li>\n<li>[6] <em>Lea's Chemistry of Cement and Concrete</em>, 5th ed. (2019): ບົດ 2 (Manufacture of Portland Cement, tr.31–56) ສຳລັບວັດຖຸດິບ, ລະບົບເຕົາ, ເຊື້ອໄຟ, ອາຍເສຍ, ການບົດ; ບົດ 4 (tr.87–93, 133, 147) ສຳລັບວັດຖຸດິບ, ຢິບຊຳ ແລະ ມາດຕະຖານ; ບົດ 8 (tr.341–345) ສຳລັບພະລັງງານ ແລະ CO<sub>2</sub>. ຂໍ້ມູນອຸດສາຫະກຳທັງໝົດໃນບົດຮຽນເອົາມາຈາກປຶ້ມນີ້.</li>\n</ul>\n"
+    }
+   ]
+  }
+ ],
+ "cau": {
+  "t2-vd-phugia": {
+   "id": "t2-vd-phugia",
+   "loai": "trac_nghiem",
+   "de": "ລອງເບິ່ງ: ສ່ວນປະສົມຫີນປູນ – ດິນໜຽວ ໄດ້ LSF ຕາມທີ່ຕ້ອງການແລ້ວ ແຕ່ clinker ທີ່ຄິດໄລ່ອອກມາມີ p = 2,6 ແລະ ມີ C3A ຫຼາຍເກີນໄປ. ຄວນເພີ່ມອົງປະກອບທີສາມໃດ?",
+   "phuong_an": [
+    "ຊາຍ quartz ເພື່ອເສີມ SiO₂",
+    "ແຮ່ເຫຼັກ ເພື່ອເສີມ Fe₂O₃",
+    "Bauxite ເພື່ອເສີມ Al₂O₃ ຕື່ມ",
+    "ຢິບຊຳ ເພື່ອເສີມ SO₃ ຕື່ມ"
+   ],
+   "dap_an": 1,
+   "giai_thich": "p = A : F. ຢາກຫຼຸດ p ໂດຍບໍ່ປ່ຽນແຫຼ່ງ aluminium ຕ້ອງເພີ່ມ Fe₂O₃, ຄືເພີ່ມແຮ່ເຫຼັກ. Bauxite ເຮັດໃຫ້ p ເພີ່ມຂຶ້ນອີກ; ຊາຍປັບ n ບໍ່ໄດ້ປັບ p; ຢິບຊຳເພີ່ມສະເພາະຕອນບົດ clinker ເທົ່ານັ້ນ."
+  },
+  "t2-vd-mkn": {
+   "id": "t2-vd-mkn",
+   "loai": "tra_loi_ngan",
+   "de": "ລອງເບິ່ງ: ສ່ວນປະສົມວັດຖຸດິບແຫ້ງໜຶ່ງມີ MKN = 35,0%. ຕ້ອງໃຊ້ສ່ວນປະສົມແຫ້ງຈັກໂຕນ ເພື່ອໃຫ້ໄດ້ clinker 1 ໂຕນ (ປັດເສດຮອດ 0,01)?",
+   "dap_an": 1.54,
+   "don_vi": "ໂຕນ",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "ສ່ວນປະສົມທຸກໆ 100 kg ເຫຼືອ clinker 100 – 35,0 = 65,0 kg. ສະນັ້ນ clinker 1 ໂຕນ ຕ້ອງໃຊ້ສ່ວນປະສົມແຫ້ງ 100 : 65,0 = 1,54 ໂຕນ."
+  },
+  "t2-vd-duvoi": {
+   "id": "t2-vd-duvoi",
+   "loai": "tra_loi_ngan",
+   "de": "ລອງເບິ່ງ: ຫີນປູນໜຶ່ງມີ CaO 50,0%; SiO₂ 5,0%; Al₂O₃ 1,5%; Fe₂O₃ 0,5%. ດ້ວຍ LSF ເປົ້າໝາຍ 0,95, ຫີນປູນນີ້ທຸກໆ 100 kg ມີ CaO ເກີນຈັກ kg?",
+   "dap_an": 34.7,
+   "don_vi": "kg",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "ປູນຂາວທີ່ຕ້ອງການ = 2,8 × 5,0 + 1,18 × 1,5 + 0,65 × 0,5 = 14,00 + 1,77 + 0,33 = 16,10. ຢູ່ LSF 0,95 ຕ້ອງການພຽງ 0,95 × 16,10 = 15,29. ປູນຂາວເກີນ = 50,0 – 15,29 = 34,7 kg CaO ຕໍ່ຫີນ 100 kg."
+  },
+  "t2-vd-lo": {
+   "id": "t2-vd-lo",
+   "loai": "dung_sai",
+   "de": "ລອງເບິ່ງ: ແຕ່ລະຄຳກ່າວຕໍ່ໄປນີ້ ກ່ຽວກັບລະບົບເຕົາທີ່ມີຫໍແລກປ່ຽນຄວາມຮ້ອນ ແລະ calciner ຖືກຫຼືຜິດ?",
+   "y": [
+    "CaCO₃ ສ່ວນໃຫຍ່ແຍກສະຫຼາຍແລ້ວ ກ່ອນທີ່ຜົງວັດຖຸດິບຈະເຂົ້າເຕົາໝຸນ.",
+    "ອຸນຫະພູມໃນ calciner ສູງກວ່າອຸນຫະພູມຢູ່ເຂດເຜົາຂອງເຕົາໝຸນ.",
+    "C3S ເກີດຂຶ້ນສ່ວນໃຫຍ່ໃນຫໍແລກປ່ຽນຄວາມຮ້ອນ.",
+    "ການແຍກສະຫຼາຍ CaCO₃ ແມ່ນປະຕິກິລິຍາທີ່ໃຊ້ຄວາມຮ້ອນຫຼາຍທີ່ສຸດຂອງລະບົບເຕົາ."
+   ],
+   "dap_an": [
+    true,
+    false,
+    false,
+    true
+   ],
+   "giai_thich": [
+    "ຖືກ: 95–97% ຕາມ [6, tr.34].",
+    "Calciner ມີພຽງປະມານ 800–900 °C, ເຂດເຜົາ 1350–1450 °C.",
+    "C3S ເກີດຂຶ້ນສະເພາະຢູ່ເຂດເຜົາຂອງເຕົາໝຸນ, ສູງກວ່າ 1300 °C, ເມື່ອມີເຟສແຫຼວແລ້ວ.",
+    "ຖືກ: ເກືອບເຄິ່ງໜຶ່ງຂອງຄວາມຮ້ອນທີ່ໃຫ້ລະບົບເຕົາ."
+   ]
+  },
+  "t2-vd-co2": {
+   "id": "t2-vd-co2",
+   "loai": "tra_loi_ngan",
+   "de": "ລອງເບິ່ງ: ການແຍກສະຫຼາຍ CaCO₃ 1 ໂຕນຢ່າງສົມບູນ ປ່ອຍ CO₂ ຈັກ kg (ປັດເສດຮອດ 1 kg)?",
+   "dap_an": 440,
+   "don_vi": "kg",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "CaCO₃ ທຸກໆ 100,09 g ປ່ອຍ CO₂ 44,01 g, ສະນັ້ນ 1000 kg ປ່ອຍ CO₂ 1000 × 44,01 : 100,09 = 440 kg."
+  },
+  "t2-b1-voican": {
+   "id": "t2-b1-voican",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ປູນຂາວທີ່ຫີນປູນ C ຕ້ອງການ (kg CaO ຕໍ່ຫີນ 100 kg)",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t2-b1-lsf": {
+   "id": "t2-b1-lsf",
+   "loai": "tra_loi_ngan",
+   "de": "LSF ຂອງຫີນປູນ C ເອງ (ປັດເສດຮອດ 0,01)",
+   "don_vi": "",
+   "an": true
+  },
+  "t2-b1-du": {
+   "id": "t2-b1-du",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ປູນຂາວເກີນຂອງຫີນປູນ C 100 kg ຢູ່ LSF 0,96",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t2-b1-thieu": {
+   "id": "t2-b1-thieu",
+   "loai": "tra_loi_ngan",
+   "de": "ປູນຂາວຂາດຂອງດິນໜຽວ D 100 kg ຢູ່ LSF 0,96",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t2-b1-chon": {
+   "id": "t2-b1-chon",
+   "loai": "trac_nghiem",
+   "de": "(c) ອົງປະກອບທີ່ຄວນເພີ່ມ ເມື່ອ n ເທົ່າກັບພຽງ 1,8",
+   "phuong_an": [
+    "ແຮ່ເຫຼັກ, ເພື່ອເພີ່ມ Fe₂O₃ ຕື່ມ",
+    "Bauxite, ເພື່ອເພີ່ມ Al₂O₃ ຕື່ມ",
+    "ຊາຍ quartz, ເພື່ອເພີ່ມ SiO₂",
+    "ຢິບຊຳ, ເພື່ອເພີ່ມ SO₃ ຕື່ມ"
+   ],
+   "an": true
+  },
+  "t2-b1-gt": {
+   "id": "t2-b1-gt",
+   "loai": "tu_luan",
+   "de": "(d) ອະທິບາຍວ່າຍ້ອນຫຍັງສາມອົງປະກອບຈຶ່ງຕັ້ງໄດ້ພຽງສອງສຳປະສິດ.",
+   "an": true
+  },
+  "t2-b2-set": {
+   "id": "t2-b2-set",
+   "loai": "tra_loi_ngan",
+   "de": "ອັດຕາສ່ວນດິນໜຽວ D",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b2-voi": {
+   "id": "t2-b2-voi",
+   "loai": "tra_loi_ngan",
+   "de": "ອັດຕາສ່ວນຫີນປູນ C",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b3-du": {
+   "id": "t2-b3-du",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ປູນຂາວເກີນຂອງຫີນປູນ C′ 100 kg",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t2-b3-set": {
+   "id": "t2-b3-set",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ອັດຕາສ່ວນດິນໜຽວ D ໃໝ່",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b3-lsf": {
+   "id": "t2-b3-lsf",
+   "loai": "tra_loi_ngan",
+   "de": "(c) LSF ຖ້າບໍ່ປັບອັດຕາສ່ວນ",
+   "don_vi": "",
+   "an": true
+  },
+  "t2-b3-hq": {
+   "id": "t2-b3-hq",
+   "loai": "trac_nghiem",
+   "de": "(d) ຜົນທີ່ຊັດເຈນທີ່ສຸດຕໍ່ clinker ໃນຂໍ້ (c)",
+   "phuong_an": [
+    "ເກືອບບໍ່ເຫຼືອ C3S, ສ່ວນໃຫຍ່ແມ່ນ C2S, ຄວາມທົນແຮງໄລຍະຕົ້ນຕ່ຳ",
+    "ມີ CaO ອິດສະຫຼະເກີນຫຼາຍ, ບໍລິມາດຊີມັງຂະຫຍາຍຕົວແຮງ",
+    "ບໍ່ເຫຼືອ C3A ດັ່ງນັ້ນຊີມັງກໍ່ຕົວຊ້າຫຼາຍ",
+    "C3S ຫຼາຍເກີນໄປ ດັ່ງນັ້ນຄາຍຄວາມຮ້ອນຫຼາຍເວລາໄຮເດຣຊັນ"
+   ],
+   "an": true
+  },
+  "t2-b4-voi": {
+   "id": "t2-b4-voi",
+   "loai": "tra_loi_ngan",
+   "de": "ອັດຕາສ່ວນຫີນປູນ C",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b4-set": {
+   "id": "t2-b4-set",
+   "loai": "tra_loi_ngan",
+   "de": "ອັດຕາສ່ວນດິນໜຽວ D",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b4-quang": {
+   "id": "t2-b4-quang",
+   "loai": "tra_loi_ngan",
+   "de": "ອັດຕາສ່ວນແຮ່ເຫຼັກ E (ປັດເສດຮອດ 0,01%)",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b4-n": {
+   "id": "t2-b4-n",
+   "loai": "tra_loi_ngan",
+   "de": "ໂມດູນ silica n ຂອງສ່ວນປະສົມວັດຖຸດິບ",
+   "don_vi": "",
+   "an": true
+  },
+  "t2-b5-mkn": {
+   "id": "t2-b5-mkn",
+   "loai": "tra_loi_ngan",
+   "de": "(a) MKN ຂອງສ່ວນປະສົມວັດຖຸດິບ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b5-tan": {
+   "id": "t2-b5-tan",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ສ່ວນປະສົມແຫ້ງຕໍ່ clinker 1 ໂຕນ (ປັດເສດຮອດ 0,01)",
+   "don_vi": "ໂຕນ",
+   "an": true
+  },
+  "t2-b5-cao": {
+   "id": "t2-b5-cao",
+   "loai": "tra_loi_ngan",
+   "de": "(c) CaO ໃນ clinker",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b5-sio2": {
+   "id": "t2-b5-sio2",
+   "loai": "tra_loi_ngan",
+   "de": "SiO₂ ໃນ clinker",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b5-ds": {
+   "id": "t2-b5-ds",
+   "loai": "dung_sai",
+   "de": "(d) ແຕ່ລະຄຳກ່າວຕໍ່ໄປນີ້ ຖືກຫຼືຜິດ?",
+   "y": [
+    "LSF ຂອງ clinker (ຍັງບໍ່ຄິດຂີ້ເຖົ່າຖ່ານຫີນ) ເທົ່າກັບ LSF ຂອງສ່ວນປະສົມວັດຖຸດິບ.",
+    "ມວນຂອງ CaO ໃນສ່ວນປະສົມວັດຖຸດິບ 100 kg ຫຼຸດລົງຫຼັງຈາກເຜົາ.",
+    "MKN ສ່ວນໃຫຍ່ຂອງສ່ວນປະສົມວັດຖຸດິບ ແມ່ນ CO₂ ທີ່ອອກຈາກຫີນປູນ.",
+    "ໂມດູນ p ຂອງ clinker ໃຫຍ່ກວ່າໂມດູນ p ຂອງສ່ວນປະສົມວັດຖຸດິບ."
+   ],
+   "an": true
+  },
+  "t2-b6-than": {
+   "id": "t2-b6-than",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ຖ່ານຫີນຕໍ່ clinker 1 ໂຕນ",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t2-b6-tro": {
+   "id": "t2-b6-tro",
+   "loai": "tra_loi_ngan",
+   "de": "ຂີ້ເຖົ່າຕໍ່ clinker 1 ໂຕນ",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t2-b6-lsf0": {
+   "id": "t2-b6-lsf0",
+   "loai": "tra_loi_ngan",
+   "de": "(b) LSF ເມື່ອຍັງບໍ່ຄິດຂີ້ເຖົ່າ",
+   "don_vi": "",
+   "an": true
+  },
+  "t2-b6-lsf1": {
+   "id": "t2-b6-lsf1",
+   "loai": "tra_loi_ngan",
+   "de": "LSF ຫຼັງຈາກຄິດຂີ້ເຖົ່າ",
+   "don_vi": "",
+   "an": true
+  },
+  "t2-b6-c3s0": {
+   "id": "t2-b6-c3s0",
+   "loai": "tra_loi_ngan",
+   "de": "(c) C3S ເມື່ອຍັງບໍ່ຄິດຂີ້ເຖົ່າ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b6-c3s1": {
+   "id": "t2-b6-c3s1",
+   "loai": "tra_loi_ngan",
+   "de": "C3S ຫຼັງຈາກຄິດຂີ້ເຖົ່າ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b6-gt": {
+   "id": "t2-b6-gt",
+   "loai": "tu_luan",
+   "de": "(d) ບອກທິດທາງປັບສ່ວນປະສົມວັດຖຸດິບ ແລະ ອະທິບາຍ.",
+   "an": true
+  },
+  "t2-b7-tk": {
+   "id": "t2-b7-tk",
+   "loai": "tra_loi_ngan",
+   "de": "(a) SO₃ ໃນຢິບຊຳບໍລິສຸດ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b7-dtk": {
+   "id": "t2-b7-dtk",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ປະລິມານ CaSO₄·2H₂O ຂອງຫີນຢິບຊຳ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b7-so3": {
+   "id": "t2-b7-so3",
+   "loai": "tra_loi_ngan",
+   "de": "(c) SO₃ ຂອງຊີມັງ (ປັດເສດຮອດ 0,01)",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b7-max": {
+   "id": "t2-b7-max",
+   "loai": "tra_loi_ngan",
+   "de": "(d) ອັດຕາສ່ວນຫີນຢິບຊຳສູງສຸດ (ປັດເສດຮອດ 0,01)",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b7-gt": {
+   "id": "t2-b7-gt",
+   "loai": "tu_luan",
+   "de": "(e) ຜົນທີ່ຕາມມາເມື່ອ SO₃ ໜ້ອຍເກີນໄປ ແລະ ເມື່ອຫຼາຍເກີນໄປ.",
+   "an": true
+  },
+  "t2-b8-caco3": {
+   "id": "t2-b8-caco3",
+   "loai": "tra_loi_ngan",
+   "de": "(a) CO₂ ຈາກ CaCO₃",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t2-b8-mgco3": {
+   "id": "t2-b8-mgco3",
+   "loai": "tra_loi_ngan",
+   "de": "(b) CO₂ ຈາກ MgCO₃",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t2-b8-nl": {
+   "id": "t2-b8-nl",
+   "loai": "tra_loi_ngan",
+   "de": "(c) CO₂ ຈາກເຊື້ອໄຟ",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t2-b8-tong": {
+   "id": "t2-b8-tong",
+   "loai": "tra_loi_ngan",
+   "de": "(d) CO₂ ທັງໝົດ",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t2-b8-tile": {
+   "id": "t2-b8-tile",
+   "loai": "tra_loi_ngan",
+   "de": "ອັດຕາສ່ວນ CO₂ ທີ່ມາຈາກວັດຖຸດິບ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t2-b8-giam": {
+   "id": "t2-b8-giam",
+   "loai": "tra_loi_ngan",
+   "de": "(e) CO₂ ທີ່ຫຼຸດໄດ້ເມື່ອປ່ຽນເປັນອາຍແກັສທຳມະຊາດ",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t2-b8-chon": {
+   "id": "t2-b8-chon",
+   "loai": "trac_nghiem",
+   "de": "(f) ວິທີທີ່ຫຼຸດ CO₂ ສ່ວນທີ່ມາຈາກວັດຖຸດິບໄດ້",
+   "phuong_an": [
+    "ເພີ່ມຊັ້ນ cyclone ໃຫ້ຫໍແລກປ່ຽນຄວາມຮ້ອນ",
+    "ແທນຫີນປູນສ່ວນໜຶ່ງດ້ວຍຂີ້ແຮ່ເຕົາຫຼອມເຫຼັກ",
+    "ປ່ຽນຈາກຖ່ານຫີນໄປເຜົາອາຍແກັສທຳມະຊາດ",
+    "ຕິດຕັ້ງເຄື່ອງກອງຝຸ່ນແບບຖົງແທນເຄື່ອງດັກຝຸ່ນໄຟຟ້າສະຖິດ"
+   ],
+   "an": true
+  },
+  "t2-b9-lop": {
+   "id": "t2-b9-lop",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ຢາງລົດຕໍ່ clinker 1 ໂຕນ",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t2-b9-than": {
+   "id": "t2-b9-than",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ຖ່ານຫີນທີ່ປະຢັດໄດ້ຕໍ່ clinker 1 ໂຕນ",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t2-b9-ngay": {
+   "id": "t2-b9-ngay",
+   "loai": "tra_loi_ngan",
+   "de": "(c) ຢາງລົດທີ່ທຳລາຍໄດ້ແຕ່ລະມື້",
+   "don_vi": "ໂຕນ",
+   "an": true
+  },
+  "t2-b9-ds": {
+   "id": "t2-b9-ds",
+   "loai": "dung_sai",
+   "de": "(d) ແຕ່ລະຄຳກ່າວຕໍ່ໄປນີ້ ຖືກຫຼືຜິດ?",
+   "y": [
+    "ຂີ້ເຖົ່າຂອງຢາງລົດເຂົ້າໄປລວມໃນ clinker ແລະ ເສີມ Fe₂O₃ ໃຫ້ສ່ວນປະສົມວັດຖຸດິບ.",
+    "SO₂ ສ່ວນໃຫຍ່ທີ່ເກີດຂຶ້ນເວລາເຜົາເຊື້ອໄຟໃນເຕົາ ຖືກ CaO ກັກໄວ້ເປັນ CaSO₄.",
+    "NOx ຂອງເຕົາຊີມັງ ສ່ວນໃຫຍ່ເກີດຈາກການແຍກສະຫຼາຍ CaCO₃ ໃນ calciner.",
+    "Mercury (ບາຫຼອດ) ໃນສິ່ງເສດເຫຼືອ ຖືກກັກໄວ້ໃນ clinker ທັງໝົດ."
+   ],
+   "an": true
+  },
+  "t2-b9-gt": {
+   "id": "t2-b9-gt",
+   "loai": "tu_luan",
+   "de": "(e) ອະທິບາຍຕຳແໜ່ງທີ່ໃສ່ຢາງລົດເຂົ້າລະບົບເຕົາ.",
+   "an": true
+  },
+  "t2-b10-v": {
+   "id": "t2-b10-v",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ບໍລິມາດເບຕົງ",
+   "don_vi": "m³",
+   "an": true
+  },
+  "t2-b10-xm": {
+   "id": "t2-b10-xm",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ມວນຂອງຊີມັງ",
+   "don_vi": "ໂຕນ",
+   "an": true
+  },
+  "t2-b10-clk": {
+   "id": "t2-b10-clk",
+   "loai": "tra_loi_ngan",
+   "de": "ມວນຂອງ clinker",
+   "don_vi": "ໂຕນ",
+   "an": true
+  },
+  "t2-b10-co2": {
+   "id": "t2-b10-co2",
+   "loai": "tra_loi_ngan",
+   "de": "(c) CO₂ ຈາກການຜະລິດ clinker",
+   "don_vi": "ໂຕນ",
+   "an": true
+  },
+  "t2-b10-giam": {
+   "id": "t2-b10-giam",
+   "loai": "tra_loi_ngan",
+   "de": "(d) CO₂ ທີ່ຫຼຸດໄດ້",
+   "don_vi": "ໂຕນ",
+   "an": true
+  },
+  "t2-b10-gt": {
+   "id": "t2-b10-gt",
+   "loai": "tu_luan",
+   "de": "(e) ອະທິບາຍວ່າຍ້ອນຫຍັງການຫຼຸດອັດຕາສ່ວນ clinker ຈຶ່ງຫຼຸດໄດ້ທັງສອງແຫຼ່ງ CO₂.",
+   "an": true
+  }
+ }
+}

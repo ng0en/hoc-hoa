@@ -119,11 +119,15 @@ async function danhSach({ kho, lop, that, veLai }) {
   const doiLop = s => { const n = h('select', { 'aria-label': `Lớp học thực tế của ${s.ho} ${s.ten}`, onchange: async () => {
     n.disabled = true; try { await kho.datHocCung(s.ma, n.value); } catch (e) { console.error(e); n.value = s.hocCung || ''; alert('Chưa lưu được, thử lại.'); } n.disabled = false;
   } }, h('option', { value: '' }, 'Lớp này'), anhEm.map(l => h('option', { value: l.L, selected: l.L === s.hocCung }, l.id))); return n; };
+  const coLao = that && !!kho.mon()?.ngonNgu?.includes('lo');
+  const oLao = s => h('input', { type: 'checkbox', checked: s.ngonNgu === 'lo', 'aria-label': `Cho ${s.ho} ${s.ten} xem bản tiếng Lào`, onchange: async e => {
+    const o = e.target; o.disabled = true; try { await kho.datNgonNgu(s.ma, o.checked ? 'lo' : null); } catch (er) { console.error(er); o.checked = !o.checked; alert('Chưa lưu được, thử lại.'); } o.disabled = false; } });
   return [h('h2', {}, `Danh sách lớp (${lop.siSo})`), h('p', { class: 'mo nho' }, `${lop.truong}. ${lop.hocPhan}.${lop.batDau ? ` Từ ${ngay(lop.batDau)} đến ${ngay(lop.ketThuc)}.` : ''}`, h('br'), lop.lich.split('||').map(x => x.trim()).join(' | ')),
     that && h('p', {}, `${ds.filter(s => s.daGhep).length} em đã đăng nhập. Nếu em nào ghép nhầm hoặc đổi tài khoản, bấm Gỡ để em ấy đăng nhập lại; điểm vẫn giữ.`),
     anhEm.length > 0 && h('p', {}, 'Cột "Học cùng lớp" chỉ dùng cho em đổi hẳn: hạn quiz và lịch mở đáp án của em theo lớp mới, điểm vẫn ở lớp này. Em chỉ thỉnh thoảng học lớp khác thì không cần chọn.'),
-    bang(['STT', 'MSSV', 'Họ và tên', 'Ngày sinh', 'Lớp sinh viên', 'Khóa', ...(anhEm.length ? ['Học cùng lớp'] : []), ...(that ? ['Tài khoản Google', ''] : [])],
-      ds.map((s, i) => [String(i + 1), s.mssv, `${s.ho} ${s.ten}${s.nghi ? ' (không còn trong danh sách)' : ''}`, ngay(s.ngaySinh), s.lopSV, 'K' + s.khoa, ...(anhEm.length ? [doiLop(s)] : []), ...(that ? [s.daGhep, s.daGhep && go(s)] : [])])),
+    coLao && h('p', {}, 'Đánh dấu cột "Bản tiếng Lào" thì em đó thấy nút chuyển sang tiếng Lào trong học phần này. Các em khác không thấy nút.'),
+    bang(['STT', 'MSSV', 'Họ và tên', 'Ngày sinh', 'Lớp sinh viên', 'Khóa', ...(coLao ? ['Bản tiếng Lào'] : []), ...(anhEm.length ? ['Học cùng lớp'] : []), ...(that ? ['Tài khoản Google', ''] : [])],
+      ds.map((s, i) => [String(i + 1), s.mssv, `${s.ho} ${s.ten}${s.nghi ? ' (không còn trong danh sách)' : ''}`, ngay(s.ngaySinh), s.lopSV, 'K' + s.khoa, ...(coLao ? [oLao(s)] : []), ...(anhEm.length ? [doiLop(s)] : []), ...(that ? [s.daGhep, s.daGhep && go(s)] : [])])),
     that && nhap(kho, veLai)];
 }
 

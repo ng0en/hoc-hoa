@@ -1,0 +1,746 @@
+{
+ "buoi": 3,
+ "tieuDe": "ໄຮເດຣຊັນຂອງຊີມັງ ແລະ ຊີມັງທີ່ມີ clinker ໜ້ອຍ",
+ "moDau": "<p>ສະບັບນີ້ມີຄຳຕອບລະອຽດຫຼັງແຕ່ລະບົດຝຶກຫັດໃນຫົວຂໍ້ 8.</p>\n",
+ "phan": [
+  {
+   "so": "p1",
+   "ten": "ຈຸດປະສົງຂອງບົດຮຽນ",
+   "muc": [
+    {
+     "ma": "p1",
+     "ten": null,
+     "loai": "mo-dau",
+     "html": "<p>ວິຊາ CHEM1458 – ວັດສະດຸອະນົງຄະທາດ · ພາກ 1: ຊີມັງ Portland · ຫົວຂໍ້ 1.7–1.8 ຂອງໂຄງຮ່າງວິຊາ.</p>\n<p>ຫຼັງຈາກຮຽນບົດນີ້ ນັກສຶກສາສາມາດ:</p>\n<ol>\n<li>ຂຽນສົມຜົນໄຮເດຣຊັນຂອງ C3S, C2S, C3A (ມີ ແລະ ບໍ່ມີຢິບຊຳ), ຄິດໄລ່ປະລິມານນ້ຳພັນທະ, Ca(OH)<sub>2</sub> ແລະ ຢິບຊຳ ຕາມອັດຕາສ່ວນມວນໂມນ.</li>\n<li>ອະທິບາຍບົດບາດຂອງ C–S–H, Ca(OH)<sub>2</sub>, ettringite ແລະ monosulfate ໃນຫີນຊີມັງ; ອະທິບາຍວ່າຍ້ອນຫຍັງເມື່ອຂາດຢິບຊຳ ຊີມັງຈຶ່ງກໍ່ຕົວທັນທີ.</li>\n<li>ອ່ານເສັ້ນສະແດງການຄາຍຄວາມຮ້ອນຂອງແປ້ງຊີມັງປຽກ, ປະເມີນການເພີ່ມອຸນຫະພູມແບບອາດີອາບາຕິກຂອງເບຕົງກ້ອນໃຫຍ່ ແລະ ສະເໜີວິທີຫຼຸດຜ່ອນ.</li>\n<li>ນຳສະເໜີປະຕິກິລິຍາປູໂຊລານ, ຈຳແນກຂີ້ເທົ່າລອຍ, ຂີ້ແຮ່ເຕົາສູງ, silica fume, ດິນໜຽວເຜົາ ແລະ ບອກຫຼັກການຂອງຊີມັງ LC3.</li>\n<li>ອະທິບາຍການກັດກ່ອນຍ້ອນ sulfate, ການບຸກລຸກຂອງ chloride, ຄາບອນເນຊັນ ແລະ ຫຼັກການຂອງເບຕົງຟື້ນຕົວເອງ; ຄິດໄລ່ປະລິມານ CO<sub>2</sub> ທີ່ເບຕົງດູດກືນຄືນ.</li>\n</ol>\n<p><strong>ຄຳຖາມເປີດບົດ.</strong> ຖານຮາກຕຶກ Landmark 81 ໜາ 8,5 m ແລະ ອຸໂມງ Thủ Thiêm ຢູ່ໃຕ້ແມ່ນ້ຳ: ເບຕົງແບບໃດຈຶ່ງທົນໄດ້? ກ້ອນໜຶ່ງຕ້ອງທົນກັບຄວາມຮ້ອນທີ່ຕົວມັນເອງສ້າງຂຶ້ນເວລາແຂງຕົວ, ອີກກ້ອນໜຶ່ງຕ້ອງຢູ່ໃນນ້ຳແມ່ນ້ຳທີ່ມີໄອອອນ chloride ຕະຫຼອດປະມານ 100 ປີ. ຄຳຕອບທັງສອງຂໍ້ລ້ວນແຕ່ຢູ່ໃນເຄມີຂອງປະຕິກິລິຍາລະຫວ່າງຊີມັງກັບນ້ຳ.</p>\n<section class=\"hop cach-lam\"><p class=\"nhan\">ວິທີຮຽນ</p>\n<p>ບົດນີ້ຂຽນໄວ້ໃຫ້ຮຽນດ້ວຍຕົນເອງໄດ້ຄົບຖ້ວນ. ອ່ານແຕ່ລະຫົວຂໍ້ຕາມລຳດັບ, ຕອບບັນດາຊ່ອງ <strong>ກວດສອບຕົນເອງ</strong> ດ້ວຍຕົນເອງກ່ອນກົດເບິ່ງຄຳຕອບ, ຈາກນັ້ນປິດວິທີແກ້ໄວ້ ແລ້ວເຮັດຕົວຢ່າງໃນຫົວຂໍ້ 7 ຄືນໃໝ່. ຄວາມຮູ້ທີ່ຕ້ອງມີກ່ອນ: ແຮ່ທາດ clinker ທັງສີ່ ແລະ ສັນຍະລັກເຄມີຊີມັງ (ບົດທີ 1), ບົດບາດຂອງຢິບຊຳເວລາບົດຊີມັງ (ບົດທີ 2), ການຄິດໄລ່ຕາມສົມຜົນເຄມີ.</p>\n</section>\n<p>ສັນຍະລັກເຄມີຊີມັງໃຊ້ຄືກັບບົດທີ 1: C = CaO, S = SiO<sub>2</sub>, A = Al<sub>2</sub>O<sub>3</sub>, F = Fe<sub>2</sub>O<sub>3</sub>, H = H<sub>2</sub>O, S̄ = SO<sub>3</sub>, C̄ = CO<sub>2</sub>. ດັ່ງນັ້ນ CH ແມ່ນ Ca(OH)<sub>2</sub> ແລະ CS̄H2 ແມ່ນຢິບຊຳ CaSO<sub>4</sub>·2H<sub>2</sub>O. ມວນໂມນທີ່ໃຊ້ໃນບົດ (g/mol): CaO 56,08; SiO<sub>2</sub> 60,08; Al<sub>2</sub>O<sub>3</sub> 101,96; Fe<sub>2</sub>O<sub>3</sub> 159,69; SO<sub>3</sub> 80,06; H<sub>2</sub>O 18,02; CO<sub>2</sub> 44,01. ຈາກນັ້ນໄດ້: C3S 228,31; C2S 172,24; C3A 270,19; Ca(OH)<sub>2</sub> 74,10; CaCO<sub>3</sub> 100,09; ຢິບຊຳ 172,18.</p>\n<p>ໃນບົດນີ້, ຄຳພາສາຫວຽດ <strong>hydrate hoá</strong> ແລະ <strong>thuỷ hoá</strong> ມີຄວາມໝາຍດຽວກັນ ຄື ໄຮເດຣຊັນ: ປະຕິກິລິຍາຂອງແຮ່ທາດຊີມັງກັບນ້ຳ ທີ່ໃຫ້ຜົນເປັນບັນດາໄຮເດຣດ. ແປ້ງຊີມັງປຽກຫຼັງຈາກແຂງຕົວແລ້ວ ເອີ້ນວ່າ <strong>ຫີນຊີມັງ (đá xi măng)</strong>.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "1",
+   "ten": "ໄຮເດຣຊັນຂອງແຮ່ທາດ silicate ສອງຊະນິດ",
+   "muc": [
+    {
+     "ma": "1.1",
+     "ten": "ສົມຜົນປະຕິກິລິຍາ",
+     "loai": "li-thuyet",
+     "html": "<p>C3S ແລະ C2S ກວມປະມານ 3/4 ຂອງ clinker. ເມື່ອພົບນ້ຳ, ທັງສອງໃຫ້ຜົນຜະລິດຄູ່ດຽວກັນ [6, tr.134–135, tr.159]:</p>\n<ul>\n<li><strong>C–S–H</strong> (calcium silicate hydrate): ສານທີ່ເກືອບເປັນອະສັນຖານ, ມີອົງປະກອບປ່ຽນແປງໄດ້, ຈຶ່ງຂຽນໂດຍມີຂີດເຊື່ອມ ເພື່ອເຕືອນວ່າມັນບໍ່ມີສູດຕາຍຕົວ.</li>\n<li><strong>Ca(OH)<sub>2</sub></strong> (ຂຽນຫຍໍ້ CH, ຊື່ແຮ່ທາດແມ່ນ portlandite): ຜລຶກຮູບແຜ່ນ.</li>\n</ul>\n<p>ສົມຜົນທົ່ວໄປຂອງ C3S ແມ່ນ</p>\n<p>C3S + (3 – x + y)H → CxSHy + (3 – x)CH</p>\n<p>ອັດຕາສ່ວນໂມນ CaO/SiO<sub>2</sub> (ຄື x) ຂອງ C–S–H ໃນແປ້ງ C3S ທີ່ແຂງຕົວແລ້ວ ວັດໄດ້ຕັ້ງແຕ່ປະມານ 1,4 ຫາ 2,0; ຄ່າທີ່ໜ້າຈະຖືກຕ້ອງທີ່ສຸດແມ່ນປະມານ 1,7 [6, tr.165]. ຍ້ອນ x ນ້ອຍກວ່າ 3 ຢູ່ສະເໝີ, ໄຮເດຣຊັນຂອງ C3S ຈຶ່ງປ່ອຍ Ca(OH)<sub>2</sub> ອອກມາ<strong>ສະເໝີ</strong>.</p>\n<p>ເພື່ອການຄິດໄລ່, ບົດນີ້ໃຊ້ສູດໂດຍປະມານ C3S2H3 (ຄື 3CaO·2SiO<sub>2</sub>·3H<sub>2</sub>O, ມີ CaO/SiO<sub>2</sub> = 1,5) ແທນ C–S–H, ຄືກັບທີ່ປຶ້ມ [6] ຂຽນ C–S–H ໃນສົມຜົນການກັດກ່ອນຂອງບົດ 6:</p>\n<p>2C3S + 6H → C3S2H3 + 3CH, ໝາຍຄວາມວ່າ 2(3CaO·SiO<sub>2</sub>) + 6H<sub>2</sub>O → 3CaO·2SiO<sub>2</sub>·3H<sub>2</sub>O + 3Ca(OH)<sub>2</sub></p>\n<p>2C2S + 4H → C3S2H3 + CH. ຂຽນເຕັມແມ່ນ 2(2CaO·SiO<sub>2</sub>) + 4H<sub>2</sub>O → 3CaO·2SiO<sub>2</sub>·3H<sub>2</sub>O + Ca(OH)<sub>2</sub></p>\n<p>ສອງສົມຜົນນີ້ຕ່າງກັນພຽງຈຸດດຽວ: C3S ມີປູນຂາວຫຼາຍກວ່າ ຈຶ່ງປ່ອຍອອກ <strong>3 CH</strong>, ສ່ວນ C2S ປ່ອຍອອກພຽງ <strong>1 CH</strong>.</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">ງ່າຍທີ່ຈະສັບສົນ</p>\n<p>C3S2H3 ເປັນພຽງສູດສະເລ່ຍເພື່ອດຸ່ນດ່ຽງສົມຜົນ. C–S–H ແທ້ບໍ່ແມ່ນທາດປະສົມທີ່ມີອົງປະກອບແນ່ນອນ: ອັດຕາສ່ວນ CaO/SiO<sub>2</sub> ແລະ ປະລິມານນ້ຳຂອງມັນປ່ຽນໄປຕາມເງື່ອນໄຂ, ແລະ ມັນບໍ່ໃຫ້ເສັ້ນການລ້ຽວເບນລັງສີ X ທີ່ຊັດເຈນຄືກັບຜລຶກ [6, tr.135].</p>\n</section>\n<p><strong>ກົນໄກ.</strong> ໃນບົດທີ 1 ເຮົາຮູ້ແລ້ວວ່າໃນ C3S ມີໄອອອນ O²⁻ ທີ່ບໍ່ໄດ້ຕິດກັບ silicon. ເມື່ອພົບນ້ຳ, O²⁻ ຮັບໂປຣຕອນກາຍເປັນ OH⁻, ກຸ່ມ silicate ກໍຮັບໂປຣຕອນເຊັ່ນກັນ ແລ້ວລະລາຍອອກມາພ້ອມກັບ Ca²⁺ [6, tr.162]. ສານລະລາຍທີ່ຢູ່ຕິດໜ້າຜິວເມັດກາຍເປັນອີ່ມຕົວເກີນຕໍ່ C–S–H ຢ່າງວ່ອງໄວ, ດັ່ງນັ້ນ C–S–H ຈຶ່ງຕົກຕະກອນຢູ່ເທິງໜ້າຜິວເມັດເລີຍ ແລ້ວຄ່ອຍໆໃຫຍ່ອອກໄປຫາຊ່ອງຫວ່າງທີ່ມີນ້ຳ. ສ່ວນ Ca(OH)<sub>2</sub> ຕົກຜລຶກໃນສານລະລາຍ ເປັນຜລຶກ portlandite ຂະໜາດໃຫຍ່, ອາດເຖິງຫຼາຍສິບ micrometer, ກະຈາຍຢູ່ໃນຫີນຊີມັງ [6, tr.170]. C2S ມີປະຕິກິລິຍາຕາມກົນໄກຄ້າຍກັນ ແຕ່ຊ້າກວ່າຫຼາຍ [6, tr.176].</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 330\" role=\"img\" aria-label=\"ແຜນຜັງ: C3S ແລະ C2S ໃຫ້ C–S–H ແລະ calcium hydroxide; C3A ກັບຢິບຊຳໃຫ້ ettringite ແລ້ວ monosulfate; C4AF ໃຫ້ຜົນຜະລິດຄ້າຍກັນທີ່ມີເຫຼັກ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<text x=\"4\" y=\"14\" font-size=\"11\" text-anchor=\"start\" fill=\"#18213a\" font-weight=\"700\">ແຮ່ທາດ + ນ້ຳ</text>\n<text x=\"356\" y=\"14\" font-size=\"11\" text-anchor=\"end\" fill=\"#18213a\" font-weight=\"700\">ຜົນຜະລິດໄຮເດຣຊັນ</text>\n<rect x=\"4\" y=\"24\" width=\"96\" height=\"40\" fill=\"#2a78d6\" rx=\"6\"/>\n<text x=\"52\" y=\"41\" font-size=\"11\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\">C3S</text>\n<text x=\"52\" y=\"56\" font-size=\"10\" text-anchor=\"middle\" fill=\"#fff\">ໄວ</text>\n<rect x=\"4\" y=\"72\" width=\"96\" height=\"40\" fill=\"#eb6834\" rx=\"6\"/>\n<text x=\"52\" y=\"89\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">C2S</text>\n<text x=\"52\" y=\"104\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">ຊ້າ</text>\n<path d=\"M102 40L150 40M144.7 37.1L150 40L144.7 42.9\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M102 96L150 96M144.7 93.1L150 96L144.7 98.9\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M102 50L150 84M147.4 78.6L150 84L144.0 83.3\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M102 86L150 52M144.0 52.7L150 52L147.4 57.4\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<rect x=\"154\" y=\"24\" width=\"202\" height=\"40\" fill=\"#e6ebf8\" rx=\"6\"/>\n<text x=\"255\" y=\"41\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">C–S–H</text>\n<text x=\"255\" y=\"56\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">ເຈວລະອຽດ, ໃຫ້ຄວາມແຂງແຮງ</text>\n<rect x=\"154\" y=\"72\" width=\"202\" height=\"40\" fill=\"#e6ebf8\" rx=\"6\"/>\n<text x=\"255\" y=\"89\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">Ca(OH)₂</text>\n<text x=\"255\" y=\"104\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">ຜລຶກ, ຮັກສາ pH ເກີນ 12,5</text>\n<path d=\"M4 124L356 124\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<rect x=\"4\" y=\"136\" width=\"96\" height=\"40\" fill=\"#1baf7a\" rx=\"6\"/>\n<text x=\"52\" y=\"153\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">C3A</text>\n<text x=\"52\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\">+ ຢິບຊຳ</text>\n<path d=\"M102 156L150 156M144.7 153.1L150 156L144.7 158.9\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<rect x=\"154\" y=\"136\" width=\"202\" height=\"40\" fill=\"#e3f4ec\" rx=\"6\"/>\n<text x=\"255\" y=\"153\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">Ettringite (AFt)</text>\n<text x=\"255\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">ຮູບເຂັມ, ຫຸ້ມເມັດ C3A</text>\n<path d=\"M255 178L255 198M257.9 192.7L255 198L252.1 192.7\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"262\" y=\"192\" font-size=\"10\" text-anchor=\"start\" fill=\"#56607a\">ເມື່ອໝົດຢິບຊຳ</text>\n<rect x=\"154\" y=\"202\" width=\"202\" height=\"40\" fill=\"#e3f4ec\" rx=\"6\"/>\n<text x=\"255\" y=\"219\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">Monosulfate (AFm)</text>\n<text x=\"255\" y=\"234\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">ແຜ່ນຫົກແຈບາງ</text>\n<rect x=\"4\" y=\"202\" width=\"96\" height=\"40\" fill=\"#f9eae5\" rx=\"6\"/>\n<text x=\"52\" y=\"219\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">C3A</text>\n<text x=\"52\" y=\"234\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">ບໍ່ມີຢິບຊຳ</text>\n<path d=\"M52 244L52 262M54.9 256.7L52 262L49.1 256.7\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<rect x=\"4\" y=\"266\" width=\"172\" height=\"40\" fill=\"#f9eae5\" rx=\"6\"/>\n<text x=\"90\" y=\"283\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">ກໍ່ຕົວທັນທີ</text>\n<text x=\"90\" y=\"298\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">C4AH19, C2AH8 ເກີດທັນທີ</text>\n<rect x=\"184\" y=\"266\" width=\"172\" height=\"40\" fill=\"#4a3aa7\" rx=\"6\"/>\n<text x=\"270\" y=\"283\" font-size=\"11\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"700\">C4AF</text>\n<text x=\"270\" y=\"298\" font-size=\"10\" text-anchor=\"middle\" fill=\"#fff\">ຜົນຄ້າຍ C3A, ມີ Fe</text>\n<text x=\"180\" y=\"324\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">ແຜນຜັງເຊີງຄຸນນະພາບ, ຕາມ [6], ຫົວຂໍ້ 4.12 ແລະ 5.2.</text>\n</svg>\n<figcaption><strong>ຮູບ 1.</strong> ແຮ່ທາດໃດໃຫ້ຜົນຜະລິດໃດ. ແຮ່ທາດ silicate ທັງສອງໃຫ້ C–S–H ແລະ Ca(OH)<sub>2</sub>; C3A ໃຫ້ຜົນຜະລິດຕ່າງກັນ ຂຶ້ນກັບວ່າມີຢິບຊຳຫຼືບໍ່ (ຫົວຂໍ້ 2).</figcaption></figure>\n"
+    },
+    {
+     "ma": "1.2",
+     "ten": "ນ້ຳພັນທະ ແລະ ປະລິມານ Ca(OH)<sub>2</sub>",
+     "loai": "li-thuyet",
+     "html": "<p>ຈາກສອງສົມຜົນຂ້າງເທິງ, ເຮົາຄິດໄລ່ໄດ້ປະລິມານນ້ຳທີ່ເຂົ້າໄປໃນຜົນຜະລິດ (<strong>ນ້ຳພັນທະທາງເຄມີ (nước liên kết hoá học)</strong>) ແລະ ປະລິມານ Ca(OH)<sub>2</sub> ທີ່ເກີດຂຶ້ນ ຕໍ່ແຮ່ທາດແຕ່ລະກຣາມ.</p>\n<p>ສຳລັບ C3S: ທຸກໆ 2 × 228,31 = 456,62 g C3S ມີປະຕິກິລິຍາກັບນ້ຳ 6 × 18,02 = 108,12 g, ໃຫ້ C–S–H 342,46 g ແລະ Ca(OH)<sub>2</sub> 3 × 74,10 = 222,30 g. ດັ່ງນັ້ນ C3S 1 g ຕ້ອງການນ້ຳ 108,12 : 456,62 = 0,237 g ແລະ ໃຫ້ Ca(OH)<sub>2</sub> 222,30 : 456,62 = 0,487 g.</p>\n<p>ສຳລັບ C2S: ທຸກໆ 2 × 172,24 = 344,48 g C2S ມີປະຕິກິລິຍາກັບນ້ຳ 4 × 18,02 = 72,08 g, ໃຫ້ C–S–H 342,46 g ແລະ Ca(OH)<sub>2</sub> 74,10 g. ດັ່ງນັ້ນ C2S 1 g ຕ້ອງການນ້ຳ 0,209 g ແລະ ໃຫ້ Ca(OH)<sub>2</sub> 0,215 g.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ແຮ່ທາດ 1 g ໄຮເດຣຊັນຢ່າງສົມບູນ</th>\n<th>C3S</th>\n<th>C2S</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ນ້ຳພັນທະ (g)</td>\n<td>0,237</td>\n<td>0,209</td>\n</tr>\n<tr>\n<td>C–S–H ທີ່ເກີດ (g)</td>\n<td>0,750</td>\n<td>0,994</td>\n</tr>\n<tr>\n<td>Ca(OH)<sub>2</sub> ທີ່ເກີດ (g)</td>\n<td>0,487</td>\n<td>0,215</td>\n</tr>\n</tbody>\n</table></div>\n<p>ຕົວເລກນ້ຳ 0,237 g ຕໍ່ C3S 1 g ສອດຄ່ອງກັບການທົດລອງ: ຕົວຢ່າງແປ້ງ C3S ອັນໜຶ່ງ ວັດນ້ຳພັນທະໄດ້ 0,235 g ຕໍ່ຂອງແຂງທີ່ເຜົາແລ້ວ 1 g [6, tr.165].</p>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">ຈົດຈຳ</p>\n<p>ໃນແຮ່ທາດ 1 g ເທົ່າກັນ, C2S ໃຫ້ <strong>C–S–H ຫຼາຍກວ່າ</strong> ແລະ ໃຫ້ Ca(OH)<sub>2</sub> ພຽງປະມານ 44% ຂອງ C3S. ດັ່ງນັ້ນຊີມັງທີ່ມີ C2S ຫຼາຍຈຶ່ງແຂງຕົວຊ້າ ແຕ່ໃນໄລຍະຍາວມີ “ກາວ” ຫຼາຍກວ່າ ແລະ ມີ Ca(OH)<sub>2</sub> ໜ້ອຍ, ເຊິ່ງເປັນເຟສທີ່ຖືກສິ່ງແວດລ້ອມໂຈມຕີງ່າຍທີ່ສຸດ (ຫົວຂໍ້ 5).</p>\n</section>\n<div data-cau=\"t3-vd-ch\"></div>\n<section class=\"hop nham-lan\"><p class=\"nhan\">ງ່າຍທີ່ຈະສັບສົນ</p>\n<p>ນ້ຳທີ່ໃຊ້ປະສົມເບຕົງຫຼາຍກວ່ານ້ຳພັນທະທາງເຄມີສະເໝີ. ນ້ຳສ່ວນເກີນຊ່ວຍໃຫ້ແປ້ງຊີມັງປຽກແຫຼວພໍທີ່ຈະເທໄດ້, ແຕ່ຈາກນັ້ນມັນຄ້າງຢູ່ໃນຮູພູນກາປິແລຣີ (capillary) ຫຼື ລະເຫີຍອອກໄປ, ປະເປັນຮູພູນໄວ້. ສະນັ້ນ ການຕື່ມນ້ຳເພື່ອໃຫ້ “ກໍ່ສ້າງງ່າຍ” ຈະເຮັດໃຫ້ເບຕົງອ່ອນກວ່າ ແລະ ຊຶມງ່າຍກວ່າສະເໝີ.</p>\n</section>\n"
+    },
+    {
+     "ma": "1.3",
+     "ten": "ຍ້ອນຫຍັງ C–S–H ຈຶ່ງກຳນົດຄວາມທົນແຮງ",
+     "loai": "li-thuyet",
+     "html": "<p>ແປ້ງຊີມັງປຽກຕອນຫາກໍ່ປະສົມແມ່ນເມັດຊີມັງທີ່ລອຍຢູ່ໃນນ້ຳ. ມັນກາຍເປັນຫີນເມື່ອຊ່ອງຫວ່າງທີ່ມີນ້ຳລະຫວ່າງເມັດຖືກ <strong>ຕື່ມເຕັມດ້ວຍຂອງແຂງ</strong> ແລະ ເມັດຕ່າງໆຕິດເຂົ້າກັນ. ສາມເຫດຜົນທີ່ C–S–H ຮັບໜ້າທີ່ນີ້:</p>\n<ol>\n<li><strong>ມີຫຼາຍທີ່ສຸດ.</strong> ໃນຊີມັງ 100 g ຂອງຕົວຢ່າງ 1, ແຮ່ທາດ silicate ທັງສອງໃຫ້ C–S–H ປະມານ 62 g ແຕ່ໃຫ້ Ca(OH)<sub>2</sub> ພຽງ 31 g.</li>\n<li><strong>ເກີດຖືກບ່ອນ.</strong> C–S–H ຕົກຕະກອນຢູ່ໜ້າຜິວເມັດຊີມັງ ແລ້ວຄ່ອຍໆໃຫຍ່ອອກທາງນອກ, ດັ່ງນັ້ນຊັ້ນ C–S–H ຂອງເມັດທີ່ຢູ່ໃກ້ກັນຈຶ່ງສານເຂົ້າກັນ ແລະ ລັອກເມັດໄວ້. ເມື່ອຊ່ອງຫວ່າງຖືກຕື່ມເທື່ອລະໜ້ອຍ, ປະຕິກິລິຍາກໍຊ້າລົງ ຍ້ອນໄອອອນຕ້ອງແຜ່ຊຶມຜ່ານຊັ້ນຜົນຜະລິດ [6, tr.163].</li>\n<li><strong>ລະອຽດຫຼາຍ.</strong> C–S–H ເປັນເຈວທີ່ປະກອບດ້ວຍເມັດນ້ອຍທີ່ສຸດ, ມີໜ້າຜິວສຳຜັດກວ້າງຫຼາຍ, ຈຶ່ງແບ່ງຊ່ອງຫວ່າງອອກເປັນຮູນ້ອຍໆ. ຄວາມທົນແຮງຂອງຫີນຊີມັງຂຶ້ນກັບຄວາມພູນເປັນອັນດັບທຳອິດ: ຮູພູນໃຫຍ່ຍິ່ງໜ້ອຍ ກໍຍິ່ງແຂງແຮງ [6, mục 7.4.2].</li>\n</ol>\n<p>Ca(OH)<sub>2</sub> ກົງກັນຂ້າມ: ຜລຶກໃຫຍ່, ແຍກຊັ້ນງ່າຍ, ລະລາຍນ້ຳໄດ້, ຈຶ່ງປະກອບສ່ວນໃສ່ຄວາມທົນແຮງໜ້ອຍຫຼາຍ. ແຕ່ມັນບໍ່ແມ່ນບໍ່ມີປະໂຫຍດ: Ca(OH)<sub>2</sub> ຮັກສາໃຫ້ສານລະລາຍໃນຮູພູນຂອງເບຕົງມີ pH ເກີນ 12,5, ເຮັດໃຫ້ເຫຼັກເສີມບໍ່ເປັນຂີ້ໝ້ຽງ [6, tr.274]. ມັນຍັງເປັນ “ວັດຖຸດິບ” ໃຫ້ປະຕິກິລິຍາປູໂຊລານໃນຫົວຂໍ້ 4 ອີກ.</p>\n<p>C3S ມີປະຕິກິລິຍາໄວ ຈຶ່ງກຳນົດຄວາມທົນແຮງໃນເດືອນທຳອິດ. ການປະກອບສ່ວນຂອງ C2S ຕາມທັນ C3S ກໍຕໍ່ເມື່ອໄຮເດຣຊັນໄດ້ປະມານ 90 ວັນ [6, tr.306].</p>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ຫີນຊີມັງສອງຕົວຢ່າງມີປະລິມານ C–S–H ເທົ່າກັນ, ແຕ່ຕົວຢ່າງ A ປະສົມກັບນ້ຳຫຼາຍກວ່າຕົວຢ່າງ B. ຕົວຢ່າງໃດແຂງແຮງກວ່າ? ຍ້ອນຫຍັງ?</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>ຕົວຢ່າງ B. ປະລິມານ “ກາວ” ເທົ່າກັນ ແຕ່ຕົວຢ່າງ A ມີຊ່ອງຫວ່າງເບື້ອງຕົ້ນໃຫຍ່ກວ່າ, ດັ່ງນັ້ນຫຼັງແຂງຕົວແລ້ວຈຶ່ງຍັງມີຮູພູນກາປິແລຣີຫຼາຍກວ່າ. ທັງຄວາມທົນແຮງ ແລະ ຄວາມກັນນ້ຳລ້ວນແຕ່ຫຼຸດລົງເມື່ອຄວາມພູນເພີ່ມຂຶ້ນ.</p>\n</details></section>\n"
+    }
+   ]
+  },
+  {
+   "so": "2",
+   "ten": "C3A, ຢິບຊຳ, ettringite ແລະ monosulfate",
+   "muc": [
+    {
+     "ma": "2.1",
+     "ten": "ບໍ່ມີຢິບຊຳ: ການກໍ່ຕົວທັນທີ",
+     "loai": "li-thuyet",
+     "html": "<p>C3A ແມ່ນແຮ່ທາດທີ່ມີປະຕິກິລິຍາກັບນ້ຳໄວທີ່ສຸດ. ຖ້າພຽງແຕ່ບົດ clinker ແລ້ວປະສົມກັບນ້ຳ, C3A ຈະສ້າງ calcium aluminate hydrate ຮູບແຜ່ນຫົກແຈທັນທີ [6, tr.135]:</p>\n<p>2C3A + 27H → C4AH19 + C2AH8</p>\n<p>ປະຕິກິລິຍາຄາຍຄວາມຮ້ອນຫຼາຍ, ແຜ່ນໄຮເດຣດເຊື່ອມເມັດຊີມັງເຂົ້າກັນທັນທີ, ແປ້ງຊີມັງປຽກແຂງຂຶ້ນພາຍໃນບໍ່ເທົ່າໃດນາທີ. ປະກົດການນີ້ເອີ້ນວ່າ <strong>ການກໍ່ຕົວທັນທີ (ninh kết tức thì)</strong> (flash set; ບົດທີ 2 ພາສາຫວຽດເອີ້ນວ່າ ninh kết tức thời). ມັນກັບຄືນບໍ່ໄດ້: ປະສົມຄືນກໍບໍ່ກັບມາອ່ອນອີກ, ເບຕົງເທບໍ່ທັນ ແລະ ຕໍ່ມາມີຄວາມທົນແຮງຕ່ຳ [6, tr.135]. ເມື່ອເວລາຜ່ານໄປ, ໄຮເດຣດຮູບຫົກແຈສອງຊະນິດນີ້ປ່ຽນເປັນ C3AH6 ຮູບກ້ອນ (cubic), ເຊິ່ງເປັນ calcium aluminate hydrate ຊະນິດດຽວທີ່ໝັ້ນຄົງຢູ່ອຸນຫະພູມທຳມະດາ [6, tr.176].</p>\n"
+    },
+    {
+     "ma": "2.2",
+     "ten": "ມີຢິບຊຳ: ettringite (AFt)",
+     "loai": "li-thuyet",
+     "html": "<p>ຢິບຊຳລະລາຍໃນນ້ຳໃຫ້ໄອອອນ Ca²⁺ ແລະ SO<sub>4</sub>²⁻. ເມື່ອມີ sulfate, C3A ບໍ່ສ້າງແຜ່ນຫົກແຈອີກ ແຕ່ສ້າງ <strong>ettringite</strong> [6, tr.177]:</p>\n<p>C3A + 3CS̄H2 + 26H → C6AS̄3H32</p>\n<p>ໝາຍຄວາມວ່າ 3CaO·Al<sub>2</sub>O<sub>3</sub> + 3(CaSO<sub>4</sub>·2H<sub>2</sub>O) + 26H<sub>2</sub>O → 3CaO·Al<sub>2</sub>O<sub>3</sub>·3CaSO<sub>4</sub>·32H<sub>2</sub>O</p>\n<p>Ettringite ຕົກຜລຶກເປັນຮູບເຂັມ ຫຼື ຮູບປຣິຊຶມ [6, tr.178]. ຫຼັງຈາກຊ່ວງປະຕິກິລິຍາໄວຕອນເລີ່ມຕົ້ນ, C3A ກໍຊ້າລົງຢ່າງເຫັນໄດ້ຊັດ. ຄຳອະທິບາຍທີ່ຍອມຮັບກັນກວ້າງຂວາງທີ່ສຸດແມ່ນ ettringite ຕົກຕະກອນເປັນຊັ້ນຢູ່ໜ້າຜິວເມັດ C3A ແລະ ກັ້ນບໍ່ໃຫ້ນ້ຳສຳຜັດກັບ C3A ສ່ວນໃນ; ຍັງມີນັກວິຊາການບາງຄົນເຫັນວ່າສາເຫດແມ່ນໄອອອນ sulfate ຖືກດູດຊັບຢູ່ໜ້າຜິວ C3A [6, tr.177]. ບໍ່ວ່າກົນໄກໃດ, ຜົນກໍຄືແປ້ງຊີມັງປຽກຍັງອ່ອນຢູ່ໄດ້ຫຼາຍຊົ່ວໂມງ, ພຽງພໍໃຫ້ປະສົມ, ຂົນສົ່ງ ແລະ ເທ.</p>\n<p>Ettringite ຢູ່ໃນກຸ່ມເຟສ <strong>AFt</strong>: A ແລະ F ໝາຍເຖິງ Al<sub>2</sub>O<sub>3</sub> ແລະ Fe<sub>2</sub>O<sub>3</sub>, ຕົວ t (tri) ໝາຍເຖິງ CaSO<sub>4</sub> ສາມໂມເລກຸນໃນສູດ [6, tr.135].</p>\n<section class=\"hop vi-sao\"><p class=\"nhan\">ຍ້ອນຫຍັງ?</p>\n<p><strong>ຍ້ອນຫຍັງຢິບຊຳພຽງໜ້ອຍດຽວຈຶ່ງຄວບຄຸມ C3A ໄດ້?</strong> ຢິບຊຳບໍ່ໄດ້ເຮັດໃຫ້ C3A “ໝົດລິດ”. ມັນປ່ຽນຜົນຜະລິດ: ແທນທີ່ຈະເປັນແຜ່ນໄຮເດຣດທີ່ເຊື່ອມເມັດຊີມັງເຂົ້າກັນ, C3A ພຽງແຕ່ສ້າງ ettringite ປະລິມານນ້ອຍຢູ່ໜ້າຜິວຂອງຕົວມັນເອງ ແລ້ວເກືອບຢຸດເລີຍ. ໃນເວລານັ້ນ C3S ຈຶ່ງແມ່ນແຮ່ທາດທີ່ກຳນົດເວລາກໍ່ຕົວ.</p>\n</section>\n<p>ອັດຕາສ່ວນມວນ: ທຸກໆ C3A 270,19 g ຕ້ອງການຢິບຊຳ 3 × 172,18 = 516,54 g ເພື່ອກາຍເປັນ ettringite, ດັ່ງນັ້ນ C3A 1 g ຕ້ອງການຢິບຊຳ 1,912 g. ຊີມັງມີຢິບຊຳພຽງ 3–5% (ບົດທີ 1), ໃນຂະນະທີ່ C3A ກວມ 5–12%. ດັ່ງນັ້ນຢິບຊຳ <strong>ບໍ່ພໍ</strong> ທີ່ຈະປ່ຽນ C3A ທັງໝົດເປັນ ettringite, ແລະ ສິ່ງນີ້ນຳໄປສູ່ໄລຍະຕໍ່ໄປ.</p>\n"
+    },
+    {
+     "ma": "2.3",
+     "ten": "ເມື່ອໝົດ sulfate: monosulfate (AFm)",
+     "loai": "li-thuyet",
+     "html": "<p>ເມື່ອຢິບຊຳລະລາຍໝົດ ແລະ sulfate ໃນສານລະລາຍຄ່ອຍໆໝົດໄປ, C3A ສ່ວນທີ່ຍັງບໍ່ທັນມີປະຕິກິລິຍາຈະເອົາ sulfate ຈາກ ettringite ທີ່ເກີດຂຶ້ນແລ້ວນັ້ນເອງ [6, tr.177]:</p>\n<p>C6AS̄3H32 + 2C3A + 4H → 3C4AS̄H12</p>\n<p>ຜົນຜະລິດ C4AS̄H12 (3CaO·Al<sub>2</sub>O<sub>3</sub>·CaSO<sub>4</sub>·12H<sub>2</sub>O) ເອີ້ນວ່າ <strong>monosulfate</strong>, ຕົກຜລຶກເປັນແຜ່ນຫົກແຈບາງ [6, tr.178]. ມັນຢູ່ໃນກຸ່ມເຟສ <strong>AFm</strong>, ຕົວ m (mono) ໝາຍເຖິງ CaSO<sub>4</sub> ໜຶ່ງໂມເລກຸນ [6, tr.135]. ຖ້າຍັງເຫຼືອ C3A ຫຼັງຈາກ ettringite ປ່ຽນໝົດແລ້ວ, ສ່ວນທີ່ເຫຼືອຈະສ້າງ C4AH19 [6, tr.177].</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 232\" role=\"img\" aria-label=\"ແຜນຜັງເຊີງຄຸນນະພາບ: ຢິບຊຳຫຼຸດລົງເທື່ອລະໜ້ອຍ, ettringite ເພີ່ມຂຶ້ນ ແລ້ວຫຼຸດລົງເມື່ອໝົດຢິບຊຳ, monosulfate ເພີ່ມຂຶ້ນຫຼັງຈາກນັ້ນ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<text x=\"4\" y=\"12\" font-size=\"10\" text-anchor=\"start\" fill=\"#56607a\">ປະລິມານແຕ່ລະເຟສ</text>\n<path d=\"M30 22L30 170L356 170\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"356\" y=\"184\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">ເວລາ</text>\n<path d=\"M176 26L176 170\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\n<text x=\"176\" y=\"184\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">ໝົດຢິບຊຳ</text>\n<path d=\"M30 52C38.3 57.3 63.3 71.3 80 84C96.7 96.7 114.0 113.7 130 128C146.0 142.3 168.3 163.0 176 170\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M30 170C35.0 165.0 46.7 152.3 60 140C73.3 127.7 90.7 108.3 110 96C129.3 83.7 158.7 68.3 176 66C193.3 63.7 199.7 72.7 214 82C228.3 91.3 241.0 110.3 262 122C283.0 133.7 327.0 147.0 340 152\" fill=\"none\" stroke=\"#1baf7a\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M176 170C182.3 166.7 199.7 160.7 214 150C228.3 139.3 241.0 119.3 262 106C283.0 92.7 327.0 76.0 340 70\" fill=\"none\" stroke=\"#4a3aa7\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"40\" y=\"44\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#56607a\" font-weight=\"700\">ຢິບຊຳ</text>\n<text x=\"118\" y=\"60\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#11805a\" font-weight=\"700\">Ettringite (AFt)</text>\n<text x=\"266\" y=\"50\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a3aa7\" font-weight=\"700\">Monosulfate</text>\n<text x=\"266\" y=\"62\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a3aa7\" font-weight=\"700\">(AFm)</text>\n<text x=\"4\" y=\"204\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">ຍັງມີຢິບຊຳ: C3A ສ້າງ ettringite. ໝົດຢິບຊຳ: ettringite</text>\n<text x=\"4\" y=\"218\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">ມີປະຕິກິລິຍາຕໍ່ກັບ C3A ທີ່ເຫຼືອ ເປັນ monosulfate.</text>\n<text x=\"356\" y=\"230\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">ແຜນຜັງເຊີງຄຸນນະພາບ, ຕາມ [6], ຫົວຂໍ້ 5.2.3.</text>\n</svg>\n<figcaption><strong>ຮູບ 2.</strong> ຢິບຊຳ, ettringite ແລະ monosulfate ຕາມເວລາ (ແຜນຜັງເຊີງຄຸນນະພາບ). Ettringite ຮອດຈຸດສູງສຸດພໍດີກັບຕອນທີ່ຢິບຊຳຫາກໍ່ໝົດ.</figcaption></figure>\n\n<p>ບວກສອງສົມຜົນໃນຫົວຂໍ້ 2.2 ແລະ 2.3 ເຂົ້າກັນ ໄດ້ສົມຜົນລວມເມື່ອ C3A ທັງໝົດກາຍເປັນ monosulfate: C3A + CS̄H2 + 10H → C4AS̄H12. ຕາມມວນໂມລາ, ຢິບຊຳ 172,18 g ພໍດີກັບ C3A 270,19 g; ຄິດຕໍ່ C3A 1 g ແມ່ນຢິບຊຳ 0,637 g.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ຜົນຜະລິດສຸດທ້າຍຂອງ C3A</th>\n<th>ຢິບຊຳທີ່ຕ້ອງການຕໍ່ C3A 1 g (g)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ettringite (AFt)</td>\n<td>1,912</td>\n</tr>\n<tr>\n<td>Monosulfate (AFm)</td>\n<td>0,637</td>\n</tr>\n</tbody>\n</table></div>\n<p>ຊີມັງທົ່ວໄປຢູ່ໃກ້ກັບແຖວທີສອງ: ໃນຫີນຊີມັງ Portland ທີ່ແຂງຕົວມາດົນແລ້ວ (ບໍ່ມີຜົງຫີນປູນ), sulfate ຖືກໃຊ້ໝົດແລ້ວ ແລະ ເຟສທີ່ມີ sulfate ສ່ວນໃຫຍ່ແມ່ນ monosulfate [6, tr.136]. ນີ້ແມ່ນຈຸດອ່ອນທີ່ແຝງຢູ່: ຖ້າຕໍ່ມາມີ sulfate ຈາກພາຍນອກຊຶມເຂົ້າມາ, monosulfate ຈະກັບໄປເປັນ ettringite ຢູ່ໃນເບຕົງທີ່ແຂງແລ້ວນັ້ນເອງ (ຫົວຂໍ້ 5.1).</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">ງ່າຍທີ່ຈະສັບສົນ</p>\n<p><strong>Ettringite ບໍ່ແມ່ນເປັນໂທດທຸກເວລາ.</strong> Ettringite ທີ່ເກີດໃນຊົ່ວໂມງທຳອິດ, ຕອນທີ່ແປ້ງຊີມັງປຽກຍັງອ່ອນ, ແມ່ນມີປະໂຫຍດ ຍ້ອນມັນປັບການກໍ່ຕົວ. Ettringite ທີ່ເກີດ <strong>ຊ້າ</strong>, ໃນເບຕົງທີ່ແຂງແລ້ວ, ຈຶ່ງເຮັດໃຫ້ພອງຕົວ ແລະ ແຕກ. ສານດຽວກັນ, ຕ່າງເວລາ, ຕ່າງຜົນສະທ້ອນ; ຄືກັນກັບ MgO ແລະ CaO ອິດສະຫຼະໃນບົດທີ 1.</p>\n</section>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ຍ້ອນຫຍັງໂຮງງານຈຶ່ງບໍ່ຕື່ມຢິບຊຳໃຫ້ຫຼາຍໆ ເພື່ອໃຫ້ C3A ທັງໝົດກາຍເປັນ ettringite ໃຫ້ແນ່ໃຈ?</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>ຍ້ອນວ່າຖ້າເຮັດແບບນັ້ນ sulfate ຍັງເຫຼືອຫຼັງຈາກເບຕົງແຂງແລ້ວ, ettringite ຈະສືບຕໍ່ເກີດຢູ່ໃນກ້ອນທີ່ແຂງແລ້ວ ແລະ ເຮັດໃຫ້ພອງຕົວ, ແຕກ. ດັ່ງນັ້ນມາດຕະຖານຈຶ່ງຈຳກັດ SO<sub>3</sub> ໃນຊີມັງ (ປະມານ 3% ຕາມ ASTM C150; 3,5–4,0% ຕາມ EN 197-1, ບົດທີ 2). ປະລິມານຢິບຊຳທີ່ເໝາະສົມທີ່ສຸດຂອງແຕ່ລະໂຮງງານຊອກໄດ້ດ້ວຍການທົດລອງ, ໂດຍອີງໃສ່ເວລາກໍ່ຕົວ ແລະ ຄວາມທົນແຮງ [6, tr.133].</p>\n</details></section>\n<div data-cau=\"t3-vd-aft\"></div>\n"
+    },
+    {
+     "ma": "2.4",
+     "ten": "Pha ferrite C4AF",
+     "loai": "li-thuyet",
+     "html": "<p>ເຟສ ferrite ໃຫ້ຜົນຜະລິດຄ້າຍກັບ C3A, ໃນນັ້ນ Al ສ່ວນໜຶ່ງຖືກແທນດ້ວຍ Fe; ເມື່ອມີຢິບຊຳ ແລະ ປູນຂາວ ມັນກໍສ້າງເຟສ AFt ທີ່ມີເຫຼັກເຊັ່ນກັນ. ຄວາມໄວປະຕິກິລິຍາຂອງ ferrite ປ່ຽນແປງໃນຊ່ວງກວ້າງ ແລະ ມັກຫຼຸດລົງເມື່ອປະລິມານ Fe ເພີ່ມຂຶ້ນ [6, tr.179]. ໃນການຄິດໄລ່ຂອງບົດນີ້, ຖືວ່າ C4AF ປະກອບສ່ວນໃສ່ຄວາມທົນແຮງໜ້ອຍ ແລະ ຄິດໄລ່ພຽງແຕ່ຄວາມຮ້ອນໄຮເດຣຊັນຂອງມັນ.</p>\n<p><strong>ເພີ່ມເຕີມກ່ຽວກັບຜົງຫີນປູນ.</strong> ຖ້າຊີມັງມີຜົງຫີນປູນລະອຽດ, CaCO<sub>3</sub> ຈະມີປະຕິກິລິຍາກັບສ່ວນ aluminate ສ້າງ monocarbonate (C3A·CaCO<sub>3</sub>·11H<sub>2</sub>O) ແທນ monosulfate, ແລະ ettringite ຖືກຮັກສາໄວ້ຢ່າງໝັ້ນຄົງ [6, tr.135–137]. ລາຍລະອຽດນີ້ແມ່ນໜຶ່ງໃນສອງກະແຈສຳຄັນຂອງຊີມັງ LC3 ໃນຫົວຂໍ້ 4.4.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "3",
+   "ten": "ຄວາມຮ້ອນໄຮເດຣຊັນ ແລະ ເບຕົງກ້ອນໃຫຍ່",
+   "muc": [
+    {
+     "ma": "3.1",
+     "ten": "ເສັ້ນສະແດງການຄາຍຄວາມຮ້ອນ (đường nhiệt lượng)",
+     "loai": "li-thuyet",
+     "html": "<p>ທຸກປະຕິກິລິຍາໃນຫົວຂໍ້ 1 ແລະ 2 ລ້ວນແຕ່ຄາຍຄວາມຮ້ອນ. ເອົາແປ້ງຊີມັງປຽກໃສ່ເຄື່ອງວັດຄວາມຮ້ອນແບບອຸນຫະພູມຄົງທີ່ (isothermal calorimeter) ແລ້ວບັນທຶກ <strong>ຄວາມໄວການຄາຍຄວາມຮ້ອນ (tốc độ toả nhiệt)</strong> (W ຕໍ່ຊີມັງແຕ່ລະ kg) ຕາມເວລາ, ເຮົາໄດ້ເສັ້ນໂຄ້ງທີ່ມີຮູບຮ່າງສະເພາະ. ນີ້ແມ່ນວິທີຕິດຕາມປະຕິກິລິຍາໄຮເດຣຊັນທີ່ນິຍົມທີ່ສຸດໃນການຄົ້ນຄວ້າປັດຈຸບັນ [6, tr.286].</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 278\" role=\"img\" aria-label=\"ແຜນຜັງເຊີງຄຸນນະພາບ ຄວາມໄວການຄາຍຄວາມຮ້ອນຂອງແປ້ງຊີມັງປຽກຕາມເວລາ, ແບ່ງເປັນຫ້າໄລຍະ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<text x=\"4\" y=\"12\" font-size=\"10\" text-anchor=\"start\" fill=\"#56607a\">ຄວາມໄວຄາຍຄວາມຮ້ອນ</text>\n<path d=\"M34 22L34 186L356 186\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"356\" y=\"214\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">ເວລາ (ມາດຕາສ່ວນບໍ່ສະເໝີ)</text>\n<path d=\"M62 26L62 186\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\n<path d=\"M112 26L112 186\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\n<path d=\"M168 26L168 186\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\n<path d=\"M262 26L262 186\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\n<path d=\"M34 40C35.7 49.3 40.0 75.0 44 96C48.0 117.0 50.7 153.3 58 166C65.3 178.7 78.0 173.0 88 172C98.0 171.0 107.7 173.3 118 160C128.3 146.7 141.7 107.0 150 92C158.3 77.0 161.7 71.3 168 70C174.3 68.7 182.0 79.0 188 84C194.0 89.0 199.7 97.0 204 100C208.3 103.0 210.0 99.0 214 102C218.0 105.0 220.0 110.3 228 118C236.0 125.7 250.0 140.3 262 148C274.0 155.7 285.0 160.0 300 164C315.0 168.0 343.3 170.7 352 172L352 186L34 186Z\" fill=\"#2a78d6\" fill-opacity=\"0.12\"/>\n<path d=\"M34 40C35.7 49.3 40.0 75.0 44 96C48.0 117.0 50.7 153.3 58 166C65.3 178.7 78.0 173.0 88 172C98.0 171.0 107.7 173.3 118 160C128.3 146.7 141.7 107.0 150 92C158.3 77.0 161.7 71.3 168 70C174.3 68.7 182.0 79.0 188 84C194.0 89.0 199.7 97.0 204 100C208.3 103.0 210.0 99.0 214 102C218.0 105.0 220.0 110.3 228 118C236.0 125.7 250.0 140.3 262 148C274.0 155.7 285.0 160.0 300 164C315.0 168.0 343.3 170.7 352 172\" fill=\"none\" stroke=\"#2a78d6\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"48\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">I</text>\n<text x=\"87\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">II</text>\n<text x=\"140\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">III</text>\n<text x=\"215\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">IV</text>\n<text x=\"307\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">V</text>\n<text x=\"48\" y=\"199\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#56607a\">ນາທີ</text>\n<text x=\"87\" y=\"199\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#56607a\">ຫຼາຍຊົ່ວໂມງ</text>\n<text x=\"140\" y=\"199\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#56607a\">ເຖິງ 8–12 ຊົ່ວໂມງ</text>\n<text x=\"215\" y=\"199\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#56607a\">1–2 ວັນ</text>\n<text x=\"307\" y=\"199\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#56607a\">ຫຼາຍເດືອນ</text>\n<circle cx=\"168\" cy=\"70\" r=\"4\" fill=\"#2a78d6\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"176\" y=\"62\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#18213a\">ຈຸດສູງສຸດຫຼັກ: C3S → C–S–H + Ca(OH)₂</text>\n<text x=\"176\" y=\"50\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#56607a\">3,9–4,8 W/kg ທີ່ 20 °C [6]</text>\n<path d=\"M240 92L216 100M221.9 101.1L216 100L220.1 95.6\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"243\" y=\"92\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#18213a\">ບ່າ: ສ້າງ AFt ເພີ່ມ,</text>\n<text x=\"243\" y=\"104\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#18213a\">ແລ້ວ AFt → AFm</text>\n<text x=\"4\" y=\"232\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">I ກ່ອນຊັກນຳ · II ຊັກນຳ (ນອນຫຼັບ) · III ເລັ່ງ</text>\n<text x=\"4\" y=\"248\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">IV ຊ້າລົງ · V ປະຕິກິລິຍາຊ້າຍ້ອນການແຜ່ຊຶມ</text>\n<text x=\"4\" y=\"268\" font-size=\"10\" text-anchor=\"start\" fill=\"#56607a\">ແຜນຜັງເຊີງຄຸນນະພາບ; ຈຸດສູງສຸດຫຼັກເອົາຈາກ [6], ຮູບ 7.1–7.9.</text>\n</svg>\n<figcaption><strong>ຮູບ 3.</strong> ຄວາມໄວການຄາຍຄວາມຮ້ອນຂອງແປ້ງຊີມັງ Portland ຕາມເວລາ (ແຜນຜັງເຊີງຄຸນນະພາບ, ແກນເວລາບໍ່ສະເໝີ). ເນື້ອທີ່ໃຕ້ເສັ້ນໂຄ້ງແມ່ນຄວາມຮ້ອນທັງໝົດທີ່ຄາຍອອກແລ້ວ.</figcaption></figure>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ໄລຍະ</th>\n<th>ເວລາທົ່ວໄປ</th>\n<th>ສິ່ງທີ່ເກີດຂຶ້ນ [6, tr.160, tr.186]</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>I. ກ່ອນຊັກນຳ</td>\n<td>ບໍ່ເທົ່າໃດນາທີທຳອິດ</td>\n<td>C3S ແລະ C3A ລະລາຍ ແລະ ມີປະຕິກິລິຍາໄວຫຼາຍທັນທີທີ່ພົບນ້ຳ; ettringite ທຳອິດປະກົດຂຶ້ນ. ຈຸດສູງສຸດຄວາມຮ້ອນສູງແຕ່ສັ້ນຫຼາຍ</td>\n</tr>\n<tr>\n<td>II. ຊັກນຳ (“ນອນຫຼັບ”)</td>\n<td>ຫຼາຍຊົ່ວໂມງ</td>\n<td>ປະຕິກິລິຍາເກືອບຢຸດ. ແປ້ງຊີມັງປຽກຍັງອ່ອນ: ນີ້ແມ່ນເວລາປະສົມ, ຂົນສົ່ງ ແລະ ເທເບຕົງ</td>\n</tr>\n<tr>\n<td>III. ເລັ່ງ</td>\n<td>ສິ້ນສຸດທີ່ຈຸດສູງສຸດຫຼັກ, ຫຼັງຈາກປະມານ 5–10 ຊົ່ວໂມງ ສຳລັບ C3S ບໍລິສຸດ</td>\n<td>C3S ມີປະຕິກິລິຍາແຮງ, C–S–H ແລະ Ca(OH)<sub>2</sub> ເກີດຂຶ້ນເປັນຈຳນວນຫຼາຍ. ແປ້ງຊີມັງປຽກກໍ່ຕົວ ແລ້ວເລີ່ມແຂງຕົວ</td>\n</tr>\n<tr>\n<td>IV. ຊ້າລົງ</td>\n<td>ເຖິງຫຼາຍວັນ</td>\n<td>ຊັ້ນຜົນຜະລິດໜາຂຶ້ນ, ປະຕິກິລິຍາຊ້າລົງເທື່ອລະໜ້ອຍ. ຢູ່ດ້ານຂາລົງມັກມີ “ບ່າ” ໜຶ່ງ ຍ້ອນ ettringite ເກີດເພີ່ມ, ບາງເທື່ອມີບ່າທີສອງ ຍ້ອນ ettringite ປ່ຽນເປັນ monosulfate</td>\n</tr>\n<tr>\n<td>V. ຊ້າ, ຄົງທີ່</td>\n<td>ຫຼາຍເດືອນ</td>\n<td>ການແຜ່ຊຶມຜ່ານຊັ້ນຜົນຜະລິດເປັນຕົວກຳນົດຄວາມໄວ; ຍັງວັດປະຕິກິລິຍາໄດ້ຢູ່ຫຼັງຈາກຫຼາຍເດືອນ</td>\n</tr>\n</tbody>\n</table></div>\n<p>ໃນເກົ້າເສັ້ນທີ່ວັດແປ້ງຊີມັງ Portland ທີ່ 20 °C, ຈຸດສູງສຸດຫຼັກຮອດ 3,9–4,8 W/kg ຫຼັງຈາກ 7,7–11,7 ຊົ່ວໂມງ ນັບແຕ່ເວລາປະສົມ [6, ຮູບ 7.1–7.9, tr.286–289].</p>\n<section class=\"hop vi-sao\"><p class=\"nhan\">ຍ້ອນຫຍັງ?</p>\n<p><strong>ຍ້ອນຫຍັງຈຶ່ງມີໄລຍະ “ນອນຫຼັບ”?</strong> ຈົນເຖິງປັດຈຸບັນຍັງບໍ່ມີຄຳຕອບທີ່ເປັນເອກະພາບ. ປຶ້ມ [6, tr.162–163] ບອກສີ່ສົມມຸດຕິຖານ: ຊັ້ນໄຮເດຣດທຳອິດຫຸ້ມເມັດ C3S ໄວ້ມິດ; ຊັ້ນປະຈຸໄຟຟ້າຄູ່ກັ້ນໄອອອນ; Ca(OH)<sub>2</sub> ສ້າງແກ່ນຜລຶກຊ້າ; C–S–H “ໄລຍະສອງ” ສ້າງແກ່ນຊ້າ. ສິ່ງທີ່ແນ່ນອນແມ່ນ ໄລຍະເລັ່ງເລີ່ມຕົ້ນເມື່ອ C–S–H ແລະ Ca(OH)<sub>2</sub> ເກີດຂຶ້ນໄດ້ເປັນຈຳນວນຫຼາຍ. ນີ້ແມ່ນຕົວຢ່າງຂອງຄຳຖາມເຄມີທີ່ຍັງບໍ່ທັນມີຂໍ້ສະຫຼຸບ ໃນວັດສະດຸທີ່ຄຸ້ນເຄີຍຫຼາຍ.</p>\n</section>\n<section class=\"hop cach-lam\"><p class=\"nhan\">ວິທີຮຽນ</p>\n<p><strong>ວິທີອ່ານເສັ້ນສະແດງການຄາຍຄວາມຮ້ອນ</strong></p>\n<ol>\n<li>ຊອກຊ່ວງຕ່ຳຫຼັງຈຸດສູງສຸດທຳອິດ: ນັ້ນແມ່ນໄລຍະຊັກນຳ. ຊ່ວງນີ້ຍິ່ງຍາວ ຊີມັງກໍຍິ່ງກໍ່ຕົວຊ້າ.</li>\n<li>ຊອກຈຸດສູງສຸດຫຼັກ: ຄວາມສູງ ແລະ ເວລາຂອງມັນບອກວ່າ C3S ມີປະຕິກິລິຍາໄວຫຼືຊ້າ.</li>\n<li>ຊອກ “ບ່າ” ຢູ່ດ້ານຂາລົງ: ນັ້ນແມ່ນຕອນທີ່ຢິບຊຳຫາກໍ່ໝົດ. ຖ້າບ່າປະກົດຂຶ້ນກ່ອນຈຸດສູງສຸດຫຼັກ ສະແດງວ່າຊີມັງຂາດ sulfate [6, tr.289].</li>\n<li>ຄິດໄລ່ເນື້ອທີ່ໃຕ້ເສັ້ນໂຄ້ງ (W/kg ຄູນກັບວິນາທີ ໄດ້ J/kg) ເພື່ອໄດ້ຄວາມຮ້ອນທັງໝົດທີ່ຄາຍອອກແລ້ວ.</li>\n</ol>\n</section>\n"
+    },
+    {
+     "ma": "3.2",
+     "ten": "ຄວາມຮ້ອນໄຮເດຣຊັນຂອງແຕ່ລະແຮ່ທາດ ແລະ ຂອງຊີມັງ",
+     "loai": "li-thuyet",
+     "html": "<p>ຄວາມຮ້ອນທີ່ຄາຍອອກເມື່ອຊີມັງໄຮເດຣຊັນຢ່າງສົມບູນ ເກືອບເທົ່າກັບຜົນບວກຄວາມຮ້ອນຂອງແຮ່ທາດທີ່ເປັນສ່ວນປະກອບ [6, tr.186]. ບົດນີ້ສືບຕໍ່ໃຊ້ຄວາມຮ້ອນໄຮເດຣຊັນຂອງບົດທີ 1 (cal/g); ປ່ຽນເປັນ kJ/kg ດ້ວຍ 1 cal = 4,184 J.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ແຮ່ທາດ</th>\n<th>ບົດທີ 1 (cal/g)</th>\n<th>ປ່ຽນເປັນ (kJ/kg)</th>\n<th>ຕາມ [6, ຕາຕະລາງ 5.3, tr.187] (kJ/kg)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>C3S</td>\n<td>120</td>\n<td>502</td>\n<td>520</td>\n</tr>\n<tr>\n<td>C2S</td>\n<td>62</td>\n<td>259</td>\n<td>260</td>\n</tr>\n<tr>\n<td>C3A</td>\n<td>207</td>\n<td>866</td>\n<td>910 (ເປັນ C3AH6); 1140 (ເປັນ monosulfate); 1670 (ເປັນ ettringite)</td>\n</tr>\n<tr>\n<td>C4AF</td>\n<td>100</td>\n<td>418</td>\n<td>420</td>\n</tr>\n</tbody>\n</table></div>\n<p>ສອງແຫຼ່ງຂໍ້ມູນສອດຄ່ອງກັນສຳລັບ C3S, C2S ແລະ C4AF. ສະເພາະ C3A, ຄວາມຮ້ອນທີ່ຄາຍອອກຂຶ້ນກັບຜົນຜະລິດ: ການສ້າງ ettringite ຄາຍຄວາມຮ້ອນເກືອບສອງເທົ່າຂອງການສ້າງ C3AH6. ດັ່ງນັ້ນວິທີບວກຄວາມຮ້ອນຕາມອົງປະກອບແຮ່ທາດເປັນພຽງການປະເມີນ; ຄ່າທີ່ຄິດໄລ່ອາດຕ່າງຈາກຄ່າທີ່ວັດໄດ້ເຖິງ 50 kJ/kg [6, tr.290].</p>\n<p>ຊີມັງຂອງຕົວຢ່າງ 2 ບົດທີ 1 (C3S 54,0%; C2S 21,7%; C3A 8,6%; C4AF 10,3%) ຄາຍ 106,4 cal/g, ຄືປະມານ 445 kJ/kg, ເມື່ອໄຮເດຣຊັນຢ່າງສົມບູນ. ໃນຕົວຈິງຄວາມຮ້ອນນີ້ຄ່ອຍໆຄາຍອອກ: ສ່ວນໃຫຍ່ໃນມື້ທຳອິດໆ, ສ່ວນທີ່ເຫຼືອໃນເວລາຫຼາຍເດືອນ.</p>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">ຈົດຈຳ</p>\n<p>ຢາກໃຫ້ຊີມັງຄາຍຄວາມຮ້ອນໜ້ອຍ ກໍໃຫ້ຫຼຸດສອງແຮ່ທາດທີ່ຄາຍຄວາມຮ້ອນຫຼາຍ ແລະ ຄາຍໄວ ຄື <strong>C3A</strong> ແລະ <strong>C3S</strong>, ເພີ່ມ C2S. ແລກກັບຊີມັງແຂງຕົວຊ້າກວ່າ. ມາດຕະຖານເອີຣົບ EN 197-1 ເອີ້ນວ່າຊີມັງຄາຍຄວາມຮ້ອນໜ້ອຍ (ສັນຍະລັກ LH) ເມື່ອຄວາມຮ້ອນໄຮເດຣຊັນຫຼັງ 7 ວັນ ບໍ່ເກີນ 270 J/g [6, tr.492].</p>\n</section>\n"
+    },
+    {
+     "ma": "3.3",
+     "ten": "ການເພີ່ມອຸນຫະພູມແບບອາດີອາບາຕິກຂອງເບຕົງກ້ອນໃຫຍ່",
+     "loai": "li-thuyet",
+     "html": "<p>ແຜ່ນເບຕົງບາງໆຄາຍຄວາມຮ້ອນອອກສູ່ອາກາດໄວກວ່າຄວາມໄວທີ່ມັນສ້າງຄວາມຮ້ອນຫຼາຍ, ຈຶ່ງເກືອບບໍ່ຮ້ອນຂຶ້ນ. ຢູ່ກາງກ້ອນທີ່ໜາຫຼາຍແມັດກົງກັນຂ້າມ: ຄວາມຮ້ອນທີ່ເກີດຂຶ້ນເກືອບອອກໄປບໍ່ໄດ້ໃນມື້ທຳອິດໆ. ກໍລະນີຂີດຈຳກັດ, ທີ່ບໍ່ເສຍຄວາມຮ້ອນເລີຍ, ເອີ້ນວ່າ <strong>ອາດີອາບາຕິກ (đoạn nhiệt, adiabatic)</strong>. ໃນກໍລະນີນັ້ນ ຄວາມຮ້ອນໄຮເດຣຊັນທັງໝົດໃຊ້ເຮັດໃຫ້ກ້ອນເບຕົງນັ້ນເອງຮ້ອນຂຶ້ນ:</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">Δ</mi><mi>T</mi><mo>=</mo><mfrac><mrow><mi>Q</mi><mo>×</mo><mi>X</mi></mrow><mrow><mi>ρ</mi><mo>×</mo><mi>c</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\Delta T = \\frac{Q \\times X}{\\rho \\times c}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6833em;\"></span><span class=\"mord\">Δ</span><span class=\"mord mathnormal\" style=\"margin-right:0.1389em;\">T</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.2408em;vertical-align:-0.8804em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.3603em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">ρ</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord mathnormal\">c</span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">Q</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0785em;\">X</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8804em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span></span></div>\n<p>ໃນນັ້ນ Q ແມ່ນຄວາມຮ້ອນທີ່ຊີມັງຄາຍອອກແລ້ວ (kJ/kg ຊີມັງ), X ແມ່ນປະລິມານຊີມັງໃນເບຕົງ 1 m³ (kg/m³), ρ ແມ່ນຄວາມໜາແໜ້ນຂອງເບຕົງ (kg/m³) ແລະ c ແມ່ນຄວາມຈຸຄວາມຮ້ອນຈຳເພາະຂອງເບຕົງ (kJ/(kg·K)).</p>\n<p>ອ່ານສູດດ້ວຍວິທີທຽບອັດຕາສ່ວນ: ເບຕົງ 1 m³ ມີຊີມັງ X kg ຈຶ່ງໄດ້ຮັບ Q × X kJ; ຢາກໃຫ້ເບຕົງ 1 m³ ຮ້ອນຂຶ້ນ 1 °C ຕ້ອງໃຊ້ ρ × c kJ; ດັ່ງນັ້ນອຸນຫະພູມເພີ່ມຂຶ້ນ (Q × X) : (ρ × c) ອົງສາ.</p>\n<p>ໃນບົດນີ້, ຖ້າບໍ່ໄດ້ບອກເປັນຢ່າງອື່ນ ໃຫ້ເອົາ ρ = 2 400 kg/m³ ແລະ c = 1,0 kJ/(kg·K). ນີ້ແມ່ນ <strong>ຕົວເລກສົມມຸດ (số giả định)</strong> ແບບຖ້ວນໆ, ໃຊ້ເພື່ອປະເມີນ; ເວລາອອກແບບຕົວຈິງ ເຂົາຈະວັດຄວາມຈຸຄວາມຮ້ອນຂອງສູດປະສົມເບຕົງນັ້ນໂດຍກົງ ແລະ ໃຊ້ເຄື່ອງວັດຄວາມຮ້ອນແບບອາດີອາບາຕິກ [6, tr.289].</p>\n<div data-cau=\"t3-vd-dt\"></div>\n<p><strong>ຍ້ອນຫຍັງຄວາມຮ້ອນຈຶ່ງເຮັດໃຫ້ແຕກ?</strong> ມີສອງກົນໄກ.</p>\n<ol>\n<li><strong>ຄວາມແຕກຕ່າງຂອງອຸນຫະພູມ.</strong> ແກນໃນຮ້ອນ ແລະ ຂະຫຍາຍຕົວ, ຊັ້ນນອກເຢັນກວ່າ ແລະ ຖືກແກນໃນດຶງໃຫ້ຕຶງ. ເບຕົງທົນແຮງດຶງໄດ້ຕ່ຳຫຼາຍ, ດັ່ງນັ້ນຊັ້ນນອກຈຶ່ງແຕກ. ຕໍ່ມາ, ເມື່ອທັງກ້ອນຄ່ອຍໆເຢັນລົງ ແລະ ຫົດຕົວ ແຕ່ຖືກພື້ນຮາກຍຶດໄວ້ແໜ້ນ, ຮອຍແຕກອາດເລິກຜ່ານເຂົ້າໄປ. ບົດ 7 ຂອງ [6, tr.285] ເປີດດ້ວຍບັນຫານີ້ໂດຍກົງ: ເບຕົງທີ່ຫາກໍ່ແຂງ ເມື່ອເຢັນລົງກໍຫົດຕົວ ແລະ ແຕກ, ສະນັ້ນຕ້ອງຄາດຄະເນ ແລະ ຄວບຄຸມການເພີ່ມອຸນຫະພູມໃຫ້ໄດ້.</li>\n<li><strong>Ettringite ເກີດຊ້າຍ້ອນຄວາມຮ້ອນ.</strong> ຖ້າເບຕົງທີ່ຍັງອ່ອນອາຍຸຮ້ອນເກີນປະມານ 70 °C, ettringite ທີ່ເກີດຂຶ້ນຕອນຕົ້ນຈະຖືກທຳລາຍ, sulfate ແລະ aluminate ຖືກ C–S–H ຈັບໄວ້. ຫຼັງຈາກເບຕົງເຢັນລົງ ແລະ ພົບຄວາມຊຸ່ມ, ettringite ຕົກຜລຶກຄືນໃໝ່ໃນກ້ອນທີ່ແຂງແລ້ວ, ເຮັດໃຫ້ພອງຕົວ ແລະ ແຕກ [6, tr.267].</li>\n</ol>\n"
+    },
+    {
+     "ma": "3.4",
+     "ten": "ວິທີຫຼຸດຄວາມຮ້ອນ",
+     "loai": "li-thuyet",
+     "html": "<p>ເບິ່ງຄືນສູດ ΔT: ຢາກຫຼຸດອຸນຫະພູມສູງສຸດ (ອຸນຫະພູມຕອນເທ ບວກ ΔT) ກໍໃຫ້ຫຼຸດ Q, ຫຼຸດ X, ຫຼຸດອຸນຫະພູມຕອນເທ, ຫຼື ໃຫ້ຄວາມຮ້ອນຄ່ອຍໆອອກໄປ.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ວິທີເຮັດ</th>\n<th>ມີຜົນຕໍ່</th>\n<th>ພື້ນຖານທາງເຄມີ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ຊີມັງທີ່ມີ C3S ໜ້ອຍ, C3A ໜ້ອຍ, C2S ຫຼາຍ</td>\n<td>Q</td>\n<td>C2S ຄາຍຄວາມຮ້ອນປະມານເຄິ່ງໜຶ່ງຂອງ C3S ແລະ ຄາຍຊ້າ (ຫົວຂໍ້ 3.2)</td>\n</tr>\n<tr>\n<td>ແທນຊີມັງສ່ວນໜຶ່ງດ້ວຍຂີ້ເທົ່າລອຍ, ຂີ້ແຮ່ເຕົາສູງ</td>\n<td>Q</td>\n<td>ສານເພີ່ມແຮ່ທາດມີປະຕິກິລິຍາຊ້າ, ຄາຍຄວາມຮ້ອນຕາມຫຼັງ (ຫົວຂໍ້ 4)</td>\n</tr>\n<tr>\n<td>ຫຼຸດປະລິມານສານຍຶດເກາະໃນ 1 m³</td>\n<td>X</td>\n<td>ຊີມັງໜ້ອຍລົງ ຄວາມຮ້ອນກໍໜ້ອຍລົງ; ໃຊ້ສານຫຼຸດນ້ຳເພື່ອໃຫ້ຍັງໄດ້ຄວາມທົນແຮງ</td>\n</tr>\n<tr>\n<td>ໃຊ້ນ້ຳເຢັນ, ນ້ຳກ້ອນແທນນ້ຳປະສົມສ່ວນໜຶ່ງ; ເຮັດໃຫ້ຫີນ-ຊາຍປະສົມເຢັນລົງ</td>\n<td>ອຸນຫະພູມຕອນເທ</td>\n<td>ນ້ຳກ້ອນລະລາຍດູດຄວາມຮ້ອນ, 334 kJ ຕໍ່ແຕ່ລະ kg</td>\n</tr>\n<tr>\n<td>ແບ່ງເປັນຊັ້ນເທ, ໃຫ້ແຕ່ລະຊັ້ນຄາຍຄວາມຮ້ອນອອກກ່ອນ ແລ້ວຈຶ່ງເທຊັ້ນຕໍ່ໄປ; ວາງທໍ່ນ້ຳເຮັດໃຫ້ເຢັນ</td>\n<td>ຄວາມຮ້ອນອອກໄປ</td>\n<td>ກ້ອນທີ່ບາງກວ່າບໍ່ຢູ່ໃກ້ສະພາບອາດີອາບາຕິກອີກ</td>\n</tr>\n<tr>\n<td>ປົກຄຸມ, ຮັກສາໜ້ານອກໃຫ້ອຸ່ນ</td>\n<td>ຄວາມຕ່າງ ແກນໃນ – ໜ້ານອກ</td>\n<td>ໜ້ານອກເຢັນຊ້າລົງ ຈຶ່ງຖືກດຶງຕຶງໜ້ອຍລົງ</td>\n</tr>\n</tbody>\n</table></div>\n<p>ຂໍ້ມູນກ່ຽວກັບຂີ້ແຮ່ເຕົາສູງສະແດງໃຫ້ເຫັນປະສິດທິຜົນຂອງແຖວທີສອງ: ຫຼັງ 108 ຊົ່ວໂມງ, ຊີມັງ Portland ຊະນິດໜຶ່ງຄາຍ 341 J/g, ສ່ວນຊີມັງຫ້າຊະນິດທີ່ມີຂີ້ແຮ່ 70% ແລະ ຊີມັງ Portland 30% ຄາຍພຽງ 174–242 J/g [6, ຕາຕະລາງ 10.11, tr.491].</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 212\" role=\"img\" aria-label=\"ການເພີ່ມອຸນຫະພູມແບບອາດີອາບາຕິກທີ່ປະເມີນໄດ້ ຂອງເບຕົງທີ່ໃຊ້ຊີມັງ Portland ແລະ ຊີມັງທີ່ມີຂີ້ແຮ່ເຕົາສູງ 70%\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<text x=\"4\" y=\"14\" font-size=\"11\" text-anchor=\"start\" fill=\"#18213a\" font-weight=\"700\">ການເພີ່ມອຸນຫະພູມອາດີອາບາຕິກທີ່ປະເມີນ (°C)</text>\n<text x=\"8\" y=\"35\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">ຊີມັງ Portland: 341 J/g</text>\n<rect x=\"8\" y=\"40\" width=\"278.4833333333333\" height=\"20\" fill=\"#eb6834\" rx=\"3\"/>\n<text x=\"280.4833333333333\" y=\"54\" font-size=\"11\" text-anchor=\"end\" fill=\"#18213a\" font-weight=\"700\">49,7</text>\n<text x=\"8\" y=\"79\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">ຂີ້ແຮ່ 70%, ຄາຍຫຼາຍທີ່ສຸດ: 242 J/g</text>\n<rect x=\"8\" y=\"84\" width=\"197.6333333333333\" height=\"20\" fill=\"#2a78d6\" rx=\"3\"/>\n<text x=\"199.6333333333333\" y=\"98\" font-size=\"11\" text-anchor=\"end\" fill=\"#fff\" font-weight=\"700\">35,3</text>\n<text x=\"8\" y=\"123\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">ຂີ້ແຮ່ 70%, ຄາຍໜ້ອຍທີ່ສຸດ: 174 J/g</text>\n<rect x=\"8\" y=\"128\" width=\"142.1\" height=\"20\" fill=\"#1baf7a\" rx=\"3\"/>\n<text x=\"144.1\" y=\"142\" font-size=\"11\" text-anchor=\"end\" fill=\"#18213a\" font-weight=\"700\">25,4</text>\n<path d=\"M232 26L232 158\" fill=\"none\" stroke=\"#a4442a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\n<text x=\"236\" y=\"166\" font-size=\"10\" text-anchor=\"start\" fill=\"#a4442a\" font-weight=\"700\">40 °C</text>\n<text x=\"4\" y=\"182\" font-size=\"9.8\" text-anchor=\"start\" fill=\"#18213a\">ເສັ້ນ 40 °C: ເພີ່ມໄດ້ສູງສຸດເພື່ອບໍ່ໃຫ້ເກີນ 70 °C ເມື່ອເທທີ່ 30 °C.</text>\n<text x=\"4\" y=\"196\" font-size=\"9.8\" text-anchor=\"start\" fill=\"#56607a\">ຄວາມຮ້ອນຫຼັງ 108 ຊົ່ວໂມງ ເອົາຈາກ [6], ຕາຕະລາງ 10.11; ເບຕົງສົມມຸດ</text>\n<text x=\"4\" y=\"208\" font-size=\"9.8\" text-anchor=\"start\" fill=\"#56607a\">ສານຍຶດເກາະ 350 kg/m³, 2 400 kg/m³, 1,0 kJ/(kg·K).</text>\n</svg>\n<figcaption><strong>ຮູບ 4.</strong> ການເພີ່ມອຸນຫະພູມແບບອາດີອາບາຕິກ ທີ່ປະເມີນຈາກຄວາມຮ້ອນທີ່ຄາຍອອກຫຼັງ 108 ຊົ່ວໂມງ ຂອງຊີມັງ Portland ແລະ ຊີມັງທີ່ມີຂີ້ແຮ່ 70%. ສູດປະສົມເບຕົງແມ່ນຕົວເລກສົມມຸດຂອງຕົວຢ່າງ 3.</figcaption></figure>\n<section class=\"hop nham-lan\"><p class=\"nhan\">ງ່າຍທີ່ຈະສັບສົນ</p>\n<p>ການປົກຄຸມໃຫ້ໜ້ານອກອຸ່ນ ຟັງແລ້ວຄືຈະກົງກັນຂ້າມກັບກ້ອນທີ່ຮ້ອນເກີນໄປຢູ່ແລ້ວ. ແຕ່ສິ່ງທີ່ເຮັດໃຫ້ແຕກໄວແມ່ນ <strong>ຄວາມແຕກຕ່າງ</strong> ຂອງອຸນຫະພູມລະຫວ່າງແກນໃນກັບໜ້ານອກ, ດັ່ງນັ້ນການຮັກສາໜ້ານອກໃຫ້ອຸ່ນຈຶ່ງຫຼຸດຄວາມແຕກຕ່າງ. ສ່ວນອຸນຫະພູມສູງສຸດຂອງແກນໃນ ຕ້ອງຄວບຄຸມໄວ້ລ່ວງໜ້າດ້ວຍສູດປະສົມເບຕົງ ແລະ ອຸນຫະພູມຕອນເທ.</p>\n</section>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ເທກ້ອນໜາ 8,5 m ຕໍ່ເນື່ອງເທື່ອດຽວ ແລະ ແບ່ງເປັນຫຼາຍຊັ້ນບາງ: ແຕ່ລະວິທີໄດ້ຫຍັງ, ເສຍຫຍັງ?</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>ການເທຕໍ່ເນື່ອງໃຫ້ກ້ອນທີ່ເປັນເນື້ອດຽວກັນ, ບໍ່ມີຮອຍຕໍ່ຢຸດເທ (ບ່ອນຕໍ່ລະຫວ່າງສອງຊັ້ນແມ່ນຈຸດອ່ອນ ແລະ ຊຶມງ່າຍ), ແຕ່ແກນໃນເກືອບເປັນອາດີອາບາຕິກ ຈຶ່ງຕ້ອງຫຼຸດຄວາມຮ້ອນດ້ວຍສູດປະສົມທີ່ຄາຍຄວາມຮ້ອນໜ້ອຍ ແລະ ເບຕົງເຢັນ. ການແບ່ງຊັ້ນໃຫ້ຄວາມຮ້ອນອອກໄດ້ບາງສ່ວນຜ່ານໜ້າຂອງແຕ່ລະຊັ້ນ, ແຕ່ເຮັດໃຫ້ເວລາກໍ່ສ້າງຍາວຂຶ້ນ ແລະ ເກີດຮອຍຕໍ່ຢຸດເທທີ່ຕ້ອງຈັດການ.</p>\n</details></section>\n"
+    }
+   ]
+  },
+  {
+   "so": "4",
+   "ten": "ສານເພີ່ມແຮ່ທາດ ແລະ ຊີມັງທີ່ມີ clinker ໜ້ອຍ",
+   "muc": [
+    {
+     "ma": "4",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>ບົດທີ 2 ໄດ້ຊີ້ໃຫ້ເຫັນວ່າ CO<sub>2</sub> ຂອງຊີມັງເກີດຂຶ້ນສ່ວນໃຫຍ່ຕອນເຜົາ clinker, ສະນັ້ນວິທີຫຼຸດການປ່ອຍອາຍເສຍໄດ້ໄວທີ່ສຸດແມ່ນ <strong>ໃຊ້ clinker ໜ້ອຍລົງໃນຊີມັງແຕ່ລະໂຕນ</strong>, ແທນດ້ວຍຜົງລະອຽດອື່ນທີ່ສາມາດສ້າງ C–S–H ເພີ່ມໄດ້. ຜົງເຫຼົ່ານີ້ເອີ້ນລວມວ່າ <strong>ສານເພີ່ມແຮ່ທາດ (phụ gia khoáng)</strong>. ພວກມັນກໍຄືເຄື່ອງມືຫຼຸດຄວາມຮ້ອນໃນຫົວຂໍ້ 3.4 ນັ້ນເອງ.</p>\n"
+    },
+    {
+     "ma": "4.1",
+     "ten": "ສານເພີ່ມແຮ່ທາດສາມແບບ",
+     "loai": "li-thuyet",
+     "html": "<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ແບບ</th>\n<th>ນິຍາມ</th>\n<th>ຕົວຢ່າງ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Puzolan</strong></td>\n<td>ຕົວມັນເອງເກືອບບໍ່ມີປະຕິກິລິຍາກັບນ້ຳ, ແຕ່ມີປະຕິກິລິຍາກັບ Ca(OH)<sub>2</sub> ສ້າງ C–S–H ເພີ່ມ [6, tr.137]</td>\n<td>ຂີ້ເທົ່າລອຍ, silica fume, ປູໂຊລານພູໄຟ, ຂີ້ເທົ່າແກບ, ດິນໜຽວເຜົາ (metakaolin)</td>\n</tr>\n<tr>\n<td><strong>ໄຮໂດຣລິກແຝງ (thuỷ lực tiềm ẩn)</strong></td>\n<td>ສ້າງ C–S–H ກັບນ້ຳໄດ້ເອງ, ແຕ່ສະເພາະເມື່ອສະພາບແວດລ້ອມເປັນດ່າງພຽງພໍທີ່ຈະ “ປຸກ” ມັນ [6, tr.140–141]</td>\n<td>ຂີ້ແຮ່ເຕົາສູງແບບເມັດ ບົດລະອຽດ</td>\n</tr>\n<tr>\n<td><strong>ຕົວຕື່ມລະອຽດ (chất độn mịn)</strong></td>\n<td>ມີປະຕິກິລິຍາໜ້ອຍຫຼາຍ; ສ່ວນໃຫຍ່ຕື່ມຊ່ອງຫວ່າງ ແລະ ເປັນໜ້າຜິວໃຫ້ໄຮເດຣດຕົກຕະກອນ</td>\n<td>ຜົງຫີນປູນ</td>\n</tr>\n</tbody>\n</table></div>\n<p>ຂໍ້ມູນຫຍໍ້ກ່ຽວກັບແຕ່ລະຊະນິດ:</p>\n<ul>\n<li><strong>ຂີ້ເທົ່າລອຍ (tro bay)</strong> ແມ່ນຝຸ່ນທີ່ເກັບຈາກຄວັນຂອງໂຮງໄຟຟ້າທີ່ເຜົາຖ່ານຫີນບົດ. ແຮ່ດິນໜຽວທີ່ປົນຢູ່ໃນຖ່ານຫີນຫຼອມແຫຼວໃນແປວໄຟ ແລ້ວເຢັນລົງກະທັນຫັນ ກາຍເປັນເມັດແກ້ວຮູບມົນທີ່ມີ SiO<sub>2</sub> ແລະ Al<sub>2</sub>O<sub>3</sub> ຫຼາຍ [6, tr.369]. ຕາມ ASTM C618, ຂີ້ເທົ່າລອຍປະເພດ F ມີ SiO<sub>2</sub> + Al<sub>2</sub>O<sub>3</sub> + Fe<sub>2</sub>O<sub>3</sub> ລວມເກີນ 70%; ປະເພດ C ເກີນ 50% ແລະ ມີ calcium ຫຼາຍກວ່າ [6, tr.369]. ສະເພາະສ່ວນທີ່ເປັນແກ້ວເທົ່ານັ້ນຈຶ່ງມີປະຕິກິລິຍາ: ຂີ້ເທົ່າລອຍທີ່ມີແກ້ວປະມານ 70% ເຊິ່ງບັນຈຸ SiO<sub>2</sub> 65% ຈະມີ SiO<sub>2</sub> ທີ່ສາມາດມີປະຕິກິລິຍາໄດ້ພຽງປະມານ 45% ຂອງມວນມັນ [6, tr.139].</li>\n<li><strong>ຂີ້ແຮ່ເຕົາສູງ (xỉ lò cao)</strong> ແມ່ນສ່ວນຫຼອມແຫຼວທີ່ລອຍຢູ່ເທິງເຫຼັກດິບໃນເຕົາສູງ, ມີ CaO, SiO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub> ຫຼາຍ. ເມື່ອຖືກເຮັດໃຫ້ເຢັນໄວທີ່ສຸດດ້ວຍລຳນ້ຳຄວາມດັນສູງ, ຂີ້ແຮ່ແຂງຕົວເປັນເມັດແກ້ວ (ອາດເປັນແກ້ວເຖິງປະມານ 95%) ແລ້ວຈຶ່ງມີຄວາມວ່ອງໄວໃນປະຕິກິລິຍາ [6, tr.141].</li>\n<li><strong>Silica fume</strong> ແມ່ນຝຸ່ນ SiO<sub>2</sub> ອະສັນຖານ ທີ່ກັ່ນຕົວຈາກຄວັນຂອງເຕົາອາກໄຟຟ້າທີ່ຫຼອມ silicon ແລະ ferrosilicon. ເມັດຮູບມົນ, ເສັ້ນຜ່ານສູນກາງສະເລ່ຍປະມານ 0,1 µm, ມີ SiO<sub>2</sub> 94–98% (ເຕົາຫຼອມ silicon) ຫຼື 86–90% SiO<sub>2</sub> (ເຕົາ ferrosilicon 75%). ຍ້ອນລະອຽດຫຼາຍ ແລະ ເກືອບທັງໝົດແມ່ນ SiO<sub>2</sub> ທີ່ວ່ອງໄວ, ມັນຈຶ່ງມີປະຕິກິລິຍາໄວ ແລະ ທຳມະດາໃຊ້ພຽງປະມານ 10% [6, tr.371].</li>\n<li><strong>ປູໂຊລານທຳມະຊາດ</strong> ແມ່ນຂີ້ເທົ່າ, ຫີນ tuff ພູໄຟທີ່ມີແກ້ວ [6, tr.366]. <strong>ຂີ້ເທົ່າແກບ (tro trấu)</strong> ທີ່ເຜົາໃນອຸນຫະພູມເໝາະສົມ ມີ SiO<sub>2</sub> ເກີນ 80% ແລະ ກໍມີຄຸນສົມບັດປູໂຊລານເຊັ່ນກັນ [6, tr.372].</li>\n<li><strong>Metakaolin</strong> ໄດ້ມາຈາກການເຜົາດິນຂາວ (kaolin) ຢູ່ປະມານ 650–800 °C [6, tr.371]. ນີ້ແມ່ນຜົນຜະລິດຈາກການເສຍນ້ຳໃນໂຄງສ້າງຂອງ kaolinite ທີ່ພົບແລ້ວໃນບົດທີ 1: Al<sub>2</sub>O<sub>3</sub>·2SiO<sub>2</sub>·2H<sub>2</sub>O → Al<sub>2</sub>O<sub>3</sub>·2SiO<sub>2</sub> + 2H<sub>2</sub>O.</li>\n</ul>\n<section class=\"hop vi-sao\"><p class=\"nhan\">ຍ້ອນຫຍັງ?</p>\n<p><strong>ຈຸດຮ່ວມຂອງສານເພີ່ມແຮ່ທາດທີ່ວ່ອງໄວທຸກຊະນິດ ແມ່ນແກ້ວ ຫຼື ສານອະສັນຖານ.</strong> Quartz ໃນຊາຍກໍແມ່ນ SiO<sub>2</sub> ຄືກັນ ແຕ່ເກືອບບໍ່ມີປະຕິກິລິຍາ, ຍ້ອນຜລຶກໝັ້ນຄົງ ແລະ ລະລາຍໜ້ອຍ. SiO<sub>2</sub> ໃນແກ້ວຂອງຂີ້ເທົ່າລອຍ ຫຼື ໃນ silica fume ມີໂຄງສ້າງບໍ່ເປັນລະບຽບ, ພະລັງງານສູງກວ່າ, ຈຶ່ງຖືກສານລະລາຍດ່າງຂອງຫີນຊີມັງລະລາຍໄດ້. ນີ້ກໍແມ່ນແນວຄິດ “ກຶ່ງໝັ້ນຄົງ ຈຶ່ງມີປະຕິກິລິຍາໄດ້” ທີ່ພົບແລ້ວກັບ C3S ໃນບົດທີ 1.</p>\n</section>\n"
+    },
+    {
+     "ma": "4.2",
+     "ten": "ປະຕິກິລິຍາປູໂຊລານ (phản ứng puzolan)",
+     "loai": "li-thuyet",
+     "html": "<p>ສານລະລາຍໃນຮູພູນຂອງຫີນຊີມັງເປັນດ່າງຫຼາຍ. ມັນຄ່ອຍໆລະລາຍ SiO<sub>2</sub> (ແລະ Al<sub>2</sub>O<sub>3</sub>) ຂອງແກ້ວ; silicate ທີ່ລະລາຍອອກມາພົບກັບ Ca²⁺ ແລະ ຕົກຕະກອນເປັນ C–S–H. ໃຊ້ສູດໂດຍປະມານຂອງຫົວຂໍ້ 1.1:</p>\n<p>3Ca(OH)<sub>2</sub> + 2SiO<sub>2</sub> → 3CaO·2SiO<sub>2</sub>·3H<sub>2</sub>O, ຂຽນຫຍໍ້ແມ່ນ 3CH + 2S → C3S2H3</p>\n<p>ທຸກໆ 2 × 60,08 = 120,16 g SiO<sub>2</sub> ໃຊ້ Ca(OH)<sub>2</sub> ໝົດ 3 × 74,10 = 222,30 g ແລະ ໃຫ້ C–S–H 342,46 g. ດັ່ງນັ້ນ SiO<sub>2</sub> ທີ່ວ່ອງໄວ 1 g ໃຊ້ Ca(OH)<sub>2</sub> ໝົດ 1,85 g.</p>\n<p>ປະຕິກິລິຍາປູໂຊລານຕ່າງຈາກໄຮເດຣຊັນຂອງ clinker ຢູ່ສາມຈຸດ:</p>\n<ol>\n<li><strong>ໃຊ້ Ca(OH)<sub>2</sub> ໝົດໄປ</strong> ແທນທີ່ຈະສ້າງຂຶ້ນ. ປະລິມານ portlandite ສຸດທ້າຍໃນຫີນຊີມັງທີ່ມີປູໂຊລານ ຕ່ຳກວ່າໃນຫີນຊີມັງ Portland ສະເໝີ [6, tr.381].</li>\n<li><strong>ຊ້າ.</strong> ທຳມະດາປະຕິກິລິຍາເຫັນໄດ້ຊັດກໍຕໍ່ເມື່ອຫຼັງ 3–14 ວັນ ນັບແຕ່ເວລາປະສົມ, ເມື່ອ C3S ປະມານ 70–80% ມີປະຕິກິລິຍາແລ້ວ [6, tr.390]. ສຳລັບຂີ້ເທົ່າລອຍ, ຫຼັງ 90 ວັນ ປະຕິກິລິຍາກໍຍັງອີກໄກຈຶ່ງຈະສຳເລັດ [6, tr.374].</li>\n<li><strong>ຂຶ້ນກັບ clinker.</strong> ຖ້າບໍ່ມີ Ca(OH)<sub>2</sub> ທີ່ C3S ແລະ C2S ສ້າງຂຶ້ນ ປູໂຊລານກໍບໍ່ມີຫຍັງໃຫ້ມີປະຕິກິລິຍານຳ. ດັ່ງນັ້ນປະລິມານປູໂຊລານທີ່ໃຊ້ໄດ້ຈຶ່ງມີຂີດຈຳກັດ.</li>\n</ol>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" role=\"img\" aria-label=\"ປະລິມານ calcium hydroxide ໃນເບຕົງ 1 ແມັດກ້ອນ ຫຼຸດລົງເມື່ອແທນຊີມັງ 10 ເປີເຊັນດ້ວຍ silica fume, ພ້ອມກັນນັ້ນມີ C–S–H ເພີ່ມຂຶ້ນ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<text x=\"4\" y=\"14\" font-size=\"11\" text-anchor=\"start\" fill=\"#18213a\" font-weight=\"700\">ໃນເບຕົງ 1 m³ ທີ່ມີສານຍຶດເກາະ 400 kg (kg)</text>\n<path d=\"M8 176L352 176\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<rect x=\"20\" y=\"52.16\" width=\"64\" height=\"123.84\" fill=\"#98a2b8\" rx=\"3\"/>\n<text x=\"52\" y=\"46.16\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">123,8</text>\n<text x=\"52\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\">Ca(OH)₂,</text>\n<text x=\"52\" y=\"202\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\">ບໍ່ມີ silica fume</text>\n<rect x=\"146\" y=\"134.84526498002663\" width=\"64\" height=\"41.15473501997337\" fill=\"#98a2b8\" rx=\"3\"/>\n<text x=\"178\" y=\"128.84526498002663\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">41,2</text>\n<text x=\"178\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\">Ca(OH)₂ ທີ່ເຫຼືອ,</text>\n<text x=\"178\" y=\"202\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\">ມີ silica fume 10%</text>\n<rect x=\"272\" y=\"67.69873501997337\" width=\"64\" height=\"108.30126498002663\" fill=\"#2a78d6\" rx=\"3\"/>\n<text x=\"304\" y=\"61.69873501997337\" font-size=\"11\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">108,3</text>\n<text x=\"304\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\">C–S–H ເພີ່ມ</text>\n<text x=\"304\" y=\"202\" font-size=\"10\" text-anchor=\"middle\" fill=\"#18213a\">ຈາກ silica fume</text>\n<path d=\"M90 120L140 120M134.7 117.1L140 120L134.7 122.9\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"115\" y=\"112\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">– 82,7</text>\n<text x=\"180\" y=\"222\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#18213a\" font-weight=\"700\">3Ca(OH)₂ + 2SiO₂ → 3CaO·2SiO₂·3H₂O (C–S–H)</text>\n<text x=\"180\" y=\"240\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">ຕົວເລກຂອງຕົວຢ່າງ 4: ຖືວ່າປະຕິກິລິຍາສົມບູນ, SiO₂ 95% ຕາມ [6].</text>\n</svg>\n<figcaption><strong>ຮູບ 5.</strong> ປະຕິກິລິຍາປູໂຊລານປ່ຽນ Ca(OH)<sub>2</sub> ເປັນ C–S–H. ຂໍ້ມູນຂອງຕົວຢ່າງ 4: ແທນຊີມັງ 10% ດ້ວຍ silica fume.</figcaption></figure>\n<div data-cau=\"t3-vd-puz\"></div>\n<p>ໃນຕົວຈິງ Ca(OH)<sub>2</sub> ບໍ່ຄ່ອຍໝົດແທ້. ການຄາດຄະເນຕໍ່ຈາກການທົດລອງສະແດງວ່າ silica fume 20–22% ພຽງພໍທີ່ຈະຈັບ Ca(OH)<sub>2</sub> ທີ່ຊີມັງປ່ອຍອອກມາໄດ້ທັງໝົດ, ແຕ່ຍັງພົບ portlandite ໃນຫີນຊີມັງທີ່ມີ silica fume 15% ຫຼັງຈາກ 10 ປີ [6, tr.403]. ສາເຫດແມ່ນປະຕິກິລິຍາຊ້າ ແລະ ໄອອອນ Ca²⁺ ເຄື່ອນທີ່ຍາກໃນຫີນຊີມັງທີ່ແໜ້ນແລ້ວ. ສິ່ງນີ້ດີຕໍ່ເຫຼັກເສີມ, ຍ້ອນ pH ຍັງຖືກຮັກສາໄວ້ສູງ.</p>\n"
+    },
+    {
+     "ma": "4.3",
+     "ten": "ສານເພີ່ມແຮ່ທາດປ່ຽນຄຸນສົມບັດຂອງເບຕົງແນວໃດ",
+     "loai": "li-thuyet",
+     "html": "<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ຄຸນສົມບັດ</th>\n<th>ການປ່ຽນແປງເມື່ອໃຊ້ຂີ້ເທົ່າລອຍ, ຂີ້ແຮ່</th>\n<th>ເຫດຜົນ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ຄວາມຮ້ອນໄຮເດຣຊັນໃນມື້ທຳອິດໆ</td>\n<td>ຫຼຸດລົງ</td>\n<td>clinker ໜ້ອຍກວ່າ; ສານເພີ່ມມີປະຕິກິລິຍາຕາມຫຼັງ. ຄວາມຮ້ອນລວມຂອງຊີມັງປະສົມໃນ 2 ວັນທຳອິດ ຕ່ຳກວ່າຊີມັງ Portland ສະເໝີ [6, tr.391]</td>\n</tr>\n<tr>\n<td>ຄວາມທົນແຮງໄລຍະຕົ້ນ</td>\n<td>ຫຼຸດລົງ</td>\n<td>ເຫດຜົນດຽວກັນ. ຊີມັງທີ່ມີຂີ້ເທົ່າລອຍມີຄວາມທົນແຮງໄລຍະຕົ້ນ ແລະ ທີ່ 28 ວັນ ຕ່ຳກວ່າຊີມັງທີ່ຜະລິດຈາກ clinker ດຽວກັນ [6, tr.148]</td>\n</tr>\n<tr>\n<td>ຄວາມທົນແຮງໄລຍະຫຼັງ</td>\n<td>ຄ່ອຍໆເພີ່ມຂຶ້ນ, ອາດເກີນ</td>\n<td>C–S–H ຈາກປະຕິກິລິຍາປູໂຊລານສືບຕໍ່ຕື່ມຮູພູນຫຼັງ 28 ວັນ</td>\n</tr>\n<tr>\n<td>ຄວາມແໜ້ນ, ຄວາມທົນທານທາງເຄມີ</td>\n<td>ເພີ່ມຂຶ້ນ</td>\n<td>Ca(OH)<sub>2</sub> ໜ້ອຍ, ຮູພູນນ້ອຍກວ່າ. ຂີ້ເທົ່າລອຍປະມານ 25% ຊ່ວຍປັບປຸງຄວາມສາມາດຕ້ານ sulfate ແລະ ຕ້ານການຊຶມຂອງ chloride [6, tr.148]</td>\n</tr>\n<tr>\n<td>ການປ່ອຍ CO<sub>2</sub></td>\n<td>ຫຼຸດລົງ</td>\n<td>clinker ໜ້ອຍລົງໃນຊີມັງແຕ່ລະໂຕນ</td>\n</tr>\n</tbody>\n</table></div>\n<p>ລາຄາທີ່ຕ້ອງຈ່າຍແມ່ນ <strong>ເວລາ</strong>: ຕ້ອງຮັກສາຄວາມຊຸ່ມໃຫ້ເບຕົງດົນກວ່າ ແລະ ເບຕົງຮອດຄວາມທົນແຮງຕາມການອອກແບບຊ້າກວ່າ. ດັ່ງນັ້ນສຳລັບເບຕົງທີ່ມີສານເພີ່ມແຮ່ທາດຫຼາຍ, ຄວາມທົນແຮງມັກຖືກກຳນົດຢູ່ອາຍຸທີ່ຊ້າກວ່າ 28 ວັນ.</p>\n<p>ມາດຕະຖານ EN 197-1 ອະນຸຍາດໃຫ້ໃຊ້ສານເພີ່ມແຮ່ທາດຂ້ອນຂ້າງຫຼາຍ: ຊີມັງ CEM II ມີຂີ້ເທົ່າລອຍ 6–20% ຫຼື 21–35% [6, tr.148]; ຊີມັງປູໂຊລານ CEM IV ມີວັດສະດຸປູໂຊລານ 11–55% [6, tr.381]; ຊີມັງຂີ້ແຮ່ເຕົາສູງ CEM III/B ໃນການທົດລອງຂອງຫົວຂໍ້ 3.4 ມີຂີ້ແຮ່ 70% [6, tr.491].</p>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ຜູ້ຮັບເໝົາຄົນໜຶ່ງຢາກຖອດແບບຫຼໍ່ຫຼັງ 2 ວັນ ເພື່ອໃຫ້ທັນກຳນົດ. ຄວນເລືອກເບຕົງທີ່ມີຂີ້ເທົ່າລອຍ 40% ຫຼື ເບຕົງຊີມັງ Portland ທຳມະດາ? ຖ້ານັ້ນແມ່ນຖານຮາກທີ່ໜາ 3 m ຄຳຕອບຈະປ່ຽນບໍ່?</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>ຕ້ອງການຖອດແບບໄວ ກໍຕ້ອງການຄວາມທົນແຮງໄລຍະຕົ້ນ: ເລືອກຊີມັງ Portland ທຳມະດາ. ສຳລັບຖານຮາກໜາ, ບຸລິມະສິດປ່ຽນໄປໝົດ: ບໍ່ມີໃຜຕ້ອງການຖອດແບບໄວຢູ່ກົ້ນຖານຮາກ, ສ່ວນອຸນຫະພູມໃນແກນແມ່ນອັນຕະລາຍຫຼັກ, ດັ່ງນັ້ນຄວນເລືອກເບຕົງທີ່ມີຂີ້ເທົ່າລອຍຫຼາຍ ແລະ ຍອມຮັບວ່າຄວາມທົນແຮງຈະຂຶ້ນຊ້າ.</p>\n</details></section>\n"
+    },
+    {
+     "ma": "4.4",
+     "ten": "ຊີມັງ LC3: ດິນໜຽວເຜົາ ແລະ ຫີນປູນ",
+     "loai": "li-thuyet",
+     "html": "<p>ຂີ້ເທົ່າລອຍ ແລະ ຂີ້ແຮ່ແມ່ນຜົນພອຍໄດ້ຂອງໂຮງໄຟຟ້າຖ່ານຫີນ ແລະ ການຫຼອມເຫຼັກດິບ, ດັ່ງນັ້ນແຫຼ່ງສະໜອງຈຶ່ງມີຈຳກັດ ແລະ ຂຶ້ນກັບສອງອຸດສາຫະກຳນັ້ນ [6, tr.369]. ສ່ວນດິນໜຽວທີ່ມີ kaolinite ແລະ ຫີນປູນແມ່ນມີຢູ່ທົ່ວໄປ. <strong>LC3</strong> (Limestone Calcined Clay Cement, ຊີມັງຫີນປູນ – ດິນໜຽວເຜົາ) ໃຊ້ວັດຖຸດິບສອງຢ່າງນີ້ເອງ. ສູດທີ່ມັກອ້າງເຖິງແມ່ນ LC3-50: clinker 50%, ດິນໜຽວເຜົາ 30%, ຫີນປູນ 15% ແລະ ຢິບຊຳ 5% [13].</p>\n<p>LC3 ອີງໃສ່ສອງປະຕິກິລິຍາທີ່ພົບແລ້ວໃນບົດນີ້:</p>\n<ol>\n<li><strong>ປະຕິກິລິຍາປູໂຊລານຂອງ metakaolin.</strong> ດິນໜຽວເຜົາໃຫ້ metakaolin Al<sub>2</sub>O<sub>3</sub>·2SiO<sub>2</sub> ອະສັນຖານ. ມັນມີປະຕິກິລິຍາກັບ Ca(OH)<sub>2</sub> ສ້າງ C–S–H ແລະ calcium aluminate hydrate ຕ່າງໆ [6, tr.378].</li>\n<li><strong>ປະຕິກິລິຍາຂອງຫີນປູນກັບ aluminate.</strong> CaCO<sub>3</sub> ລວມກັບສ່ວນ aluminate (ເອົາມາຈາກທັງ C3A ແລະ metakaolin) ສ້າງເຟສ carboaluminate ເຊັ່ນ monocarbonate, ພ້ອມທັງຮັກສາ ettringite ໃຫ້ໝັ້ນຄົງ (ຫົວຂໍ້ 2.4) [6, tr.135–137]. ຍ້ອນ metakaolin ສະໜອງ Al<sub>2</sub>O<sub>3</sub> ຫຼາຍ, ຫີນປູນໃນ LC3 ຈຶ່ງບໍ່ພຽງແຕ່ເປັນຕົວຕື່ມ ແຕ່ເຂົ້າຮ່ວມປະຕິກິລິຍາແທ້ໆ.</li>\n</ol>\n<p>ສອງຈຸດທີ່ຊ່ວຍໃຫ້ LC3 ປ່ອຍອາຍເສຍຕ່ຳ:</p>\n<ul>\n<li>ປະລິມານ clinker ເຫຼືອພຽງປະມານເຄິ່ງໜຶ່ງ. ຖ້າຊີມັງ Portland ມີ clinker 95% ການປ່ອຍ CO<sub>2</sub> ຈາກການແຍກສະຫຼາຍຫີນປູນກໍຫຼຸດລົງຕາມອັດຕາສ່ວນ: clinker 95 ສ່ວນປ່ອຍປະລິມານໜຶ່ງ, ດັ່ງນັ້ນ 50 ສ່ວນປ່ອຍພຽງ 50 : 95 = 53% ຂອງປະລິມານນັ້ນ, ຄືຫຼຸດລົງປະມານ 47%.</li>\n<li>ການເຜົາດິນໜຽວພຽງແຕ່ເຮັດໃຫ້ kaolinite ເສຍ <strong>ນ້ຳ</strong>, ບໍ່ປ່ອຍ CO<sub>2</sub> ຈາກວັດຖຸດິບ, ແລະ ຕ້ອງການພຽງປະມານ 650–800 °C ແທນທີ່ຈະເປັນ 1450 °C ຂອງ clinker.</li>\n</ul>\n<section class=\"hop nham-lan\"><p class=\"nhan\">ງ່າຍທີ່ຈະສັບສົນ</p>\n<p>ຫີນປູນໃນ LC3 <strong>ບໍ່ໄດ້ຖືກເຜົາ</strong>. ມັນຖືກບົດລະອຽດ ແລ້ວປະສົມເຂົ້າ, ດັ່ງນັ້ນບໍ່ປ່ອຍ CO<sub>2</sub> ຄືກັບຫີນປູນທີ່ເຂົ້າເຕົາ clinker. ສິ່ງທີ່ຖືກເຜົາແມ່ນດິນໜຽວ.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "5",
+   "ten": "ຄວາມທົນທານຂອງເບຕົງໃນສະພາບແວດລ້ອມກັດກ່ອນ",
+   "muc": [
+    {
+     "ma": "5",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>ເບຕົງເພກ່ອນກຳນົດ ສ່ວນຫຼາຍບໍ່ແມ່ນຍ້ອນຮັບນ້ຳໜັກເກີນ ແຕ່ຍ້ອນເຄມີ: ສານໜຶ່ງຈາກສິ່ງແວດລ້ອມຊຶມເຂົ້າໄປ ແລະ ມີປະຕິກິລິຍາກັບຫີນຊີມັງ ຫຼື ກັບເຫຼັກເສີມ. ແນວປ້ອງກັນທຳອິດແມ່ນເຮັດໃຫ້ເບຕົງ <strong>ແໜ້ນ, ຊຶມໜ້ອຍ</strong> ສະເໝີ (ນ້ຳປະສົມໜ້ອຍ, ບົ່ມຊຸ່ມໃຫ້ດີ); ແນວທີສອງແມ່ນເລືອກອົງປະກອບເຄມີຂອງສານຍຶດເກາະ.</p>\n"
+    },
+    {
+     "ma": "5.1",
+     "ten": "ການກັດກ່ອນຍ້ອນ sulfate (ăn mòn sulfate) ແລະ ettringite ເກີດຊ້າ",
+     "loai": "li-thuyet",
+     "html": "<p>Sulfate ມີຢູ່ໃນດິນ, ນ້ຳໃຕ້ດິນ, ນ້ຳທະເລ ແລະ ນ້ຳເປື້ອນ. ໄອອອນ SO<sub>4</sub>²⁻ ຊຶມເຂົ້າເບຕົງ ເຮັດໃຫ້ເກີດສອງປະຕິກິລິຍາຕໍ່ເນື່ອງກັນ [6, tr.265]:</p>\n<ol>\n<li>ກັບ Ca(OH)<sub>2</sub>, ສ້າງຢິບຊຳ: Ca(OH)<sub>2</sub> + SO<sub>4</sub>²⁻ + 2H<sub>2</sub>O → CaSO<sub>4</sub>·2H<sub>2</sub>O + 2OH⁻. ບໍລິມາດຂອງແຂງເພີ່ມຂຶ້ນປະມານ 120%.</li>\n<li>ຢິບຊຳທີ່ຫາກໍ່ເກີດມີປະຕິກິລິຍາກັບ monosulfate, ສ້າງ ettringite ຄືນໃໝ່: C4AS̄H12 + 2CS̄H2 + 16H → C6AS̄3H32. ບໍລິມາດຂອງແຂງເພີ່ມຂຶ້ນປະມານ 55%.</li>\n</ol>\n<p>Ettringite ເທື່ອນີ້ເກີດຢູ່ໃນຫີນທີ່ແຂງແລ້ວ, ບໍ່ມີບ່ອນຂະຫຍາຍອີກ, ຈຶ່ງສ້າງແຮງຕຶງພາຍໃນ ເຮັດໃຫ້ເບຕົງພອງຕົວ, ແຕກ ແລະ ຄ່ອຍໆຮ່ວນ. ນັ້ນແມ່ນ <strong>ettringite ເກີດຊ້າຍ້ອນ sulfate ຈາກພາຍນອກ</strong>. (Ettringite ເກີດຊ້າຍ້ອນຄວາມຮ້ອນໃນຫົວຂໍ້ 3.3 ມີຜົນສະທ້ອນຄືກັນ ແຕ່ແຫຼ່ງ sulfate ຢູ່ໃນຊີມັງນັ້ນເອງ.)</p>\n<p>“ວັດຖຸດິບ” ທັງສອງຂອງການທຳລາຍລ້ວນແຕ່ຊີມັງເປັນຜູ້ສະໜອງ: Ca(OH)<sub>2</sub> (ຈາກ C3S) ແລະ monosulfate (ຈາກ C3A). ດັ່ງນັ້ນ:</p>\n<ul>\n<li>ລະດັບການກັດກ່ອນຍ້ອນ sulfate ຕິດພັນກັບປະລິມານ C3A: C3A ຍິ່ງສູງ, ການກັດກ່ອນຍິ່ງໜັກ [6, tr.265]. ຊີມັງທົນ sulfate ແມ່ນຊີມັງທີ່ມີ C3A ໜ້ອຍ (ASTM ປະເພດ V, C3A ≤ 5%, ບົດທີ 1).</li>\n<li>ສານເພີ່ມແຮ່ທາດຊ່ວຍໄດ້ສອງທາງ: ໃຊ້ Ca(OH)<sub>2</sub> ໝົດໄປ ແລະ ເຮັດໃຫ້ເບຕົງແໜ້ນກວ່າ.</li>\n<li>Magnesium sulfate ອັນຕະລາຍກວ່າ sulfate ອື່ນ ຍ້ອນມັນຍັງແຍກສະຫຼາຍ C–S–H ນຳອີກ, ສ້າງ Mg(OH)<sub>2</sub> ທີ່ລະລາຍໜ້ອຍຫຼາຍ [6, tr.266].</li>\n</ul>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ໃນບົດທີ 1, clinker ທີ່ມີ p = A/F ຕ່ຳກວ່າ 0,64 ຈະບໍ່ມີ C3A. ຍ້ອນຫຍັງຊີມັງຈາກ clinker ນັ້ນຈຶ່ງທົນ sulfate?</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>ບໍ່ມີ C3A ກໍເກືອບບໍ່ມີ monosulfate ໃນຫີນຊີມັງ, ດັ່ງນັ້ນ sulfate ທີ່ຊຶມເຂົ້າມາຈຶ່ງບໍ່ມີຫຍັງໃຫ້ປ່ຽນເປັນ ettringite. ປະຕິກິລິຍາສ້າງຢິບຊຳຈາກ Ca(OH)<sub>2</sub> ຍັງອາດເກີດຂຶ້ນໄດ້, ສະນັ້ນເບຕົງຍັງຕ້ອງແໜ້ນຢູ່.</p>\n</details></section>\n"
+    },
+    {
+     "ma": "5.2",
+     "ten": "ການບຸກລຸກຂອງ chloride (xâm thực chloride) ໃນນ້ຳກ່ອຍ ແລະ ນ້ຳທະເລ",
+     "loai": "li-thuyet",
+     "html": "<p>ນ້ຳທະເລມີເກືອຫຼາຍ, ສ່ວນໃຫຍ່ແມ່ນ NaCl (ປະມານ 27 000 ppm), ພ້ອມກັບ MgCl<sub>2</sub>, MgSO<sub>4</sub>, CaSO<sub>4</sub>; ໃກ້ປາກແມ່ນ້ຳ ຄວາມເຂັ້ມຂຸ້ນເຫຼົ່ານີ້ເຈືອຈາງລົງຫຼາຍ [6, ຕາຕະລາງ 6.5, tr.268]. ດັ່ງນັ້ນນ້ຳແມ່ນ້ຳໃນເຂດທີ່ໄດ້ຮັບອິດທິພົນຈາກນ້ຳຂຶ້ນນ້ຳລົງຈຶ່ງເປັນນ້ຳກ່ອຍ: ເກືອໜ້ອຍກວ່ານ້ຳທະເລ ແຕ່ຍັງມີ chloride ແລະ sulfate.</p>\n<p>ເຖິງວ່າມີ sulfate, ນ້ຳທະເລທຳລາຍຫີນຊີມັງຊ້າກວ່າທີ່ຄາດໄວ້, ຍ້ອນຢິບຊຳ ແລະ ettringite ລະລາຍໄດ້ຫຼາຍກວ່າໃນສານລະລາຍ chloride ຈຶ່ງເຮັດໃຫ້ພອງຕົວໜ້ອຍ [6, tr.268]. ອັນຕະລາຍຫຼັກຂອງ chloride ແມ່ນຕໍ່ <strong>ເຫຼັກເສີມ (cốt thép)</strong>.</p>\n<p><strong>ເຫຼັກເສີມຖືກປົກປ້ອງແນວໃດ.</strong> ໃນເບຕົງທີ່ດີ, ສານລະລາຍໃນຮູພູນມີ pH ເກີນ 12,5. ທີ່ pH ນັ້ນ, ຢູ່ໜ້າເຫຼັກກ້າເກີດແຜ່ນຟິມ iron ອອກໄຊທີ່ບາງຫຼາຍ (ຕ່ຳກວ່າ 1 µm) ແລະ ແໜ້ນ, ກັ້ນບໍ່ໃຫ້ oxygen ແລະ ນ້ຳເຂົ້າຫາໂລຫະ. ສະພາບນີ້ເອີ້ນວ່າ <strong>ພາສຊີບ (thụ động, passive)</strong>. ແຜ່ນຟິມຖືກທຳລາຍເມື່ອ pH ລົງຕ່ຳກວ່າປະມານ 11,5 [6, tr.274].</p>\n<p><strong>Chloride ເຮັດຫຍັງ.</strong> ໄອອອນ Cl⁻ ທຳລາຍແຜ່ນຟິມພາສຊີບ <strong>ເຖິງແມ່ນ pH ຍັງສູງຢູ່</strong>. ມັນສ້າງສານປະກອບຊ້ອນ (phức, complex) ທີ່ລະລາຍໄດ້ກັບ Fe²⁺; ສານປະກອບຊ້ອນນີ້ພົບ OH⁻ ກໍຕົກຕະກອນເປັນ Fe(OH)<sub>2</sub> ແລະ ປ່ອຍ Cl⁻ ອອກມາໃຫ້ໂຈມຕີຕໍ່ໄປ [6, tr.274]:</p>\n<p>Fe²⁺ + Cl⁻ → ສານປະກອບຊ້ອນເຫຼັກ–chloride; ສານປະກອບຊ້ອນເຫຼັກ–chloride + 2OH⁻ → Fe(OH)<sub>2</sub> + Cl⁻</p>\n<p>Chloride ບໍ່ໄດ້ຖືກໃຊ້ໝົດໄປ, ມັນເຮັດໜ້າທີ່ເກືອບຄືຕົວເລັ່ງປະຕິກິລິຍາໃຫ້ການເກີດຂີ້ໝ້ຽງ. ຂີ້ໝ້ຽງມີບໍລິມາດໃຫຍ່ກວ່າເຫຼັກກ້າເດີມຫຼາຍ, ຈຶ່ງດັນໃຫ້ຊັ້ນເບຕົງປ້ອງກັນແຕກ; ຮອຍແຕກກໍເປີດທາງໃຫ້ chloride ເຂົ້າໄວຂຶ້ນອີກ.</p>\n<p>ບໍ່ມີ “ຂີດຈຳກັດ chloride” ຄ່າດຽວທີ່ເຫຼັກເລີ່ມເປັນຂີ້ໝ້ຽງ: ຄ່າທີ່ມີການເຜີຍແຜ່ຢູ່ລະຫວ່າງປະມານ 0,02% ເຖິງ 3,08% ໂດຍມວນຂອງສານຍຶດເກາະ, ຂຶ້ນກັບ pH, ຄວາມຊຸ່ມ, ຊະນິດສານຍຶດເກາະ [6, tr.275]. ດັ່ງນັ້ນການອອກແບບຈຶ່ງອີງໃສ່ <strong>ການເຮັດໃຫ້ chloride ເຂົ້າຊ້າລົງ</strong>:</p>\n<ul>\n<li>ເບຕົງແໜ້ນ, ນ້ຳປະສົມໜ້ອຍ, ມີ silica fume ຫຼື ສານເພີ່ມແຮ່ທາດອື່ນ ເພື່ອຫຼຸດການຊຶມ [6, tr.275].</li>\n<li>ຊັ້ນເບຕົງປ້ອງກັນເຫຼັກເສີມໜາພໍ: ຢ່າງໜ້ອຍ 50 mm ທຳມະດາຖືວ່າພຽງພໍສຳລັບເບຕົງໃນນ້ຳທະເລ, ເຂດຮ້ອນຄວນໜາກວ່ານັ້ນ [6, tr.275].</li>\n<li>ຮັກສາບໍ່ໃຫ້ເບຕົງແຕກ: ຮອຍແຕກແມ່ນທາງລັດຂອງ chloride.</li>\n</ul>\n<p>Chloride ຊຶມເຂົ້າເບຕົງດ້ວຍການແຜ່ຊຶມ (khuếch tán). ສຳລັບຊັ້ນເບຕົງທີ່ເປັນເນື້ອດຽວ, ຄວາມເລິກການຊຶມເພີ່ມຂຶ້ນເປັນອັດຕາສ່ວນກັບຮາກຂັ້ນສອງຂອງເວລາ, ຄືກັບຄາບອນເນຊັນໃນຫົວຂໍ້ 5.3. ຜົນຕາມມາ: ຊັ້ນປ້ອງກັນໜາຂຶ້ນສອງເທົ່າ ເວລາປົກປ້ອງຍາວຂຶ້ນ <strong>ສີ່</strong> ເທົ່າ.</p>\n<section class=\"hop vi-sao\"><p class=\"nhan\">ຍ້ອນຫຍັງ?</p>\n<p><strong>C3A: ຜູ້ຮ້າຍກັບ sulfate, ຄົນດີກັບ chloride.</strong> ເຟສ aluminate hydrate ຈັບ chloride ໄວ້ໄດ້ໃນເກືອຄູ່ຊະນິດໜຶ່ງ (calcium chloroaluminate hydrate), ດັ່ງນັ້ນ chloride ນັ້ນບໍ່ເປັນອິດສະຫຼະທີ່ຈະໄປຮອດເຫຼັກເສີມອີກ. ຊີມັງທົນ sulfate ມີ C3A ໜ້ອຍ ຈຶ່ງຈັບ chloride ໄດ້ບໍ່ດີເທົ່າ [6, tr.412]. ໃນນ້ຳກ່ອຍທີ່ມີທັງ sulfate ແລະ chloride, ວິທີແກ້ທີ່ສົມເຫດສົມຜົນບໍ່ແມ່ນການຫຼຸດ C3A ລົງເປັນ 0 ແຕ່ແມ່ນການໃຊ້ສານເພີ່ມແຮ່ທາດ: ຂີ້ເທົ່າລອຍ, ຂີ້ແຮ່, metakaolin ທັງມີ aluminate ຫຼາຍເພື່ອຈັບ chloride [6, tr.412], ທັງເຮັດໃຫ້ເບຕົງແໜ້ນ ແລະ ມີ Ca(OH)<sub>2</sub> ໜ້ອຍ.</p>\n</section>\n<div data-cau=\"t3-vd-cl\"></div>\n"
+    },
+    {
+     "ma": "5.3",
+     "ten": "ຄາບອນເນຊັນ (carbonate hoá) ແລະ ປະລິມານ CO<sub>2</sub> ທີ່ເບຕົງດູດກືນຄືນ",
+     "loai": "li-thuyet",
+     "html": "<p>CO<sub>2</sub> ຂອງອາກາດແຜ່ຊຶມເຂົ້າໄປໃນຮູພູນ, ລະລາຍໃນນ້ຳຂອງຮູພູນ ແລະ ມີປະຕິກິລິຍາກັບ Ca(OH)<sub>2</sub>:</p>\n<p>Ca(OH)<sub>2</sub> + CO<sub>2</sub> → CaCO<sub>3</sub> + H<sub>2</sub>O</p>\n<p>ປະຕິກິລິຍານີ້ມີສອງດ້ານ.</p>\n<ul>\n<li><strong>ດ້ານເສຍ.</strong> Ca(OH)<sub>2</sub> ຖືກໃຊ້ໝົດໄປ ດັ່ງນັ້ນ pH ຈຶ່ງຫຼຸດລົງ. ເມື່ອເຂດຄາບອນເນຊັນໄປຮອດເຫຼັກເສີມ, ແຜ່ນຟິມພາສຊີບຈະເສຍໄປ ແລະ ເຫຼັກອາດເປັນຂີ້ໝ້ຽງ ຖ້າມີ oxygen ແລະ ຄວາມຊຸ່ມພຽງພໍ [6, tr.274].</li>\n<li><strong>ດ້ານດີ.</strong> CaCO<sub>3</sub> ຕື່ມຮູພູນ, ເຮັດໃຫ້ຊັ້ນໜ້ານອກແຂງແໜ້ນກວ່າ [6, tr.279]. ແລະ ເບຕົງເອົາຄືນ CO<sub>2</sub> ສ່ວນໜຶ່ງທີ່ປ່ອຍອອກຕອນເຜົາຫີນປູນ: ປະຕິກິລິຍາຂ້າງເທິງແມ່ນທິດທາງກັບຄືນຂອງ CaCO<sub>3</sub> → CaO + CO<sub>2</sub> ບວກກັບ CaO + H<sub>2</sub>O → Ca(OH)<sub>2</sub>.</li>\n</ul>\n<p>ໃນເບຕົງທີ່ບໍ່ແຕກ, CO<sub>2</sub> ຊຶມເຂົ້າດ້ວຍການແຜ່ຊຶມ, ດັ່ງນັ້ນຄວາມເລິກຄາບອນເນຊັນ x ເປັນອັດຕາສ່ວນກັບຮາກຂັ້ນສອງຂອງເວລາ t [6, tr.274]:</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>x</mi><mo>=</mo><mi>k</mi><msqrt><mi>t</mi></msqrt></mrow><annotation encoding=\"application/x-tex\">x = k\\sqrt{t}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:1.04em;vertical-align:-0.0986em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0315em;\">k</span><span class=\"mord sqrt\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.9414em;\"><span class=\"svg-align\" style=\"top:-3em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\" style=\"padding-left:0.833em;\"><span class=\"mord mathnormal\">t</span></span></span><span style=\"top:-2.9014em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"hide-tail\" style=\"min-width:0.853em;height:1.08em;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400em\" height=\"1.08em\" viewBox=\"0 0 400000 1080\" preserveAspectRatio=\"xMinYMin slice\"><path d=\"M95,702\nc-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14\nc0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54\nc44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10\ns173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429\nc69,-144,104.5,-217.7,106.5,-221\nl0 -0\nc5.3,-9.3,12,-14,20,-14\nH400000v40H845.2724\ns-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7\nc-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z\nM834 80h400000v40h-400000z\"/></svg></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.0986em;\"><span></span></span></span></span></span></span></span></span></span></div>\n<p>ສຳປະສິດ k ຂຶ້ນກັບຄຸນນະພາບເບຕົງ ແລະ ຄວາມຊຸ່ມ; ເບຕົງຍິ່ງແໜ້ນ k ກໍຍິ່ງນ້ອຍ. ສຳລັບເບຕົງທີ່ໃຊ້ນ້ຳປະສົມໜ້ອຍ ແລະ ບົ່ມດີ, ເຂດຄາບອນເນຊັນຍາກທີ່ຈະເຂົ້າເລິກເກີນ 25 mm, ດັ່ງນັ້ນຊັ້ນປ້ອງກັນ 25–38 mm ທຳມະດາກໍພຽງພໍເມື່ອບໍ່ມີ chloride [6, tr.274]. ຮອຍແຕກທີ່ກວ້າງກວ່າປະມານ 0,5 mm ເຮັດໃຫ້ CO<sub>2</sub> ເຂົ້າໄວຂຶ້ນ [6, tr.274].</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"ຄວາມເລິກຄາບອນເນຊັນເພີ່ມຂຶ້ນຕາມຮາກຂັ້ນສອງຂອງເວລາ; ດ້ວຍສຳປະສິດ 3 mm ຕໍ່ຮາກຂອງປີ, ຊັ້ນປ້ອງກັນ 30 mm ຖືກຄາບອນເນຊັນໝົດຫຼັງ 100 ປີ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<text x=\"4\" y=\"12\" font-size=\"10\" text-anchor=\"start\" fill=\"#56607a\">ຄວາມເລິກຄາບອນເນຊັນ (mm)</text>\n<path d=\"M40 176L340 176\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"34\" y=\"180\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">0</text>\n<path d=\"M40 140L340 140\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"34\" y=\"144\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">10</text>\n<path d=\"M40 104L340 104\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"34\" y=\"108\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">20</text>\n<path d=\"M40 68L340 68\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"34\" y=\"72\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">30</text>\n<path d=\"M40 32L340 32\" fill=\"none\" stroke=\"#d5dae6\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"34\" y=\"36\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">40</text>\n<path d=\"M40 176L40 180\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"40\" y=\"192\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">0</text>\n<path d=\"M115 176L115 180\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"115\" y=\"192\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">25</text>\n<path d=\"M190 176L190 180\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"190\" y=\"192\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">50</text>\n<path d=\"M265 176L265 180\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"265\" y=\"192\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">75</text>\n<path d=\"M340 176L340 180\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<text x=\"340\" y=\"192\" font-size=\"10\" text-anchor=\"middle\" fill=\"#56607a\">100</text>\n<text x=\"340\" y=\"206\" font-size=\"10\" text-anchor=\"end\" fill=\"#56607a\">ເວລາ (ປີ)</text>\n<path d=\"M40 22L40 176L340 176\" fill=\"none\" stroke=\"#56607a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<path d=\"M40 68L340 68\" fill=\"none\" stroke=\"#a4442a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\n<text x=\"46\" y=\"63\" font-size=\"10\" text-anchor=\"start\" fill=\"#a4442a\" font-weight=\"700\">ເຫຼັກເສີມ: ຊັ້ນປ້ອງກັນ 30 mm</text>\n<path d=\"M40 176L46 160.7L52 154.4L58 149.5L64 145.5L70 141.8L76 138.6L82 135.6L88 132.8L94 130.2L100 127.7L106 125.3L112 123.1L118 120.9L124 118.9L130 116.8L136 114.9L142 113L148 111.2L154 109.4L160 107.7L166 106L172 104.4L178 102.8L184 101.2L190 99.6L196 98.1L202 96.6L208 95.2L214 93.7L220 92.3L226 91L232 89.6L238 88.3L244 86.9L250 85.6L256 84.4L262 83.1L268 81.8L274 80.6L280 79.4L286 78.2L292 77L298 75.8L304 74.7L310 73.5L316 72.4L322 71.3L328 70.2L334 69.1L340 68\" fill=\"none\" stroke=\"#2a78d6\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" />\n<circle cx=\"88\" cy=\"132.8\" r=\"4\" fill=\"#2a78d6\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"96\" y=\"146.8\" font-size=\"10\" text-anchor=\"start\" fill=\"#18213a\">ວັດໄດ້: 12 mm ຫຼັງ 16 ປີ</text>\n<circle cx=\"340\" cy=\"68\" r=\"4\" fill=\"#a4442a\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"334\" y=\"84\" font-size=\"10\" text-anchor=\"end\" fill=\"#18213a\" font-weight=\"700\">100 ປີ</text>\n<text x=\"4\" y=\"222\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#18213a\">x = k√t ດ້ວຍ k = 3 mm/√ປີ (ຕົວເລກສົມມຸດຂອງຕົວຢ່າງ 5).</text>\n<text x=\"4\" y=\"236\" font-size=\"10\" text-anchor=\"start\" fill=\"#56607a\">ກົດຮາກຂັ້ນສອງຕາມ [6], tr.274.</text>\n</svg>\n<figcaption><strong>ຮູບ 6.</strong> ຄວາມເລິກຄາບອນເນຊັນຕາມເວລາ ດ້ວຍ k = 3 mm/√ປີ (ຕົວເລກສົມມຸດຂອງຕົວຢ່າງ 5). ຄາບອນເນຊັນໄວໃນຕອນຕົ້ນ ແລ້ວຄ່ອຍໆຊ້າລົງ.</figcaption></figure>\n\n<p><strong>ເບຕົງດູດກືນ CO<sub>2</sub> ຄືນໄດ້ເທົ່າໃດ?</strong> ທຸກໆ Ca(OH)<sub>2</sub> 74,10 g ດູດກືນ CO<sub>2</sub> 44,01 g, ດັ່ງນັ້ນ Ca(OH)<sub>2</sub> 1 g ດູດກືນ CO<sub>2</sub> 0,594 g. ຊີມັງຂອງຕົວຢ່າງ 1 ໃຫ້ Ca(OH)<sub>2</sub> 31,0 g ຕໍ່ຊີມັງ 100 g, ດັ່ງນັ້ນຖ້າ Ca(OH)<sub>2</sub> ທັງໝົດນັ້ນຖືກຄາບອນເນຊັນ ຊີມັງ 100 g ຈະດູດກືນ 31,0 × 44,01 : 74,10 = 18,4 g CO<sub>2</sub>. ໃນຂະນະນັ້ນ clinker ທີ່ມີ CaO 65,5% ໄດ້ປ່ອຍ 65,5 × 44,01 : 56,08 = 51,4 g CO<sub>2</sub> ຕອນທີ່ຫີນປູນແຍກສະຫຼາຍ. ດັ່ງນັ້ນ, ເຖິງແມ່ນ Ca(OH)<sub>2</sub> ທຸກສ່ວນຈະຖືກຄາບອນເນຊັນ, ເບຕົງກໍເອົາຄືນໄດ້ພຽງປະມານ 36% ຂອງ CO<sub>2</sub> ຈາກຫີນປູນ; ແລະ ໃນໂຄງສ້າງຕົວຈິງ, ມີພຽງຊັ້ນນອກສຸດທີ່ໜາຫຼາຍສິບ millimeter ເທົ່ານັ້ນທີ່ທັນເກີດຄາບອນເນຊັນໃນອາຍຸການໃຊ້ງານຂອງສິ່ງກໍ່ສ້າງ (ຕົວຢ່າງ 5). C–S–H ກໍອາດເກີດຄາບອນເນຊັນໄດ້ເຊັ່ນກັນ, ແຕ່ບົດນີ້ຄິດໄລ່ພຽງສ່ວນ Ca(OH)<sub>2</sub>.</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">ງ່າຍທີ່ຈະສັບສົນ</p>\n<p>“ເບຕົງດູດກືນ CO<sub>2</sub>” ບໍ່ໄດ້ໝາຍຄວາມວ່າຊີມັງເປັນກາງທາງຄາບອນ. ສ່ວນທີ່ດູດກືນຄືນໜ້ອຍກວ່າສ່ວນທີ່ປ່ອຍອອກແລ້ວຫຼາຍ, ແລະ ຍັງບໍ່ທັນນັບ CO<sub>2</sub> ຈາກເຊື້ອໄຟ. ນອກຈາກນັ້ນ, ສຳລັບເບຕົງເສີມເຫຼັກ, ຄາບອນເນຊັນທີ່ເລິກແມ່ນສິ່ງທີ່ຜູ້ອອກແບບຢາກຫຼີກລ່ຽງ.</p>\n</section>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ເບຕົງທີ່ມີຂີ້ເທົ່າລອຍຫຼາຍ ມີ Ca(OH)<sub>2</sub> ໜ້ອຍກວ່າ. ສິ່ງນັ້ນເຮັດໃຫ້ຄາບອນເນຊັນຊ້າລົງ ຫຼື ໄວຂຶ້ນ?</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>ມີສອງຜົນກະທົບທີ່ກົງກັນຂ້າມ. Ca(OH)<sub>2</sub> ໜ້ອຍ ໝາຍຄວາມວ່າມີ “ສານຮອງຮັບ” ໃຫ້ສະເທີນໜ້ອຍ, ດັ່ງນັ້ນ CO<sub>2</sub> ປະລິມານເທົ່າກັນຈະເຂົ້າໄປເລິກກວ່າ. ແຕ່ເບຕົງທີ່ມີຂີ້ເທົ່າລອຍທີ່ບົ່ມດີຈະແໜ້ນກວ່າ, CO<sub>2</sub> ແຜ່ຊຶມຊ້າກວ່າ. ຜົນຂຶ້ນກັບຄຸນນະພາບການບົ່ມ: ເບຕົງທີ່ມີສານເພີ່ມແຮ່ທາດຫຼາຍ ແຕ່ບົ່ມບໍ່ດີ ຈະເກີດຄາບອນເນຊັນໄວ.</p>\n</details></section>\n"
+    },
+    {
+     "ma": "5.4",
+     "ten": "ເບຕົງຟື້ນຕົວເອງ (bê tông tự lành)",
+     "loai": "li-thuyet",
+     "html": "<p>ຮອຍແຕກນ້ອຍໃນເບຕົງບາງເທື່ອປິດຄືນເອງ. ມີສອງແບບ.</p>\n<p><strong>ຟື້ນຕົວເອງຕາມທຳມະຊາດ.</strong> ໃນເບຕົງຍັງມີເມັດຊີມັງທີ່ບໍ່ທັນໄຮເດຣຊັນໝົດ ແລະ ຍັງມີ Ca(OH)<sub>2</sub> ຢູ່ສະເໝີ. ເມື່ອຮອຍແຕກເປີດອອກ ແລະ ມີນ້ຳຜ່ານ, ສອງຂະບວນການທີ່ຮຽນແລ້ວຂ້າງເທິງເກີດຊ້ຳຄືນຢູ່ໃນຮອຍແຕກນັ້ນເອງ: ເມັດຊີມັງທີ່ເຫຼືອສືບຕໍ່ໄຮເດຣຊັນສ້າງ C–S–H, ແລະ Ca(OH)<sub>2</sub> ພົບ CO<sub>2</sub> ທີ່ລະລາຍໃນນ້ຳ ສ້າງ CaCO<sub>3</sub> ຕົກຕະກອນຢູ່ຝາຮອຍແຕກ. ວິທີນີ້ອັດໄດ້ພຽງແຕ່ຮອຍແຕກແຄບ ແລະ ຕ້ອງມີນ້ຳ.</p>\n<p><strong>ຟື້ນຕົວເອງແບບຕັ້ງໃຈດ້ວຍແບັກທີເຣຍ.</strong> ເຂົາປະສົມສະປໍແບັກທີເຣຍ (ສ່ວນຫຼາຍຢູ່ໃນສະກຸນ <em>Bacillus</em>) ໄວ້ໃນເບຕົງລ່ວງໜ້າ ໂດຍຫຸ້ມໃນໄມໂຄຣແຄບຊູນ ຫຼື ໃນເມັດດິນໜຽວພອງ, ພ້ອມກັບສານອາຫານເຊັ່ນ calcium lactate. ເມື່ອເບຕົງແຕກ, ໄມໂຄຣແຄບຊູນແຕກ, ນ້ຳ ແລະ oxygen ເຂົ້າໄປ, ແບັກທີເຣຍກັບມາເຄື່ອນໄຫວ, ໃຊ້ສານອາຫານ ແລະ ເຮັດໃຫ້ CaCO<sub>3</sub> ຕົກຕະກອນຕື່ມຮອຍແຕກ [6, tr.692]. ສຳລັບ calcium lactate:</p>\n<p>Ca(C<sub>3</sub>H<sub>5</sub>O<sub>3</sub>)<sub>2</sub> + 6O<sub>2</sub> → CaCO<sub>3</sub> + 5CO<sub>2</sub> + 5H<sub>2</sub>O</p>\n<p>CO<sub>2</sub> ທີ່ເກີດຂຶ້ນພົບກັບ Ca(OH)<sub>2</sub> ຂອງຫີນຊີມັງອີກ ແລະ ສ້າງ CaCO<sub>3</sub> ເພີ່ມ. ແບັກທີເຣຍຍັງໃຊ້ oxygen ໃນຮອຍແຕກ, ເຊິ່ງເປັນສິ່ງທີ່ເຫຼັກເສີມຕ້ອງການເພື່ອຈະເປັນຂີ້ໝ້ຽງ.</p>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">ຈົດຈຳ</p>\n<p>ການຟື້ນຕົວເອງບໍ່ແມ່ນເວດມົນ ແຕ່ແມ່ນ <strong>ການຕົກຕະກອນ CaCO<sub>3</sub> ແລະ ໄຮເດຣຊັນຕໍ່ເນື່ອງ</strong> ຢູ່ບ່ອນທີ່ແຕກພໍດີ. ທັງສອງລ້ວນແຕ່ຕ້ອງການນ້ຳ, ແລະ ລ້ວນແຕ່ໃຊ້ແຫຼ່ງ calcium ທີ່ມີຢູ່ແລ້ວໃນຫີນຊີມັງ.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "6",
+   "ten": "ກັບຄືນຫາຄຳຖາມເປີດບົດ",
+   "muc": [
+    {
+     "ma": "6",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>ຫົວຂໍ້ນີ້ໃຊ້ພຽງຂໍ້ມູນເປີດເຜີຍກ່ຽວກັບສອງໂຄງການ ທີ່ບັນທຶກໄວ້ໃນຫຼັກສູດວິຊາ; ສ່ວນທີ່ເຫຼືອແມ່ນການໃຫ້ເຫດຜົນທາງເຄມີ, ບໍ່ແມ່ນການບັນຍາຍສູດປະສົມເບຕົງແທ້ຂອງຜູ້ຮັບເໝົາ.</p>\n<p><strong>ຖານຮາກຕຶກ Landmark 81.</strong> ຖານຮາກປະມານ 56 × 56 m, ໜາປະມານ 8,5 m, ເບຕົງປະມານ 17 000 m³ ເທຕໍ່ເນື່ອງເທື່ອດຽວ. ຢູ່ກາງກ້ອນທີ່ໜາຂະໜາດນັ້ນ, ເບຕົງເກືອບເປັນອາດີອາບາຕິກ. ຖ້າໃຊ້ຊີມັງ Portland ທຳມະດາໃນປະລິມານທຳມະດາ, ΔT ຈະປະມານ 50 °C (ຕົວຢ່າງ 3), ບວກກັບອຸນຫະພູມຕອນເທໃນເຂດຮ້ອນ ແກນໃນກໍເກີນ 70 °C: ທັງແຕກຍ້ອນຄວາມແຕກຕ່າງຂອງອຸນຫະພູມ, ທັງສ່ຽງຕໍ່ ettringite ເກີດຊ້າ. ເບຕົງທີ່ “ທົນໄດ້” ຕ້ອງແມ່ນເບຕົງທີ່ <strong>ຄາຍຄວາມຮ້ອນໜ້ອຍ ແລະ ຄາຍຊ້າ</strong>:</p>\n<ul>\n<li>ສານຍຶດເກາະມີຂີ້ເທົ່າລອຍ ຫຼື ຂີ້ແຮ່ເຕົາສູງເປັນສ່ວນໃຫຍ່, clinker ມີ C3A ແລະ C3S ໜ້ອຍ;</li>\n<li>ປະລິມານສານຍຶດເກາະໃນ 1 m³ ຕ່ຳທີ່ສຸດເທົ່າທີ່ເປັນໄປໄດ້, ໂດຍອາໄສສານຫຼຸດນ້ຳ;</li>\n<li>ເບຕົງຖືກເຮັດໃຫ້ເຢັນກ່ອນເທ (ນ້ຳເຢັນ, ນ້ຳກ້ອນ), ໜ້ານອກຖືກປົກຄຸມ ເພື່ອບໍ່ໃຫ້ແກນໃນກັບໜ້ານອກຕ່າງກັນຫຼາຍ.</li>\n</ul>\n<p>ຍ້ອນເທຕໍ່ເນື່ອງເທື່ອດຽວ, ໃຊ້ວິທີແບ່ງຊັ້ນເພື່ອໃຫ້ຄວາມຮ້ອນອອກບໍ່ໄດ້, ດັ່ງນັ້ນສາມວິທີຂ້າງເທິງຈຶ່ງຍິ່ງສຳຄັນ.</p>\n<p><strong>ອຸໂມງ Thủ Thiêm.</strong> ອຸໂມງເບຕົງເສີມເຫຼັກສີ່ທ່ອນ, ແຕ່ລະທ່ອນໜັກປະມານ 27 000 ໂຕນ, ຢູ່ໃຕ້ແມ່ນ້ຳໄຊງ່ອນ ດ້ວຍອາຍຸການອອກແບບປະມານ 100 ປີ; ເບຕົງກັນນ້ຳຊັ້ນ 30 MPa <strong>ທີ່ອາຍຸ 91 ວັນ</strong>, ມີແຜ່ນເຫຼັກຢູ່ພື້ນ ແລະ ຝາ. ແຕ່ລະລາຍລະອຽດລ້ວນແຕ່ມີເຫດຜົນທາງເຄມີ:</p>\n<ul>\n<li>ທ່ອນອຸໂມງແມ່ນໂຄງສ້າງເບຕົງໜາ ຈຶ່ງພົບບັນຫາຄວາມຮ້ອນຂອງເບຕົງກ້ອນໃຫຍ່ເຊັ່ນກັນ; ໃນການກໍ່ສ້າງ ທ່ອນອຸໂມງເຄີຍແຕກ, ຊຶມ ແລະ ຕ້ອງສ້ອມແປງ. ຮອຍແຕກແມ່ນທາງເຂົ້າຂອງ chloride, ດັ່ງນັ້ນການກັນແຕກຍ້ອນຄວາມຮ້ອນກໍແມ່ນການກັນການກັດກ່ອນ.</li>\n<li>ຄວາມທົນແຮງທີ່ນັບທີ່ 91 ວັນແທນ 28 ວັນ ແມ່ນສັນຍານຂອງສານຍຶດເກາະທີ່ <strong>ພັດທະນາຄວາມທົນແຮງຊ້າ</strong>: ຊະນິດທີ່ມີສານເພີ່ມແຮ່ທາດຫຼາຍ, ຄາຍຄວາມຮ້ອນໜ້ອຍ, ໃນໄລຍະຍາວແໜ້ນ ແລະ ມີ Ca(OH)<sub>2</sub> ໜ້ອຍ. ນັ້ນກໍແມ່ນເບຕົງຊະນິດທີ່ກັ້ນ chloride ແລະ sulfate ໄດ້ດີ (ຫົວຂໍ້ 5.1, 5.2).</li>\n<li>“ກັນນ້ຳ” ໝາຍຄວາມວ່ານ້ຳປະສົມໜ້ອຍ, ຮູພູນນ້ອຍ: chloride ແຜ່ຊຶມຊ້າ. ແຜ່ນເຫຼັກແມ່ນຊັ້ນກັນນ້ຳເສີມ.</li>\n<li>ເມື່ອຄວາມເລິກການຊຶມເປັນອັດຕາສ່ວນກັບຮາກຂັ້ນສອງຂອງເວລາ, ຢາກປົກປ້ອງເຫຼັກເສີມ 100 ປີ ກໍຕ້ອງມີທັງສຳປະສິດການຊຶມນ້ອຍ ແລະ ຊັ້ນເບຕົງປ້ອງກັນໜາພ້ອມກັນ (ບົດຝຶກຫັດ 9).</li>\n</ul>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">ຈົດຈຳ</p>\n<p><strong>ຕອບຄຳຖາມເປີດບົດ.</strong> ທັງສອງໂຄງການຕ້ອງການເບຕົງແບບດຽວກັນ: clinker ໜ້ອຍ, ສານເພີ່ມແຮ່ທາດຫຼາຍ, ນ້ຳປະສົມໜ້ອຍ. ສຳລັບຖານຮາກ, ຈຸດປະສົງແມ່ນຄາຍຄວາມຮ້ອນໜ້ອຍ ແລະ ຄາຍຊ້າ. ສຳລັບອຸໂມງໃຕ້ແມ່ນ້ຳ, ຈຸດປະສົງແມ່ນຫີນຊີມັງທີ່ແໜ້ນ, Ca(OH)<sub>2</sub> ໜ້ອຍ, ຈັບ chloride ໄວ້ໄດ້. ລາຄາຮ່ວມທີ່ຕ້ອງຈ່າຍແມ່ນຄວາມທົນແຮງຂຶ້ນຊ້າ, ຈຶ່ງຕ້ອງກວດທີ່ອາຍຸຊ້າກວ່າ. ເບຕົງຊະນິດນັ້ນຍັງປ່ອຍ CO<sub>2</sub> ໜ້ອຍກວ່າອີກດ້ວຍ.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "p8",
+   "ten": "ສະຫຼຸບຫຍໍ້",
+   "muc": [
+    {
+     "ma": "p8",
+     "ten": null,
+     "loai": "tom-tat",
+     "html": "<ul>\n<li>C3S ແລະ C2S ໃຫ້ <strong>C–S–H</strong> (ໃຫ້ຄວາມທົນແຮງ) ແລະ <strong>Ca(OH)<sub>2</sub></strong> (ຮັກສາ pH ສູງ). ຕໍ່ແຮ່ທາດ 1 g: C3S ຈັບນ້ຳ 0,237 g ແລະ ໃຫ້ Ca(OH)<sub>2</sub> 0,487 g; C2S ຈັບນ້ຳ 0,209 g ແລະ ໃຫ້ Ca(OH)<sub>2</sub> 0,215 g.</li>\n<li>ຖ້າບໍ່ມີຢິບຊຳ, C3A ເຮັດໃຫ້ເກີດ <strong>ການກໍ່ຕົວທັນທີ</strong>. ຖ້າມີຢິບຊຳ, C3A ສ້າງ <strong>ettringite (AFt)</strong> ແລະ ຊ້າລົງ; ເມື່ອໝົດ sulfate, ettringite ປ່ຽນເປັນ <strong>monosulfate (AFm)</strong>.</li>\n<li>ເສັ້ນສະແດງການຄາຍຄວາມຮ້ອນມີຫ້າໄລຍະ: ກ່ອນຊັກນຳ, ຊັກນຳ, ເລັ່ງ, ຊ້າລົງ, ຊ້າຄົງທີ່. ຈຸດສູງສຸດຫຼັກແມ່ນຂອງ C3S.</li>\n<li>ເບຕົງກ້ອນໃຫຍ່ເກືອບເປັນອາດີອາບາຕິກ: ΔT = Q × X : (ρ × c). ຫຼຸດຄວາມຮ້ອນດ້ວຍຊີມັງທີ່ມີ C3S ແລະ C3A ໜ້ອຍ, ສານເພີ່ມແຮ່ທາດ, ສານຍຶດເກາະໜ້ອຍ, ເບຕົງເຢັນ, ແບ່ງຊັ້ນເທ. ເກີນປະມານ 70 °C ມີຄວາມສ່ຽງຕໍ່ ettringite ເກີດຊ້າ.</li>\n<li><strong>ປະຕິກິລິຍາປູໂຊລານ</strong> ໃຊ້ Ca(OH)<sub>2</sub> ເພື່ອສ້າງ C–S–H ເພີ່ມ, ເກີດຂຶ້ນຊ້າ. ຂີ້ເທົ່າລອຍ, silica fume, metakaolin ແມ່ນປູໂຊລານ; ຂີ້ແຮ່ເຕົາສູງແມ່ນສານໄຮໂດຣລິກແຝງ. <strong>LC3</strong> ລວມດິນໜຽວເຜົາ ແລະ ຫີນປູນ ເພື່ອໃຫ້ໃຊ້ clinker ພຽງປະມານ 50%.</li>\n<li><strong>Sulfate</strong> ປ່ຽນ Ca(OH)<sub>2</sub> ເປັນຢິບຊຳ ແລະ monosulfate ເປັນ ettringite, ເຮັດໃຫ້ພອງຕົວ; ປ້ອງກັນດ້ວຍຊີມັງ C3A ໜ້ອຍ ແລະ ເບຕົງແໜ້ນ. <strong>Chloride</strong> ທຳລາຍແຜ່ນຟິມພາສຊີບຂອງເຫຼັກເສີມເຖິງແມ່ນ pH ສູງ. <strong>ຄາບອນເນຊັນ</strong> ໃຊ້ Ca(OH)<sub>2</sub> ໝົດໄປ, ເຂົ້າເລິກຕາມຮາກຂັ້ນສອງຂອງເວລາ, ແລະ ເອົາ CO<sub>2</sub> ກັບຄືນສ່ວນນ້ອຍໜຶ່ງ.</li>\n<li>ເບຕົງ <strong>ຟື້ນຕົວເອງ</strong> ໄດ້ຍ້ອນໄຮເດຣຊັນຕໍ່ເນື່ອງ ແລະ ການຕົກຕະກອນ CaCO<sub>3</sub> ໃນຮອຍແຕກ, ສາມາດເສີມໃຫ້ແຮງຂຶ້ນດ້ວຍແບັກທີເຣຍ.</li>\n</ul>\n"
+    }
+   ]
+  },
+  {
+   "so": "7",
+   "ten": "ຕົວຢ່າງປະກອບ",
+   "muc": [
+    {
+     "ma": "7",
+     "ten": null,
+     "loai": "vi-du",
+     "html": "<p>ຕົວຢ່າງຕ່າງໆໃຊ້ຊີມັງທີ່ມີອົງປະກອບແຮ່ທາດຂອງຕົວຢ່າງ 2 ບົດທີ 1: C3S 54,0%; C2S 21,7%; C3A 8,6%; C4AF 10,3%. ເພື່ອຄວາມງ່າຍ, ຖືວ່າຕົວເລກເຫຼົ່ານີ້ແມ່ນເປີເຊັນໃນຊີມັງ.</p>\n"
+    },
+    {
+     "ma": "7.1",
+     "ten": "ຕົວຢ່າງ 1 – ຜົນຜະລິດໄຮເດຣຊັນຂອງແຮ່ທາດ silicate ສອງຊະນິດ",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> ຄິດໄລ່ມວນຂອງນ້ຳພັນທະ, C–S–H ແລະ Ca(OH)<sub>2</sub> ທີ່ເກີດຂຶ້ນ ເມື່ອແຮ່ທາດ silicate ທັງສອງໃນຊີມັງຂ້າງເທິງ 100 g ໄຮເດຣຊັນຢ່າງສົມບູນ. ຖ້າປະສົມຊີມັງກັບນ້ຳຕາມອັດຕາສ່ວນ ນ້ຳ : ຊີມັງ = 0,45 ນ້ຳປະສົມຈັກສ່ວນເຂົ້າໄປໃນຜົນຜະລິດຂອງແຮ່ທາດ silicate ທັງສອງ?</p>\n<p><strong>ວິທີແກ້.</strong></p>\n<ol>\n<li>C3S: ທຸກໆ C3S 456,62 g ຕ້ອງການນ້ຳ 108,12 g, ດັ່ງນັ້ນ 54,0 g ຕ້ອງການ 54,0 × 108,12 : 456,62 = 12,79 g. ເຊັ່ນດຽວກັນ, Ca(OH)<sub>2</sub> ທີ່ເກີດ 54,0 × 222,30 : 456,62 = 26,29 g ແລະ C–S–H 54,0 × 342,46 : 456,62 = 40,50 g.</li>\n<li>C2S: ທຸກໆ C2S 344,48 g ຕ້ອງການນ້ຳ 72,08 g, ດັ່ງນັ້ນ 21,7 g ຕ້ອງການ 21,7 × 72,08 : 344,48 = 4,54 g. Ca(OH)<sub>2</sub> ທີ່ເກີດ 21,7 × 74,10 : 344,48 = 4,67 g ແລະ C–S–H 21,7 × 342,46 : 344,48 = 21,57 g.</li>\n<li>ລວມ: ນ້ຳພັນທະ 12,79 + 4,54 = 17,33 g; Ca(OH)<sub>2</sub> 26,29 + 4,67 = 30,96 g; C–S–H 40,50 + 21,57 = 62,07 g.</li>\n<li>ກວດການຮັກສາມວນ: ສານຕັ້ງຕົ້ນ 54,0 + 21,7 + 17,33 = 93,03 g; ຜົນຜະລິດ 62,07 + 30,96 = 93,03 g.</li>\n<li>ນ້ຳປະສົມສຳລັບຊີມັງ 100 g ແມ່ນ 45 g. ສ່ວນທີ່ເຂົ້າໄປໃນຜົນຜະລິດຂອງ silicate: 17,33 : 45 = 38,5%.</li>\n</ol>\n<p>ຂໍ້ສັງເກດ: C–S–H ຫຼາຍເປັນສອງເທົ່າຂອງ Ca(OH)<sub>2</sub>, ແລະ Ca(OH)<sub>2</sub> 85% ແມ່ນ C3S ສ້າງຂຶ້ນ. ນ້ຳປະສົມເກີນເຄິ່ງໜຶ່ງບໍ່ໄດ້ເຂົ້າໄປໃນຜົນຜະລິດສອງຢ່າງນີ້; ສ່ວນໜຶ່ງເຂົ້າ ettringite ແລະ monosulfate, ສ່ວນທີ່ເຫຼືອຢູ່ໃນຮູພູນ.</p>\n"
+    },
+    {
+     "ma": "7.2",
+     "ten": "ຕົວຢ່າງ 2 – ຢິບຊຳພຽງພໍສຳລັບ C3A ບໍ່?",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> ຊີມັງຂ້າງເທິງ 100 g ມີ C3A 8,6 g ແລະ ຢິບຊຳ CaSO<sub>4</sub>·2H<sub>2</sub>O 5,0 g (ຕົວເລກສົມມຸດ, ໃນຊ່ວງ 3–5% ຂອງບົດທີ 1). (a) ຄິດໄລ່ %SO<sub>3</sub> ຂອງຊີມັງທີ່ມາຈາກຢິບຊຳ. (b) ຕ້ອງໃຊ້ຢິບຊຳຈັກກຣາມ ເພື່ອໃຫ້ C3A ທັງໝົດກາຍເປັນ ettringite? (c) ດ້ວຍຢິບຊຳ 5,0 g, C3A ຈັກກຣາມກາຍເປັນ ettringite ກ່ອນຢິບຊຳໝົດ? (d) ຜົນຜະລິດສຸດທ້າຍຂອງ C3A ແມ່ນຫຍັງ?</p>\n<p><strong>ວິທີແກ້.</strong></p>\n<p>(a) ທຸກໆຢິບຊຳ 172,18 g ມີ SO<sub>3</sub> 80,06 g, ດັ່ງນັ້ນ 5,0 g ມີ 5,0 × 80,06 : 172,18 = 2,32 g, ຄື 2,32% SO<sub>3</sub>. ຕົວເລກນີ້ຕ່ຳກວ່າຂີດຈຳກັດປະມານ 3% ຂອງ ASTM C150.</p>\n<p>(b) ທຸກໆ C3A 270,19 g ຕ້ອງການຢິບຊຳ 516,54 g ເພື່ອກາຍເປັນ ettringite, ດັ່ງນັ້ນ 8,6 g ຕ້ອງການ 8,6 × 516,54 : 270,19 = 16,4 g. ຊີມັງມີພຽງ 5,0 g: ຂາດຫຼາຍ.</p>\n<p>(c) ທຸກໆຢິບຊຳ 516,54 g ມີປະຕິກິລິຍາກັບ C3A 270,19 g, ດັ່ງນັ້ນ 5,0 g ມີປະຕິກິລິຍາກັບ 5,0 × 270,19 : 516,54 = 2,62 g C3A. ຕອນນັ້ນຢິບຊຳໝົດ, ຍັງເຫຼືອ C3A 8,6 – 2,62 = 5,98 g ທີ່ບໍ່ທັນມີປະຕິກິລິຍາ.</p>\n<p>(d) ເພື່ອໃຫ້ C3A ທັງໝົດກາຍເປັນ monosulfate: ທຸກໆ C3A 270,19 g ຕ້ອງການຢິບຊຳ 172,18 g, ດັ່ງນັ້ນ 8,6 g ຕ້ອງການ 8,6 × 172,18 : 270,19 = 5,48 g. ຊີມັງມີ 5,0 g, ເກືອບພໍ. ດັ່ງນັ້ນຫຼັງຈາກຢິບຊຳໝົດ, ettringite ມີປະຕິກິລິຍາກັບ C3A ທີ່ເຫຼືອ; ຜົນຜະລິດສຸດທ້າຍສ່ວນໃຫຍ່ແມ່ນ monosulfate, ບວກກັບ C4AH19 ໜ້ອຍໜຶ່ງຈາກ C3A ສ່ວນເກີນ.</p>\n<p>ຂໍ້ສັງເກດ: ປະລິມານຢິບຊຳ 3–5% ບໍ່ໄດ້ມີຈຸດປະສົງປ່ຽນ C3A ທັງໝົດເປັນ ettringite. ມັນພຽງແຕ່ຕ້ອງພໍທີ່ຈະຄວບຄຸມ C3A ໃນຊົ່ວໂມງທຳອິດໆ, ຈົນກວ່າ C3S ກໍ່ຕົວແລ້ວ.</p>\n"
+    },
+    {
+     "ma": "7.3",
+     "ten": "ຕົວຢ່າງ 3 – ການເພີ່ມອຸນຫະພູມໃນຖານຮາກ",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> ຖານຮາກໜຶ່ງ 17 000 m³ ເທດ້ວຍເບຕົງທີ່ມີສານຍຶດເກາະ 350 kg ໃນ 1 m³ (ຕົວເລກສົມມຸດ). ເອົາ ρ = 2 400 kg/m³, c = 1,0 kJ/(kg·K), ອຸນຫະພູມເບຕົງຕອນເທ 30 °C (ຕົວເລກສົມມຸດ), ຖືວ່າແກນໃນເປັນອາດີອາບາຕິກໃນ 108 ຊົ່ວໂມງທຳອິດ. ຄວາມຮ້ອນທີ່ຄາຍອອກຫຼັງ 108 ຊົ່ວໂມງ: ຊີມັງ Portland 341 J/g; ຊີມັງທີ່ມີຂີ້ແຮ່ເຕົາສູງ 70% ຄາຍ 174 J/g [6, ຕາຕະລາງ 10.11]. (a) ຄິດໄລ່ ΔT ແລະ ອຸນຫະພູມແກນໃນ ສຳລັບສານຍຶດເກາະແຕ່ລະຊະນິດ. (b) ຄິດໄລ່ຄວາມຮ້ອນທັງໝົດທີ່ຄາຍອອກໃນຖານຮາກທັງໝົດ ຖ້າໃຊ້ຊີມັງ Portland.</p>\n<p><strong>ວິທີແກ້.</strong></p>\n<p>(a) ສັງເກດວ່າ 341 J/g = 341 kJ/kg.</p>\n<ul>\n<li>ຊີມັງ Portland: ເບຕົງ 1 m³ ໄດ້ຮັບ 341 × 350 = 119 350 kJ. ຕ້ອງໃຊ້ 2 400 kJ ເພື່ອໃຫ້ 1 m³ ຮ້ອນຂຶ້ນ 1 °C, ສະນັ້ນ ΔT = 119 350 : 2 400 = 49,7 °C. ອຸນຫະພູມແກນໃນ: 30 + 49,7 = 79,7 °C.</li>\n<li>ຊີມັງຂີ້ແຮ່ 70%: 174 × 350 = 60 900 kJ; ΔT = 60 900 : 2 400 = 25,4 °C. ອຸນຫະພູມແກນໃນ: 30 + 25,4 = 55,4 °C.</li>\n</ul>\n<p>(b) ປະລິມານຊີມັງ: ເບຕົງ 17 000 m³, ແຕ່ລະ 1 m³ ໃຊ້ 350 kg: 17 000 × 350 = 5 950 000 kg (5 950 ໂຕນ). ຄວາມຮ້ອນທີ່ຄາຍອອກ: 5 950 000 × 341 = 2,03 × 10⁹ kJ.</p>\n<p>ຂໍ້ສັງເກດ: ສຳລັບຊີມັງ Portland, ແກນໃນເກີນຂີດ 70 °C ແລະ ອາດຕ່າງຈາກໜ້ານອກເຖິງຫຼາຍສິບອົງສາ. ຊີມັງຂີ້ແຮ່ 70% ຫຼຸດ ΔT ເກືອບເຄິ່ງໜຶ່ງ. ຖ້າຕື່ມນ້ຳກ້ອນເພື່ອຫຼຸດອຸນຫະພູມຕອນເທລົງເຫຼືອ 20 °C ແກນໃນກໍຈະເຫຼືອພຽງປະມານ 45 °C.</p>\n"
+    },
+    {
+     "ma": "7.4",
+     "ten": "ຕົວຢ່າງ 4 – Silica fume ໃຊ້ Ca(OH)<sub>2</sub> ໝົດເທົ່າໃດ?",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> ເບຕົງ 1 m³ ມີສານຍຶດເກາະ 400 kg (ຕົວເລກສົມມຸດ), ປະກອບດ້ວຍ 90% ແມ່ນຊີມັງຂອງຕົວຢ່າງ 1 ແລະ silica fume 10% ທີ່ມີ SiO<sub>2</sub> 95% [6, tr.371]. ຖືວ່າຊີມັງໄຮເດຣຊັນຢ່າງສົມບູນ ແລະ SiO<sub>2</sub> ທັງໝົດຂອງ silica fume ມີປະຕິກິລິຍາຕາມ 3CH + 2S → C3S2H3. (a) ຄິດໄລ່ປະລິມານ Ca(OH)<sub>2</sub> ທີ່ເຫຼືອໃນເບຕົງ 1 m³. (b) ອັດຕາສ່ວນ silica fume ເທົ່າໃດຈຶ່ງພໍດີໃຊ້ Ca(OH)<sub>2</sub> ໝົດ?</p>\n<p><strong>ວິທີແກ້.</strong></p>\n<p>(a) ຊີມັງ: 400 × 0,90 = 360 kg. ຕາມຕົວຢ່າງ 1, ທຸກໆຊີມັງ 100 kg ໃຫ້ Ca(OH)<sub>2</sub> 30,96 kg, ດັ່ງນັ້ນ 360 kg ໃຫ້ 360 × 30,96 : 100 = 111,5 kg.</p>\n<p>Silica fume: 40 kg, ມີ SiO<sub>2</sub> 40 × 0,95 = 38,0 kg. ທຸກໆ SiO<sub>2</sub> 120,16 kg ໃຊ້ Ca(OH)<sub>2</sub> 222,30 kg, ດັ່ງນັ້ນ 38,0 kg ໃຊ້ 38,0 × 222,30 : 120,16 = 70,3 kg.</p>\n<p>Ca(OH)<sub>2</sub> ທີ່ເຫຼືອ: 111,5 – 70,3 = 41,2 kg. ຖ້າບໍ່ໃຊ້ silica fume, ຊີມັງ 400 kg ໃຫ້ 400 × 30,96 : 100 = 123,8 kg. ດັ່ງນັ້ນ Ca(OH)<sub>2</sub> ຫຼຸດລົງເຫຼືອໜຶ່ງສ່ວນສາມ, ແລະ ມີ C–S–H ເພີ່ມ 38,0 × 342,46 : 120,16 = 108,3 kg.</p>\n<p>(b) ພິຈາລະນາສານຍຶດເກາະ 100 kg ທີ່ມີ silica fume m kg. Ca(OH)<sub>2</sub> ທີ່ເກີດຂຶ້ນ: (100 – m) × 0,3096 kg. Ca(OH)<sub>2</sub> ທີ່ຖືກໃຊ້: ທຸກໆ silica fume 1 kg ມີ SiO<sub>2</sub> 0,95 kg, ໃຊ້ 0,95 × 222,30 : 120,16 = 1,758 kg, ດັ່ງນັ້ນ m kg ໃຊ້ 1,758m kg. ພໍດີເມື່ອ 1,758m = 30,96 – 0,3096m, ຄື 2,068m = 30,96 ແລະ m = 15,0 kg. ອັດຕາສ່ວນທີ່ຕ້ອງການແມ່ນປະມານ 15%.</p>\n<p>ຂໍ້ສັງເກດ: ຜົນ 15% ຢູ່ໃນລະດັບດຽວກັບຂໍ້ມູນໃນ [6, tr.403]: 16% ທີ່ອັດຕາສ່ວນ ນ້ຳ : ຊີມັງ ຕ່ຳ ແລະ 20–22% ຕາມການຄາດຄະເນຕໍ່ຈາກການທົດລອງ. ຕົວເລກ 20–22% ກົງກັບ C–S–H ທີ່ມີ CaO/SiO<sub>2</sub> ພຽງປະມານ 1,1; ໃນກໍລະນີນັ້ນ SiO<sub>2</sub> ແຕ່ລະໜ່ວຍຈັບປູນຂາວໜ້ອຍກວ່າ ເມື່ອທຽບກັບສູດ C3S2H3 (CaO/SiO<sub>2</sub> = 1,5) ຈຶ່ງຕ້ອງໃຊ້ silica fume ຫຼາຍກວ່າ. ໃນຕົວຈິງມັກໃຊ້ພຽງປະມານ 10%, ດັ່ງນັ້ນ Ca(OH)<sub>2</sub> ຈຶ່ງຍັງເຫຼືອເພື່ອຮັກສາ pH.</p>\n"
+    },
+    {
+     "ma": "7.5",
+     "ten": "ຕົວຢ່າງ 5 – ຄາບອນເນຊັນ ແລະ CO<sub>2</sub> ທີ່ດູດກືນຄືນ",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> ເຈາະຕົວຢ່າງຈາກຝາເບຕົງອາຍຸ 16 ປີ, ວັດຄວາມເລິກຄາບອນເນຊັນໄດ້ 12 mm (ຕົວເລກສົມມຸດ). ໃນເບຕົງ 1 m³ ມີ 350 kg ຂອງຊີມັງໃນຕົວຢ່າງ 1; clinker ຂອງຊີມັງນີ້ມີ CaO 65,5% (ບົດທີ 1). (a) ຄິດໄລ່ສຳປະສິດ k. (b) ດົນເທົ່າໃດເຂດຄາບອນເນຊັນຈຶ່ງໄປຮອດເຫຼັກເສີມທີ່ຢູ່ຫຼັງຊັ້ນປ້ອງກັນ 30 mm? (c) ຫຼັງ 50 ປີ, ໜ້າຝາ 1 m² ດູດກືນ CO<sub>2</sub> ໄປແລ້ວເທົ່າໃດ, ຖ້າ Ca(OH)<sub>2</sub> ທັງໝົດໃນເຂດຄາບອນເນຊັນມີປະຕິກິລິຍາແລ້ວ? (d) ທຽບກັບ CO<sub>2</sub> ທີ່ຫີນປູນແຍກສະຫຼາຍປ່ອຍອອກ ເພື່ອຜະລິດຊີມັງທີ່ຢູ່ໃນຊັ້ນນັ້ນ.</p>\n<p><strong>ວິທີແກ້.</strong></p>\n<p>(a) x = k√t ດັ່ງນັ້ນ k = 12 : √16 = 12 : 4 = 3,0 mm/√ປີ.</p>\n<p>(b) √t = 30 : 3,0 = 10, ດັ່ງນັ້ນ t = 100 ປີ.</p>\n<p>(c) ຫຼັງ 50 ປີ: x = 3,0 × √50 = 21,2 mm = 0,0212 m. ບໍລິມາດຊັ້ນຄາບອນເນຊັນໃຕ້ໜ້າຜິວ 1 m²: 0,0212 m³. ທຸກໆ 1 m³ ມີຊີມັງ 350 kg, ດັ່ງນັ້ນຊັ້ນນີ້ມີຊີມັງ 0,0212 × 350 = 7,42 kg. ທຸກໆຊີມັງ 100 kg ໃຫ້ Ca(OH)<sub>2</sub> 30,96 kg, ດັ່ງນັ້ນມີ Ca(OH)<sub>2</sub> 7,42 × 30,96 : 100 = 2,30 kg. ທຸກໆ Ca(OH)<sub>2</sub> 74,10 kg ດູດກືນ CO<sub>2</sub> 44,01 kg, ດັ່ງນັ້ນດູດກືນ 2,30 × 44,01 : 74,10 = 1,37 kg CO<sub>2</sub>.</p>\n<p>(d) ທຸກໆ CaO 56,08 kg ທີ່ໄດ້ຈາກຫີນປູນ ປ່ອຍ CO<sub>2</sub> 44,01 kg. ຊີມັງ 7,42 kg ມີ CaO 7,42 × 0,655 = 4,86 kg (ຖືວ່າຊີມັງຄືກັບ clinker), ກົງກັບ CO<sub>2</sub> 4,86 × 44,01 : 56,08 = 3,82 kg. ອັດຕາສ່ວນດູດກືນຄືນ: 1,37 : 3,82 = 36%.</p>\n<p>ຂໍ້ສັງເກດ: ໃນຊັ້ນທີ່ຄາບອນເນຊັນແລ້ວ, ເບຕົງເອົາຄືນປະມານໜຶ່ງສ່ວນສາມຂອງ CO<sub>2</sub> ຈາກຫີນປູນ. ແຕ່ຊັ້ນນັ້ນໜາພຽງ 21 mm ຫຼັງ 50 ປີ; ຖ້າຝາໜາ 300 mm ແລະ ຄາບອນເນຊັນຈາກສອງດ້ານ ສ່ວນທີ່ຄາບອນເນຊັນແລ້ວແມ່ນພຽງ 2 × 21,2 : 300 = 14% ຂອງຄວາມໜາ. ຄິດໄລ່ທັງຝາ, CO<sub>2</sub> ທີ່ດູດກືນຄືນມີພຽງປະມານ 5% ຂອງ CO<sub>2</sub> ຈາກຫີນປູນ.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "8",
+   "ten": "ບົດຝຶກຫັດ ແລະ ຄຳຕອບ",
+   "muc": [
+    {
+     "ma": "8",
+     "ten": null,
+     "loai": "bai-tap",
+     "html": "<p>ໃຊ້ມວນໂມນ ແລະ ສົມຜົນໃນບົດ. ຖ້າບໍ່ໄດ້ບອກເປັນຢ່າງອື່ນ: ເບຕົງມີ ρ = 2 400 kg/m³ ແລະ c = 1,0 kJ/(kg·K) (ຕົວເລກສົມມຸດ); ປັດເສດຜົນໃຫ້ເຫຼືອສາມຕົວເລກທີ່ມີຄວາມໝາຍ. ຂໍ້ມູນສູດປະສົມເບຕົງ, ອຸນຫະພູມ ແລະ ຄ່າວັດພາກສະໜາມທັງໝົດໃນບົດຝຶກຫັດ ແມ່ນ <strong>ຕົວເລກສົມມຸດ</strong> ເພື່ອຝຶກຄິດໄລ່; ສາມາດແທນດ້ວຍຕົວເລກອື່ນໄດ້.</p>\n",
+     "bai": [
+      {
+       "id": "t3-b1",
+       "ma": "1",
+       "muc": null,
+       "ten": "",
+       "html": "<p>(a) ຂຽນສົມຜົນໄຮເດຣຊັນຂອງ C2S (ໃຊ້ສູດໂດຍປະມານ C3S2H3 ແທນ C–S–H). (b) ຄິດໄລ່ມວນນ້ຳພັນທະ ແລະ ມວນ Ca(OH)<sub>2</sub> ທີ່ເກີດຂຶ້ນ ເມື່ອ C2S 100 g ໄຮເດຣຊັນຢ່າງສົມບູນ. (c) ໃນ 100 g ເທົ່າກັນ, C3S ໃຫ້ Ca(OH)<sub>2</sub> ຫຼາຍເປັນຈັກເທົ່າຂອງ C2S? (d) ຍ້ອນຫຍັງຊີມັງທີ່ມີ C2S ຫຼາຍ, C3S ໜ້ອຍ ຈຶ່ງນິຍົມໃຊ້ສຳລັບສິ່ງກໍ່ສ້າງໃນສະພາບແວດລ້ອມກັດກ່ອນ, ເຖິງວ່າແຂງຕົວຊ້າ?</p>\n<div data-cau=\"t3-b1-pt\"></div>\n<div data-cau=\"t3-b1-nuoc\"></div>\n<div data-cau=\"t3-b1-ch\"></div>\n<div data-cau=\"t3-b1-ti\"></div>\n<div data-cau=\"t3-b1-gt\"></div>\n",
+       "cau": "t3-b1-gt"
+      },
+      {
+       "id": "t3-b2",
+       "ma": "2",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ໃນຊີມັງຊະນິດໜຶ່ງ 100 g ມີ C3A 11,0 g ແລະ ຢິບຊຳ CaSO<sub>4</sub>·2H<sub>2</sub>O 4,0 g. (a) ຄິດໄລ່ %SO<sub>3</sub> ຂອງຊີມັງທີ່ມາຈາກຢິບຊຳ. (b) ຕ້ອງໃຊ້ຢິບຊຳຈັກກຣາມ ເພື່ອໃຫ້ C3A ທັງໝົດກາຍເປັນ ettringite? (c) ຕ້ອງໃຊ້ຢິບຊຳຈັກກຣາມ ເພື່ອໃຫ້ C3A ທັງໝົດກາຍເປັນ monosulfate? (d) ດ້ວຍຢິບຊຳ 4,0 g, ຫຼາຍທີ່ສຸດຈັກເປີເຊັນຂອງ C3A ຢູ່ໃນ monosulfate ເມື່ອປະຕິກິລິຍາສິ້ນສຸດ? C3A ສ່ວນທີ່ເຫຼືອສ້າງຫຍັງ?</p>\n<div data-cau=\"t3-b2-so3\"></div>\n<div data-cau=\"t3-b2-aft\"></div>\n<div data-cau=\"t3-b2-afm\"></div>\n<div data-cau=\"t3-b2-pt\"></div>\n<div data-cau=\"t3-b2-gt\"></div>\n",
+       "cau": "t3-b2-gt"
+      },
+      {
+       "id": "t3-b3",
+       "ma": "3",
+       "muc": null,
+       "ten": "",
+       "html": "<p>(a) ຊີມັງຊຸດໜຶ່ງບົດໂດຍຂາດຢິບຊຳ ຍ້ອນລະບົບປ້ອນວັດຖຸດິບຂັດຂ້ອງ. ແຕ່ລະຄຳກ່າວຕໍ່ໄປນີ້ກ່ຽວກັບຊຸດນັ້ນ ຖືກ ຫຼື ຜິດ? (b) ແປ້ງຊີມັງປຽກສາມຕົວຢ່າງຂອງຊີມັງດຽວກັນ ຖືກຢຸດປະຕິກິລິຍາທີ່ສາມອາຍຸຕ່າງກັນ (1 ຊົ່ວໂມງ, 1 ວັນ, 28 ວັນ) ແລ້ວວັດການລ້ຽວເບນລັງສີ X. ຄວາມເຂັ້ມທຽບຂອງເສັ້ນຕ່າງໆ (ຂໍ້ມູນສົມມຸດ, ເຊີງຄຸນນະພາບ) ມີຢູ່ໃນຕາຕະລາງ. ລຽງສາມຕົວຢ່າງຕາມອາຍຸຈາກໜ້ອຍຫາຫຼາຍ. (c) ອະທິບາຍວ່ານັກສຶກສາຮູ້ໄດ້ແນວໃດວ່າຕົວຢ່າງໃດແມ່ນ 28 ວັນ.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ຕົວຢ່າງ</th>\n<th>Alite</th>\n<th>ຢິບຊຳ</th>\n<th>Ettringite</th>\n<th>Monosulfate</th>\n<th>Portlandite</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>X</td>\n<td>ອ່ອນ</td>\n<td>ບໍ່ເຫັນ</td>\n<td>ອ່ອນ</td>\n<td>ຊັດ</td>\n<td>ແຮງ</td>\n</tr>\n<tr>\n<td>Y</td>\n<td>ແຮງຫຼາຍ</td>\n<td>ຊັດ</td>\n<td>ອ່ອນ</td>\n<td>ບໍ່ເຫັນ</td>\n<td>ບໍ່ເຫັນ</td>\n</tr>\n<tr>\n<td>Z</td>\n<td>ແຮງ</td>\n<td>ບໍ່ເຫັນ</td>\n<td>ຊັດ</td>\n<td>ບໍ່ເຫັນ</td>\n<td>ຊັດ</td>\n</tr>\n</tbody>\n</table></div>\n<div data-cau=\"t3-b3-ds\"></div>\n<div data-cau=\"t3-b3-xrd\"></div>\n<div data-cau=\"t3-b3-gt\"></div>\n",
+       "cau": "t3-b3-gt"
+      },
+      {
+       "id": "t3-b4",
+       "ma": "4",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ວັດຄວາມໄວການຄາຍຄວາມຮ້ອນ P ຂອງແປ້ງຊີມັງ Portland ທີ່ 20 °C ດ້ວຍເຄື່ອງວັດຄວາມຮ້ອນແບບອຸນຫະພູມຄົງທີ່, ໄດ້ຕາຕະລາງຕໍ່ໄປນີ້ (ຂໍ້ມູນສົມມຸດ, ມີຮູບແບບຄືກັບເສັ້ນທີ່ວັດໃນ [6]). ບໍ່ຄິດໄລ່ຈຸດສູງສຸດທຳອິດໃນ 2 ຊົ່ວໂມງທຳອິດ.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ເວລາ (ຊົ່ວໂມງ)</th>\n<th>2</th>\n<th>5</th>\n<th>9</th>\n<th>14</th>\n<th>19</th>\n<th>24</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>P (W/kg)</td>\n<td>0,5</td>\n<td>2,0</td>\n<td>4,1</td>\n<td>2,9</td>\n<td>1,7</td>\n<td>1,1</td>\n</tr>\n</tbody>\n</table></div>\n<p>(a) ຄິດໄລ່ຄວາມຮ້ອນທີ່ຄາຍອອກຈາກຊົ່ວໂມງທີ 2 ຫາຊົ່ວໂມງທີ 24 ໂດຍຖືວ່າ P ປ່ຽນແປງແບບເສັ້ນຊື່ລະຫວ່າງສອງຈຸດວັດທີ່ຕິດກັນ (ກົດຮູບຄາງໝູ). (b) ຊີມັງນີ້ຄາຍ 445 kJ/kg ເມື່ອໄຮເດຣຊັນຢ່າງສົມບູນ. ປະເມີນເປີເຊັນຄວາມຮ້ອນທີ່ຄາຍອອກແລ້ວຫຼັງ 24 ຊົ່ວໂມງ. (c) ເວລາໃດໃນຕາຕະລາງໃກ້ກັບຕອນທີ່ແປ້ງຊີມັງປຽກກໍ່ຕົວທີ່ສຸດ? (d) ໃນຊົ່ວໂມງທີ 2, ແປ້ງຊີມັງປຽກຢູ່ໃນໄລຍະໃດ ແລະ ສິ່ງນັ້ນມີຄວາມໝາຍຫຍັງຕໍ່ການກໍ່ສ້າງ?</p>\n<div data-cau=\"t3-b4-q\"></div>\n<div data-cau=\"t3-b4-pt\"></div>\n<div data-cau=\"t3-b4-nk\"></div>\n<div data-cau=\"t3-b4-gt\"></div>\n",
+       "cau": "t3-b4-gt"
+      },
+      {
+       "id": "t3-b5",
+       "ma": "5",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ຖານຮາກຕຶກ Landmark 81 ໃຊ້ເບຕົງປະມານ 17 000 m³ ເທຕໍ່ເນື່ອງເທື່ອດຽວ. ສົມມຸດວ່າແຕ່ລະ m³ ມີຊີມັງ Portland 350 kg ແລະ ຊີມັງ 1 kg ຄາຍ 350 kJ ໃນຫຼາຍວັນທຳອິດ; ຖືວ່າແກນຂອງຖານຮາກບໍ່ເສຍຄວາມຮ້ອນ. (a) ຄິດໄລ່ມວນຊີມັງຂອງຖານຮາກທັງໝົດ. (b) ຄິດໄລ່ການເພີ່ມອຸນຫະພູມ ΔT. (c) ຖ້າແທນ 40% ຂອງມວນຊີມັງດ້ວຍຂີ້ເທົ່າລອຍ ແລະ ຖືວ່າຂີ້ເທົ່າລອຍຍັງບໍ່ຄາຍຄວາມຮ້ອນຢ່າງມີຄວາມໝາຍໃນຫຼາຍວັນທຳອິດ, ΔT ເຫຼືອເທົ່າໃດ? (d) ດ້ວຍແບບທີ່ມີຂີ້ເທົ່າລອຍ ແລະ ອຸນຫະພູມເບຕົງຕອນເທ 28 °C, ອຸນຫະພູມແກນໃນສູງສຸດແມ່ນເທົ່າໃດ? (e) ຄວາມແຕກຕ່າງລະຫວ່າງແກນໃນທີ່ຮ້ອນກັບໜ້ານອກທີ່ເຢັນເຮັດໃຫ້ເກີດຫຍັງ, ແລະ ຍ້ອນຫຍັງຂໍ້ສົມມຸດໃນຂໍ້ (c) ຈຶ່ງໃຫ້ຜົນທີ່ດີເກີນຈິງໜ້ອຍໜຶ່ງ?</p>\n<div data-cau=\"t3-b5-m\"></div>\n<div data-cau=\"t3-b5-dt\"></div>\n<div data-cau=\"t3-b5-tro\"></div>\n<div data-cau=\"t3-b5-dinh\"></div>\n<div data-cau=\"t3-b5-gt\"></div>\n",
+       "cau": "t3-b5-gt"
+      },
+      {
+       "id": "t3-b6",
+       "ma": "6",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ເບຕົງ 1 m³ ໃຊ້ນ້ຳປະສົມທີ່ 30 °C. ເຂົາແທນນ້ຳປະສົມ 60 kg ດ້ວຍນ້ຳກ້ອນ 60 kg ທີ່ 0 °C. ຄວາມຮ້ອນຂອງການລະລາຍຂອງນ້ຳກ້ອນແມ່ນ 334 kJ/kg, ຄວາມຈຸຄວາມຮ້ອນຈຳເພາະຂອງນ້ຳແມ່ນ 4,18 kJ/(kg·K); ຖືວ່າຄວາມຈຸຄວາມຮ້ອນຂອງເບຕົງ 1 m³ ຍັງແມ່ນ 2 400 kJ/K. (a) ທຽບກັບເມື່ອໃຊ້ນ້ຳ 30 °C ທັງໝົດ, ນ້ຳກ້ອນ 60 kg ເອົາຄວາມຮ້ອນອອກໄປເທົ່າໃດ? (b) ອຸນຫະພູມເບຕົງຕອນເທຫຼຸດລົງຈັກອົງສາ? (c) ຢາກຫຼຸດ 8,0 °C ຕ້ອງແທນນ້ຳຈັກ kg ດ້ວຍນ້ຳກ້ອນ? (d) ຍ້ອນຫຍັງການຫຼຸດອຸນຫະພູມຕອນເທຈຶ່ງມີປະໂຫຍດຫຼາຍກວ່າພຽງແຕ່ລົບຈຳນວນອົງສານັ້ນອອກຈາກອຸນຫະພູມສູງສຸດ?</p>\n<div data-cau=\"t3-b6-q\"></div>\n<div data-cau=\"t3-b6-dt\"></div>\n<div data-cau=\"t3-b6-da\"></div>\n<div data-cau=\"t3-b6-gt\"></div>\n",
+       "cau": "t3-b6-gt"
+      },
+      {
+       "id": "t3-b7",
+       "ma": "7",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ຕາມ [6, ຕາຕະລາງ 10.11], ຫຼັງ 108 ຊົ່ວໂມງ ຊີມັງ Portland ຊະນິດໜຶ່ງຄາຍ 341 J/g, ສ່ວນຊີມັງທີ່ມີຂີ້ແຮ່ເຕົາສູງ 70% ຄາຍ 223 J/g. ເບຕົງຝາອຸໂມງມີສານຍຶດເກາະ 380 kg ໃນ 1 m³; ຖືວ່າແກນຂອງຝາເປັນອາດີອາບາຕິກໃນ 108 ຊົ່ວໂມງທຳອິດ. (a) ຄິດໄລ່ ΔT ສຳລັບສານຍຶດເກາະແຕ່ລະຊະນິດ. (b) ເພື່ອບໍ່ໃຫ້ອຸນຫະພູມແກນໃນເກີນ 70 °C, ອຸນຫະພູມເບຕົງຕອນເທສູງສຸດແມ່ນເທົ່າໃດສຳລັບແຕ່ລະຊະນິດ? (c) ເບຕົງຂອງອຸໂມງ Thủ Thiêm ຖືກກຳນົດຊັ້ນ 30 MPa ທີ່ອາຍຸ 91 ວັນ. ເຫດຜົນທີ່ສົມເຫດສົມຜົນທີ່ສຸດແມ່ນຫຍັງ?</p>\n<div data-cau=\"t3-b7-opc\"></div>\n<div data-cau=\"t3-b7-xi\"></div>\n<div data-cau=\"t3-b7-do-opc\"></div>\n<div data-cau=\"t3-b7-do-xi\"></div>\n<div data-cau=\"t3-b7-91\"></div>\n",
+       "cau": "t3-b7-91"
+      },
+      {
+       "id": "t3-b8",
+       "ma": "8",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ສານຍຶດເກາະຊະນິດໜຶ່ງປະກອບດ້ວຍ 70% ແມ່ນຊີມັງຂອງຕົວຢ່າງ 1 (ໃຫ້ Ca(OH)<sub>2</sub> 30,96 g ຕໍ່ຊີມັງ 100 g ເມື່ອໄຮເດຣຊັນຢ່າງສົມບູນ) ແລະ ຂີ້ເທົ່າລອຍປະເພດ F 30%. ຕາມ [6, tr.139], ມີພຽງປະມານ 45% ຂອງມວນຂີ້ເທົ່າລອຍທີ່ແມ່ນ SiO<sub>2</sub> ທີ່ສາມາດມີປະຕິກິລິຍາ. ພິຈາລະນາສານຍຶດເກາະ 100 g ແລະ ປະຕິກິລິຍາ 3CH + 2S → C3S2H3. (a) ຄິດໄລ່ປະລິມານ Ca(OH)<sub>2</sub> ທີ່ຊີມັງສ້າງຂຶ້ນ. (b) ຄິດໄລ່ປະລິມານ Ca(OH)<sub>2</sub> ທີ່ຕ້ອງການ ເພື່ອໃຫ້ SiO<sub>2</sub> ທີ່ວ່ອງໄວຂອງຂີ້ເທົ່າລອຍມີປະຕິກິລິຍາໝົດ. (c) ຫຼາຍທີ່ສຸດຈັກເປີເຊັນຂອງ SiO<sub>2</sub> ທີ່ວ່ອງໄວສາມາດມີປະຕິກິລິຍາໄດ້? (d) ແຕ່ລະຄຳກ່າວຕໍ່ໄປນີ້ ຖືກ ຫຼື ຜິດ?</p>\n<div data-cau=\"t3-b8-co\"></div>\n<div data-cau=\"t3-b8-can\"></div>\n<div data-cau=\"t3-b8-pt\"></div>\n<div data-cau=\"t3-b8-ds\"></div>\n",
+       "cau": "t3-b8-ds"
+      },
+      {
+       "id": "t3-b9",
+       "ma": "9",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ເສົາເບຕົງເສີມເຫຼັກຕົ້ນໜຶ່ງຕັ້ງຢູ່ໃນນ້ຳແມ່ນ້ຳທີ່ເປັນນ້ຳກ່ອຍ. ຫຼັງ 9 ປີ, ການເຈາະຕົວຢ່າງສະແດງວ່າ chloride ທີ່ມີຄວາມເຂັ້ມຂຸ້ນພໍເຮັດໃຫ້ເຫຼັກເປັນຂີ້ໝ້ຽງ ໄດ້ເຂົ້າໄປເລິກ 18 mm. ຖືວ່າຄວາມເລິກນີ້ເພີ່ມຂຶ້ນຕາມ x = k√t. (a) ຄິດໄລ່ k. (b) ເຫຼັກເສີມຢູ່ຫຼັງຊັ້ນປ້ອງກັນ 50 mm; ຈັກປີນັບແຕ່ຕອນກໍ່ສ້າງ chloride ຈຶ່ງໄປຮອດເຫຼັກເສີມ? (c) ຢາກປົກປ້ອງໄດ້ 100 ປີດ້ວຍເບຕົງຊະນິດດຽວກັນ ຊັ້ນປ້ອງກັນຕ້ອງໜາເທົ່າໃດ? (d) ແຕ່ລະຄຳກ່າວຕໍ່ໄປນີ້ ຖືກ ຫຼື ຜິດ?</p>\n<div data-cau=\"t3-b9-k\"></div>\n<div data-cau=\"t3-b9-t\"></div>\n<div data-cau=\"t3-b9-x\"></div>\n<div data-cau=\"t3-b9-ds\"></div>\n",
+       "cau": "t3-b9-ds"
+      },
+      {
+       "id": "t3-b10",
+       "ma": "10",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ຝາເບຕົງອັນໜຶ່ງມີເນື້ອທີ່ໜ້າຜິວທີ່ສຳຜັດກັບອາກາດທັງໝົດ 200 m², ມີເບຕົງ 40 m³ ດ້ວຍຊີມັງ 350 kg ໃນ 1 m³. ຊີມັງມີ CaO 63,0% ແລະ ເມື່ອໄຮເດຣຊັນຢ່າງສົມບູນໃຫ້ Ca(OH)<sub>2</sub> 30,96 g ຕໍ່ຊີມັງ 100 g. ສຳປະສິດຄາບອນເນຊັນ k = 4,0 mm/√ປີ. (a) ຄິດໄລ່ຄວາມເລິກຄາບອນເນຊັນຫຼັງ 25 ປີ. (b) ຄິດໄລ່ມວນ CO<sub>2</sub> ທີ່ຝາດູດກືນແລ້ວຫຼັງ 25 ປີ, ຖືວ່າ Ca(OH)<sub>2</sub> ທັງໝົດໃນຊັ້ນຄາບອນເນຊັນມີປະຕິກິລິຍາແລ້ວ. (c) ປະລິມານນັ້ນເທົ່າກັບຈັກເປີເຊັນຂອງ CO<sub>2</sub> ທີ່ຫີນປູນແຍກສະຫຼາຍປ່ອຍອອກ ຕອນຜະລິດຊີມັງທັງໝົດຂອງຝາ? (d) ໃນເບຕົງຟື້ນຕົວເອງ, ແບັກທີເຣຍອອກຊີໄດ calcium lactate: Ca(C<sub>3</sub>H<sub>5</sub>O<sub>3</sub>)<sub>2</sub> + 6O<sub>2</sub> → CaCO<sub>3</sub> + 5CO<sub>2</sub> + 5H<sub>2</sub>O, ແລະ CO<sub>2</sub> ທັງໝົດທີ່ເກີດຂຶ້ນມີປະຕິກິລິຍາຕໍ່ກັບ Ca(OH)<sub>2</sub>. ຄິດໄລ່ມວນ CaCO<sub>3</sub> ທີ່ໄດ້ຈາກ calcium lactate 1,00 g (M = 218,22 g/mol). (e) ຍ້ອນຫຍັງຄາບອນເນຊັນຈຶ່ງມີທັງຜົນດີ ແລະ ຜົນເສຍ?</p>\n<div data-cau=\"t3-b10-x\"></div>\n<div data-cau=\"t3-b10-co2\"></div>\n<div data-cau=\"t3-b10-pt\"></div>\n<div data-cau=\"t3-b10-lactat\"></div>\n<div data-cau=\"t3-b10-gt\"></div>\n",
+       "cau": "t3-b10-gt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "p11",
+   "ten": "ເອກະສານອ່ານເພີ່ມ",
+   "muc": [
+    {
+     "ma": "p11",
+     "ten": null,
+     "loai": "tham-khao",
+     "html": "<p>ບໍ່ບັງຄັບ. ບົດຮຽນນີ້ພຽງພໍແລ້ວສຳລັບບົດຝຶກຫັດ ແລະ ສ່ວນສອບເສັງຂອງບົດທີ 3; ເອກະສານຕໍ່ໄປນີ້ສຳລັບຜູ້ທີ່ຢາກຮຽນຮູ້ໃຫ້ເລິກກວ່າ.</p>\n<ul>\n<li>[1] Đỗ Quang Minh, Trần Bá Việt (2017). <em>Công nghệ sản xuất xi măng Portland và các chất kết dính vô cơ</em>. NXB ĐHQG TP.HCM, ພາກກ່ຽວກັບຂະບວນການແຂງຕົວ (ແຕ່ tr.240).</li>\n<li>[6] <em>Lea's Chemistry of Cement and Concrete</em>, 5th ed. (2019): ຫົວຂໍ້ 4.12 ແລະ ບົດ 5 (ໄຮເດຣຊັນ), ບົດ 6 (ຄວາມທົນທານ), ຫົວຂໍ້ 7.2 (ຄວາມຮ້ອນໄຮເດຣຊັນ), ບົດ 9 (ປູໂຊລານ), ບົດ 10 (ຂີ້ແຮ່ເຕົາສູງ), ຫົວຂໍ້ 14.9.7 (ຟື້ນຕົວເອງ). ເລກໜ້າທີ່ອ້າງໃນບົດແມ່ນເລກໜ້າທີ່ພິມໃນປຶ້ມ (tr. = ໜ້າ).</li>\n<li>[9] <em>Self-healing Concrete</em> (ເອກະສານໃນໂຟນເດີວິຊາ).</li>\n<li>[10] <em>Carbon sequestration of cement-based composites</em> (ເອກະສານໃນໂຟນເດີວິຊາ).</li>\n<li>[13] K. Scrivener, F. Martirena, S. Bishnoi, S. Maity (2018). Calcined clay limestone cements (LC3). <em>Cement and Concrete Research</em> 114, 49–56 (ບົດຄວາມວາລະສານ).</li>\n</ul>\n"
+    }
+   ]
+  }
+ ],
+ "cau": {
+  "t3-vd-ch": {
+   "id": "t3-vd-ch",
+   "loai": "tra_loi_ngan",
+   "de": "ລອງເບິ່ງ: C3S 50,0 g ໄຮເດຣຊັນຢ່າງສົມບູນຕາມສົມຜົນ 2C3S + 6H → C3S2H3 + 3CH. ຄິດໄລ່ມວນ Ca(OH)₂ ທີ່ເກີດຂຶ້ນ.",
+   "dap_an": 24.3,
+   "don_vi": "g",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "ທຸກໆ C3S 456,62 g ໃຫ້ 3 × 74,10 = 222,30 g Ca(OH)₂, ດັ່ງນັ້ນ 50,0 g ໃຫ້ 50,0 × 222,30 : 456,62 = 24,3 g."
+  },
+  "t3-vd-aft": {
+   "id": "t3-vd-aft",
+   "loai": "dung_sai",
+   "de": "ລອງເບິ່ງ: ແຕ່ລະຂໍ້ຄວາມຕໍ່ໄປນີ້ຖືກ ຫຼື ຜິດ?",
+   "y": [
+    "Ettringite ຢູ່ໃນກຸ່ມ AFt ຍ້ອນສູດຂອງມັນມີ CaSO₄ ສາມໂມເລກຸນ.",
+    "ຢິບຊຳເຮັດໃຫ້ C3A ເສຍຄວາມສາມາດມີປະຕິກິລິຍາກັບນ້ຳໄປທັງໝົດ.",
+    "ເມື່ອຢິບຊຳໝົດ, ettringite ມີປະຕິກິລິຍາກັບ C3A ທີ່ເຫຼືອ ສ້າງ monosulfate.",
+    "ຊີມັງທີ່ບໍ່ມີຢິບຊຳຈະກໍ່ຕົວຊ້າກວ່າຊີມັງທຳມະດາ."
+   ],
+   "dap_an": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "giai_thich": [
+    "ຖືກ: t ແມ່ນ tri, CaSO₄ ສາມໂມເລກຸນ.",
+    "ຢິບຊຳພຽງແຕ່ປ່ຽນຜົນຜະລິດເປັນ ettringite ແລະ ເຮັດໃຫ້ C3A ຊ້າລົງໃນຫຼາຍຊົ່ວໂມງ.",
+    "ຖືກ: C6AS̄3H32 + 2C3A + 4H → 3C4AS̄H12.",
+    "ກົງກັນຂ້າມ: ຖ້າບໍ່ມີຢິບຊຳ C3A ຈະເຮັດໃຫ້ກໍ່ຕົວທັນທີ."
+   ]
+  },
+  "t3-vd-dt": {
+   "id": "t3-vd-dt",
+   "loai": "tra_loi_ngan",
+   "de": "ລອງເບິ່ງ: ເບຕົງມີຊີມັງ 300 kg ໃນ 1 m³; ສົມມຸດວ່າຊີມັງຄາຍ 280 kJ/kg ໃນມື້ທຳອິດໆ ແລະ ບໍ່ເສຍຄວາມຮ້ອນອອກນອກ. ເອົາ ρ = 2 400 kg/m³, c = 1,0 kJ/(kg·K). ຄິດໄລ່ການເພີ່ມອຸນຫະພູມ.",
+   "dap_an": 35,
+   "don_vi": "°C",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "1 m³ ໄດ້ຮັບ 280 × 300 = 84 000 kJ. ຕ້ອງໃຊ້ 2 400 kJ ເພື່ອໃຫ້ 1 m³ ຮ້ອນຂຶ້ນ 1 °C, ສະນັ້ນເພີ່ມຂຶ້ນ 84 000 : 2 400 = 35,0 °C."
+  },
+  "t3-vd-puz": {
+   "id": "t3-vd-puz",
+   "loai": "trac_nghiem",
+   "de": "ລອງເບິ່ງ: ທຽບກັບຫີນຊີມັງ Portland ທຳມະດາ, ຫີນຊີມັງທີ່ມີຂີ້ເທົ່າລອຍ 30% ຫຼັງໜຶ່ງປີ ຕ່າງກັນຢູ່ຈຸດໃດ?",
+   "phuong_an": [
+    "Ca(OH)₂ ຫຼາຍກວ່າ, C–S–H ໜ້ອຍກວ່າ",
+    "Ca(OH)₂ ໜ້ອຍກວ່າ, ຍ້ອນປະຕິກິລິຍາປູໂຊລານ",
+    "ບໍ່ມີ C–S–H ອີກ, ມີພຽງແກ້ວ",
+    "Ettringite ຫຼາຍກວ່າ, ຍ້ອນຂີ້ເທົ່າລອຍມີ SO₃"
+   ],
+   "dap_an": 1,
+   "giai_thich": "ຂີ້ເທົ່າລອຍທັງແທນ clinker ສ່ວນໜຶ່ງ (C3S ທີ່ໃຫ້ Ca(OH)₂ ໜ້ອຍລົງ) ທັງໃຊ້ Ca(OH)₂ ເພື່ອສ້າງ C–S–H ເພີ່ມ."
+  },
+  "t3-vd-cl": {
+   "id": "t3-vd-cl",
+   "loai": "trac_nghiem",
+   "de": "ລອງເບິ່ງ: ຍ້ອນຫຍັງ chloride ຈຶ່ງອັນຕະລາຍຕໍ່ເຫຼັກເສີມຫຼາຍກວ່າສານກັດກ່ອນອື່ນໆຈຳນວນຫຼາຍ?",
+   "phuong_an": [
+    "ມັນສະເທີນ Ca(OH)₂ ດັ່ງນັ້ນ pH ຈຶ່ງຫຼຸດລົງແຮງ",
+    "ມັນທຳລາຍແຜ່ນຟິມພາສຊີບ ເຖິງແມ່ນ pH ຍັງສູງຢູ່",
+    "ມັນສ້າງ ettringite ເຮັດໃຫ້ຊັ້ນປ້ອງກັນແຕກ",
+    "ມັນລະລາຍ C–S–H ອ້ອມເສັ້ນເຫຼັກເສີມ"
+   ],
+   "dap_an": 1,
+   "giai_thich": "Cl⁻ ສ້າງສານປະກອບຊ້ອນທີ່ລະລາຍໄດ້ກັບ Fe²⁺ ແລ້ວຖືກປ່ອຍອອກມາໃຫ້ໂຈມຕີຕໍ່, ຈຶ່ງທຳລາຍແຜ່ນຟິມພາສຊີບໄດ້ ເຖິງວ່າສານລະລາຍໃນຮູພູນຍັງເປັນດ່າງຫຼາຍ."
+  },
+  "t3-b1-pt": {
+   "id": "t3-b1-pt",
+   "loai": "tu_luan",
+   "de": "(a) ຂຽນສົມຜົນໄຮເດຣຊັນຂອງ C2S.",
+   "an": true
+  },
+  "t3-b1-nuoc": {
+   "id": "t3-b1-nuoc",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ນ້ຳພັນທະເມື່ອ C2S 100 g ໄຮເດຣຊັນຢ່າງສົມບູນ",
+   "don_vi": "g",
+   "an": true
+  },
+  "t3-b1-ch": {
+   "id": "t3-b1-ch",
+   "loai": "tra_loi_ngan",
+   "de": "Ca(OH)₂ ທີ່ເກີດຈາກ C2S 100 g",
+   "don_vi": "g",
+   "an": true
+  },
+  "t3-b1-ti": {
+   "id": "t3-b1-ti",
+   "loai": "tra_loi_ngan",
+   "de": "(c) ປະລິມານ Ca(OH)₂ ຈາກ C3S ເປັນຈັກເທົ່າຂອງຈາກ C2S (ມວນແຮ່ທາດເທົ່າກັນ)?",
+   "don_vi": "ເທົ່າ",
+   "an": true
+  },
+  "t3-b1-gt": {
+   "id": "t3-b1-gt",
+   "loai": "tu_luan",
+   "de": "(d) ອະທິບາຍວ່າຍ້ອນຫຍັງຊີມັງທີ່ມີ C2S ຫຼາຍ ຈຶ່ງເໝາະກັບສະພາບແວດລ້ອມກັດກ່ອນ.",
+   "an": true
+  },
+  "t3-b2-so3": {
+   "id": "t3-b2-so3",
+   "loai": "tra_loi_ngan",
+   "de": "(a) %SO₃ ທີ່ມາຈາກຢິບຊຳ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t3-b2-aft": {
+   "id": "t3-b2-aft",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ຢິບຊຳທີ່ຕ້ອງການໃຫ້ C3A ທັງໝົດເປັນ ettringite",
+   "don_vi": "g",
+   "an": true
+  },
+  "t3-b2-afm": {
+   "id": "t3-b2-afm",
+   "loai": "tra_loi_ngan",
+   "de": "(c) ຢິບຊຳທີ່ຕ້ອງການໃຫ້ C3A ທັງໝົດເປັນ monosulfate",
+   "don_vi": "g",
+   "an": true
+  },
+  "t3-b2-pt": {
+   "id": "t3-b2-pt",
+   "loai": "tra_loi_ngan",
+   "de": "(d) ເປີເຊັນ C3A ທີ່ຢູ່ໃນ monosulfate",
+   "don_vi": "%",
+   "an": true
+  },
+  "t3-b2-gt": {
+   "id": "t3-b2-gt",
+   "loai": "tu_luan",
+   "de": "C3A ສ່ວນທີ່ເຫຼືອສ້າງຜົນຜະລິດຫຍັງ?",
+   "an": true
+  },
+  "t3-b3-ds": {
+   "id": "t3-b3-ds",
+   "loai": "dung_sai",
+   "de": "(a) ຊີມັງຊຸດທີ່ຂາດຢິບຊຳ: ແຕ່ລະຄຳກ່າວຕໍ່ໄປນີ້ ຖືກ ຫຼື ຜິດ?",
+   "y": [
+    "ແປ້ງຊີມັງປຽກອາດແຂງຂຶ້ນພຽງບໍ່ເທົ່າໃດນາທີຫຼັງປະສົມ.",
+    "ປະສົມແຮງໆຕໍ່ອີກບໍ່ເທົ່າໃດນາທີ ແປ້ງຊີມັງປຽກກໍກັບມາອ່ອນຄືປົກກະຕິ.",
+    "ຜົນຜະລິດທຳອິດຂອງ C3A ແມ່ນ calcium aluminate hydrate ຮູບແຜ່ນ.",
+    "ສາເຫດແມ່ນ C3S ມີປະຕິກິລິຍາໄວເກີນໄປເມື່ອຂາດໄອອອນ sulfate."
+   ],
+   "an": true
+  },
+  "t3-b3-xrd": {
+   "id": "t3-b3-xrd",
+   "loai": "trac_nghiem",
+   "de": "(b) ລຳດັບສາມຕົວຢ່າງຕາມອາຍຸຈາກໜ້ອຍຫາຫຼາຍ (1 ຊົ່ວໂມງ, 1 ວັນ, 28 ວັນ)",
+   "phuong_an": [
+    "X, Y, Z",
+    "Y, X, Z",
+    "Y, Z, X",
+    "Z, Y, X"
+   ],
+   "an": true
+  },
+  "t3-b3-gt": {
+   "id": "t3-b3-gt",
+   "loai": "tu_luan",
+   "de": "(c) ອະທິບາຍວິທີຮູ້ວ່າຕົວຢ່າງໃດແມ່ນ 28 ວັນ.",
+   "an": true
+  },
+  "t3-b4-q": {
+   "id": "t3-b4-q",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ຄວາມຮ້ອນທີ່ຄາຍອອກຈາກຊົ່ວໂມງທີ 2 ຫາຊົ່ວໂມງທີ 24",
+   "don_vi": "kJ/kg",
+   "an": true
+  },
+  "t3-b4-pt": {
+   "id": "t3-b4-pt",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ເປີເຊັນຄວາມຮ້ອນທີ່ຄາຍອອກແລ້ວຫຼັງ 24 ຊົ່ວໂມງ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t3-b4-nk": {
+   "id": "t3-b4-nk",
+   "loai": "trac_nghiem",
+   "de": "(c) ເວລາທີ່ໃກ້ກັບຕອນແປ້ງຊີມັງປຽກກໍ່ຕົວທີ່ສຸດ",
+   "phuong_an": [
+    "ຊົ່ວໂມງທີ 2, ຈຸດຕ່ຳສຸດຂອງໄລຍະຊັກນຳ",
+    "ຊົ່ວໂມງທີ 5, ຕົ້ນໄລຍະເລັ່ງ",
+    "ຊົ່ວໂມງທີ 14, ໃນໄລຍະຊ້າລົງ",
+    "ຊົ່ວໂມງທີ 24, ທ້າຍໄລຍະຊ້າລົງ"
+   ],
+   "an": true
+  },
+  "t3-b4-gt": {
+   "id": "t3-b4-gt",
+   "loai": "tu_luan",
+   "de": "(d) ແປ້ງຊີມັງປຽກຢູ່ໃນໄລຍະໃດຕອນ 2 ຊົ່ວໂມງ, ແລະ ມີຄວາມໝາຍແນວໃດຕໍ່ການກໍ່ສ້າງ?",
+   "an": true
+  },
+  "t3-b5-m": {
+   "id": "t3-b5-m",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ມວນຊີມັງຂອງຖານຮາກທັງໝົດ",
+   "don_vi": "ໂຕນ",
+   "an": true
+  },
+  "t3-b5-dt": {
+   "id": "t3-b5-dt",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ການເພີ່ມອຸນຫະພູມເມື່ອໃຊ້ຊີມັງ Portland 100%",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b5-tro": {
+   "id": "t3-b5-tro",
+   "loai": "tra_loi_ngan",
+   "de": "(c) ການເພີ່ມອຸນຫະພູມເມື່ອແທນຊີມັງ 40% ດ້ວຍຂີ້ເທົ່າລອຍ",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b5-dinh": {
+   "id": "t3-b5-dinh",
+   "loai": "tra_loi_ngan",
+   "de": "(d) ອຸນຫະພູມແກນໃນສູງສຸດຂອງແບບທີ່ມີຂີ້ເທົ່າລອຍ",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b5-gt": {
+   "id": "t3-b5-gt",
+   "loai": "tu_luan",
+   "de": "(e) ຜົນສະທ້ອນຂອງຄວາມແຕກຕ່າງອຸນຫະພູມ ແກນໃນ – ໜ້ານອກ, ແລະ ຍ້ອນຫຍັງຂໍ້ສົມມຸດໃນຂໍ້ (c) ຈຶ່ງດີເກີນຈິງໜ້ອຍໜຶ່ງ?",
+   "an": true
+  },
+  "t3-b6-q": {
+   "id": "t3-b6-q",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ຄວາມຮ້ອນທີ່ນ້ຳກ້ອນ 60 kg ເອົາອອກໄປ",
+   "don_vi": "kJ",
+   "an": true
+  },
+  "t3-b6-dt": {
+   "id": "t3-b6-dt",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ອຸນຫະພູມເບຕົງຕອນເທທີ່ຫຼຸດລົງ",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b6-da": {
+   "id": "t3-b6-da",
+   "loai": "tra_loi_ngan",
+   "de": "(c) ມວນນ້ຳກ້ອນທີ່ຕ້ອງການເພື່ອຫຼຸດ 8,0 °C",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t3-b6-gt": {
+   "id": "t3-b6-gt",
+   "loai": "tu_luan",
+   "de": "(d) ຍ້ອນຫຍັງການຫຼຸດອຸນຫະພູມຕອນເທຈຶ່ງມີປະໂຫຍດຫຼາຍກວ່າຄ່າທີ່ຫຼຸດລົງຕາມການລົບ?",
+   "an": true
+  },
+  "t3-b7-opc": {
+   "id": "t3-b7-opc",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ΔT ສຳລັບຊີມັງ Portland",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b7-xi": {
+   "id": "t3-b7-xi",
+   "loai": "tra_loi_ngan",
+   "de": "ΔT ສຳລັບຊີມັງຂີ້ແຮ່ 70%",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b7-do-opc": {
+   "id": "t3-b7-do-opc",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ອຸນຫະພູມຕອນເທສູງສຸດສຳລັບຊີມັງ Portland",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b7-do-xi": {
+   "id": "t3-b7-do-xi",
+   "loai": "tra_loi_ngan",
+   "de": "ອຸນຫະພູມຕອນເທສູງສຸດສຳລັບຊີມັງຂີ້ແຮ່ 70%",
+   "don_vi": "°C",
+   "an": true
+  },
+  "t3-b7-91": {
+   "id": "t3-b7-91",
+   "loai": "trac_nghiem",
+   "de": "(c) ຍ້ອນຫຍັງຄວາມທົນແຮງຈຶ່ງຖືກກຳນົດທີ່ອາຍຸ 91 ວັນ ແທນທີ່ຈະເປັນ 28 ວັນ?",
+   "phuong_an": [
+    "ສານຍຶດເກາະມີສານເພີ່ມແຮ່ທາດຫຼາຍ, ແຂງຕົວຊ້າ",
+    "ເບຕົງໃຕ້ນ້ຳບໍ່ແຂງຕົວໃນ 28 ວັນທຳອິດ",
+    "ຢິບຊຳໃນຊີມັງຕ້ອງໃຊ້ 91 ວັນຈຶ່ງລະລາຍໝົດ",
+    "C3A ເລີ່ມໃຫ້ຄວາມທົນແຮງກໍຕໍ່ເມື່ອຫຼັງ 28 ວັນ"
+   ],
+   "an": true
+  },
+  "t3-b8-co": {
+   "id": "t3-b8-co",
+   "loai": "tra_loi_ngan",
+   "de": "(a) Ca(OH)₂ ທີ່ຊີມັງສ້າງຂຶ້ນ",
+   "don_vi": "g",
+   "an": true
+  },
+  "t3-b8-can": {
+   "id": "t3-b8-can",
+   "loai": "tra_loi_ngan",
+   "de": "(b) Ca(OH)₂ ທີ່ຕ້ອງການໃຫ້ SiO₂ ທີ່ວ່ອງໄວມີປະຕິກິລິຍາໝົດ",
+   "don_vi": "g",
+   "an": true
+  },
+  "t3-b8-pt": {
+   "id": "t3-b8-pt",
+   "loai": "tra_loi_ngan",
+   "de": "(c) ເປີເຊັນ SiO₂ ທີ່ວ່ອງໄວທີ່ມີປະຕິກິລິຍາໄດ້",
+   "don_vi": "%",
+   "an": true
+  },
+  "t3-b8-ds": {
+   "id": "t3-b8-ds",
+   "loai": "dung_sai",
+   "de": "(d) ແຕ່ລະຄຳກ່າວຕໍ່ໄປນີ້ ຖືກຫຼືຜິດ?",
+   "y": [
+    "ໃນ LC3, ຫີນປູນຖືກເຜົາພ້ອມກັບດິນໜຽວເພື່ອສ້າງ CaO ເພີ່ມ.",
+    "ຂີ້ແຮ່ເຕົາສູງທີ່ເຢັນລົງຊ້າ ມີຄວາມວ່ອງໄວຕ່ຳກວ່າຂີ້ແຮ່ແບບເມັດ.",
+    "Silica fume ມັກໃຊ້ໃນອັດຕາສ່ວນຕ່ຳກວ່າຂີ້ເທົ່າລອຍຫຼາຍ.",
+    "ປະຕິກິລິຍາປູໂຊລານເຮັດໃຫ້ປະລິມານ Ca(OH)₂ ໃນຫີນຊີມັງເພີ່ມຂຶ້ນ."
+   ],
+   "an": true
+  },
+  "t3-b9-k": {
+   "id": "t3-b9-k",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ສຳປະສິດ k",
+   "don_vi": "mm/√ປີ",
+   "an": true
+  },
+  "t3-b9-t": {
+   "id": "t3-b9-t",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ເວລາທີ່ chloride ໄປຮອດເຫຼັກເສີມຫຼັງຊັ້ນປ້ອງກັນ 50 mm",
+   "don_vi": "ປີ",
+   "an": true
+  },
+  "t3-b9-x": {
+   "id": "t3-b9-x",
+   "loai": "tra_loi_ngan",
+   "de": "(c) ຊັ້ນປ້ອງກັນທີ່ຕ້ອງການສຳລັບ 100 ປີ",
+   "don_vi": "mm",
+   "an": true
+  },
+  "t3-b9-ds": {
+   "id": "t3-b9-ds",
+   "loai": "dung_sai",
+   "de": "(d) ແຕ່ລະຄຳກ່າວຕໍ່ໄປນີ້ ຖືກຫຼືຜິດ?",
+   "y": [
+    "Chloride ເຮັດໃຫ້ເຫຼັກເປັນຂີ້ໝ້ຽງ ກໍຕໍ່ເມື່ອ pH ຂອງເບຕົງຫຼຸດລົງຕ່ຳກວ່າ 11,5 ເທົ່ານັ້ນ.",
+    "ຊີມັງທີ່ມີ C3A ໜ້ອຍ ຈັບ chloride ໄວ້ໄດ້ໜ້ອຍກວ່າຊີມັງທີ່ມີ C3A ຫຼາຍ.",
+    "Sulfate ທີ່ຊຶມເຂົ້າມາ ປ່ຽນ monosulfate ໃນຫີນຊີມັງເປັນ ettringite.",
+    "ຊັ້ນປ້ອງກັນໜາຂຶ້ນສອງເທົ່າ ເວລາປົກປ້ອງກໍຍາວຂຶ້ນສອງເທົ່າ."
+   ],
+   "an": true
+  },
+  "t3-b10-x": {
+   "id": "t3-b10-x",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ຄວາມເລິກຄາບອນເນຊັນຫຼັງ 25 ປີ",
+   "don_vi": "mm",
+   "an": true
+  },
+  "t3-b10-co2": {
+   "id": "t3-b10-co2",
+   "loai": "tra_loi_ngan",
+   "de": "(b) CO₂ ທີ່ດູດກືນຫຼັງ 25 ປີ",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t3-b10-pt": {
+   "id": "t3-b10-pt",
+   "loai": "tra_loi_ngan",
+   "de": "(c) ເປີເຊັນທຽບກັບ CO₂ ຈາກຫີນປູນຂອງຊີມັງທັງໝົດ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t3-b10-lactat": {
+   "id": "t3-b10-lactat",
+   "loai": "tra_loi_ngan",
+   "de": "(d) CaCO₃ ທີ່ໄດ້ຈາກ calcium lactate 1,00 g",
+   "don_vi": "g",
+   "an": true
+  },
+  "t3-b10-gt": {
+   "id": "t3-b10-gt",
+   "loai": "tu_luan",
+   "de": "(e) ຍ້ອນຫຍັງຄາບອນເນຊັນຈຶ່ງມີທັງຜົນດີ ແລະ ຜົນເສຍ?",
+   "an": true
+  }
+ }
+}

@@ -7,6 +7,8 @@ let lop = null, dm = [], monNay = null;
 export async function khoiDong() { dm = await api('danh-muc').catch(() => []); const l = lopMacDinh(dm); if (l) await chonLop(l.nam, l.id); }
 // Thêm &sv vào địa chỉ để xem trang như sinh viên.
 export const trangThai = () => ({ loai: 'thu', laGV: !new URLSearchParams(location.search).has('sv') });
+// Giảng viên luôn xem được bản tiếng Lào; thêm &lo để thử như sinh viên được bật.
+export const coLao = () => trangThai().laGV || new URLSearchParams(location.search).has('lo');
 export const danhMuc = () => dm;
 export const lopDangXem = () => lop;
 export const mon = () => monNay;

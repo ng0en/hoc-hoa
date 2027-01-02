@@ -24,6 +24,8 @@ const docHoacNull = r => getDoc(r).then(s => s.exists() ? s.data() : null);
 // ---------- Đăng nhập, ghép MSSV ----------
 export const trangThai = () => tt;
 export const danhMuc = () => dm;
+// Bản tiếng Lào: giảng viên luôn xem được, sinh viên thì phải được bật trong danh sách lớp.
+export const coLao = () => tt.loai === 'gv' || metaLop(L())?.ngonNgu === 'lo';
 export const lopDangXem = () => lop;
 export const dangNhap = () => signInWithPopup(auth, new GoogleAuthProvider());
 export async function dangXuat() { await luuNgay(); await signOut(auth); }
@@ -43,7 +45,7 @@ async function napNguoi(u) {
     // Lớp mà em đã rời thì quy tắc không cho đọc hồ sơ của em ở đó; bỏ qua lớp đó.
     nhanDanhMuc((await Promise.all((g.lop || []).map(async x => {
       const hs = await docHoacNull(doc(db, 'lop', x, 'sv', n.mssv)).catch(e => { if (biChan(e)) return null; throw e; });
-      const l = hs && await docHoacNull(doc(db, 'lop', x)); return l && { ...l, hocCung: hs.hocCung || null };
+      const l = hs && await docHoacNull(doc(db, 'lop', x)); return l && { ...l, hocCung: hs.hocCung || null, ngonNgu: hs.ngonNgu || null };
     }))).filter(Boolean));
   }
   const l = lopMacDinh(dm); if (l) await chonLop(l.nam, l.id);
@@ -100,7 +102,7 @@ const themMs = d => Object.fromEntries(Object.entries(d).map(([t, c]) => [t, { .
 export async function luuCaiDat(d) { const x = themMs(d); await setDoc(doc(db, 'lop', L()), { caiDat: x }, { mergeFields: ['caiDat'] }); cd = { luc: Date.now(), d: x }; }
 export async function dapAn(t) {
   if (tt.loai !== 'gv' && !daMoDapAn((await caiDat())[t])) return null;
-  try { const d = await docHoacNull(doc(db, 'lop', L(), 'dapAn', String(t))); return d ? { html: d.html || {}, khoa: d.khoa || {} } : null; } catch (e) { if (biChan(e)) return null; throw e; }
+  try { const d = await docHoacNull(doc(db, 'lop', L(), 'dapAn', String(t))); return d ? { html: d.html || {}, khoa: d.khoa || {}, lo: d.lo || null } : null; } catch (e) { if (biChan(e)) return null; throw e; }
 }
 
 // Câu đào sâu, thảo luận: lời giải gốc nằm ở dapAnGoc (chỉ giảng viên đọc được). Khi giảng viên mở một câu, lời giải của riêng câu đó
@@ -183,11 +185,11 @@ export async function nhapLop(l) {
   return { so: ds.length, nghi: nghi.length, moi: !cu };
 }
 // Đáp án nạp một lần, chép vào mọi lớp; mỗi lớp mở theo cài đặt riêng.
-export async function napDapAn(idMon, t, { html, khoa, moRong = {} }) {
+export async function napDapAn(idMon, t, { html, khoa, moRong = {}, lo = null }) {
   const ma = (await cacMon()).find(x => x.id === idMon)?.ma; if (!ma) throw new Error('không có học phần ' + idMon);
-  const b = writeBatch(db); b.set(doc(db, 'dapAnGoc', `${idMon}_${t}`), { html, khoa }); b.set(doc(db, 'dapAnGoc', `${idMon}_${t}_cau`), { moRong });
+  const b = writeBatch(db), goc = { html, khoa, ...(lo ? { lo: { html: lo.html, khoa: lo.khoa } } : {}) }; b.set(doc(db, 'dapAnGoc', `${idMon}_${t}`), goc); b.set(doc(db, 'dapAnGoc', `${idMon}_${t}_cau`), { moRong });
   const lops = (await getDocs(collection(db, 'lop'))).docs.filter(l => String(l.data().hocPhan).includes(ma));
-  for (const l of lops) b.set(doc(l.ref, 'dapAn', String(t)), { html, khoa });
+  for (const l of lops) b.set(doc(l.ref, 'dapAn', String(t)), goc);
   await b.commit(); return lops.length;
 }
 export async function bangDiem() {
@@ -205,6 +207,8 @@ export async function bangDiem() {
 }
 
 export const datHocCung = (ma, x) => setDoc(doc(db, 'lop', L(), 'sv', ma), { hocCung: x || null }, { merge: true });
+
+export const datNgonNgu = (ma, x) => setDoc(doc(db, 'lop', L(), 'sv', ma), { ngonNgu: x || null }, { merge: true });
 
 // ---------- Điểm danh ----------
 const metaLop = x => dm.flatMap(n => n.lop).find(l => L({ nam: l.nam, id: l.id }) === x);

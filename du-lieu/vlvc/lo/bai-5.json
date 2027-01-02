@@ -1,0 +1,857 @@
+{
+ "buoi": 5,
+ "tieuDe": "ວັດຖຸດິບ ແລະ ສ່ວນປະສົມວັດຖຸດິບຂອງເຊຣາມິກ",
+ "moDau": "",
+ "phan": [
+  {
+   "so": "p1",
+   "ten": "ຈຸດປະສົງຂອງບົດຮຽນ",
+   "muc": [
+    {
+     "ma": "p1",
+     "ten": null,
+     "loai": "mo-dau",
+     "html": "<p>ວິຊາ CHEM1458 – ວັດສະດຸອະນົງຄະທາດ · ພາກ 2: ເຊຣາມິກ · ຫົວຂໍ້ 2.1–2.3 ຂອງໂຄງຮ່າງວິຊາ.</p>\n<p>ຫຼັງຈາກຮຽນບົດນີ້ ນັກສຶກສາສາມາດ:</p>\n<ol>\n<li>ຈຳແນກດິນເຜົາ, ສະໂຕນແວ, ພໍຊເລນ ແລະ ເຊຣາມິກເຕັກນິກ; ບອກບົດບາດຂອງວັດຖຸດິບສາມກຸ່ມ ຄື ກຸ່ມອ່ອນໜຽວ, ກຸ່ມບໍ່ໜຽວ ແລະ ກຸ່ມຊ່ວຍຫຼອມ ໃນເນື້ອດິນຂອງເຊຣາມິກ.</li>\n<li>ອະທິບາຍໂຄງສ້າງຊັ້ນ 1:1 ຂອງ kaolinite, ອະທິບາຍວ່າຍ້ອນຫຍັງດິນໜຽວຈຶ່ງອ່ອນໜຽວເມື່ອມີນ້ຳ ແລະ ຍ້ອນຫຍັງ montmorillonite ຈຶ່ງພອງຕົວ; ຄິດໄລ່ສ່ວນປະກອບອອກໄຊຕາມທິດສະດີ ແລະ ມວນທີ່ເສຍໄປເມື່ອເຜົາຂອງແຮ່ທາດຈາກສູດ.</li>\n<li>ອ່ານຈຸດໜຶ່ງໃນຮູບສາມແຈ ທາດດິນໜຽວ – quartz – feldspar; ຄິດໄລ່ສ່ວນປະກອບອອກໄຊຂອງສ່ວນປະສົມວັດຖຸດິບຈາກສ່ວນປະກອບຂອງວັດຖຸດິບ; ຄິດໄລ່ອົງປະກອບແຮ່ທາດຕາມການຄິດໄລ່ຂອງວັດຖຸດິບ ແລະ ໃຊ້ມັນເພື່ອຄິດໄລ່ສ່ວນປະສົມ.</li>\n<li>ບອກຂັ້ນຕອນການກະກຽມສ່ວນປະສົມວັດຖຸດິບ ແລະ ສ່ວນປະສົມສາມແບບຕາມຄວາມຊຸ່ມ; ໃຊ້ຊັ້ນໄຟຟ້າຄູ່ ແລະ ທ່າແຮງຊີຕາ ອະທິບາຍວ່າຍ້ອນຫຍັງເອເລັກໂຕຣໄລພຽງເລັກນ້ອຍຈຶ່ງເຮັດໃຫ້ນ້ຳດິນຫຼໍ່ເຫຼວລົງ, ແຕ່ຖ້າເກີນແລ້ວນ້ຳດິນຈະຂຸ້ນຄືນ.</li>\n</ol>\n<p><strong>ຄຳຖາມເປີດບົດ.</strong> ຊ່າງປັ້ນໝໍ້ບ້ານ Phù Lãng ມີຄຳເວົ້າວ່າ “ທີໜຶ່ງແມ່ນກະດູກ ທີສອງແມ່ນໜັງ ທີສາມແມ່ນເຕົາ” (Nhất xương nhì da, thứ ba dạc lò): ສຳຄັນທີ່ສຸດແມ່ນກະດູກ (ສ່ວນດິນທີ່ເປັນຕົວຜະລິດຕະພັນ), ຮອງລົງມາແມ່ນໜັງ (ຊັ້ນນ້ຳເຄືອບ), ທີສາມແມ່ນເຕົາເຜົາ. ແລ້ວ “ກະດູກ” ຂອງເຊຣາມິກປະກອບດ້ວຍຫຍັງ? ຍ້ອນຫຍັງມີແຕ່ດິນໜຽວຢ່າງດຽວຈຶ່ງຍັງບໍ່ພໍເຮັດຖ້ວຍພໍຊເລນໜຶ່ງໜ່ວຍ?</p>\n<section class=\"hop cach-lam\"><p class=\"nhan\">ວິທີຮຽນ</p>\n<p>ສາມທ່ອນຂອງຄຳເວົ້ານີ້ກົງກັບສາມບົດທິດສະດີເຊຣາມິກ: ບົດທີ 5 (ກະດູກ), ບົດທີ 6 (ເຕົາ), ບົດທີ 8 (ໜັງ). ບົດນີ້ມີການຄິດໄລ່ສອງສ່ວນທີ່ຄວນຄິດໄລ່ຄືນເອງດ້ວຍຈັກຄິດເລກ: ສ່ວນປະກອບຕາມທິດສະດີຂອງແຮ່ທາດ (ຫົວຂໍ້ 2.4, 3.5) ແລະ ການຄິດໄລ່ສ່ວນປະສົມວັດຖຸດິບ (ຫົວຂໍ້ 4). ມວນໂມລທີ່ໃຊ້ໃນທົ່ວບົດ: SiO<sub>2</sub> 60,08; Al<sub>2</sub>O<sub>3</sub> 101,96; H<sub>2</sub>O 18,02; K<sub>2</sub>O 94,20; Na<sub>2</sub>O 61,98; CaO 56,08 g/mol. ເຄື່ອງໝາຍ [C] ແມ່ນປຶ້ມຂອງ Callister ແລະ Rethwisch, <em>Materials Science and Engineering: An Introduction</em>, ພິມຄັ້ງທີ 10. ທຸກຕາຕະລາງສ່ວນປະກອບວັດຖຸດິບ, ຄວາມຊຸ່ມ, ຄວາມໜາແໜ້ນ ແລະ ຄ່າວັດຄວາມໜືດໃນບົດນີ້ແມ່ນ <strong>ຕົວເລກສົມມຸດຂອງບົດ</strong>; ມີແຕ່ສ່ວນປະກອບຕາມທິດສະດີຂອງແຮ່ທາດເທົ່ານັ້ນທີ່ຄິດໄລ່ຈາກສູດ.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "1",
+   "ten": "ເຊຣາມິກ ແລະ ສາມຄຳ “ກະດູກ, ໜັງ, ເຕົາ”",
+   "muc": [
+    {
+     "ma": "1.1",
+     "ten": "ເຊຣາມິກແມ່ນຫຍັງ",
+     "loai": "li-thuyet",
+     "html": "<p>ວັດສະດຸເຊຣາມິກ (gốm) ແມ່ນທາດປະສົມລະຫວ່າງທາດໂລຫະກັບທາດອະໂລຫະ, ມີພັນທະໄອອອນ ຫຼື ພັນທະໄອອອນທີ່ມີສ່ວນໜຶ່ງເປັນໂຄວາເລັນ. ຄຳວ່າ <em>ceramic</em> ມາຈາກພາສາເກຣັກ <em>keramikos</em>, ໝາຍຄວາມວ່າ “ສິ່ງທີ່ຜ່ານໄຟແລ້ວ”: ຄຸນສົມບັດທີ່ຕ້ອງການຂອງເຊຣາມິກຈະມີໄດ້ກໍຕໍ່ເມື່ອຜ່ານການ <strong>ເຜົາ (nung)</strong> ທີ່ອຸນຫະພູມສູງ [C, mục 12.1].</p>\n<p>ເຊຣາມິກພື້ນເມືອງ (gốm truyền thống) ແມ່ນເຊຣາມິກທີ່ມີດິນໜຽວເປັນວັດຖຸດິບຫຼັກ: ດິນຈີ່, ກະເບື້ອງມຸງ, ເຄື່ອງສະໂຕນແວ, ເຄື່ອງພໍຊເລນ. ຄົນເຮົາໃຊ້ດິນໜຽວມາແຕ່ດົນນານແລ້ວ ຍ້ອນສາມເຫດຜົນ [C, mục 13.4]:</p>\n<ul>\n<li>ມັນມີຢູ່ໃນທຳມະຊາດຢ່າງຫຼວງຫຼາຍ ແລະ ລາຄາຖືກ.</li>\n<li>ເມື່ອປະສົມກັບນ້ຳໃນອັດຕາສ່ວນທີ່ເໝາະສົມ, ມັນກາຍເປັນກ້ອນອ່ອນໜຽວ ຂຶ້ນຮູບງ່າຍຫຼາຍ.</li>\n<li>ຮູບຊົງທີ່ປັ້ນແລ້ວຍັງຄົງຢູ່ເມື່ອອົບແຫ້ງ, ແລ້ວກາຍເປັນແຂງ ແລະ ທົນທານຫຼັງຈາກເຜົາ.</li>\n</ul>\n<p>ດັ່ງນັ້ນ ຂະບວນການທົ່ວໄປຂອງທຸກຜະລິດຕະພັນເຊຣາມິກພື້ນເມືອງມີສີ່ຂັ້ນຕອນ: <strong>ກະກຽມສ່ວນປະສົມວັດຖຸດິບ → ຂຶ້ນຮູບ → ອົບແຫ້ງ → ເຜົາ</strong>. ຜະລິດຕະພັນທີ່ຂຶ້ນຮູບ ແລະ ອົບແຫ້ງແລ້ວ ແຕ່ຍັງບໍ່ທັນເຜົາ ເອີ້ນວ່າ <strong>ຊິ້ນດິນດິບ (mộc)</strong> [C, tr.469]. ບົດນີ້ຮຽນຂັ້ນຕອນທຳອິດ; ສາມຂັ້ນຕອນຕໍ່ໄປຢູ່ໃນບົດທີ 6.</p>\n"
+    },
+    {
+     "ma": "1.2",
+     "ten": "ດິນເຜົາ, ສະໂຕນແວ, ພໍຊເລນ ແລະ ເຊຣາມິກເຕັກນິກ",
+     "loai": "li-thuyet",
+     "html": "<p>ເມື່ອເຜົາ, ສ່ວນໜຶ່ງຂອງສ່ວນປະສົມວັດຖຸດິບຈະຫຼອມເປັນເຟສແຫຼວ. ເຟສແຫຼວນີ້ໄຫຼເຂົ້າໄປໃນຮູພູນລະຫວ່າງເມັດທີ່ຍັງບໍ່ຫຼອມ, ດຶງເມັດຕ່າງໆໃຫ້ເຂົ້າໃກ້ກັນ; ເມື່ອເຢັນລົງ ມັນກາຍເປັນແກ້ວທີ່ຍຶດເມັດໃຫ້ເປັນກ້ອນແໜ້ນ. ຂະບວນການນີ້ເອີ້ນວ່າ <strong>ການຜະນຶກຕົວທີ່ມີເຟສແກ້ວ (kết khối có pha thuỷ tinh)</strong> (ການກາຍເປັນແກ້ວ). ຍິ່ງເຜົາຮ້ອນ ຫຼື ສ່ວນປະສົມຍິ່ງມີສານທີ່ຫຼອມງ່າຍຫຼາຍ, ເຟສແກ້ວກໍຍິ່ງຫຼາຍ, ເນື້ອດິນກໍຍິ່ງແໜ້ນ ແລະ ຍິ່ງແຂງແຮງ [C, tr.470–471].</p>\n<p>ລະດັບການຜະນຶກຕົວແມ່ນພື້ນຖານໃນການແບ່ງເຊຣາມິກພື້ນເມືອງອອກເປັນສາມປະເພດ:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ປະເພດ</th>\n<th>ເນື້ອດິນຫຼັງເຜົາ</th>\n<th>ອຸນຫະພູມເຜົາ</th>\n<th>ຕົວຢ່າງ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>ດິນເຜົາ (đất nung)</strong></td>\n<td>ພູນ, ດູດນ້ຳ, ມັກມີສີແດງ ຫຼື ສີນ້ຳຕານຍ້ອນ iron oxide</td>\n<td>ຕ່ຳທີ່ສຸດ</td>\n<td>ດິນຈີ່, ກະເບື້ອງມຸງ, ກະຖາງຕົ້ນໄມ້, ເຄື່ອງປັ້ນ Bàu Trúc</td>\n</tr>\n<tr>\n<td><strong>ສະໂຕນແວ (sành)</strong></td>\n<td>ຜະນຶກຕົວແລ້ວ, ເກືອບບໍ່ຊຶມນ້ຳ, ທຶບແສງ, ມັກມີສີ</td>\n<td>ສູງກວ່າ</td>\n<td>ໂອ່ງ, ໄຫ Lái Thiêu; ເຄື່ອງສະໂຕນແວ Thổ Hà</td>\n</tr>\n<tr>\n<td><strong>ພໍຊເລນ (sứ)</strong></td>\n<td>ຜະນຶກຕົວສົມບູນ, ສີຂາວ, ຊິ້ນບາງເກືອບໂປ່ງແສງ</td>\n<td>ສູງທີ່ສຸດ</td>\n<td>ຖ້ວຍ, ຈານພໍຊເລນ; ສຸຂະພັນ; ລູກຖ້ວຍໄຟຟ້າ</td>\n</tr>\n</tbody>\n</table></div>\n<p>ຕາມ [C, tr.470–471], ຜະລິດຕະພັນເຊຣາມິກຈາກດິນໜຽວຖືກເຜົາໃນຊ່ວງປະມານ 900–1400 °C ຂຶ້ນກັບສ່ວນປະກອບ ແລະ ຄຸນສົມບັດທີ່ຕ້ອງການ; ດິນຈີ່ກໍ່ສ້າງເຜົາຢູ່ປະມານ 900 °C ແລະ ຍັງພູນພໍສົມຄວນ, ສ່ວນພໍຊເລນທີ່ຜະນຶກຕົວສູງຕ້ອງເຜົາທີ່ອຸນຫະພູມສູງກວ່າຫຼາຍ. ເສັ້ນແບ່ງທີ່ແນ່ນອນລະຫວ່າງສາມປະເພດ (ອັດຕາດູດນ້ຳ, ອຸນຫະພູມເຜົາ) ແມ່ນມາດຕະຖານຂອງແຕ່ລະປະເທດເປັນຜູ້ກຳນົດ ແລະ ບໍ່ຈຳເປັນຕ້ອງຈື່ໃນບົດນີ້.</p>\n<p><strong>ເຊຣາມິກເຕັກນິກ (gốm kĩ thuật)</strong> (ເຊຣາມິກຂັ້ນສູງ) ແມ່ນກຸ່ມທີ່ແຕກຕ່າງໄປເລີຍ: ບໍ່ໄດ້ເຮັດຈາກດິນໜຽວ ແຕ່ເຮັດຈາກຜົງ oxide, carbide, nitride ບໍລິສຸດທີ່ສັງເຄາະຂຶ້ນ (Al<sub>2</sub>O<sub>3</sub>, ZrO<sub>2</sub>, SiC, Si₃N₄). ພວກມັນຖືກເລືອກຍ້ອນຄຸນສົມບັດສະເພາະຢ່າງໃດຢ່າງໜຶ່ງ ທາງກົນ, ຄວາມຮ້ອນ, ໄຟຟ້າ ຫຼື ແມ່ເຫຼັກ [C, mục 13.10]. Perovskite oxide ໃນບົດທີ 11, ເຊັ່ນ BaTiO<sub>3</sub> ໃນຕົວເກັບປະຈຸ, ກໍຢູ່ໃນກຸ່ມນີ້.</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">ງ່າຍທີ່ຈະສັບສົນ</p>\n<p><strong>ບໍ່ໄດ້ຈຳແນກ “ສະໂຕນແວ” ກັບ “ພໍຊເລນ” ດ້ວຍນ້ຳເຄືອບ.</strong> ທັງສອງຢ່າງອາດເຄືອບ ຫຼື ບໍ່ເຄືອບກໍໄດ້. ຄວາມແຕກຕ່າງຢູ່ທີ່ເນື້ອດິນ: ພໍຊເລນມີສີຂາວ ແລະ ຜະນຶກຕົວສົມບູນ ຍ້ອນວັດຖຸດິບບໍລິສຸດ ມີເຫຼັກໜ້ອຍ; ສະໂຕນແວຜະນຶກຕົວແລ້ວ ແຕ່ທຶບແສງ ແລະ ມີສີ. ເຄື່ອງສະໂຕນແວ Thổ Hà ບໍ່ໄດ້ເຄືອບ ແຕ່ກໍບໍ່ຊຶມນ້ຳ ເພາະເນື້ອດິນເອງຜະນຶກຕົວແລ້ວ.</p>\n</section>\n"
+    },
+    {
+     "ma": "1.3",
+     "ten": "ກະດູກ, ໜັງ, ເຕົາ",
+     "loai": "li-thuyet",
+     "html": "<ul>\n<li><strong>ກະດູກ (xương)</strong> ຫຼື ເນື້ອດິນ ແມ່ນຕົວຂອງຜະລິດຕະພັນ, ເຮັດຈາກ <strong>ສ່ວນປະສົມວັດຖຸດິບ (phối liệu)</strong>: ວັດຖຸດິບຫຼາຍຢ່າງທີ່ບົດລະອຽດ ແລະ ປະສົມໃຫ້ທົ່ວກັນຕາມອັດຕາສ່ວນທີ່ຄິດໄລ່ໄວ້ກ່ອນ. ເນື້ອດິນກຳນົດຮູບຊົງ, ຄວາມທົນທານ, ສີພື້ນ, ການຫົດຕົວເມື່ອອົບແຫ້ງ ແລະ ເມື່ອເຜົາ.</li>\n<li><strong>ໜັງ (da)</strong> ແມ່ນຊັ້ນ <strong>ນ້ຳເຄືອບ (men)</strong>: ຊັ້ນແກ້ວບາງໆທີ່ຫຸ້ມເນື້ອດິນ, ເຮັດໃຫ້ໜ້າຜິວກ້ຽງ, ບໍ່ຊຶມນ້ຳ ແລະ ມີສີ (ບົດທີ 8).</li>\n<li><strong>ເຕົາ (lò)</strong> ແມ່ນເງື່ອນໄຂການເຜົາ: ອຸນຫະພູມ, ເວລາ, ບັນຍາກາດອາຍແກັສ (ບົດທີ 6).</li>\n</ul>\n<p>ຊ່າງປັ້ນວາງກະດູກໄວ້ອັນດັບທຳອິດ ເພາະຄວາມຜິດພາດຂອງເນື້ອດິນບໍ່ສາມາດແກ້ໄດ້ໃນຂັ້ນຕອນຕໍ່ໆໄປ: ຖ້າສ່ວນປະສົມຜິດ ຜະລິດຕະພັນຈະແຕກເມື່ອອົບແຫ້ງ, ບິດງໍເມື່ອເຜົາ, ຫຼື ນ້ຳເຄືອບບໍ່ຕິດ. ສ່ວນທີ່ເຫຼືອຂອງບົດຈະຕອບຄຳຖາມ: ເນື້ອດິນປະກອບດ້ວຍຫຍັງ ແລະ ປະສົມກັນແນວໃດ.</p>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ເອົາເສດດິນຈີ່ແດງໜຶ່ງຊິ້ນ ແລະ ເສດຖ້ວຍພໍຊເລນໜຶ່ງຊິ້ນ ຈຸ່ມລົງນ້ຳພ້ອມກັນ. ຊິ້ນດິນຈີ່ດູດນ້ຳຢ່າງຊັດເຈນ, ຊິ້ນພໍຊເລນບໍ່ດູດ. ຈົ່ງອະທິບາຍດ້ວຍລະດັບການຜະນຶກຕົວ.</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>ດິນຈີ່ເຜົາທີ່ອຸນຫະພູມຕ່ຳ (ປະມານ 900 °C), ເຟສແຫຼວເກີດໜ້ອຍ ບໍ່ພໍຕື່ມຮູພູນລະຫວ່າງເມັດ, ຮູພູນຈຶ່ງຍັງເຊື່ອມຕໍ່ກັນ ແລະ ດູດນ້ຳ. ພໍຊເລນມີສານຊ່ວຍຫຼອມຫຼາຍ ແລະ ເຜົາຮ້ອນກວ່າຫຼາຍ, ເຟສແກ້ວຕື່ມຮູພູນເກືອບໝົດ, ນ້ຳຈຶ່ງຊຶມເຂົ້າບໍ່ໄດ້ [C, tr.470–471].</p>\n</details></section>\n"
+    }
+   ]
+  },
+  {
+   "so": "2",
+   "ten": "ວັດຖຸດິບສາມກຸ່ມ",
+   "muc": [
+    {
+     "ma": "2",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>ວັດຖຸດິບທີ່ໃຊ້ເຮັດເນື້ອດິນຂອງເຊຣາມິກແບ່ງຕາມ <strong>ບົດບາດທາງເຕັກໂນໂລຊີ</strong> ອອກເປັນສາມກຸ່ມ.</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 318\" role=\"img\" aria-label=\"ຊັ້ນ kaolinite ສອງຊັ້ນຊ້ອນກັນ: ແຕ່ລະຊັ້ນມີແຜ່ນຮູບແປດໜ້າຂອງ aluminium ໜຶ່ງແຜ່ນ ແລະ ແຜ່ນຮູບສີ່ໜ້າຂອງ silicon ໜຶ່ງແຜ່ນ, ຊັ້ນຕ່າງໆເຊື່ອມກັນດ້ວຍພັນທະໄຮໂດຣເຈນ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"330\" rx=\"8\" fill=\"#ffffff\"/>\n<text x=\"4\" y=\"14\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#18213a\">Kaolinite ເບິ່ງຈາກຂ້າງ: ຊັ້ນ 1:1 ສອງຊັ້ນຊ້ອນກັນ</text>\n<circle cx=\"34\" cy=\"40\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"58\" cy=\"40\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"82\" cy=\"40\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"106\" cy=\"40\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"130\" cy=\"40\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"154\" cy=\"40\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"178\" cy=\"40\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"202\" cy=\"40\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"226\" cy=\"40\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<path d=\"M22 61L34 46L46 61L34 76Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M46 61L58 46L70 61L58 76Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M70 61L82 46L94 61L82 76Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M94 61L106 46L118 61L106 76Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M118 61L130 46L142 61L130 76Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M142 61L154 46L166 61L154 76Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M166 61L178 46L190 61L178 76Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M190 61L202 46L214 61L202 76Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M214 61L226 46L238 61L226 76Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M22 102L46 102L34 78Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M46 102L70 102L58 78Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M70 102L94 102L82 78Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M94 102L118 102L106 78Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M118 102L142 102L130 78Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M142 102L166 102L154 78Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M166 102L190 102L178 78Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M190 102L214 102L202 78Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M214 102L238 102L226 78Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<circle cx=\"22\" cy=\"106\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"46\" cy=\"106\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"70\" cy=\"106\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"94\" cy=\"106\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"118\" cy=\"106\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"142\" cy=\"106\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"166\" cy=\"106\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"190\" cy=\"106\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"214\" cy=\"106\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"238\" cy=\"106\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"34\" cy=\"144\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"58\" cy=\"144\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"82\" cy=\"144\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"106\" cy=\"144\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"130\" cy=\"144\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"154\" cy=\"144\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"178\" cy=\"144\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"202\" cy=\"144\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<circle cx=\"226\" cy=\"144\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<path d=\"M22 165L34 150L46 165L34 180Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M46 165L58 150L70 165L58 180Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M70 165L82 150L94 165L82 180Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M94 165L106 150L118 165L106 180Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M118 165L130 150L142 165L130 180Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M142 165L154 150L166 165L154 180Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M166 165L178 150L190 165L178 180Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M190 165L202 150L214 165L202 180Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M214 165L226 150L238 165L226 180Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M22 206L46 206L34 182Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M46 206L70 206L58 182Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M70 206L94 206L82 182Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M94 206L118 206L106 182Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M118 206L142 206L130 182Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M142 206L166 206L154 182Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M166 206L190 206L178 182Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M190 206L214 206L202 182Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M214 206L238 206L226 182Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<circle cx=\"22\" cy=\"210\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"46\" cy=\"210\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"70\" cy=\"210\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"94\" cy=\"210\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"118\" cy=\"210\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"142\" cy=\"210\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"166\" cy=\"210\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"190\" cy=\"210\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"214\" cy=\"210\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<circle cx=\"238\" cy=\"210\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<path d=\"M34 113V137\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"2 4\"/>\n<path d=\"M58 113V137\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"2 4\"/>\n<path d=\"M82 113V137\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"2 4\"/>\n<path d=\"M106 113V137\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"2 4\"/>\n<path d=\"M130 113V137\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"2 4\"/>\n<path d=\"M154 113V137\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"2 4\"/>\n<path d=\"M178 113V137\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"2 4\"/>\n<path d=\"M202 113V137\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"2 4\"/>\n<path d=\"M226 113V137\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"2 4\"/>\n<path d=\"M246 36h8v72h-8\" style=\"fill:none;stroke:#56607a;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"258\" y=\"62\" text-anchor=\"start\" style=\"font-size:10px;font-weight:700;fill:#18213a\">ຊັ້ນ 1:1 ໜຶ່ງຊັ້ນ</text>\n<text x=\"258\" y=\"75\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ໜາປະມານ</text>\n<text x=\"258\" y=\"88\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">0,7 nm</text>\n<path d=\"M262 125L244 125M249.3 127.9L244 125L249.3 122.1\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"266\" y=\"122\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ພັນທະໄຮໂດຣເຈນ</text>\n<text x=\"266\" y=\"135\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">O–H···O</text>\n<rect x=\"4\" y=\"230\" width=\"352\" height=\"84\" fill=\"#eef1f7\" rx=\"6\"/>\n<circle cx=\"16\" cy=\"244\" r=\"4.5\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<text x=\"28\" y=\"248\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ກຸ່ມ OH ຢູ່ໜ້າເທິງຂອງຊັ້ນ</text>\n<path d=\"M10 263L16 255L22 263L16 271Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<text x=\"28\" y=\"267\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ແຜ່ນແປດໜ້າ: Al³⁺ ຢູ່ກາງ 6 anion O²⁻, OH⁻</text>\n<path d=\"M10 290L22 290L16 278Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<text x=\"28\" y=\"288\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ແຜ່ນສີ່ໜ້າ: Si⁴⁺ ຢູ່ກາງ 4 anion O²⁻</text>\n<circle cx=\"16\" cy=\"302\" r=\"4.5\" style=\"fill:#eb6834;stroke:none;stroke-width:1\"/>\n<text x=\"28\" y=\"306\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ອະຕອມ O ຢູ່ໜ້າລຸ່ມຂອງຊັ້ນ</text>\n</svg>\n<figcaption><strong>ຮູບ 1.</strong> ຊັ້ນ kaolinite ສອງຊັ້ນເບິ່ງຈາກຂ້າງ. ແຕ່ລະຊັ້ນມີແຜ່ນຮູບສີ່ໜ້າທີ່ມີ Si ໜຶ່ງແຜ່ນ ແລະ ແຜ່ນຮູບແປດໜ້າທີ່ມີ Al ໜຶ່ງແຜ່ນ; ຊັ້ນຕ່າງໆເຊື່ອມກັນດ້ວຍພັນທະໄຮໂດຣເຈນ. ແຕ້ມຕາມຄຳອະທິບາຍໂຄງສ້າງໃນ [C, tr.418]; ຄວາມໜາຂອງຊັ້ນແມ່ນຄ່າທາງຜລຶກສາດທີ່ໃຊ້ທົ່ວໄປ.</figcaption></figure>\n"
+    },
+    {
+     "ma": "2.1",
+     "ten": "ວັດຖຸດິບອ່ອນໜຽວ: ດິນໜຽວ ແລະ ດິນຂາວ",
+     "loai": "li-thuyet",
+     "html": "<p><strong>ແຮ່ດິນໜຽວ (khoáng sét)</strong> ແມ່ນ aluminosilicate ທີ່ມີນ້ຳ ແລະ ມີໂຄງສ້າງເປັນຊັ້ນ, ເກີດຂຶ້ນເມື່ອ feldspar ໃນຫີນແມັກມາຖືກຜຸພັງຕາມທຳມະຊາດ. ແຮ່ດິນໜຽວທີ່ສຳຄັນທີ່ສຸດຕໍ່ເຊຣາມິກແມ່ນ <strong>kaolinite</strong>, Al<sub>2</sub>O<sub>3</sub>·2SiO<sub>2</sub>·2H<sub>2</sub>O (ຮູບ 1, ຫົວຂໍ້ 3).</p>\n<ul>\n<li><strong>ດິນຂາວ (cao lanh, kaolin)</strong> ແມ່ນດິນໜຽວທີ່ມີ kaolinite ຫຼາຍ, ມີສິ່ງເຈືອປົນທີ່ໃຫ້ສີ (iron oxide, titanium) ໜ້ອຍ, ເຜົາແລ້ວຈຶ່ງມີສີຂາວ. ເມັດດິນຂາວຂ້ອນຂ້າງຫຍາບ, ຄວາມອ່ອນໜຽວປານກາງ.</li>\n<li><strong>ດິນໜຽວ (đất sét)</strong> ໂດຍທົ່ວໄປມີເມັດລະອຽດກວ່າ, ອ່ອນໜຽວກວ່າ, ແຕ່ມີສິ່ງເຈືອປົນຫຼາຍກວ່າ: ຊາຍ quartz ລະອຽດ, feldspar ທີ່ຍັງຜຸພັງບໍ່ໝົດ, iron oxide, ອິນຊີວັດຖຸ [C, tr.467]. ດິນໜຽວທີ່ມີເຫຼັກປົນຫຼາຍ ເຜົາແລ້ວມີສີແດງ (ດິນໜຽວແດງທີ່ໃຊ້ເຮັດດິນຈີ່, ກະເບື້ອງມຸງ, ແລະ ກໍແມ່ນດິນທີ່ໃຊ້ໃນບົດປະຕິບັດ 1).</li>\n</ul>\n<p>ແຮ່ດິນໜຽວມີສອງບົດບາດໃນເນື້ອດິນ [C, tr.467]:</p>\n<ol>\n<li><strong>ສ້າງຄວາມອ່ອນໜຽວ</strong> ເມື່ອມີນ້ຳ, ຈຶ່ງເຮັດໃຫ້ສ່ວນປະສົມຂຶ້ນຮູບໄດ້ (ຫົວຂໍ້ 3.3).</li>\n<li><strong>ຄ່ອຍໆຫຼອມໃນຊ່ວງອຸນຫະພູມກວ້າງ</strong> ເມື່ອເຜົາ, ເນື້ອດິນຈຶ່ງແໜ້ນຂຶ້ນໂດຍບໍ່ຫຼອມຍຸບ, ຮັກສາຮູບຊົງໄວ້ໄດ້.</li>\n</ol>\n"
+    },
+    {
+     "ma": "2.2",
+     "ten": "ວັດຖຸດິບບໍ່ໜຽວ: Quartz ແລະ ຊາມົດ",
+     "loai": "li-thuyet",
+     "html": "<p>ວັດຖຸດິບ <strong>ບໍ່ໜຽວ (nguyên liệu gầy)</strong> ແມ່ນວັດຖຸດິບທີ່ບໍ່ມີຄວາມອ່ອນໜຽວ, ຕື່ມໃສ່ເພື່ອຫຼຸດຄວາມອ່ອນໜຽວ ແລະ ການຫົດຕົວຂອງສ່ວນປະສົມ.</p>\n<ul>\n<li><strong>Quartz (thạch anh)</strong> (ຊາຍ quartz, ຫີນ quartz ບົດລະອຽດ) ແມ່ນ SiO<sub>2</sub> ເກືອບບໍລິສຸດ. ມັນລາຄາຖືກ, ແຂງ, ເສື່ອຍທາງເຄມີ ແລະ ມີອຸນຫະພູມຫຼອມສູງກວ່າອຸນຫະພູມເຜົາຫຼາຍ, ຈຶ່ງເກືອບບໍ່ປ່ຽນແປງໃນເຕົາ ແລະ ເຮັດໜ້າທີ່ເປັນ <strong>ໂຄງຄ້ຳ</strong> ຮັກສາຮູບຊົງຂອງເນື້ອດິນ [C, tr.467]. Quartz ເມັດລະອຽດສ່ວນໜຶ່ງລະລາຍເຂົ້າໃນເຟສແຫຼວ ແລະ ກາຍເປັນສ່ວນປະກອບຂອງເຟສແກ້ວ.</li>\n<li><strong>ຊາມົດ (samot, chamotte)</strong> ແມ່ນດິນໜຽວທີ່ເຜົາໄວ້ກ່ອນແລ້ວບົດໃຫ້ນ້ອຍ (ຫຼື ເສດເຊຣາມິກເສຍທີ່ບົດແລ້ວ). ມັນມີສ່ວນປະກອບໃກ້ກັບເນື້ອດິນ ແຕ່ເສຍນ້ຳໃນໂຄງສ້າງ ແລະ ຫົດຕົວໝົດແລ້ວ, ຈຶ່ງບໍ່ອ່ອນໜຽວ ແລະ ບໍ່ຫົດຕົວອີກ.</li>\n</ul>\n<p>ຍ້ອນຫຍັງຕ້ອງເຮັດໃຫ້ດິນທີ່ກຳລັງອ່ອນໜຽວນັ້ນ “ໜຽວໜ້ອຍລົງ”? ກ້ອນດິນຍິ່ງມີແຮ່ດິນໜຽວຫຼາຍ ກໍຍິ່ງກັກນ້ຳໄວ້ອ້ອມເມັດຫຼາຍ. ເມື່ອອົບແຫ້ງ, ນ້ຳອອກໄປ, ເມັດຕ່າງໆຂະຫຍັບເຂົ້າໃກ້ກັນ ແລະ ກ້ອນດິນຫົດຕົວ [C, tr.469]. ຖ້າຫົດຫຼາຍ ແລະ ບໍ່ສະເໝີກັນ (ຜິວນອກແຫ້ງກ່ອນ, ແກນໃນແຫ້ງຕາມຫຼັງ) ຜະລິດຕະພັນຈະບິດງໍ ແລະ ແຕກ. ເມັດບໍ່ໜຽວບໍ່ດຶງນ້ຳມາອ້ອມຕົວຄືເມັດດິນໜຽວ, ທັງຍັງສ້າງໂຄງແຂງ ແລະ ທາງລະບາຍນ້ຳ, ສ່ວນປະສົມຈຶ່ງຫົດໜ້ອຍລົງ ແລະ ແຫ້ງສະເໝີກັນກວ່າ.</p>\n"
+    },
+    {
+     "ma": "2.3",
+     "ten": "ສານຊ່ວຍຫຼອມ: Feldspar, ຫີນປູນ, dolomite",
+     "loai": "li-thuyet",
+     "html": "<p><strong>ສານຊ່ວຍຫຼອມ (chất chảy, flux)</strong> ແມ່ນວັດຖຸດິບທີ່ສົ່ງເສີມການເກີດເຟສແກ້ວເມື່ອເຜົາ [C, tr.467].</p>\n<ul>\n<li><strong>Feldspar (tràng thạch)</strong> ແມ່ນກຸ່ມ aluminosilicate ທີ່ມີ K⁺, Na⁺, Ca²⁺ [C, tr.467]. ສອງຊະນິດທີ່ໃຊ້ຫຼາຍທີ່ສຸດແມ່ນ feldspar potassium K<sub>2</sub>O·Al<sub>2</sub>O<sub>3</sub>·6SiO<sub>2</sub> ແລະ feldspar sodium Na<sub>2</sub>O·Al<sub>2</sub>O<sub>3</sub>·6SiO<sub>2</sub>. ອອກໄຊອານຄາລີ K<sub>2</sub>O, Na<sub>2</sub>O ເຮັດໃຫ້ສ່ວນປະສົມກັບ SiO<sub>2</sub> ແລະ Al<sub>2</sub>O<sub>3</sub> ຫຼອມທີ່ອຸນຫະພູມຕ່ຳກວ່າອອກໄຊແຕ່ລະຕົວແຍກກັນຫຼາຍ. ເມື່ອເຜົາ, feldspar ຫຼອມເປັນເຟສແຫຼວໜືດ, ຫຸ້ມເມັດທີ່ຍັງບໍ່ຫຼອມ, ຕື່ມຮູພູນ; ເມື່ອເຢັນລົງກາຍເປັນແກ້ວຍຶດທັງກ້ອນໄວ້ [C, tr.470].</li>\n<li><strong>ຫີນປູນ (đá vôi)</strong> CaCO<sub>3</sub> ແລະ <strong>dolomite</strong> CaCO<sub>3</sub>·MgCO<sub>3</sub> ນຳ CaO, MgO ເຂົ້າໃນເນື້ອດິນ. ອອກໄຊອານຄາລີດິນສອງຕົວນີ້ກໍເປັນສານຊ່ວຍຫຼອມ, ໃຊ້ໃນເນື້ອດິນເຜົາ ແລະ ສະໂຕນແວທີ່ເຜົາອຸນຫະພູມຕ່ຳ, ແລະ ໃຊ້ຫຼາຍໃນນ້ຳເຄືອບ (ນ້ຳເຄືອບຂີ້ເຖົ່າ – ປູນຂາວຂອງ Phù Lãng ແລະ Lái Thiêu, ບົດທີ 8). ຕ່າງຈາກ feldspar, ພວກມັນເສຍ CO<sub>2</sub> ຈຳນວນຫຼາຍເມື່ອເຜົາ.</li>\n</ul>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">ຈົດຈຳ</p>\n<p><strong>ສາມກຸ່ມ, ສາມບົດບາດ.</strong> ວັດຖຸດິບ <strong>ອ່ອນໜຽວ (dẻo)</strong> (ດິນໜຽວ, ດິນຂາວ) ເຮັດໃຫ້ຂຶ້ນຮູບໄດ້. ວັດຖຸດິບ <strong>ບໍ່ໜຽວ (gầy)</strong> (quartz, ຊາມົດ) ເປັນໂຄງຄ້ຳ, ຫຼຸດການຫົດຕົວ, ກັນແຕກ. <strong>ສານຊ່ວຍຫຼອມ (chất chảy)</strong> (feldspar, ຫີນປູນ, dolomite) ສ້າງເຟສແກ້ວຍຶດເມັດເຂົ້າກັນເມື່ອເຜົາ. ສ່ວນປະສົມພໍຊເລນແບບທົ່ວໄປມີດິນໜຽວປະມານ 50%, quartz 25% ແລະ feldspar 25% [C, tr.467].</p>\n</section>\n<div data-cau=\"t5-vd-nhom\"></div>\n"
+    },
+    {
+     "ma": "2.4",
+     "ten": "ສ່ວນປະກອບຕາມທິດສະດີຂອງແຮ່ທາດ",
+     "loai": "li-thuyet",
+     "html": "<p>ສູດຂອງແຮ່ silicate ມັກຂຽນເປັນການລວມຂອງອອກໄຊ. ວິທີຂຽນນີ້ບໍ່ໄດ້ໝາຍຄວາມວ່າໃນຜລຶກມີ “ໂມເລກຸນ” ອອກໄຊແຍກຕ່າງຫາກ; ມັນພຽງແຕ່ບອກອັດຕາສ່ວນໂມລ, ເຊິ່ງພໍໃຊ້ຄິດໄລ່ສ່ວນປະກອບໂດຍມວນ.</p>\n<section class=\"hop cach-lam\"><p class=\"nhan\">ວິທີຮຽນ</p>\n<p><strong>ສ່ວນປະກອບອອກໄຊຕາມທິດສະດີຂອງແຮ່ທາດໜຶ່ງ</strong></p>\n<ol>\n<li>ຄິດໄລ່ມວນໂມລຂອງແຮ່ທາດ ໂດຍບວກມວນຂອງອອກໄຊຕາມສຳປະສິດໃຫ້ຖືກຕ້ອງ.</li>\n<li>ສຳລັບແຕ່ລະອອກໄຊ: ແຮ່ທາດທຸກ M g ມີອອກໄຊ m g, ດັ່ງນັ້ນ ແຮ່ທາດ 100 g ມີ m : M × 100 g.</li>\n<li>ກວດວ່າຜົນບວກເທົ່າກັບ 100%.</li>\n</ol>\n</section>\n<p><strong>ນຳໃຊ້ກັບ feldspar potassium</strong> K<sub>2</sub>O·Al<sub>2</sub>O<sub>3</sub>·6SiO<sub>2</sub>: M = 94,20 + 101,96 + 6 × 60,08 = 556,64 g/mol. Feldspar ທຸກ 556,64 g ມີ K<sub>2</sub>O 94,20 g, ດັ່ງນັ້ນ ປະລິມານ K<sub>2</sub>O ແມ່ນ 94,20 : 556,64 × 100 = 16,92%. ເຊັ່ນດຽວກັນ Al<sub>2</sub>O<sub>3</sub>: 101,96 : 556,64 × 100 = 18,32%; SiO<sub>2</sub>: 360,48 : 556,64 × 100 = 64,76%.</p>\n<p>ເຮັດແບບດຽວກັນກັບແຮ່ທາດອື່ນໃນບົດ (% ໂດຍມວນ, ຄິດໄລ່ຈາກສູດ):</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ແຮ່ທາດ</th>\n<th>ສູດ</th>\n<th>M (g/mol)</th>\n<th>SiO<sub>2</sub></th>\n<th>Al<sub>2</sub>O<sub>3</sub></th>\n<th>ອອກໄຊອານຄາລີ, ອານຄາລີດິນ</th>\n<th>ສານທີ່ລະເຫີຍເມື່ອເຜົາ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Kaolinite</td>\n<td>Al<sub>2</sub>O<sub>3</sub>·2SiO<sub>2</sub>·2H<sub>2</sub>O</td>\n<td>258,16</td>\n<td>46,54</td>\n<td>39,49</td>\n<td>–</td>\n<td>H<sub>2</sub>O 13,96</td>\n</tr>\n<tr>\n<td>ແຮ່ quartz</td>\n<td>SiO<sub>2</sub></td>\n<td>60,08</td>\n<td>100</td>\n<td>–</td>\n<td>–</td>\n<td>–</td>\n</tr>\n<tr>\n<td>ແຮ່ feldspar potassium</td>\n<td>K<sub>2</sub>O·Al<sub>2</sub>O<sub>3</sub>·6SiO<sub>2</sub></td>\n<td>556,64</td>\n<td>64,76</td>\n<td>18,32</td>\n<td>K<sub>2</sub>O 16,92</td>\n<td>–</td>\n</tr>\n<tr>\n<td>ແຮ່ feldspar sodium</td>\n<td>Na<sub>2</sub>O·Al<sub>2</sub>O<sub>3</sub>·6SiO<sub>2</sub></td>\n<td>524,42</td>\n<td>68,74</td>\n<td>19,44</td>\n<td>Na<sub>2</sub>O 11,82</td>\n<td>–</td>\n</tr>\n<tr>\n<td>Calcite (ຫີນປູນ)</td>\n<td>CaCO<sub>3</sub></td>\n<td>100,09</td>\n<td>–</td>\n<td>–</td>\n<td>CaO 56,03</td>\n<td>CO<sub>2</sub> 43,97</td>\n</tr>\n<tr>\n<td>Dolomite</td>\n<td>CaCO<sub>3</sub>·MgCO<sub>3</sub></td>\n<td>184,40</td>\n<td>–</td>\n<td>–</td>\n<td>CaO 30,41; MgO 21,85</td>\n<td>CO<sub>2</sub> 47,73</td>\n</tr>\n</tbody>\n</table></div>\n<p>(ໃຊ້ເພີ່ມ CO<sub>2</sub> 44,01 ແລະ MgO 40,30 g/mol ຄືໃນບົດທີ 2.)</p>\n<p>ຕາຕະລາງນີ້ສະແດງໃຫ້ເຫັນທັນທີວ່າຍ້ອນຫຍັງເນື້ອດິນຂອງເຊຣາມິກຈຶ່ງຕ້ອງມີທັງສາມກຸ່ມ. Kaolinite ບໍ່ມີອອກໄຊອານຄາລີ ຈຶ່ງຫຼອມຍາກຫຼາຍ. Feldspar ນຳອອກໄຊອານຄາລີມາ 12–17% ຈຶ່ງເປັນແຫຼ່ງຂອງເຟສແຫຼວ. Quartz ມີແຕ່ SiO<sub>2</sub>.</p>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ໂດຍບໍ່ຕ້ອງຄິດໄລ່ຄືນ, ຈົ່ງບອກວ່າ: ໃນ feldspar ສອງຊະນິດ, ຊະນິດໃດມີເປີເຊັນອອກໄຊອານຄາລີໂດຍມວນຫຼາຍກວ່າ, ແລະ ຍ້ອນຫຍັງຈຶ່ງເປັນແນວນັ້ນ ທັງທີ່ແຕ່ລະໂມລມີອອກໄຊອານຄາລີພຽງ 1 mol ເທົ່າກັນ?</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>Feldspar potassium (K<sub>2</sub>O 16,92% ທຽບກັບ Na<sub>2</sub>O 11,82%). ໃນໜຶ່ງໂມລ ແຮ່ທາດທັງສອງມີຈຳນວນໂມລຂອງອອກໄຊອານຄາລີ, Al<sub>2</sub>O<sub>3</sub> ແລະ SiO<sub>2</sub> ເທົ່າກັນ, ແຕ່ K<sub>2</sub>O ໜັກກວ່າ Na<sub>2</sub>O (94,20 ທຽບກັບ 61,98 g/mol), ຈຶ່ງກວມສ່ວນມວນຫຼາຍກວ່າ.</p>\n</details></section>\n"
+    }
+   ]
+  },
+  {
+   "so": "3",
+   "ten": "Kaolinite ແລະ ຄວາມອ່ອນໜຽວຂອງດິນໜຽວ",
+   "muc": [
+    {
+     "ma": "3.1",
+     "ten": "ຈາກສູດອອກໄຊຫາສູດໂຄງສ້າງ",
+     "loai": "li-thuyet",
+     "html": "<p>ສູດອອກໄຊ Al<sub>2</sub>O<sub>3</sub>·2SiO<sub>2</sub>·2H<sub>2</sub>O ສະດວກໃນການຄິດໄລ່ ແຕ່ເຮັດໃຫ້ເຂົ້າໃຈຜິດກ່ຽວກັບນ້ຳ. ສູດໂຄງສ້າງຂອງ kaolinite ແມ່ນ Al<sub>2</sub>(Si<sub>2</sub>O<sub>5</sub>)(OH)<sub>4</sub> [C, tr.418]. ເມື່ອນັບອະຕອມ ຈະເຫັນວ່າສອງວິທີຂຽນກົງກັນ: 2 Al, 2 Si, 9 O, 4 H.</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">ງ່າຍທີ່ຈະສັບສົນ</p>\n<p><strong>“2H<sub>2</sub>O” ໃນສູດ kaolinite ບໍ່ແມ່ນນ້ຳຄວາມຊຸ່ມ ແລະ ກໍບໍ່ແມ່ນນ້ຳໃນຜລຶກ (nước kết tinh).</strong> ໃນຜລຶກບໍ່ມີໂມເລກຸນ H<sub>2</sub>O ເລີຍ; ມີແຕ່ກຸ່ມ OH ທີ່ເຊື່ອມກັບ aluminium. “ນ້ຳ” ເກີດຂຶ້ນກໍຕໍ່ເມື່ອເຜົາ: ກຸ່ມ OH ທຸກສອງກຸ່ມຈະປ່ອຍໂມເລກຸນ H<sub>2</sub>O ອອກໜຶ່ງໂມເລກຸນ ແລະ ເຫຼືອ O ໜຶ່ງອະຕອມໄວ້ໃນໂຄງຂ່າຍ. ດັ່ງນັ້ນ ມັນຈຶ່ງເອີ້ນວ່າ <strong>ນ້ຳໃນໂຄງສ້າງ (nước cấu trúc)</strong> (ນ້ຳເຄມີ), ແລະ ອອກມາໄດ້ຢູ່ຫຼາຍຮ້ອຍອົງສາ C ເທົ່ານັ້ນ, ຕ່າງຈາກນ້ຳຄວາມຊຸ່ມທີ່ລະເຫີຍເມື່ອອົບແຫ້ງຢູ່ປະມານ 100 °C ຢ່າງສິ້ນເຊີງ.</p>\n</section>\n"
+    },
+    {
+     "ma": "3.2",
+     "ten": "ໂຄງສ້າງຊັ້ນ 1:1",
+     "loai": "li-thuyet",
+     "html": "<p>Silicate ແບບຊັ້ນສ້າງຂຶ້ນຈາກ “ແຜ່ນ” ສອງຊະນິດ [C, tr.418]:</p>\n<ul>\n<li><strong>ແຜ່ນຮູບສີ່ໜ້າ (tấm tứ diện).</strong> Si⁴⁺ ແຕ່ລະຕົວຢູ່ກາງ O²⁻ ສີ່ຕົວ. ຮູບສີ່ໜ້າແຕ່ລະຮູບໃຊ້ຈອມຮ່ວມກັນສາມຈອມກັບຮູບສີ່ໜ້າສາມຮູບທີ່ຢູ່ຂ້າງ, ກາຍເປັນແຜ່ນພຽງທີ່ມີສູດຊ້ຳກັນ (Si<sub>2</sub>O<sub>5</sub>)²⁻. ຈອມທີສີ່ຂອງທຸກຮູບສີ່ໜ້າຊີ້ໄປທາງດຽວກັນ ແລະ ຍັງມີປະຈຸລົບ.</li>\n<li><strong>ແຜ່ນຮູບແປດໜ້າ (tấm bát diện).</strong> Al³⁺ ແຕ່ລະຕົວຢູ່ກາງ anion ຫົກຕົວ (O²⁻ ແລະ OH⁻). ແຜ່ນນີ້ມີສູດ Al<sub>2</sub>(OH)<sub>4</sub>²⁺, ມີປະຈຸບວກ.</li>\n</ul>\n<p>ໃນ kaolinite, ແຜ່ນຮູບສີ່ໜ້າ <strong>ໜຶ່ງ</strong> ແຜ່ນຕໍ່ກັບແຜ່ນຮູບແປດໜ້າ <strong>ໜຶ່ງ</strong> ແຜ່ນ ຜ່ານອະຕອມ O ທີ່ຈອມຂອງຮູບສີ່ໜ້າ, ກາຍເປັນ <strong>ຊັ້ນ (lớp)</strong> ໜຶ່ງທີ່ເປັນກາງທາງໄຟຟ້າ. ຍ້ອນອັດຕາສ່ວນແມ່ນແຜ່ນຮູບສີ່ໜ້າໜຶ່ງແຜ່ນຕໍ່ແຜ່ນຮູບແປດໜ້າໜຶ່ງແຜ່ນ, kaolinite ຈຶ່ງເອີ້ນວ່າແຮ່ດິນໜຽວ <strong>1:1</strong> (ຮູບ 1). ພາຍໃນຊັ້ນໜຶ່ງ, ພັນທະແມ່ນພັນທະໄອອອນ – ໂຄວາເລັນ, ແຂງແຮງຫຼາຍ [C, tr.418].</p>\n<p>ສອງໜ້າຂອງຊັ້ນໜຶ່ງບໍ່ຄືກັນ: ໜ້າໜຶ່ງມີແຕ່ອະຕອມ O ຂອງແຜ່ນຮູບສີ່ໜ້າ, ອີກໜ້າໜຶ່ງມີແຕ່ກຸ່ມ OH ຂອງແຜ່ນຮູບແປດໜ້າ. ເມື່ອຊັ້ນຕ່າງໆຊ້ອນກັນ, ໜ້າ OH ຂອງຊັ້ນລຸ່ມຫັນໃສ່ໜ້າ O ຂອງຊັ້ນເທິງ, ແລະ ລະຫວ່າງພວກມັນເກີດ <strong>ພັນທະໄຮໂດຣເຈນ (liên kết hydro)</strong> O–H···O, ພ້ອມກັບແຮງ Van der Waals. ພັນທະເຫຼົ່ານີ້ອ່ອນກວ່າພັນທະພາຍໃນຊັ້ນຫຼາຍ ([C, tr.418] ເວົ້າສັ້ນໆພຽງວ່າແມ່ນແຮງ Van der Waals ທີ່ອ່ອນ), ແຕ່ມີຈຳນວນຫຼາຍຕໍ່ໜຶ່ງໜ່ວຍເນື້ອທີ່, ພໍທີ່ຈະຍຶດຊັ້ນຕ່າງໆໃຫ້ຕິດກັນແໜ້ນ.</p>\n<p>ຜົນທີ່ເຫັນໄດ້: ຜລຶກ kaolinite ແມ່ນ <strong>ແຜ່ນບາງ</strong> ເກືອບເປັນຮູບຫົກແຈ, ເສັ້ນຜ່າສູນກາງມັກນ້ອຍກວ່າ 1 µm [C, tr.418], ແຍກອອກຕາມໜ້າຊັ້ນໄດ້ງ່າຍ.</p>\n"
+    },
+    {
+     "ma": "3.3",
+     "ten": "ຍ້ອນຫຍັງດິນໜຽວຈຶ່ງອ່ອນໜຽວເມື່ອມີນ້ຳ",
+     "loai": "li-thuyet",
+     "html": "<p><strong>ອ່ອນໜຽວ (dẻo, plastic)</strong> ໝາຍຄວາມວ່າ ປ່ຽນຮູບໄດ້ເມື່ອມີແຮງກະທຳໂດຍບໍ່ແຕກ, ແລະ ຮັກສາຮູບໃໝ່ໄວ້ເມື່ອເຊົາອອກແຮງ. ດິນໜຽວແຫ້ງບໍ່ອ່ອນໜຽວ; ຊາຍປຽກກໍບໍ່ອ່ອນໜຽວ. ຄວາມອ່ອນໜຽວເກີດຂຶ້ນກໍຕໍ່ເມື່ອມີຄົບທັງສອງຢ່າງ: ເມັດດິນໜຽວ ແລະ ນ້ຳ. ມີສາມປັດໄຈປະກອບກັນ:</p>\n<ol>\n<li><strong>ເມັດນ້ອຍຫຼາຍ ແລະ ມີຮູບເປັນແຜ່ນ</strong>, ເນື້ອທີ່ໜ້າຜິວຕໍ່ໜຶ່ງກຣາມຈຶ່ງໃຫຍ່ຫຼາຍ.</li>\n<li><strong>ໜ້າຜິວຂອງເມັດມັກນ້ຳ.</strong> ກຸ່ມ OH ແລະ ອະຕອມ O ຢູ່ໜ້າຜິວສ້າງພັນທະໄຮໂດຣເຈນກັບໂມເລກຸນນ້ຳ, ຍຶດ <strong>ເຍື່ອນ້ຳບາງໆ (màng nước)</strong> ໄວ້ອ້ອມແຕ່ລະເມັດ.</li>\n<li><strong>ເຍື່ອນ້ຳທັງຫຼໍ່ລື່ນ ທັງດຶງເມັດເຂົ້າຫາກັນ.</strong> ຍ້ອນມີເຍື່ອນ້ຳ, ແຜ່ນຕ່າງໆຈຶ່ງເລື່ອນທັບກັນໄດ້ເມື່ອມີແຮງ, ກ້ອນດິນຈຶ່ງປ່ຽນຮູບໂດຍບໍ່ແຕກ [C, tr.467]. ເມື່ອເຊົາອອກແຮງ, ແຮງດຶງດູດລະຫວ່າງເມັດຜ່ານເຍື່ອນ້ຳບາງຈະຮັກສາພວກມັນໄວ້ໃນຕຳແໜ່ງໃໝ່, ຮູບຊົງຈຶ່ງຄົງຢູ່.</li>\n</ol>\n<p>ປະລິມານນ້ຳກຳນົດສະພາບ: ໜ້ອຍເກີນໄປ ເຍື່ອນ້ຳບໍ່ຕໍ່ເນື່ອງກັນ, ກ້ອນດິນຮ່ວນ ແລະ ແຕກເມື່ອປັ້ນ; ພໍດີ ກໍອ່ອນໜຽວ; ຫຼາຍກວ່ານັ້ນ ເມັດຕ່າງໆຈະແຍກອອກຈາກກັນ ແລະ ດິນໜຽວກາຍເປັນ <strong>ນ້ຳດິນ (hồ)</strong> ທີ່ໄຫຼໄດ້ (ຫົວຂໍ້ 6).</p>\n<section class=\"hop vi-sao\"><p class=\"nhan\">ຍ້ອນຫຍັງ?</p>\n<p><strong>ຍ້ອນຫຍັງດິນໜຽວທີ່ເຜົາແລ້ວຈຶ່ງກັບມາອ່ອນໜຽວອີກບໍ່ໄດ້?</strong> ເມື່ອເຜົາ, kaolinite ເສຍກຸ່ມ OH (ນ້ຳໃນໂຄງສ້າງ), ໂຄງສ້າງຊັ້ນຖືກທຳລາຍ, ແລ້ວວັດສະດຸສ່ວນໜຶ່ງຫຼອມເປັນແກ້ວຍຶດເມັດໄວ້ແໜ້ນ. ບໍ່ມີແຜ່ນບາງທີ່ມັກນ້ຳ ແລະ ແຍກອອກຈາກກັນ ໃຫ້ເຍື່ອນ້ຳຫຼໍ່ລື່ນອີກແລ້ວ, ເຖິງຕື່ມນ້ຳກໍບໍ່ອ່ອນໜຽວ. ດັ່ງນັ້ນ ຊາມົດ (ດິນໜຽວທີ່ເຜົາແລ້ວບົດ) ຈຶ່ງເປັນວັດຖຸດິບບໍ່ໜຽວ. ກົງກັນຂ້າມ, ດິນໜຽວທີ່ພຽງແຕ່ອົບແຫ້ງຍັງບໍ່ໄດ້ເສຍຫຍັງນອກຈາກນ້ຳຄວາມຊຸ່ມ, ຕື່ມນ້ຳແລ້ວກໍອ່ອນໜຽວຄືເກົ່າ.</p>\n</section>\n"
+    },
+    {
+     "ma": "3.4",
+     "ten": "Montmorillonite: ຊັ້ນ 2:1 ທີ່ພອງຕົວ",
+     "loai": "li-thuyet",
+     "html": "<p>ບໍ່ແມ່ນແຮ່ດິນໜຽວທຸກຊະນິດຈະຄືກັບ kaolinite. <strong>Montmorillonite</strong> (ແຮ່ທາດຫຼັກຂອງດິນໜຽວ bentonite) ມີຊັ້ນແບບ <strong>2:1</strong>: ແຜ່ນຮູບແປດໜ້າໜຶ່ງແຜ່ນຖືກໜີບຢູ່ກາງແຜ່ນຮູບສີ່ໜ້າ <strong>ສອງ</strong> ແຜ່ນ.</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"ປຽບທຽບ kaolinite ຊັ້ນ 1:1 ທີ່ຊ້ອນກັນແໜ້ນ ກັບ montmorillonite ຊັ້ນ 2:1 ທີ່ມີນ້ຳ ແລະ cation ຢູ່ລະຫວ່າງຊັ້ນ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"312\" rx=\"8\" fill=\"#ffffff\"/>\n<text x=\"84\" y=\"14\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">Kaolinite (1:1)</text>\n<text x=\"276\" y=\"14\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">Montmorillonite (2:1)</text>\n<path d=\"M12 41L24 30L36 41L24 52Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M36 41L48 30L60 41L48 52Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M60 41L72 30L84 41L72 52Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M84 41L96 30L108 41L96 52Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M108 41L120 30L132 41L120 52Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M132 41L144 30L156 41L144 52Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M12 72L36 72L24 54Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M36 72L60 72L48 54Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M60 72L84 72L72 54Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M84 72L108 72L96 54Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M108 72L132 72L120 54Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M132 72L156 72L144 54Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M12 89L24 78L36 89L24 100Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M36 89L48 78L60 89L48 100Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M60 89L72 78L84 89L72 100Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M84 89L96 78L108 89L96 100Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M108 89L120 78L132 89L120 100Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M132 89L144 78L156 89L144 100Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M12 120L36 120L24 102Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M36 120L60 120L48 102Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M60 120L84 120L72 102Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M84 120L108 120L96 102Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M108 120L132 120L120 102Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M132 120L156 120L144 102Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M12 137L24 126L36 137L24 148Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M36 137L48 126L60 137L48 148Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M60 137L72 126L84 137L72 148Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M84 137L96 126L108 137L96 148Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M108 137L120 126L132 137L120 148Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M132 137L144 126L156 137L144 148Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M12 168L36 168L24 150Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M36 168L60 168L48 150Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M60 168L84 168L72 150Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M84 168L108 168L96 150Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M108 168L132 168L120 150Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M132 168L156 168L144 150Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M12 185L24 174L36 185L24 196Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M36 185L48 174L60 185L48 196Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M60 185L72 174L84 185L72 196Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M84 185L96 174L108 185L96 196Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M108 185L120 174L132 185L120 196Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M132 185L144 174L156 185L144 196Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M12 216L36 216L24 198Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M36 216L60 216L48 198Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M60 216L84 216L72 198Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M84 216L108 216L96 198Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M108 216L132 216L120 198Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M132 216L156 216L144 198Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M12 74H156\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"2 4\"/>\n<path d=\"M12 122H156\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"2 4\"/>\n<path d=\"M12 170H156\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"2 4\"/>\n<path d=\"M204 26L228 26L216 44Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M228 26L252 26L240 44Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M252 26L276 26L264 44Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M276 26L300 26L288 44Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M300 26L324 26L312 44Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M324 26L348 26L336 44Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M204 57L216 46L228 57L216 68Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M228 57L240 46L252 57L240 68Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M252 57L264 46L276 57L264 68Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M276 57L288 46L300 57L288 68Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M300 57L312 46L324 57L312 68Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M324 57L336 46L348 57L336 68Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M204 88L228 88L216 70Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M228 88L252 88L240 70Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M252 88L276 88L264 70Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M276 88L300 88L288 70Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M300 88L324 88L312 70Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M324 88L348 88L336 70Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<rect x=\"204\" y=\"90\" width=\"144\" height=\"30\" fill=\"#dcecfb\"/>\n<circle cx=\"218\" cy=\"105\" r=\"8\" style=\"fill:#fff;stroke:#4a3aa7;stroke-width:1\"/>\n<text x=\"218\" y=\"109\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#4a3aa7\">+</text>\n<circle cx=\"262\" cy=\"105\" r=\"8\" style=\"fill:#fff;stroke:#4a3aa7;stroke-width:1\"/>\n<text x=\"262\" y=\"109\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#4a3aa7\">+</text>\n<circle cx=\"306\" cy=\"105\" r=\"8\" style=\"fill:#fff;stroke:#4a3aa7;stroke-width:1\"/>\n<text x=\"306\" y=\"109\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#4a3aa7\">+</text>\n<text x=\"240\" y=\"109\" text-anchor=\"middle\" style=\"font-size:9px;font-weight:400;fill:#2a78d6\">H₂O</text>\n<text x=\"284\" y=\"109\" text-anchor=\"middle\" style=\"font-size:9px;font-weight:400;fill:#2a78d6\">H₂O</text>\n<text x=\"328\" y=\"109\" text-anchor=\"middle\" style=\"font-size:9px;font-weight:400;fill:#2a78d6\">H₂O</text>\n<path d=\"M204 122L228 122L216 140Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M228 122L252 122L240 140Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M252 122L276 122L264 140Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M276 122L300 122L288 140Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M300 122L324 122L312 140Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M324 122L348 122L336 140Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M204 153L216 142L228 153L216 164Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M228 153L240 142L252 153L240 164Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M252 153L264 142L276 153L264 164Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M276 153L288 142L300 153L288 164Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M300 153L312 142L324 153L312 164Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M324 153L336 142L348 153L336 164Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M204 184L228 184L216 166Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M228 184L252 184L240 166Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M252 184L276 184L264 166Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M276 184L300 184L288 166Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M300 184L324 184L312 166Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M324 184L348 184L336 166Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<rect x=\"204\" y=\"186\" width=\"144\" height=\"30\" fill=\"#dcecfb\"/>\n<circle cx=\"218\" cy=\"201\" r=\"8\" style=\"fill:#fff;stroke:#4a3aa7;stroke-width:1\"/>\n<text x=\"218\" y=\"205\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#4a3aa7\">+</text>\n<circle cx=\"262\" cy=\"201\" r=\"8\" style=\"fill:#fff;stroke:#4a3aa7;stroke-width:1\"/>\n<text x=\"262\" y=\"205\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#4a3aa7\">+</text>\n<circle cx=\"306\" cy=\"201\" r=\"8\" style=\"fill:#fff;stroke:#4a3aa7;stroke-width:1\"/>\n<text x=\"306\" y=\"205\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#4a3aa7\">+</text>\n<text x=\"240\" y=\"205\" text-anchor=\"middle\" style=\"font-size:9px;font-weight:400;fill:#2a78d6\">H₂O</text>\n<text x=\"284\" y=\"205\" text-anchor=\"middle\" style=\"font-size:9px;font-weight:400;fill:#2a78d6\">H₂O</text>\n<text x=\"328\" y=\"205\" text-anchor=\"middle\" style=\"font-size:9px;font-weight:400;fill:#2a78d6\">H₂O</text>\n<text x=\"84\" y=\"236\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ຊັ້ນຕ່າງໆຍຶດກັນດ້ວຍ</text>\n<text x=\"84\" y=\"249\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ພັນທະໄຮໂດຣເຈນ: ນ້ຳ</text>\n<text x=\"84\" y=\"262\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ແຊກເຂົ້າລະຫວ່າງຊັ້ນບໍ່ໄດ້.</text>\n<text x=\"276\" y=\"236\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ຊັ້ນມີປະຈຸລົບ, ລະຫວ່າງ</text>\n<text x=\"276\" y=\"249\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ຊັ້ນມີ cation ແລະ ນ້ຳ:</text>\n<text x=\"276\" y=\"262\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ໄລຍະຫ່າງຊັ້ນຂະຫຍາຍອອກ.</text>\n<path d=\"M8 284L20 284L14 274Z\" style=\"fill:#f6c9a8;stroke:#eb6834;stroke-width:1;stroke-linejoin:round\"/>\n<text x=\"24\" y=\"284\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ແຜ່ນສີ່ໜ້າ Si</text>\n<path d=\"M112 279L118 272L124 279L118 286Z\" style=\"fill:#b9d3f3;stroke:#2a78d6;stroke-width:1;stroke-linejoin:round\"/>\n<text x=\"128\" y=\"284\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ແຜ່ນແປດໜ້າ Al</text>\n<circle cx=\"224\" cy=\"280\" r=\"7\" style=\"fill:#fff;stroke:#4a3aa7;stroke-width:1\"/>\n<text x=\"224\" y=\"284\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#4a3aa7\">+</text>\n<text x=\"235\" y=\"284\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">cation Na⁺, Ca²⁺</text>\n</svg>\n<figcaption><strong>ຮູບ 2.</strong> ປຽບທຽບຊັ້ນ 1:1 ຂອງ kaolinite ແລະ ຊັ້ນ 2:1 ຂອງ montmorillonite. ແຜນຜັງແບບຄຸນນະພາບ, ບໍ່ໄດ້ແຕ້ມຕາມມາດຕາສ່ວນ.</figcaption></figure>\n\n<p>ຄວາມແຕກຕ່າງທາງໂຄງສ້າງສອງຢ່າງນຳໄປສູ່ຄວາມແຕກຕ່າງຫຼາຍທາງຄຸນສົມບັດ:</p>\n<ul>\n<li>ໜ້ານອກທັງສອງຂອງຊັ້ນ 2:1 ລ້ວນແຕ່ເປັນໜ້າອະຕອມ O ຂອງແຜ່ນຮູບສີ່ໜ້າ, ບໍ່ມີໜ້າ OH. ດັ່ງນັ້ນ ສອງຊັ້ນທີ່ຢູ່ຕິດກັນ <strong>ບໍ່ມີພັນທະໄຮໂດຣເຈນ</strong> ຍຶດໄວ້.</li>\n<li>ໃນແຜ່ນຮູບແປດໜ້າ, Al³⁺ ສ່ວນໜຶ່ງຖືກແທນທີ່ດ້ວຍ Mg²⁺ ທີ່ມີຂະໜາດໃກ້ຄຽງກັນ ແຕ່ມີປະຈຸບວກໜ້ອຍກວ່າ (ການແທນທີ່ແບບຮູບດຽວກັນ – thay thế đồng hình). ຊັ້ນຈຶ່ງມີ <strong>ປະຈຸລົບ</strong>, ທີ່ຖືກຊົດເຊີຍດ້ວຍ cation Na⁺, Ca²⁺ ທີ່ຢູ່ <strong>ລະຫວ່າງຊັ້ນ</strong>.</li>\n</ul>\n<p>ເມື່ອພົບນ້ຳ, cation ລະຫວ່າງຊັ້ນຖືກໂມເລກຸນນ້ຳອ້ອມ (hydrate hoá) ແລະ ດຶງໂມເລກຸນນ້ຳເຂົ້າແຊກລະຫວ່າງຊັ້ນ. ໄລຍະຫ່າງລະຫວ່າງຊັ້ນເພີ່ມຂຶ້ນ, ເມັດ <strong>ພອງຕົວ (trương nở)</strong>. ນ້ຳເຂົ້າເຖິງໄດ້ທຸກຊັ້ນ, montmorillonite ຈຶ່ງກັກນ້ຳໄດ້ຫຼາຍກວ່າ ແລະ ອ່ອນໜຽວກວ່າ kaolinite ຫຼາຍ; ແຕ່ກໍຫົດຕົວແຮງຫຼາຍເມື່ອອົບແຫ້ງ. ດັ່ງນັ້ນ ຈຶ່ງຕື່ມ bentonite ໃສ່ສ່ວນປະສົມພຽງແຕ່ປະລິມານໜ້ອຍ, ເມື່ອຕ້ອງການເພີ່ມຄວາມອ່ອນໜຽວ.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th></th>\n<th>Kaolinite</th>\n<th>Montmorillonite</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ແບບຊັ້ນ</td>\n<td>1:1 (ແຜ່ນສີ່ໜ້າໜຶ່ງແຜ່ນ, ແຜ່ນແປດໜ້າໜຶ່ງແຜ່ນ)</td>\n<td>2:1 (ແຜ່ນສີ່ໜ້າສອງແຜ່ນໜີບແຜ່ນແປດໜ້າໜຶ່ງແຜ່ນ)</td>\n</tr>\n<tr>\n<td>ແຮງຍຶດລະຫວ່າງຊັ້ນ</td>\n<td>ພັນທະໄຮໂດຣເຈນ O–H···O ແລະ Van der Waals</td>\n<td>ແຮງດຶງດູດໄຟຟ້າສະຖິດຜ່ານ cation ລະຫວ່າງຊັ້ນ, Van der Waals</td>\n</tr>\n<tr>\n<td>ປະຈຸໄຟຟ້າຂອງຊັ້ນ</td>\n<td>ເກືອບເປັນກາງ</td>\n<td>ລົບ, ຍ້ອນການແທນທີ່ແບບຮູບດຽວກັນ</td>\n</tr>\n<tr>\n<td>ນ້ຳເຂົ້າລະຫວ່າງຊັ້ນ</td>\n<td>ບໍ່</td>\n<td>ເຂົ້າ, ເຮັດໃຫ້ພອງຕົວ</td>\n</tr>\n<tr>\n<td>ຄວາມອ່ອນໜຽວ, ການຫົດຕົວເມື່ອອົບແຫ້ງ</td>\n<td>ປານກາງ</td>\n<td>ຫຼາຍທີ່ສຸດ</td>\n</tr>\n</tbody>\n</table></div>\n"
+    },
+    {
+     "ma": "3.5",
+     "ten": "ສ່ວນປະກອບຕາມທິດສະດີ ແລະ ມວນທີ່ເສຍໄປເມື່ອເຜົາຂອງ kaolinite",
+     "loai": "li-thuyet",
+     "html": "<p>ນຳໃຊ້ວິທີເຮັດໃນຫົວຂໍ້ 2.4 ກັບ kaolinite Al<sub>2</sub>O<sub>3</sub>·2SiO<sub>2</sub>·2H<sub>2</sub>O:</p>\n<ul>\n<li>M = 101,96 + 2 × 60,08 + 2 × 18,02 = 101,96 + 120,16 + 36,04 = 258,16 g/mol.</li>\n<li>Al<sub>2</sub>O<sub>3</sub>: kaolinite ທຸກ 258,16 g ມີ 101,96 g, ດັ່ງນັ້ນ 101,96 : 258,16 × 100 = 39,49%.</li>\n<li>SiO<sub>2</sub>: 120,16 : 258,16 × 100 = 46,54%.</li>\n<li>H<sub>2</sub>O: 36,04 : 258,16 × 100 = 13,96%.</li>\n</ul>\n<p>ລວມ 99,99% (ຜິດ 0,01 ຍ້ອນການປັດເສດ).</p>\n<p><strong>ມວນທີ່ເສຍໄປເມື່ອເຜົາ (mất khi nung, MKN)</strong> ໄດ້ພົບແລ້ວໃນບົດທີ 2: ແມ່ນສ່ວນມວນຂອງຕົວຢ່າງແຫ້ງທີ່ຫຼຸດລົງເມື່ອເຜົາຈົນມວນຄົງທີ່. ສຳລັບ kaolinite ບໍລິສຸດ, ສິ່ງດຽວທີ່ອອກໄປແມ່ນນ້ຳໃນໂຄງສ້າງ:</p>\n<p>Al<sub>2</sub>O<sub>3</sub>·2SiO<sub>2</sub>·2H<sub>2</sub>O → Al<sub>2</sub>O<sub>3</sub>·2SiO<sub>2</sub> + 2H<sub>2</sub>O</p>\n<p>ດັ່ງນັ້ນ MKN ຕາມທິດສະດີຂອງ kaolinite ແມ່ນ 13,96%. ຜະລິດຕະພັນທີ່ເຫຼືອ (metakaolinite, ບົດທີ 6) ມີພຽງສອງອອກໄຊ. ມວນຫຼຸດລົງ ແຕ່ປະລິມານ Al<sub>2</sub>O<sub>3</sub> ແລະ SiO<sub>2</sub> ຄົງເດີມ, ເປີເຊັນຂອງພວກມັນຈຶ່ງເພີ່ມຂຶ້ນຕາມກົດຂອງບົດທີ 2:</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">%</mi><mtext> </mtext><msub><mtext>oxide</mtext><mtext>sau nung</mtext></msub><mo>=</mo><mi mathvariant=\"normal\">%</mi><mtext> </mtext><msub><mtext>oxide</mtext><mtext>khô</mtext></msub><mo>×</mo><mfrac><mn>100</mn><mrow><mn>100</mn><mo>−</mo><mi>M</mi><mi>K</mi><mi>N</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\%\\,\\text{oxide}_{\\text{sau nung}} = \\%\\,\\text{oxide}_{\\text{khô}} \\times \\frac{100}{100 - MKN}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:1.0361em;vertical-align:-0.2861em;\"></span><span class=\"mord\">%</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord\"><span class=\"mord text\"><span class=\"mord\">oxide</span></span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">sau nung</span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.2861em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.9em;vertical-align:-0.15em;\"></span><span class=\"mord\">%</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord\"><span class=\"mord text\"><span class=\"mord\">oxide</span></span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3361em;\"><span style=\"top:-2.55em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">kh</span><span class=\"mord cjk_fallback mtight\">ô</span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.0908em;vertical-align:-0.7693em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.3214em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\">100</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.109em;\">M</span><span class=\"mord mathnormal\" style=\"margin-right:0.0715em;\">K</span><span class=\"mord mathnormal\" style=\"margin-right:0.109em;\">N</span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\">100</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7693em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span></span></div>\n<p>(ດັດຊະນີ “khô” ໝາຍເຖິງຕົວຢ່າງແຫ້ງກ່ອນເຜົາ; MKN ຄິດເປັນ %.)</p>\n<p>Kaolinite ທຸກ 100 g ຫຼັງເຜົາເຫຼືອ 100 – 13,96 = 86,04 g, ມີ Al<sub>2</sub>O<sub>3</sub> 39,49 g, ດັ່ງນັ້ນ ຫຼັງເຜົາມີ Al<sub>2</sub>O<sub>3</sub> 39,49 : 86,04 × 100 = 45,90% ແລະ SiO<sub>2</sub> 46,54 : 86,04 × 100 = 54,09%.</p>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">ຈົດຈຳ</p>\n<p>Kaolinite ຕາມທິດສະດີ: <strong>46,54% SiO<sub>2</sub>; 39,49% Al<sub>2</sub>O<sub>3</sub>; 13,96% H<sub>2</sub>O</strong>. ຖ້າ MKN ຂອງຕົວຢ່າງດິນຂາວຍິ່ງໃກ້ 13,96% ແລະ Al<sub>2</sub>O<sub>3</sub> ຍິ່ງໃກ້ 39,5% ຕົວຢ່າງນັ້ນກໍຍິ່ງມີ kaolinite ຫຼາຍ. Quartz ແລະ feldspar ທີ່ປົນຢູ່ບໍ່ມີ MKN, ຈຶ່ງດຶງ MKN ຂອງຕົວຢ່າງໃຫ້ຕ່ຳລົງ.</p>\n</section>\n<div data-cau=\"t5-vd-mkn\"></div>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ຕົວຢ່າງດິນໜຽວແຫ້ງໜຶ່ງມີ MKN 9,5%. ນັກສຶກສາຄົນໜຶ່ງສະຫຼຸບວ່າ: “ຕົວຢ່າງມີ kaolinite 9,5 : 13,96 × 100 = 68%”. ຂໍ້ສະຫຼຸບນີ້ອີງໃສ່ຂໍ້ສົມມຸດໃດ, ແລະ ເມື່ອໃດມັນຈຶ່ງຜິດ?</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>ຂໍ້ສົມມຸດ: MKN ທັງໝົດແມ່ນນ້ຳໃນໂຄງສ້າງຂອງ kaolinite. ມັນຜິດເມື່ອຕົວຢ່າງມີສິ່ງອື່ນທີ່ອອກໄປເມື່ອເຜົາຄືກັນ: ອິນຊີວັດຖຸຖືກໄໝ້, carbonate (CaCO<sub>3</sub>, MgCO<sub>3</sub>) ເສຍ CO<sub>2</sub>, ຫຼື ແຮ່ດິນໜຽວອື່ນທີ່ມີປະລິມານນ້ຳໃນໂຄງສ້າງຕ່າງກັນ. ໃນກໍລະນີນັ້ນຕ້ອງຄິດໄລ່ kaolinite ຈາກ Al<sub>2</sub>O<sub>3</sub> (ຫົວຂໍ້ 4.4) ແລ້ວໃຊ້ MKN ເພື່ອກວດຄືນ.</p>\n</details></section>\n"
+    }
+   ]
+  },
+  {
+   "so": "4",
+   "ten": "ຮູບສາມແຈ ທາດດິນໜຽວ – quartz – feldspar",
+   "muc": [
+    {
+     "ma": "4",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>ເນື້ອດິນຂອງເຊຣາມິກພື້ນເມືອງມີສ່ວນປະກອບແຮ່ທາດຫຼັກສາມຢ່າງ. ສ່ວນປະກອບຂອງລະບົບສາມອົງປະກອບທີ່ລວມກັນໄດ້ 100% ສະແດງໄດ້ກະທັດຮັດທີ່ສຸດໃນຮູບສາມແຈສະເໝີ, ຄືກັບຮູບສາມແຈ CaO–SiO<sub>2</sub>–Al<sub>2</sub>O<sub>3</sub> ໃນບົດທີ 1.</p>\n"
+    },
+    {
+     "ma": "4.1",
+     "ten": "ວິທີອ່ານຈຸດໜຶ່ງໃນຮູບສາມແຈ",
+     "loai": "li-thuyet",
+     "html": "<p>ສາມຈອມຂອງຮູບສາມແຈແມ່ນສາມອົງປະກອບບໍລິສຸດ: <strong>ທາດດິນໜຽວ (chất sét)</strong> (ແຮ່ດິນໜຽວ, ໃນນີ້ຖືວ່າເປັນ kaolinite), <strong>quartz (thạch anh)</strong> ແລະ <strong>feldspar (tràng thạch)</strong>. ຕ້ອງຈຳແນກ “ທາດດິນໜຽວ” ອອກຈາກ “ດິນໜຽວ”: ດິນໜຽວແມ່ນວັດຖຸດິບທຳມະຊາດ, ເຊິ່ງທາດດິນໜຽວເປັນພຽງສ່ວນໜຶ່ງໃນນັ້ນ (ຫົວຂໍ້ 4.4).</p>\n<section class=\"hop cach-lam\"><p class=\"nhan\">ວິທີຮຽນ</p>\n<p><strong>ອ່ານສ່ວນປະກອບຂອງຈຸດໜຶ່ງ</strong></p>\n<ol>\n<li>ແຕ່ລະຂ້າງທີ່ຢູ່ກົງກັນຂ້າມກັບຈອມໜຶ່ງ ແມ່ນເສັ້ນ 0% ຂອງອົງປະກອບທີ່ຢູ່ຈອມນັ້ນ; ຕົວຈອມນັ້ນເອງແມ່ນ 100%.</li>\n<li>ຢາກອ່ານ % ຂອງອົງປະກອບໜຶ່ງ, ໃຫ້ຂີດເສັ້ນຜ່ານຈຸດ <strong>ຂະໜານກັບຂ້າງທີ່ຢູ່ກົງກັນຂ້າມກັບຈອມນັ້ນ</strong> ແລ້ວອ່ານຢູ່ຂີດແບ່ງ.</li>\n<li>ອ່ານສອງອົງປະກອບ, ອົງປະກອບທີສາມເທົ່າກັບ 100 ລົບຜົນບວກຂອງສອງອົງປະກອບນັ້ນ; ອ່ານທັງສາມເພື່ອກວດວ່າຜົນບວກເທົ່າກັບ 100.</li>\n</ol>\n</section>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 424\" role=\"img\" aria-label=\"ຮູບສາມແຈສ່ວນປະກອບ ທາດດິນໜຽວ, quartz, feldspar ພ້ອມເຂດຜະລິດຕະພັນສີ່ເຂດທີ່ແຕ້ມແບບຄຸນນະພາບ ແລະ ຈຸດຕົວຢ່າງ 50, 25, 25\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"436\" rx=\"8\" fill=\"#ffffff\"/>\n<path d=\"M180.0 40.2L30.0 300.0L330.0 300.0Z\" style=\"fill:#fbfcfe;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round\"/>\n<path d=\"M60.0 248.0L300.0 248.0\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M90.0 300.0L210.0 92.2\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M150.0 92.2L270.0 300.0\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"54\" y=\"252.04000000000002\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#12805a\">80</text>\n<text x=\"90\" y=\"314\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#2a78d6\">20</text>\n<text x=\"216\" y=\"96.16000000000003\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#8a5a2b\">80</text>\n<path d=\"M90.0 196.1L270.0 196.1\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M150.0 300.0L240.0 144.1\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M120.0 144.1L210.0 300.0\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"84\" y=\"200.08\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#12805a\">60</text>\n<text x=\"150\" y=\"314\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#2a78d6\">40</text>\n<text x=\"246\" y=\"148.12\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#8a5a2b\">60</text>\n<path d=\"M120.0 144.1L240.0 144.1\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M210.0 300.0L270.0 196.1\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M90.0 196.1L150.0 300.0\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"114\" y=\"148.12\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#12805a\">40</text>\n<text x=\"210\" y=\"314\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#2a78d6\">60</text>\n<text x=\"276\" y=\"200.08\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#8a5a2b\">40</text>\n<path d=\"M150.0 92.2L210.0 92.2\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M270.0 300.0L300.0 248.0\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M60.0 248.0L90.0 300.0\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"144\" y=\"96.16000000000003\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#12805a\">20</text>\n<text x=\"270\" y=\"314\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#2a78d6\">80</text>\n<text x=\"306\" y=\"252.04000000000002\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#8a5a2b\">20</text>\n<path d=\"M100.5 183.1L153.0 92.2L174.0 92.2L121.5 183.1Z\" style=\"fill:#b98a5a55;stroke:#b98a5a;stroke-width:1.5;stroke-linejoin:round\"/>\n<path d=\"M129.0 175.3L162.0 118.1L192.0 118.1L159.0 175.3Z\" style=\"fill:#1baf7a55;stroke:#1baf7a;stroke-width:1.5;stroke-linejoin:round\"/>\n<path d=\"M153.0 190.9L174.0 154.5L204.0 154.5L183.0 190.9Z\" style=\"fill:#2a78d655;stroke:#2a78d6;stroke-width:1.5;stroke-linejoin:round\"/>\n<path d=\"M163.5 229.9L184.5 193.5L226.5 193.5L205.5 229.9Z\" style=\"fill:#4a3aa755;stroke:#4a3aa7;stroke-width:1.5;stroke-linejoin:round\"/>\n<text x=\"154.5\" y=\"111.74800000000002\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">1</text>\n<text x=\"168\" y=\"137.728\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">2</text>\n<text x=\"178.5\" y=\"187.09\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">3</text>\n<text x=\"195\" y=\"215.668\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">4</text>\n<path d=\"M180.0 170.1L255.0 170.1\" style=\"fill:none;stroke:#eb6834;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"4 3\"/>\n<path d=\"M180.0 170.1L105.0 300.0\" style=\"fill:none;stroke:#eb6834;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"4 3\"/>\n<path d=\"M180.0 170.1L142.5 105.2\" style=\"fill:none;stroke:#eb6834;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"4 3\"/>\n<circle cx=\"180\" cy=\"170.1\" r=\"5\" style=\"fill:#eb6834;stroke:#fff;stroke-width:1\"/>\n<text x=\"184\" y=\"161.1\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">P</text>\n<text x=\"180\" y=\"30\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ທາດດິນໜຽວ 100%</text>\n<text x=\"4\" y=\"330\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ແຮ່ quartz 100%</text>\n<text x=\"356\" y=\"330\" text-anchor=\"end\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ແຮ່ feldspar 100%</text>\n<text x=\"20\" y=\"150\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#12805a\">% ແຮ່ quartz</text>\n<text x=\"340\" y=\"150\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#8a5a2b\">% ທາດດິນໜຽວ</text>\n<text x=\"180\" y=\"346\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#2a78d6\">% ແຮ່ feldspar</text>\n<rect x=\"4\" y=\"358\" width=\"12\" height=\"12\" fill=\"#b98a5a88\" rx=\"2\"/>\n<text x=\"21\" y=\"368\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">1 ດິນເຜົາ</text>\n<rect x=\"94\" y=\"358\" width=\"12\" height=\"12\" fill=\"#1baf7a88\" rx=\"2\"/>\n<text x=\"111\" y=\"368\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">2 ສະໂຕນແວ</text>\n<rect x=\"170\" y=\"358\" width=\"12\" height=\"12\" fill=\"#2a78d688\" rx=\"2\"/>\n<text x=\"187\" y=\"368\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">3 ພໍຊເລນແຂງ</text>\n<rect x=\"262\" y=\"358\" width=\"12\" height=\"12\" fill=\"#4a3aa788\" rx=\"2\"/>\n<text x=\"279\" y=\"368\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">4 ພໍຊເລນອ່ອນ</text>\n<text x=\"4\" y=\"388\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ຈຸດ P: ທາດດິນໜຽວ 50%, quartz 25%, feldspar 25% [C, tr.467].</text>\n<text x=\"4\" y=\"403\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ແຜນຜັງແບບຄຸນນະພາບ: ເສັ້ນແບ່ງເຂດສະແດງພຽງແນວໂນ້ມ,</text>\n<text x=\"4\" y=\"416\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ບໍ່ແມ່ນຂໍ້ມູນວັດແທກ; ມີແຕ່ຈຸດ P ທີ່ມີແຫຼ່ງອ້າງອີງ.</text>\n</svg>\n<figcaption><strong>ຮູບ 3.</strong> ຮູບສາມແຈ ທາດດິນໜຽວ – quartz – feldspar. ເສັ້ນຂີດຂາດສາມເສັ້ນຜ່ານຈຸດ P ໃຫ້ທາດດິນໜຽວ 50%, quartz 25%, feldspar 25%. ເຂດຜະລິດຕະພັນສີ່ເຂດແມ່ນແຜນຜັງແບບຄຸນນະພາບ, ເສັ້ນແບ່ງເຂດສະແດງພຽງແນວໂນ້ມ.</figcaption></figure>\n\n<p>ໃນຮູບ 3, ຈຸດ P ຢູ່ເສັ້ນນອນທີ່ກົງກັບທາດດິນໜຽວ 50%; ເສັ້ນທີ່ຜ່ານ P ຂະໜານກັບຂ້າງ ທາດດິນໜຽວ – quartz ຕັດຂ້າງລຸ່ມທີ່ feldspar 25%; ເສັ້ນທີ່ຜ່ານ P ຂະໜານກັບຂ້າງ ທາດດິນໜຽວ – feldspar ໃຫ້ quartz 25%. ລວມ 50 + 25 + 25 = 100.</p>\n<p>ສອງກົດທີ່ເປັນປະໂຫຍດເມື່ອໃຊ້ຮູບສາມແຈ:</p>\n<ul>\n<li><strong>ຈຸດຍິ່ງໃກ້ຈອມໃດ ກໍຍິ່ງມີອົງປະກອບນັ້ນຫຼາຍ.</strong> ຈຸດທີ່ຢູ່ເທິງຂ້າງໜຶ່ງມີພຽງສອງອົງປະກອບ.</li>\n<li><strong>ເມື່ອປະສົມສ່ວນປະສົມສອງອັນ, ຈຸດຂອງສານປະສົມຢູ່ເທິງທ່ອນຊື່ທີ່ເຊື່ອມສອງຈຸດນັ້ນ</strong>, ແລະ ຢູ່ໃກ້ຈຸດຂອງສ່ວນປະສົມທີ່ໃຊ້ຫຼາຍກວ່າ. ສ່ວນປະກອບຂອງສານປະສົມແມ່ນຄ່າສະເລ່ຍໂດຍມວນ.</li>\n</ul>\n<div data-cau=\"t5-vd-tamgiac\"></div>\n"
+    },
+    {
+     "ma": "4.2",
+     "ten": "ເຂດຜະລິດຕະພັນ",
+     "loai": "li-thuyet",
+     "html": "<p>ຜະລິດຕະພັນແຕ່ລະປະເພດກົງກັບເຂດໜຶ່ງໃນຮູບສາມແຈ. ຕຳແໜ່ງທີ່ແນ່ນອນຂອງແຕ່ລະເຂດແຕກຕ່າງກັນລະຫວ່າງເອກະສານ ແລະ ໂຮງງານ; ຮູບ 3 ແຕ້ມພຽງ <strong>ແນວໂນ້ມ</strong>, ແລະ ມີແຕ່ຈຸດ P (ສ່ວນປະສົມພໍຊເລນແບບທົ່ວໄປຕາມ [C, tr.467]) ທີ່ມີແຫຼ່ງອ້າງອີງ. ສິ່ງທີ່ຕ້ອງເຂົ້າໃຈແມ່ນວິທີອະທິບາຍແນວໂນ້ມນັ້ນ:</p>\n<ul>\n<li><strong>ໄປທາງຈອມ feldspar</strong>: ມີສານຊ່ວຍຫຼອມຫຼາຍຂຶ້ນ, ເຟສແກ້ວຫຼາຍຂຶ້ນ, ເນື້ອດິນຜະນຶກຕົວທີ່ອຸນຫະພູມຕ່ຳລົງ, ໂປ່ງແສງຂຶ້ນ; ແຕ່ບິດບ້ຽວ (ຍຸບ) ງ່າຍເມື່ອເຜົາ.</li>\n<li><strong>ໄປທາງຈອມທາດດິນໜຽວ</strong>: ສ່ວນປະສົມອ່ອນໜຽວຂຶ້ນ, ຂຶ້ນຮູບງ່າຍ; ຫົດຕົວຫຼາຍຂຶ້ນເມື່ອອົບແຫ້ງ ແລະ ເຜົາ; ມີ Al<sub>2</sub>O<sub>3</sub> ຫຼາຍຂຶ້ນ ຈຶ່ງຫຼອມຍາກຂຶ້ນ, ຕ້ອງເຜົາຮ້ອນກວ່າ.</li>\n<li><strong>ໄປທາງຈອມ quartz</strong>: ສ່ວນປະສົມໜຽວໜ້ອຍລົງ, ຫົດຕົວໜ້ອຍ, ໂຄງຄ້ຳແຂງຂຶ້ນ; ແຕ່ຂຶ້ນຮູບຍາກກວ່າ ແລະ ຜະນຶກຕົວຍາກ.</li>\n</ul>\n<p>ຈາກນັ້ນ ເຮົາເຂົ້າໃຈສີ່ເຂດໄດ້:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ເຂດ</th>\n<th>ລັກສະນະຂອງສ່ວນປະສົມ</th>\n<th>ຜົນທີ່ຕາມມາ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>ພໍຊເລນແຂງ (sứ cứng)</strong></td>\n<td>ທາດດິນໜຽວຫຼາຍ (ດິນຂາວ), feldspar ປານກາງ</td>\n<td>ຕ້ອງເຜົາທີ່ອຸນຫະພູມສູງ; ເນື້ອດິນແຂງ, ທົນທານ, ບິດບ້ຽວໜ້ອຍເມື່ອເຜົາ</td>\n</tr>\n<tr>\n<td><strong>ພໍຊເລນອ່ອນ (sứ mềm)</strong></td>\n<td>ທາດດິນໜຽວໜ້ອຍກວ່າ, feldspar ຫຼາຍກວ່າ</td>\n<td>ຜະນຶກຕົວທີ່ອຸນຫະພູມຕ່ຳກວ່າພໍຊເລນແຂງ, ໂປ່ງແສງກວ່າ; ບິດບ້ຽວງ່າຍເມື່ອເຜົາ</td>\n</tr>\n<tr>\n<td><strong>ສະໂຕນແວ (sành)</strong></td>\n<td>ທາດດິນໜຽວຫຼາຍ (ດິນໜຽວທີ່ອ່ອນໜຽວດີ), feldspar ໜ້ອຍ</td>\n<td>ຜະນຶກຕົວໄດ້ໂດຍອາໄສສິ່ງເຈືອປົນຊ່ວຍຫຼອມທີ່ມີຢູ່ແລ້ວໃນດິນໜຽວນຳ; ເນື້ອດິນທຶບແສງ, ມີສີ</td>\n</tr>\n<tr>\n<td><strong>ດິນເຜົາ (đất nung)</strong></td>\n<td>ສ່ວນໃຫຍ່ແມ່ນດິນໜຽວ ແລະ ຊາຍ, ມີ feldspar ໜ້ອຍຫຼາຍ ຫຼື ບໍ່ມີ</td>\n<td>ເຜົາອຸນຫະພູມຕ່ຳ, ເຟສແກ້ວໜ້ອຍ, ເນື້ອດິນພູນ</td>\n</tr>\n</tbody>\n</table></div>\n<p>“ແຂງ” ແລະ “ອ່ອນ” ໃນນີ້ເວົ້າເຖິງອຸນຫະພູມເຜົາສູງ ຫຼື ຕ່ຳ, ບໍ່ໄດ້ເວົ້າເຖິງຄວາມແຂງຂອງຜະລິດຕະພັນ.</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">ງ່າຍທີ່ຈະສັບສົນ</p>\n<p>ຮູບສາມແຈນີ້ແມ່ນຮູບສາມແຈ <strong>ສ່ວນປະກອບແຮ່ທາດ</strong>, ບໍ່ແມ່ນແຜນວາດເຟສ. ມັນບໍ່ໄດ້ບອກວ່າເຟສໃດມີຢູ່ທີ່ອຸນຫະພູມໃດ. ຫຼັງເຜົາ, ເນື້ອພໍຊເລນບໍ່ມີ kaolinite ແລ້ວ ແລະ ເກືອບບໍ່ມີ feldspar ເຫຼືອ: ພວກມັນໄດ້ກາຍເປັນເຟສແກ້ວ ແລະ ຜລຶກໃໝ່ (ບົດທີ 6). ຢາກຮູ້ອຸນຫະພູມທີ່ເລີ່ມມີເຟສແຫຼວ ຕ້ອງໃຊ້ແຜນວາດເຟສຂອງອອກໄຊ K<sub>2</sub>O–Al<sub>2</sub>O<sub>3</sub>–SiO<sub>2</sub>.</p>\n</section>\n"
+    },
+    {
+     "ma": "4.3",
+     "ten": "ຈາກວັດຖຸດິບຫາສ່ວນປະກອບອອກໄຊຂອງສ່ວນປະສົມ",
+     "loai": "li-thuyet",
+     "html": "<p>ຫ້ອງທົດລອງບໍ່ໄດ້ວິເຄາະອອກມາເປັນ “% ທາດດິນໜຽວ” ແຕ່ວິເຄາະອອກມາເປັນ <strong>% ອອກໄຊ</strong>. ໂຈດທຳອິດ: ຮູ້ສ່ວນປະກອບອອກໄຊຂອງແຕ່ລະວັດຖຸດິບ ແລະ ອັດຕາສ່ວນການປະສົມ, ໃຫ້ຄິດໄລ່ສ່ວນປະກອບອອກໄຊຂອງສ່ວນປະສົມ ແລະ ຂອງເນື້ອດິນຫຼັງເຜົາ. ວິທີເຮັດຄືກັນກັບຕາຕະລາງກວດສ່ວນປະສົມໃນບົດທີ 2.</p>\n<p>ຊຸດວັດຖຸດິບທີ່ໃຊ້ໃນຫົວຂໍ້ 4 ແລະ ໃນຕົວຢ່າງຕ່າງໆ (% ໂດຍມວນຂອງຕົວຢ່າງແຫ້ງ, ຕົວເລກສົມມຸດ):</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ວັດຖຸດິບ</th>\n<th>SiO<sub>2</sub></th>\n<th>Al<sub>2</sub>O<sub>3</sub></th>\n<th>Fe<sub>2</sub>O<sub>3</sub></th>\n<th>K<sub>2</sub>O</th>\n<th>MKN</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cao lanh A</td>\n<td>47,5</td>\n<td>37,0</td>\n<td>0,6</td>\n<td>0,8</td>\n<td>13,2</td>\n</tr>\n<tr>\n<td>ດິນໜຽວ B</td>\n<td>59,5</td>\n<td>28,5</td>\n<td>0,8</td>\n<td>1,5</td>\n<td>9,5</td>\n</tr>\n<tr>\n<td>ແຮ່ feldspar C</td>\n<td>72,9</td>\n<td>14,3</td>\n<td>0,2</td>\n<td>11,0</td>\n<td>0,8</td>\n</tr>\n<tr>\n<td>ຊາຍ quartz D</td>\n<td>99,0</td>\n<td>0,4</td>\n<td>0,1</td>\n<td>0</td>\n<td>0,2</td>\n</tr>\n</tbody>\n</table></div>\n<p>ຜົນບວກຂອງແຕ່ລະແຖວຍັງບໍ່ຄົບ 100% ເພາະຍັງມີ TiO<sub>2</sub>, CaO, MgO, Na<sub>2</sub>O.</p>\n<section class=\"hop cach-lam\"><p class=\"nhan\">ວິທີຮຽນ</p>\n<p><strong>ສາມຂັ້ນຕອນ</strong></p>\n<ol>\n<li>ສຳລັບແຕ່ລະວັດຖຸດິບ ແລະ ແຕ່ລະອອກໄຊ: ວັດຖຸດິບທຸກ 100 kg ມີອອກໄຊ a kg, ດັ່ງນັ້ນ ວັດຖຸດິບ x kg (ໃນສ່ວນປະສົມ 100 kg) ມີອອກໄຊ x × a : 100 kg.</li>\n<li>ບວກຕາມຖັນເພື່ອໃຫ້ໄດ້ % ອອກໄຊ ແລະ MKN ຂອງສ່ວນປະສົມແຫ້ງ.</li>\n<li>ປ່ຽນເປັນເນື້ອດິນຫຼັງເຜົາ: ຄູນແຕ່ລະອອກໄຊດ້ວຍ 100 : (100 – MKN).</li>\n</ol>\n</section>\n<p><strong>ນຳໃຊ້.</strong> ສ່ວນປະສົມມີດິນຂາວ A 35%, ດິນໜຽວ B 20%, feldspar C 25%, ຊາຍ D 20%.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Oxide</th>\n<th>ດິນຂາວ A (35 kg)</th>\n<th>ດິນໜຽວ B (20 kg)</th>\n<th>ແຮ່ feldspar C (25 kg)</th>\n<th>ຊາຍ D (20 kg)</th>\n<th>ສ່ວນປະສົມ (%)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>SiO<sub>2</sub></td>\n<td>16,625</td>\n<td>11,900</td>\n<td>18,225</td>\n<td>19,800</td>\n<td>66,55</td>\n</tr>\n<tr>\n<td>Al<sub>2</sub>O<sub>3</sub></td>\n<td>12,950</td>\n<td>5,700</td>\n<td>3,575</td>\n<td>0,080</td>\n<td>22,31</td>\n</tr>\n<tr>\n<td>Fe<sub>2</sub>O<sub>3</sub></td>\n<td>0,210</td>\n<td>0,160</td>\n<td>0,050</td>\n<td>0,020</td>\n<td>0,44</td>\n</tr>\n<tr>\n<td>K<sub>2</sub>O</td>\n<td>0,280</td>\n<td>0,300</td>\n<td>2,750</td>\n<td>0</td>\n<td>3,33</td>\n</tr>\n<tr>\n<td>MKN</td>\n<td>4,620</td>\n<td>1,900</td>\n<td>0,200</td>\n<td>0,040</td>\n<td>6,76</td>\n</tr>\n</tbody>\n</table></div>\n<p>ຕົວຢ່າງຫ້ອງທຳອິດ: 35 × 47,5 : 100 = 16,625 kg SiO<sub>2</sub>.</p>\n<p>ຫຼັງເຜົາ, ສ່ວນປະສົມແຫ້ງທຸກ 100 kg ເຫຼືອເນື້ອດິນ 100 – 6,76 = 93,24 kg. ດັ່ງນັ້ນ ເນື້ອດິນມີ SiO<sub>2</sub> = 66,55 : 93,24 × 100 = 71,37%; Al<sub>2</sub>O<sub>3</sub> = 23,92%; Fe<sub>2</sub>O<sub>3</sub> = 0,47%; K<sub>2</sub>O = 3,57%. ຢາກໄດ້ເນື້ອດິນທີ່ເຜົາແລ້ວ 100 kg ຕ້ອງໃຊ້ສ່ວນປະສົມແຫ້ງ 100 : 93,24 × 100 = 107,3 kg.</p>\n<p>ສອງຕົວເລກທີ່ຄວນສັງເກດ: K<sub>2</sub>O (3,57%) ບອກປະລິມານສານຊ່ວຍຫຼອມ, ເກືອບທັງໝົດມາຈາກ feldspar C; Fe<sub>2</sub>O<sub>3</sub> (0,47%) ກຳນົດຄວາມຂາວ, ດັ່ງນັ້ນ ດິນຂາວ ແລະ feldspar ທີ່ໃຊ້ເຮັດພໍຊເລນຕ້ອງມີເຫຼັກໜ້ອຍຫຼາຍ.</p>\n"
+    },
+    {
+     "ma": "4.4",
+     "ten": "ອົງປະກອບແຮ່ທາດຕາມການຄິດໄລ່",
+     "loai": "li-thuyet",
+     "html": "<p>ຕາຕະລາງອອກໄຊຍັງບໍ່ໄດ້ບອກວ່າວັດຖຸດິບຢູ່ບ່ອນໃດໃນຮູບສາມແຈ. SiO<sub>2</sub> 59,5% ຂອງດິນໜຽວ B ຢູ່ໃນ kaolinite ສ່ວນໜຶ່ງ, ໃນ feldspar ສ່ວນໜຶ່ງ, ສ່ວນທີ່ເຫຼືອແມ່ນ quartz ອິດສະຫຼະ; ສາມຮູບແບບນີ້ມີບົດບາດແຕກຕ່າງກັນຢ່າງສິ້ນເຊີງ.</p>\n<p><strong>ອົງປະກອບແຮ່ທາດຕາມການຄິດໄລ່ (thành phần khoáng hợp lí)</strong> (rational analysis) ແມ່ນສ່ວນປະກອບແຮ່ທາດທີ່ <strong>ຄິດໄລ່</strong> ຈາກສ່ວນປະກອບອອກໄຊ, ໂດຍອີງໃສ່ສາມຂໍ້ສົມມຸດ:</p>\n<ol>\n<li>K<sub>2</sub>O (ແລະ Na<sub>2</sub>O) ທັງໝົດຢູ່ໃນ feldspar.</li>\n<li>Al<sub>2</sub>O<sub>3</sub> ທີ່ເຫຼືອຫຼັງຈາກລົບສ່ວນຂອງ feldspar ແລ້ວ ຢູ່ໃນ kaolinite ທັງໝົດ.</li>\n<li>SiO<sub>2</sub> ທີ່ເຫຼືອຫຼັງຈາກລົບສ່ວນຂອງ feldspar ແລະ kaolinite ແລ້ວ ແມ່ນ quartz ອິດສະຫຼະ.</li>\n</ol>\n<p>ນີ້ແມ່ນວິທີຄິດໄລ່ຄືກັນກັບວິທີ Bogue ໃນບົດທີ 1: ແບ່ງອອກໄຊໃຫ້ແຮ່ທາດແຕ່ລະຊະນິດຕາມລຳດັບທີ່ຕົກລົງກັນໄວ້, ແລະ ຜົນທີ່ໄດ້ແມ່ນອົງປະກອບ <strong>ທີ່ອາດເປັນໄປໄດ້ (tiềm năng)</strong>, ບໍ່ແມ່ນອົງປະກອບທີ່ວັດແທກໂດຍກົງ.</p>\n<section class=\"hop cach-lam\"><p class=\"nhan\">ວິທີຮຽນ</p>\n<p><strong>ສາມຂັ້ນຕອນຄິດໄລ່ອົງປະກອບແຮ່ທາດ</strong></p>\n<ol>\n<li><strong>Feldspar ຈາກ K<sub>2</sub>O.</strong> K<sub>2</sub>O ທຸກ 94,20 g ກົງກັບ feldspar potassium 556,64 g, ພ້ອມກັບ Al<sub>2</sub>O<sub>3</sub> 101,96 g ແລະ SiO<sub>2</sub> 360,48 g.</li>\n<li><strong>Kaolinite ຈາກ Al<sub>2</sub>O<sub>3</sub> ທີ່ເຫຼືອ.</strong> Al<sub>2</sub>O<sub>3</sub> ທຸກ 101,96 g ກົງກັບ kaolinite 258,16 g, ພ້ອມກັບ SiO<sub>2</sub> 120,16 g ແລະ H<sub>2</sub>O 36,04 g.</li>\n<li><strong>Quartz</strong> = SiO<sub>2</sub> ທັງໝົດ – SiO<sub>2</sub> ໃນ feldspar – SiO<sub>2</sub> ໃນ kaolinite. ການກວດສອບ: H<sub>2</sub>O ຂອງ kaolinite ຕ້ອງໃກ້ຄຽງກັບ MKN ທີ່ວັດໄດ້.</li>\n</ol>\n</section>\n<p><strong>ນຳໃຊ້ກັບດິນໜຽວ B</strong> (SiO<sub>2</sub> 59,5; Al<sub>2</sub>O<sub>3</sub> 28,5; K<sub>2</sub>O 1,5; MKN 9,5), ຄິດໄລ່ສຳລັບຕົວຢ່າງ 100 g:</p>\n<ol>\n<li>Feldspar: K<sub>2</sub>O ທຸກ 94,20 g ກົງກັບ feldspar 556,64 g, ດັ່ງນັ້ນ K<sub>2</sub>O 1,5 g ກົງກັບ 1,5 × 556,64 : 94,20 = 8,86 g. ປະລິມານນີ້ໃຊ້ Al<sub>2</sub>O<sub>3</sub> 1,5 × 101,96 : 94,20 = 1,62 g ແລະ SiO<sub>2</sub> 1,5 × 360,48 : 94,20 = 5,74 g.</li>\n<li>Al<sub>2</sub>O<sub>3</sub> ທີ່ເຫຼືອ: 28,5 – 1,62 = 26,88 g. Al<sub>2</sub>O<sub>3</sub> ທຸກ 101,96 g ກົງກັບ kaolinite 258,16 g, ດັ່ງນັ້ນ 26,88 g ກົງກັບ kaolinite 26,88 × 258,16 : 101,96 = 68,06 g. ປະລິມານນີ້ໃຊ້ SiO<sub>2</sub> 26,88 × 120,16 : 101,96 = 31,68 g ແລະ ມີ H<sub>2</sub>O 26,88 × 36,04 : 101,96 = 9,50 g.</li>\n<li>ແຮ່ quartz: 59,5 – 5,74 – 31,68 = 22,08 g.</li>\n</ol>\n<p>ດິນໜຽວ B ມີປະມານ <strong>ທາດດິນໜຽວ 68,1%, quartz 22,1%, feldspar 8,9%</strong>; ລວມ 99,0%, ສ່ວນທີ່ເຫຼືອແມ່ນ iron oxide ແລະ ສິ່ງເຈືອປົນອື່ນ. ນ້ຳໃນໂຄງສ້າງທີ່ຄິດໄລ່ໄດ້ (9,50%) ກົງກັບ MKN ທີ່ວັດໄດ້ (9,5%), ດັ່ງນັ້ນ ຂໍ້ສົມມຸດ “ທາດດິນໜຽວແມ່ນ kaolinite” ເໝາະກັບຕົວຢ່າງນີ້.</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">ງ່າຍທີ່ຈະສັບສົນ</p>\n<p>ອົງປະກອບແຮ່ທາດນີ້ແມ່ນຜົນ <strong>ຄິດໄລ່ຕາມຂໍ້ຕົກລົງ</strong>. ຖ້າດິນໜຽວມີ mica, illite ຫຼື montmorillonite (ລ້ວນແຕ່ມີ K<sub>2</sub>O, MgO ແລະ ປະລິມານນ້ຳໃນໂຄງສ້າງຕ່າງຈາກ kaolinite) ຕົວເລກທີ່ຄິດໄລ່ໄດ້ຈະຄາດເຄື່ອນຈາກສ່ວນປະກອບແຮ່ທາດແທ້ຈິງທີ່ວັດດ້ວຍການລ້ຽວເບນຂອງລັງສີ X (nhiễu xạ tia X). ສັນຍານເຕືອນທີ່ງ່າຍທີ່ສຸດ: ນ້ຳໃນໂຄງສ້າງທີ່ຄິດໄລ່ໄດ້ຕ່າງຈາກ MKN ທີ່ວັດໄດ້ຫຼາຍ.</p>\n</section>\n"
+    },
+    {
+     "ma": "4.5",
+     "ten": "ຄິດໄລ່ສ່ວນປະສົມຈາກອົງປະກອບແຮ່ທາດ",
+     "loai": "li-thuyet",
+     "html": "<p>ໂຈດກົງກັນຂ້າມ: ຢາກໃຫ້ເນື້ອດິນຢູ່ຈຸດທີ່ກຳນົດໄວ້ໃນຮູບສາມແຈ, ຕ້ອງຊັ່ງແຕ່ລະວັດຖຸດິບເທົ່າໃດ?</p>\n<p>ໃນລະດັບງ່າຍ, ແຕ່ລະວັດຖຸດິບອະທິບາຍດ້ວຍອົງປະກອບແຮ່ທາດຂອງມັນ, ແລະ ແຕ່ລະອົງປະກອບທີ່ “ຍາກ” ມີວັດຖຸດິບພຽງຊະນິດດຽວເປັນຜູ້ສະໜອງ. ໃນກໍລະນີນັ້ນ ຄິດໄລ່ເທື່ອລະຂັ້ນດ້ວຍການທຽບອັດຕາສ່ວນ (tam suất), ບໍ່ຕ້ອງແກ້ລະບົບສົມຜົນ.</p>\n<p><strong>ນຳໃຊ້.</strong> ເປົ້າໝາຍແມ່ນຈຸດ P: ທາດດິນໜຽວ 50%, quartz 25%, feldspar 25%. ວັດຖຸດິບ (ອົງປະກອບແຮ່ທາດສົມມຸດ, ປັບໃຫ້ລວມເປັນ 100% ແລ້ວ):</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ວັດຖຸດິບ</th>\n<th>ທາດດິນໜຽວ</th>\n<th>ແຮ່ quartz</th>\n<th>ແຮ່ feldspar</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ດິນຂາວກັ່ນຕອງ</td>\n<td>90</td>\n<td>10</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Feldspar ບົດ</td>\n<td>0</td>\n<td>20</td>\n<td>80</td>\n</tr>\n<tr>\n<td>ຊາຍ quartz</td>\n<td>0</td>\n<td>100</td>\n<td>0</td>\n</tr>\n</tbody>\n</table></div>\n<p>ຄິດໄລ່ສຳລັບສ່ວນປະສົມແຫ້ງ 100 kg:</p>\n<ol>\n<li><strong>Feldspar</strong> ມາຈາກ feldspar ບົດເທົ່ານັ້ນ. Feldspar ທຸກ 80 kg ກົງກັບວັດຖຸດິບ 100 kg, ດັ່ງນັ້ນ 25 kg ຕ້ອງໃຊ້ feldspar ບົດ 25 : 80 × 100 = 31,25 kg. ປະລິມານນີ້ນຳ quartz ມາພ້ອມ 31,25 × 20 : 100 = 6,25 kg.</li>\n<li><strong>ທາດດິນໜຽວ</strong> ມາຈາກດິນຂາວກັ່ນຕອງເທົ່ານັ້ນ. ທາດດິນໜຽວທຸກ 90 kg ກົງກັບດິນຂາວ 100 kg, ດັ່ງນັ້ນ 50 kg ຕ້ອງໃຊ້ດິນຂາວກັ່ນຕອງ 50 : 90 × 100 = 55,56 kg. ປະລິມານນີ້ນຳ quartz ມາພ້ອມ 55,56 × 10 : 100 = 5,56 kg.</li>\n<li><strong>Quartz</strong> ມີແລ້ວ 6,25 + 5,56 = 11,81 kg, ຍັງຂາດ 25 – 11,81 = 13,19 kg, ເອົາຈາກຊາຍ quartz.</li>\n<li>ກວດຜົນບວກ: 31,25 + 55,56 + 13,19 = 100,00 kg.</li>\n</ol>\n<p>ສູດປະສົມ (đơn phối liệu): <strong>ດິນຂາວກັ່ນຕອງ 55,6%, feldspar ບົດ 31,2%, ຊາຍ quartz 13,2%</strong>.</p>\n<p>ສິ່ງທີ່ຄວນສັງເກດ: ຮູບສາມແຈບອກວ່າ “quartz 25%”, ແຕ່ຕ້ອງຊັ່ງຊາຍພຽງ 13,2%, ເພາະ quartz ເກືອບເຄິ່ງໜຶ່ງໄດ້ຕິດມາກັບດິນຂາວ ແລະ feldspar ແລ້ວ. ຖ້າຊັ່ງຕາມ 50 : 25 : 25 ຕາມຊື່ວັດຖຸດິບໂດຍກົງ ເນື້ອດິນຈະຂາດທາດດິນໜຽວ, ຂາດ feldspar ແລະ ເກີນ quartz.</p>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">ຈົດຈຳ</p>\n<p><strong>ຕອບຄຳຖາມເປີດບົດ.</strong> “ກະດູກ” ຂອງເຊຣາມິກແມ່ນສ່ວນປະສົມຂອງສາມກຸ່ມ: ວັດຖຸດິບ <strong>ອ່ອນໜຽວ</strong> (ດິນໜຽວ, ດິນຂາວ) ເພື່ອໃຫ້ຂຶ້ນຮູບໄດ້; ວັດຖຸດິບ <strong>ບໍ່ໜຽວ</strong> (quartz, ຊາມົດ) ເປັນໂຄງຄ້ຳ, ຫຼຸດການຫົດຕົວ ແລະ ການແຕກ; <strong>ສານຊ່ວຍຫຼອມ</strong> (feldspar, ຫຼື ຫີນປູນ, dolomite) ສ້າງເຟສແກ້ວຍຶດເມັດເຂົ້າກັນເມື່ອເຜົາ. ຖ້າມີແຕ່ດິນໜຽວ ກໍຂຶ້ນຮູບໄດ້ ແຕ່ຫົດຕົວຫຼາຍ, ແຕກງ່າຍ ແລະ ບໍ່ມີເຟສແກ້ວພໍທີ່ຈະຜະນຶກຕົວເປັນພໍຊເລນ. ອັດຕາສ່ວນຂອງສາມກຸ່ມກຳນົດຕຳແໜ່ງຂອງເນື້ອດິນໃນຮູບສາມແຈ ທາດດິນໜຽວ – quartz – feldspar, ໝາຍຄວາມວ່າກຳນົດວ່າຜະລິດຕະພັນຈະເປັນດິນເຜົາ, ສະໂຕນແວ ຫຼື ພໍຊເລນ. ສຳລັບພໍຊເລນ, ອັດຕາສ່ວນແບບທົ່ວໄປແມ່ນປະມານ 50 : 25 : 25 [C, tr.467].</p>\n</section>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ໃນບົດປະຕິບັດ 1, ຫ້ອງຮຽນໃຊ້ດິນໜຽວແດງປະສົມກັບຜົງແກ້ວຣີໄຊເຄິນ 20–30% ແລ້ວເຜົາທີ່ 800 °C. ຜົງແກ້ວຢູ່ໃນກຸ່ມວັດຖຸດິບໃດ, ແລະ ມັນແທນວັດຖຸດິບໃດຂອງເນື້ອພໍຊເລນ?</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>ຜົງແກ້ວແມ່ນສານຊ່ວຍຫຼອມ (ພ້ອມກັນນັ້ນກໍເປັນວັດຖຸດິບບໍ່ໜຽວ ເພາະມັນບໍ່ມີຄວາມອ່ອນໜຽວ). ມັນແທນບົດບາດຂອງ feldspar: ທີ່ 800 °C feldspar ຍັງບໍ່ຫຼອມ, ສ່ວນແກ້ວ soda – ປູນຂາວໄດ້ອ່ອນຕົວແລ້ວ ແລະ ສ້າງເຟສແຫຼວຍຶດເມັດດິນໜຽວໄດ້.</p>\n</details></section>\n"
+    }
+   ]
+  },
+  {
+   "so": "5",
+   "ten": "ການກະກຽມສ່ວນປະສົມວັດຖຸດິບ",
+   "muc": [
+    {
+     "ma": "5.1",
+     "ten": "ບົດ, ຮ່ອນ, ກຳຈັດເຫຼັກ",
+     "loai": "li-thuyet",
+     "html": "<p>ວັດຖຸດິບທີ່ຂຸດຄົ້ນມາແລ້ວ ມັກຕ້ອງຜ່ານຂັ້ນຕອນຕໍ່ໄປນີ້ກ່ອນຂຶ້ນຮູບ [C, tr.467]:</p>\n<ol>\n<li><strong>ການບົດ (nghiền).</strong> ວັດຖຸດິບແຂງ (quartz, feldspar) ຖືກທຸບແລ້ວບົດລະອຽດ, ສ່ວນຫຼາຍແມ່ນ <strong>ບົດປຽກ (nghiền ướt)</strong> ໃນເຄື່ອງບົດລູກບານພ້ອມກັບນ້ຳ. ເມັດຍິ່ງລະອຽດ ເນື້ອທີ່ສຳຜັດລະຫວ່າງເມັດກໍຍິ່ງໃຫຍ່, ປະຕິກິລິຍາເມື່ອເຜົາກໍຍິ່ງໄວ ແລະ ຍິ່ງສະເໝີກັນ: Quartz ລະລາຍເຂົ້າເຟສແຫຼວງ່າຍຂຶ້ນ, feldspar ຫຼອມສະເໝີກັນຂຶ້ນ. ດິນໜຽວ ແລະ ດິນຂາວລະອຽດຢູ່ແລ້ວ, ພຽງແຕ່ຄົນໃຫ້ກະຈາຍໃນນ້ຳ.</li>\n<li><strong>ການຮ່ອນ (sàng).</strong> ນ້ຳດິນຫຼັງການບົດຖືກເທຜ່ານຕະແກງຮ່ອນເພື່ອແຍກເມັດຫຍາບ, ຮາກໄມ້, ເສດຕ່າງໆອອກ. ເມັດຫຍາບທີ່ຕົກຄ້າງຈະສ້າງຂໍ້ບົກພ່ອງໃນຜະລິດຕະພັນ ແລະ ເປັນບ່ອນເລີ່ມຕົ້ນຂອງຮອຍແຕກ.</li>\n<li><strong>ການກຳຈັດເຫຼັກ (khử sắt).</strong> ນ້ຳດິນໄຫຼຜ່ານແມ່ເຫຼັກເພື່ອຈັບເມັດທີ່ມີເຫຼັກ ແລະ ມີຄຸນສົມບັດແມ່ເຫຼັກໄວ້ (ຂີ້ເຫຼັກຈາກການສຶກຫຼໍຂອງເຄື່ອງຈັກ, ແຮ່ທາດທີ່ມີເຫຼັກ). ເຫຼັກທີ່ຕົກຄ້າງຈະກາຍເປັນຈຸດສີນ້ຳຕານ, ສີດຳ ເທິງພື້ນພໍຊເລນຂາວຫຼັງເຜົາ. ແມ່ເຫຼັກກຳຈັດເຫຼັກທີ່ຢູ່ໃນໂຄງຂ່າຍຜລຶກຂອງແຮ່ດິນໜຽວບໍ່ໄດ້; ຢາກໄດ້ເນື້ອດິນຂາວຕ້ອງເລືອກວັດຖຸດິບທີ່ມີເຫຼັກໜ້ອຍຕັ້ງແຕ່ຕົ້ນ.</li>\n<li><strong>ການປະສົມໃຫ້ທົ່ວເຖິງກັນ (trộn đồng nhất)</strong> ຂອງວັດຖຸດິບຕາມສູດປະສົມ, ແລ້ວປັບປະລິມານນ້ຳໃຫ້ເໝາະກັບວິທີຂຶ້ນຮູບ.</li>\n</ol>\n"
+    },
+    {
+     "ma": "5.2",
+     "ten": "ສ່ວນປະສົມສາມແບບຕາມຄວາມຊຸ່ມ",
+     "loai": "li-thuyet",
+     "html": "<p>ສູດປະສົມດຽວກັນສາມາດກະກຽມໄດ້ໃນສາມສະພາບ, ຕ່າງກັນທີ່ <strong>ປະລິມານນ້ຳ</strong>. ແຕ່ລະສະພາບກົງກັບກຸ່ມວິທີຂຶ້ນຮູບໜຶ່ງ (ລາຍລະອຽດໃນບົດທີ 6):</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ແບບສ່ວນປະສົມ</th>\n<th>ປະລິມານນ້ຳ</th>\n<th>ສະພາບ</th>\n<th>ວິທີເຮັດຈາກນ້ຳດິນ</th>\n<th>ການຂຶ້ນຮູບ</th>\n<th>ຜະລິດຕະພັນທົ່ວໄປ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>ຜົງອັດ (bột ép)</strong> (ເຄິ່ງແຫ້ງ)</td>\n<td>ໜ້ອຍທີ່ສຸດ</td>\n<td>ຜົງເມັດຮ່ວນ, ຊຸ່ມເລັກນ້ອຍ</td>\n<td>ອົບແຫ້ງນ້ຳດິນແບບສີດພົ່ນໃຫ້ເປັນເມັດ</td>\n<td>ອັດໃນແມ່ພິມໂລຫະ</td>\n<td>ກະເບື້ອງປູພື້ນ ແລະ ຝາ</td>\n</tr>\n<tr>\n<td><strong>ສ່ວນປະສົມອ່ອນໜຽວ (phối liệu dẻo)</strong></td>\n<td>ປານກາງ</td>\n<td>ກ້ອນອ່ອນໜຽວ, ປັ້ນໄດ້</td>\n<td>ອັດກອງນ້ຳດິນໃຫ້ເປັນແຜ່ນ, ແລ້ວນວດ</td>\n<td>ປັ້ນດ້ວຍແປ້ນໝຸນ, ໝຸນຂຶ້ນຮູບ, ອັດລີດ [C, tr.468]</td>\n<td>ຖ້ວຍ, ຈານ, ດິນຈີ່, ທໍ່</td>\n</tr>\n<tr>\n<td><strong>ນ້ຳດິນຫຼໍ່ (hồ đổ rót)</strong> (ສານແຂວນລອຍ)</td>\n<td>ຫຼາຍທີ່ສຸດ</td>\n<td>ຂອງແຫຼວທີ່ໄຫຼໄດ້</td>\n<td>ປັບປະລິມານນ້ຳ ແລະ ເອເລັກໂຕຣໄລ</td>\n<td>ຫຼໍ່ໃນແມ່ພິມຢິບຊຳ [C, tr.468]</td>\n<td>ສຸຂະພັນ, ໂຖ, ຮູບປັ້ນ</td>\n</tr>\n</tbody>\n</table></div>\n<p>ນ້ຳທີ່ໃສ່ເພື່ອຂຶ້ນຮູບ ສຸດທ້າຍກໍຕ້ອງເອົາອອກເມື່ອອົບແຫ້ງ. ນ້ຳຍິ່ງຫຼາຍ ກໍຍິ່ງເສຍພະລັງງານອົບແຫ້ງ ແລະ ຜະລິດຕະພັນກໍຍິ່ງຫົດຕົວຫຼາຍ. ດັ່ງນັ້ນ ສຳລັບແຕ່ລະແບບສ່ວນປະສົມ, ເຂົາຈະຫາວິທີໃຊ້ <strong>ນ້ຳໜ້ອຍທີ່ສຸດ</strong> ທີ່ຍັງຂຶ້ນຮູບໄດ້ສະເໝີ. ສຳລັບນ້ຳດິນຫຼໍ່, ວິທີເຮັດແນວນັ້ນແມ່ນເນື້ອໃນຂອງຫົວຂໍ້ 6.</p>\n"
+    },
+    {
+     "ma": "5.3",
+     "ten": "ຄວາມຊຸ່ມ",
+     "loai": "li-thuyet",
+     "html": "<p>ຄວາມຊຸ່ມຂອງສ່ວນປະສົມໃນບົດນີ້ຄິດໄລ່ຕາມມວນຂອງສ່ວນປະສົມປຽກ:</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>W</mi><mo>=</mo><mfrac><msub><mi>m</mi><mtext>n</mtext></msub><mrow><msub><mi>m</mi><mtext>n</mtext></msub><mo>+</mo><msub><mi>m</mi><mtext>khô</mtext></msub></mrow></mfrac><mo>×</mo><mn>100</mn><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">W = \\frac{m_{\\text{n}}}{m_{\\text{n}} + m_{\\text{khô}}} \\times 100\\%</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.1389em;\">W</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:1.9436em;vertical-align:-0.836em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.1076em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\">m</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">n</span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">m</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3361em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">kh</span><span class=\"mord cjk_fallback mtight\">ô</span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\">m</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord text mtight\"><span class=\"mord mtight\">n</span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.836em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.8056em;vertical-align:-0.0556em;\"></span><span class=\"mord\">100%</span></span></span></span></span></div>\n<p>(m ທີ່ມີດັດຊະນີ n ແມ່ນມວນນ້ຳ; m ທີ່ມີດັດຊະນີ “khô” ແມ່ນມວນຂອງແຂງແຫ້ງ.)</p>\n<p>ເມື່ອຄິດໄລ່, ສິ່ງທີ່ຕ້ອງຈື່ແມ່ນ <strong>ມວນຂອງແຂງແຫ້ງບໍ່ປ່ຽນ</strong> ເມື່ອຕື່ມ ຫຼື ຫຼຸດນ້ຳ. ຕົວຢ່າງ ສ່ວນປະສົມມີຄວາມຊຸ່ມ 20% (ສົມມຸດ): ສ່ວນປະສົມປຽກທຸກ 100 kg ມີຂອງແຂງແຫ້ງ 80 kg ແລະ ນ້ຳ 20 kg, ດັ່ງນັ້ນ ຂອງແຂງແຫ້ງ 1000 kg ກົງກັບສ່ວນປະສົມປຽກ 1000 : 80 × 100 = 1250 kg, ໃນນັ້ນມີນ້ຳ 250 kg.</p>\n<div data-cau=\"t5-vd-kieu\"></div>\n"
+    }
+   ]
+  },
+  {
+   "so": "6",
+   "ten": "ນ້ຳດິນຫຼໍ່",
+   "muc": [
+    {
+     "ma": "6.1",
+     "ten": "ຄວາມຕ້ອງການທີ່ກົງກັນຂ້າມ: ຂຸ້ນແຕ່ຍັງເຫຼວ",
+     "loai": "li-thuyet",
+     "html": "<p><strong>ນ້ຳດິນຫຼໍ່ (hồ đổ rót)</strong> ແມ່ນສານແຂວນລອຍ (huyền phù) ຂອງດິນໜຽວ ແລະ ວັດຖຸດິບທີ່ບໍ່ອ່ອນໜຽວໃນນ້ຳ [C, tr.468]. ນ້ຳດິນທີ່ດີຕ້ອງບັນລຸສອງຄວາມຕ້ອງການທີ່ເບິ່ງຄືກົງກັນຂ້າມກັນ [C, tr.468]:</p>\n<ul>\n<li><strong>ຄວາມໜາແໜ້ນສູງ</strong>, ໝາຍຄວາມວ່າມີຂອງແຂງຫຼາຍ, ນ້ຳໜ້ອຍ. ນ້ຳໜ້ອຍ ແມ່ພິມຈຶ່ງບໍ່ອີ່ມນ້ຳໄວ, ຊັ້ນດິນທີ່ຈັບຢູ່ແມ່ພິມແໜ້ນ, ຫົດຕົວໜ້ອຍເມື່ອອົບແຫ້ງ.</li>\n<li><strong>ໄຫຼໄດ້ຄ່ອງຫຼາຍ</strong>, ເທໄດ້ງ່າຍ ແລະ ໄຫຼເຂົ້າທຸກລາຍລະອຽດຂອງແມ່ພິມ.</li>\n</ul>\n<p>ຖ້າພຽງແຕ່ຄົນດິນໜຽວກັບນ້ຳ, ນ້ຳດິນຈະເຫຼວກໍຕໍ່ເມື່ອມີນ້ຳຫຼາຍ. ເຫດຜົນຢູ່ທີ່ປະຈຸໄຟຟ້າຂອງເມັດດິນໜຽວ, ແລະ ວິທີແກ້ແມ່ນ <strong>ເອເລັກໂຕຣໄລ (chất điện giải)</strong> ໃນປະລິມານໜ້ອຍຫຼາຍ.</p>\n"
+    },
+    {
+     "ma": "6.2",
+     "ten": "ປະຈຸໄຟຟ້າຂອງເມັດດິນໜຽວ ແລະ ຊັ້ນໄຟຟ້າຄູ່",
+     "loai": "li-thuyet",
+     "html": "<p>ເມັດດິນໜຽວໃນນ້ຳມີປະຈຸໄຟຟ້າ, ຍ້ອນສາມສາເຫດ:</p>\n<ul>\n<li><strong>ການແທນທີ່ແບບຮູບດຽວກັນ (thay thế đồng hình)</strong> ໃນໂຄງຂ່າຍ (Al³⁺ ແທນ Si⁴⁺, Mg²⁺ ແທນ Al³⁺) ປະໃຫ້ມີປະຈຸລົບຢູ່ <strong>ໜ້າພຽງ</strong> ຂອງແຜ່ນ. ປະຈຸນີ້ມີຫຼາຍໃນ montmorillonite, ມີໜ້ອຍໃນ kaolinite.</li>\n<li><strong>ພັນທະທີ່ຂາດຢູ່ຂອບແຜ່ນ.</strong> ຢູ່ຂອບ, ກຸ່ມ Al–OH ແລະ Si–OH ຮັບ ຫຼື ໃຫ້ H⁺ ຂຶ້ນກັບ pH: ໃນສະພາບແວດລ້ອມອາຊິດ, ຂອບມີປະຈຸ <strong>ບວກ</strong>; ໃນສະພາບແວດລ້ອມເບສ, ຂອບມີປະຈຸ <strong>ລົບ</strong>.</li>\n<li><strong>ການດູດຊັບໄອອອນ</strong> ຈາກສານລະລາຍ.</li>\n</ul>\n<p>ໂດຍລວມແລ້ວ, ເມັດດິນໜຽວມີປະຈຸລົບ. ເພື່ອໃຫ້ເປັນກາງ, ມັນດຶງ cation ໃນນ້ຳ (Ca²⁺, Mg²⁺, Na⁺, K⁺, H⁺) ມາອ້ອມຕົວ. Cation ເຫຼົ່ານີ້ຈັດເປັນສອງສ່ວນ, ເອີ້ນລວມວ່າ <strong>ຊັ້ນໄຟຟ້າຄູ່ (lớp điện kép)</strong>:</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 372\" role=\"img\" aria-label=\"ໜ້າຜິວເມັດດິນໜຽວທີ່ມີປະຈຸລົບດຶງ cation ສ້າງເປັນຊັ້ນດູດຊັບ ແລະ ຊັ້ນແຜ່ກະຈາຍ; ທ່າແຮງຊີຕາແມ່ນທ່າແຮງໄຟຟ້າທີ່ໜ້າເລື່ອນ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"384\" rx=\"8\" fill=\"#ffffff\"/>\n<text x=\"4\" y=\"14\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ຊັ້ນໄຟຟ້າຄູ່ອ້ອມເມັດດິນໜຽວ (ແຜນຜັງແບບຄຸນນະພາບ)</text>\n<rect x=\"14\" y=\"28\" width=\"38\" height=\"150\" fill=\"#b98a5a\"/>\n<text x=\"42\" y=\"45\" text-anchor=\"middle\" style=\"font-size:14px;font-weight:700;fill:#fff\">–</text>\n<text x=\"42\" y=\"69\" text-anchor=\"middle\" style=\"font-size:14px;font-weight:700;fill:#fff\">–</text>\n<text x=\"42\" y=\"93\" text-anchor=\"middle\" style=\"font-size:14px;font-weight:700;fill:#fff\">–</text>\n<text x=\"42\" y=\"117\" text-anchor=\"middle\" style=\"font-size:14px;font-weight:700;fill:#fff\">–</text>\n<text x=\"42\" y=\"141\" text-anchor=\"middle\" style=\"font-size:14px;font-weight:700;fill:#fff\">–</text>\n<text x=\"42\" y=\"165\" text-anchor=\"middle\" style=\"font-size:14px;font-weight:700;fill:#fff\">–</text>\n<text x=\"33\" y=\"100\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#fff\">ເມັດ</text>\n<text x=\"33\" y=\"112\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#fff\">ດິນໜຽວ</text>\n<rect x=\"52\" y=\"28\" width=\"18\" height=\"150\" fill=\"#fde9de\"/>\n<rect x=\"70\" y=\"28\" width=\"40\" height=\"150\" fill=\"#fdf4ee\"/>\n<circle cx=\"61\" cy=\"42\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"61\" y=\"46\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"61\" cy=\"66\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"61\" y=\"70\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"61\" cy=\"90\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"61\" y=\"94\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"61\" cy=\"114\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"61\" y=\"118\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"61\" cy=\"138\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"61\" y=\"142\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"61\" cy=\"162\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"61\" y=\"166\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"84\" cy=\"52\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"84\" y=\"56\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"98\" cy=\"96\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"98\" y=\"100\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"84\" cy=\"140\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"84\" y=\"144\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"96\" cy=\"164\" r=\"7\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<text x=\"96\" y=\"168\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#2a78d6\">–</text>\n<circle cx=\"128\" cy=\"40\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"128\" y=\"44\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"150\" cy=\"110\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"150\" y=\"114\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"134\" cy=\"78\" r=\"7\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<text x=\"134\" y=\"82\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#2a78d6\">–</text>\n<circle cx=\"176\" cy=\"158\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"176\" y=\"162\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"168\" cy=\"50\" r=\"7\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<text x=\"168\" y=\"54\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#2a78d6\">–</text>\n<circle cx=\"214\" cy=\"84\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"214\" y=\"88\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"206\" cy=\"136\" r=\"7\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<text x=\"206\" y=\"140\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#2a78d6\">–</text>\n<circle cx=\"262\" cy=\"44\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"262\" y=\"48\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"250\" cy=\"112\" r=\"7\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<text x=\"250\" y=\"116\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#2a78d6\">–</text>\n<circle cx=\"292\" cy=\"150\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"292\" y=\"154\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"306\" cy=\"76\" r=\"7\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<text x=\"306\" y=\"80\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#2a78d6\">–</text>\n<circle cx=\"334\" cy=\"116\" r=\"7\" style=\"fill:#fff;stroke:#eb6834;stroke-width:1\"/>\n<text x=\"334\" y=\"120\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#eb6834\">+</text>\n<circle cx=\"338\" cy=\"38\" r=\"7\" style=\"fill:#fff;stroke:#2a78d6;stroke-width:1\"/>\n<text x=\"338\" y=\"42\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:700;fill:#2a78d6\">–</text>\n<path d=\"M110 24V306\" style=\"fill:none;stroke:#4a3aa7;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"6 4\"/>\n<text x=\"114\" y=\"188\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#4a3aa7\">ໜ້າເລື່ອນ</text>\n<text x=\"61\" y=\"194\" text-anchor=\"middle\" style=\"font-size:9px;font-weight:400;fill:#56607a\">ຊັ້ນດູດຊັບ</text>\n<text x=\"250\" y=\"194\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ຊັ້ນແຜ່ກະຈາຍ, ແລ້ວຮອດສານລະລາຍ</text>\n<path d=\"M52 206V300H350\" style=\"fill:none;stroke:#56607a;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"4\" y=\"214\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ຂະໜາດ</text>\n<text x=\"4\" y=\"226\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ທ່າແຮງໄຟຟ້າ</text>\n<text x=\"350\" y=\"314\" text-anchor=\"end\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ໄລຍະຫ່າງນັບຈາກໜ້າຜິວເມັດ</text>\n<path d=\"M52.0 210.0L54.0 213.5L56.0 217.0L58.0 220.5L60.0 224.0L62.0 227.5L64.0 231.0L66.0 234.5L68.0 238.0L70.0 241.5L72.0 243.0L74.0 244.5L76.0 246.0L78.0 247.4L80.0 248.8L82.0 250.1L84.0 251.5L86.0 252.7L88.0 254.0L90.0 255.2L92.0 256.4L94.0 257.5L96.0 258.6L98.0 259.7L100.0 260.8L102.0 261.8L104.0 262.8L106.0 263.8L108.0 264.8L110.0 265.7L112.0 266.6L114.0 267.5L116.0 268.3L118.0 269.2L120.0 270.0L122.0 270.8L124.0 271.5L126.0 272.3L128.0 273.0L130.0 273.7L132.0 274.4L134.0 275.1L136.0 275.7L138.0 276.4L140.0 277.0L142.0 277.6L144.0 278.2L146.0 278.8L148.0 279.3L150.0 279.9L152.0 280.4L154.0 280.9L156.0 281.4L158.0 281.9L160.0 282.4L162.0 282.8L164.0 283.3L166.0 283.7L168.0 284.2L170.0 284.6L172.0 285.0L174.0 285.4L176.0 285.8L178.0 286.1L180.0 286.5L182.0 286.9L184.0 287.2L186.0 287.5L188.0 287.9L190.0 288.2L192.0 288.5L194.0 288.8L196.0 289.1L198.0 289.4L200.0 289.7L202.0 289.9L204.0 290.2L206.0 290.5L208.0 290.7L210.0 291.0L212.0 291.2L214.0 291.4L216.0 291.6L218.0 291.9L220.0 292.1L222.0 292.3L224.0 292.5L226.0 292.7L228.0 292.9L230.0 293.1L232.0 293.3L234.0 293.4L236.0 293.6L238.0 293.8L240.0 293.9L242.0 294.1L244.0 294.3L246.0 294.4L248.0 294.5L250.0 294.7L252.0 294.8L254.0 295.0L256.0 295.1L258.0 295.2L260.0 295.4L262.0 295.5L264.0 295.6L266.0 295.7L268.0 295.8L270.0 295.9L272.0 296.0L274.0 296.1L276.0 296.2L278.0 296.3L280.0 296.4L282.0 296.5L284.0 296.6L286.0 296.7L288.0 296.8L290.0 296.9L292.0 297.0L294.0 297.0L296.0 297.1L298.0 297.2L300.0 297.3L302.0 297.3L304.0 297.4L306.0 297.5L308.0 297.6L310.0 297.6L312.0 297.7L314.0 297.7L316.0 297.8L318.0 297.9L320.0 297.9L322.0 298.0L324.0 298.0L326.0 298.1L328.0 298.1L330.0 298.2L332.0 298.2L334.0 298.3L336.0 298.3L338.0 298.4L340.0 298.4L342.0 298.4L344.0 298.5L346.0 298.5L348.0 298.6L350.0 298.6\" style=\"fill:none;stroke:#18213a;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M52 265.6811961586631H110\" style=\"fill:none;stroke:#4a3aa7;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"3 3\"/>\n<circle cx=\"110\" cy=\"265.6811961586631\" r=\"4.5\" style=\"fill:#4a3aa7;stroke:#fff;stroke-width:1\"/>\n<text x=\"118\" y=\"261.6811961586631\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#4a3aa7\">ທ່າແຮງຊີຕາ (ζ)</text>\n<text x=\"58\" y=\"208\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ທ່າແຮງໜ້າຜິວ</text>\n<text x=\"4\" y=\"336\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ເມື່ອເມັດເຄື່ອນທີ່, ສ່ວນທີ່ຢູ່ໃນໜ້າເລື່ອນໄປພ້ອມກັບເມັດ.</text>\n<text x=\"4\" y=\"350\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ສອງເມັດຍູ້ກັນແຮງ ຫຼື ອ່ອນ ຂຶ້ນກັບ ζ, ບໍ່ແມ່ນທ່າແຮງໜ້າຜິວ.</text>\n<text x=\"4\" y=\"365\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ເສັ້ນໂຄ້ງ ແລະ ຕຳແໜ່ງໄອອອນແມ່ນພຽງພາບປະກອບ.</text>\n</svg>\n<figcaption><strong>ຮູບ 4.</strong> ຊັ້ນໄຟຟ້າຄູ່ອ້ອມເມັດດິນໜຽວ ແລະ ວິທີນິຍາມທ່າແຮງຊີຕາ. ແຜນຜັງແບບຄຸນນະພາບ.</figcaption></figure>\n\n<ul>\n<li><strong>ຊັ້ນດູດຊັບ (lớp hấp phụ)</strong>: cation ທີ່ຢູ່ຕິດໜ້າຜິວ, ຖືກຍຶດໄວ້ແໜ້ນ, ໄປພ້ອມກັບເມັດເມື່ອເມັດເຄື່ອນທີ່.</li>\n<li><strong>ຊັ້ນແຜ່ກະຈາຍ (lớp khuếch tán)</strong>: cation ທີ່ຢູ່ໄກກວ່າ, ຖືກຍຶດໄວ້ຫຼວມໆ. ຄວາມເຂັ້ມຂຸ້ນຂອງ cation ຄ່ອຍໆຫຼຸດລົງເມື່ອຢູ່ໄກເມັດອອກໄປ, ຈົນເທົ່າກັບຄວາມເຂັ້ມຂຸ້ນໃນສານລະລາຍ. ການເຄື່ອນທີ່ຍ້ອນຄວາມຮ້ອນເຮັດໃຫ້ຊັ້ນນີ້ “ມົວ” ກະຈາຍອອກ ບໍ່ໄດ້ລຽງເປັນຊັ້ນທີ່ເປັນລະບຽບ.</li>\n</ul>\n<p>ສະພາບຂອງນ້ຳດິນກ່ຽວຂ້ອງໂດຍກົງກັບວິທີທີ່ແຜ່ນດິນໜຽວພົບກັນ:</p>\n<ul>\n<li>ໃນນ້ຳທຳມະຊາດ (ເປັນອາຊິດອ່ອນ ຫຼື ເປັນກາງ, ມີ Ca²⁺), ຂອບທີ່ມີປະຈຸບວກຂອງແຜ່ນໜຶ່ງດຶງໜ້າທີ່ມີປະຈຸລົບຂອງອີກແຜ່ນໜຶ່ງ. ແຜ່ນຕ່າງໆຕັ້ງຂຶ້ນເປັນໂຄງສ້າງໂປ່ງແບບ <strong>“ເຮືອນໄພ້” (nhà bài)</strong>, ຂັງນ້ຳໄວ້ຂ້າງໃນ. ນ້ຳດິນ <strong>ຈັບກຸ່ມ (keo tụ)</strong>: ຂຸ້ນໜຽວເຖິງວ່າຍັງມີນ້ຳຫຼາຍ.</li>\n<li>ເມື່ອເມັດຕ່າງໆມີປະຈຸລົບແຮງພໍ ທັງຢູ່ໜ້າ ແລະ ຢູ່ຂອບ, ພວກມັນ <strong>ຍູ້ກັນ</strong>, ແຍກກັນຢູ່ເປັນເມັດໆ. ນ້ຳຖືກປ່ອຍອອກມາ, ນ້ຳດິນກໍເຫຼວ. ສະພາບນີ້ເອີ້ນວ່າ <strong>ການສະຫຼາຍກຸ່ມ (giải keo tụ)</strong> (ການກະຈາຍຕົວ).</li>\n</ul>\n"
+    },
+    {
+     "ma": "6.3",
+     "ten": "ທ່າແຮງຊີຕາ",
+     "loai": "li-thuyet",
+     "html": "<p>ເມື່ອເມັດເຄື່ອນທີ່ໃນນ້ຳ, ມັນພາຊັ້ນດູດຊັບ ແລະ ນ້ຳສ່ວນໜຶ່ງທີ່ຕິດແໜ້ນໄປນຳ. ເສັ້ນແບ່ງລະຫວ່າງສ່ວນທີ່ໄປກັບເມັດ ແລະ ສານລະລາຍທີ່ຢູ່ກັບທີ່ ເອີ້ນວ່າ <strong>ໜ້າເລື່ອນ (mặt trượt)</strong>. ທ່າແຮງໄຟຟ້າທີ່ໜ້າເລື່ອນ, ທຽບກັບສານລະລາຍຢູ່ໄກ, ແມ່ນ <strong>ທ່າແຮງຊີຕາ (thế zeta)</strong> (ເຄື່ອງໝາຍ ζ).</p>\n<p>ທ່າແຮງຊີຕາແມ່ນປະລິມານທີ່ວັດໄດ້ (ຜ່ານຄວາມໄວຂອງເມັດໃນສະໜາມໄຟຟ້າ) ແລະ ເປັນເຄື່ອງວັດແຮງຍູ້ລະຫວ່າງເມັດ:</p>\n<ul>\n<li><strong>|ζ| ໃຫຍ່</strong>: ແຕ່ລະເມັດຖືກຫຸ້ມດ້ວຍຊັ້ນແຜ່ກະຈາຍໜາ, ມີປະຈຸເຄື່ອງໝາຍດຽວກັນ. ເມື່ອສອງເມັດເຂົ້າໃກ້ກັນ ຊັ້ນແຜ່ກະຈາຍສອງຊັ້ນຊ້ອນກັນ ແລະ ຍູ້ກັນກ່ອນທີ່ແຮງດຶງດູດ Van der Waals ຈະດຶງພວກມັນໃຫ້ຕິດກັນ. ສານແຂວນລອຍ <strong>ໝັ້ນຄົງ</strong>, ນ້ຳດິນເຫຼວ.</li>\n<li><strong>|ζ| ນ້ອຍ</strong>: ແຮງຍູ້ອ່ອນ, ເມັດຕ່າງໆເຂົ້າໃກ້ກັນໄດ້ຈົນແຮງດຶງດູດຊະນະ. ເມັດຕິດກັນເປັນກຸ່ມ, ນ້ຳດິນ <strong>ຈັບກຸ່ມ</strong>, ຂຸ້ນຂຶ້ນ.</li>\n</ul>\n<p>ສອງປັດໄຈທີ່ກຳນົດ |ζ| ຂອງເມັດດິນໜຽວ:</p>\n<ol>\n<li><strong>ວາເລັນຂອງ cation ຊົດເຊີຍ.</strong> Cation ວາເລັນສອງ (Ca²⁺, Mg²⁺) ຖືກດຶງແຮງ, ຢູ່ຕິດໜ້າຜິວ, ເຮັດໃຫ້ປະຈຸເກືອບທັງໝົດເປັນກາງຕັ້ງແຕ່ໃນຊັ້ນດູດຊັບ: ຊັ້ນແຜ່ກະຈາຍບາງ, |ζ| ນ້ອຍ. Cation ວາເລັນໜຶ່ງທີ່ມີເປືອກນ້ຳໃຫຍ່ (Na⁺) ຖືກດຶງອ່ອນກວ່າ, ແຜ່ອອກໄປໄກ: ຊັ້ນແຜ່ກະຈາຍໜາ, |ζ| ໃຫຍ່.</li>\n<li><strong>ຄວາມເຂັ້ມຂຸ້ນຂອງເອເລັກໂຕຣໄລໃນສານລະລາຍ.</strong> ຄວາມເຂັ້ມຂຸ້ນຂອງໄອອອນຍິ່ງສູງ ຊັ້ນແຜ່ກະຈາຍກໍຍິ່ງຖືກບີບໃຫ້ບາງລົງ, |ζ| ກໍຍິ່ງຫຼຸດລົງ.</li>\n</ol>\n<p>ປັດໄຈທີໜຶ່ງອະທິບາຍວ່າຍ້ອນຫຍັງການຕື່ມເອເລັກໂຕຣໄລຈຶ່ງເຮັດໃຫ້ນ້ຳດິນເຫຼວ; ປັດໄຈທີສອງອະທິບາຍວ່າຍ້ອນຫຍັງຖ້າຕື່ມຫຼາຍເກີນໄປ ນ້ຳດິນຈຶ່ງຂຸ້ນຄືນ.</p>\n"
+    },
+    {
+     "ma": "6.4",
+     "ten": "ເອເລັກໂຕຣໄລ: ແກ້ວແຫຼວ ແລະ soda",
+     "loai": "li-thuyet",
+     "html": "<p>ເອເລັກໂຕຣໄລ (ສານສະຫຼາຍກຸ່ມ) ແບບດັ້ງເດີມສອງຊະນິດຂອງນ້ຳດິນເຊຣາມິກແມ່ນ <strong>ແກ້ວແຫຼວ (thuỷ tinh lỏng)</strong> (sodium silicate, ຂຽນຫຍໍ້ Na<sub>2</sub>SiO<sub>3</sub>) ແລະ <strong>soda</strong> Na<sub>2</sub>CO<sub>3</sub>. ພວກມັນອອກລິດສາມທາງໃນເວລາດຽວກັນ:</p>\n<ol>\n<li>\n<p><strong>ແລກປ່ຽນ cation.</strong> Na⁺ ແທນທີ່ Ca²⁺ ຢູ່ໜ້າຜິວເມັດດິນໜຽວ. ຂຽນ “ດິນ” ແທນສ່ວນເມັດທີ່ມີປະຈຸລົບ:</p>\n<p>Ca–ດິນ + Na<sub>2</sub>CO<sub>3</sub> → 2Na–ດິນ + CaCO<sub>3</sub>↓</p>\n<p>Ca–ດິນ + Na<sub>2</sub>SiO<sub>3</sub> → 2Na–ດິນ + CaSiO<sub>3</sub>↓</p>\n</li>\n<li>\n<p><strong>ກຳຈັດ Ca²⁺ ອອກຈາກສານລະລາຍ.</strong> Anion CO₃²⁻ ແລະ SiO₃²⁻ ເຮັດໃຫ້ Ca²⁺ ຕົກຕະກອນເປັນທາດປະສົມທີ່ລະລາຍໜ້ອຍ, ປະຕິກິລິຍາແລກປ່ຽນຈຶ່ງດຳເນີນໄປທາງດຽວ ແລະ Ca²⁺ ບໍ່ກັບຄືນສູ່ໜ້າຜິວເມັດ. ນີ້ແມ່ນເຫດຜົນທີ່ເຂົາໃຊ້ soda ແລະ ແກ້ວແຫຼວ ບໍ່ໃຊ້ NaCl: ເກືອກິນກໍມີ Na⁺ ແຕ່ anion Cl⁻ ຈັບ Ca²⁺ ໄວ້ບໍ່ໄດ້.</p>\n</li>\n<li>\n<p><strong>ເພີ່ມ pH.</strong> ເກືອທັງສອງຖືກໄຮໂດຣໄລ (thuỷ phân) ໃຫ້ສະພາບແວດລ້ອມເບສ. ໃນສະພາບແວດລ້ອມເບສ, ຂອບຂອງແຜ່ນດິນໜຽວປ່ຽນຈາກບວກເປັນລົບ, ແຮງດຶງດູດລະຫວ່າງຂອບ – ໜ້າຫາຍໄປ ແລະ “ເຮືອນໄພ້” ພັງລົງ.</p>\n</li>\n</ol>\n<p>ຜົນ: ເມັດດິນໜຽວທີ່ມີ Na⁺ ມີຊັ້ນແຜ່ກະຈາຍໜາ, |ζ| ໃຫຍ່, ເມັດຕ່າງໆຍູ້ກັນ. ນ້ຳທີ່ຖືກຂັງໃນ “ເຮືອນໄພ້” ຖືກປ່ອຍອອກມາເປັນນ້ຳອິດສະຫຼະ, ແລະ <strong>ນ້ຳດິນເຫຼວລົງໂດຍບໍ່ຕ້ອງຕື່ມນ້ຳແມ່ນແຕ່ຢົດດຽວ</strong>.</p>\n<div data-cau=\"t5-vd-zeta\"></div>\n"
+    },
+    {
+     "ma": "6.5",
+     "ten": "ເສັ້ນໂຄ້ງຄວາມໜືດ",
+     "loai": "li-thuyet",
+     "html": "<p>ເອົານ້ຳດິນທີ່ມີປະລິມານນ້ຳຄົງທີ່, ຄ່ອຍໆຕື່ມເອເລັກໂຕຣໄລ ແລະ ວັດຄວາມໜືດຫຼັງຈາກຕື່ມແຕ່ລະເທື່ອ. ຜົນທີ່ໄດ້ມີຮູບແບບຄືຮູບ 5 ສະເໝີ.</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 356\" role=\"img\" aria-label=\"ຄວາມໜືດຂອງນ້ຳດິນຫຼໍ່ຫຼຸດລົງແຮງເມື່ອຕື່ມເອເລັກໂຕຣໄລ, ຮອດຈຸດຕ່ຳສຸດແລ້ວເພີ່ມຄືນເມື່ອເອເລັກໂຕຣໄລເກີນ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"368\" rx=\"8\" fill=\"#ffffff\"/>\n<text x=\"4\" y=\"14\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ຄວາມໜືດຂອງນ້ຳດິນ (ນ້ຳເທົ່າກັນ)</text>\n<rect x=\"118\" y=\"30\" width=\"84\" height=\"196\" fill=\"#1baf7a22\"/>\n<path d=\"M50 30V226H350\" style=\"fill:none;stroke:#56607a;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M340 226L352 226M346.7 223.1L352 226L346.7 228.9\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M50 40L50 26M47.1 31.3L50 26L52.9 31.3\" style=\"fill:none;stroke:#56607a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M50.0 47.4L52.0 58.4L54.0 68.5L56.0 77.9L58.0 86.7L60.0 94.7L62.0 102.2L64.0 109.1L66.0 115.5L68.0 121.4L70.0 126.9L72.0 132.0L74.0 136.7L76.0 141.1L78.0 145.1L80.0 148.9L82.0 152.3L84.0 155.5L86.0 158.5L88.0 161.2L90.0 163.8L92.0 166.1L94.0 168.3L96.0 170.3L98.0 172.2L100.0 173.9L102.0 175.5L104.0 177.0L106.0 178.4L108.0 179.7L110.0 180.9L112.0 181.9L114.0 183.0L116.0 183.9L118.0 184.8L120.0 185.6L122.0 186.3L124.0 187.0L126.0 187.6L128.0 188.2L130.0 188.8L132.0 189.3L134.0 189.7L136.0 190.2L138.0 190.6L140.0 190.9L142.0 191.3L144.0 191.6L146.0 191.9L148.0 192.2L150.0 192.4L152.0 192.4L154.0 192.2L156.0 192.0L158.0 191.6L160.0 191.1L162.0 190.6L164.0 189.9L166.0 189.1L168.0 188.3L170.0 187.3L172.0 186.3L174.0 185.2L176.0 183.9L178.0 182.6L180.0 181.3L182.0 179.8L184.0 178.3L186.0 176.7L188.0 175.0L190.0 173.3L192.0 171.5L194.0 169.7L196.0 167.8L198.0 165.9L200.0 163.9L202.0 161.9L204.0 159.9L206.0 157.9L208.0 155.8L210.0 153.7L212.0 151.6L214.0 149.5L216.0 147.3L218.0 145.2L220.0 143.1L222.0 141.0L224.0 138.8L226.0 136.7L228.0 134.7L230.0 132.6L232.0 130.6L234.0 128.5L236.0 126.5L238.0 124.6L240.0 122.6L242.0 120.7L244.0 118.9L246.0 117.1L248.0 115.3L250.0 113.5L252.0 111.8L254.0 110.2L256.0 108.6L258.0 107.0L260.0 105.5L262.0 104.0L264.0 102.5L266.0 101.2L268.0 99.8L270.0 98.5L272.0 97.3L274.0 96.1L276.0 94.9L278.0 93.8L280.0 92.7L282.0 91.7L284.0 90.7L286.0 89.8L288.0 88.9L290.0 88.1L292.0 87.2L294.0 86.5L296.0 85.7L298.0 85.0L300.0 84.4L302.0 83.7L304.0 83.1L306.0 82.6L308.0 82.0L310.0 81.5L312.0 81.1L314.0 80.6L316.0 80.2L318.0 79.8L320.0 79.4L322.0 79.1L324.0 78.7L326.0 78.4L328.0 78.2L330.0 77.9L332.0 77.6L334.0 77.4L336.0 77.2L338.0 77.0L340.0 76.8\" style=\"fill:none;stroke:#18213a;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round\" />\n<circle cx=\"156\" cy=\"191.96523145872214\" r=\"5\" style=\"fill:#1baf7a;stroke:#fff;stroke-width:1\"/>\n<text x=\"160\" y=\"52\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:700;fill:#12805a\">ເຂດເຮັດວຽກ</text>\n<text x=\"160\" y=\"214.43419025426397\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#12805a\">ຈຸດຕ່ຳສຸດ</text>\n<text x=\"200\" y=\"244\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:400;fill:#56607a\">ປະລິມານເອເລັກໂຕຣໄລທີ່ຕື່ມ (ເພີ່ມຂຶ້ນ)</text>\n<rect x=\"4\" y=\"258\" width=\"112\" height=\"62\" fill=\"#eef1f7\" rx=\"6\"/>\n<path d=\"M19.0 280.0L37.0 280.0\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M40.0 281.0L40.0 299.0\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M47.0 280.1L65.0 281.9\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M69.4 282.0L70.6 300.0\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M77.0 282.9L95.0 281.1\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M98.3 283.0L97.7 301.0\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"60\" y=\"314\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ຂາດ: “ເຮືອນໄພ້”</text>\n<rect x=\"124\" y=\"258\" width=\"112\" height=\"62\" fill=\"#1baf7a22\" rx=\"6\"/>\n<path d=\"M138.1 267.7L153.9 276.3\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M167.7 281.5L184.3 274.5\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M201.2 270.2L218.8 273.8\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M147.2 295.8L164.8 292.2\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M184.6 290.9L199.4 301.1\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M212.1 296.3L227.9 287.7\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"180\" y=\"314\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ພໍ: ເມັດຍູ້ກັນ</text>\n<rect x=\"244\" y=\"258\" width=\"112\" height=\"62\" fill=\"#eef1f7\" rx=\"6\"/>\n<path d=\"M273.0 273.1L291.0 274.9\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M275.0 279.1L293.0 280.9\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M277.0 285.1L295.0 286.9\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M307.2 285.8L324.8 282.2\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M309.2 291.8L326.8 288.2\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M311.2 297.8L328.8 294.2\" style=\"fill:none;stroke:#8a5a2b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"300\" y=\"314\" text-anchor=\"middle\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ເກີນ: ຈັບກຸ່ມຄືນ</text>\n<text x=\"4\" y=\"336\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ເສັ້ນແບບຄຸນນະພາບ. ຈຸດຕ່ຳສຸດຂຶ້ນກັບຊະນິດດິນໜຽວ ແລະ</text>\n<text x=\"4\" y=\"349\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ເອເລັກໂຕຣໄລ, ຕ້ອງຫາດ້ວຍການທົດລອງ.</text>\n</svg>\n<figcaption><strong>ຮູບ 5.</strong> ຄວາມໜືດຂອງນ້ຳດິນຕາມປະລິມານເອເລັກໂຕຣໄລທີ່ຕື່ມ, ໂດຍປະລິມານນ້ຳຄົງທີ່. ເສັ້ນແບບຄຸນນະພາບ.</figcaption></figure>\n\n<ul>\n<li><strong>ຊ່ວງຫຼຸດລົງ.</strong> Na⁺ ຄ່ອຍໆແທນ Ca²⁺, pH ເພີ່ມຂຶ້ນ, |ζ| ເພີ່ມຂຶ້ນ, ໂຄງສ້າງ “ເຮືອນໄພ້” ແຕກສະຫຼາຍ. ຄວາມໜືດຫຼຸດລົງແຮງຫຼາຍ.</li>\n<li><strong>ຈຸດຕ່ຳສຸດ (cực tiểu).</strong> ເມັດຕ່າງໆກະຈາຍຕົວສູງສຸດແລ້ວ. ນີ້ແມ່ນເຂດເຮັດວຽກ: ນ້ຳດິນເຫຼວທີ່ສຸດດ້ວຍປະລິມານນ້ຳທີ່ໃຫ້ມາ. ເວົ້າອີກຢ່າງໜຶ່ງ, ຢູ່ຈຸດນີ້ສາມາດ <strong>ຫຼຸດນ້ຳ</strong> ລົງໄດ້ ໂດຍທີ່ນ້ຳດິນຍັງເຫຼວພໍເທໄດ້.</li>\n<li><strong>ຊ່ວງເພີ່ມຂຶ້ນ.</strong> ຖ້າຕື່ມເອເລັກໂຕຣໄລຕໍ່ໄປ ຄວາມເຂັ້ມຂຸ້ນຂອງໄອອອນໃນສານລະລາຍຈະເພີ່ມຂຶ້ນ, ຊັ້ນແຜ່ກະຈາຍຖືກບີບໃຫ້ບາງລົງ, |ζ| ຫຼຸດລົງ, ເມັດຕ່າງໆຕິດກັນຄືນ. ນ້ຳດິນ <strong>ຈັບກຸ່ມຄືນ</strong> ແລະ ຂຸ້ນຂຶ້ນ.</li>\n</ul>\n<p>ຕຳແໜ່ງຂອງຈຸດຕ່ຳສຸດຂຶ້ນກັບຊະນິດດິນໜຽວ, ປະລິມານ Ca²⁺ ທີ່ມີຢູ່ແລ້ວ, ຊະນິດເອເລັກໂຕຣໄລ ແລະ ທັງນ້ຳທີ່ໃຊ້ປະສົມ. ບໍ່ມີຕົວເລກທີ່ໃຊ້ໄດ້ທົ່ວໄປ; ແຕ່ລະໂຮງງານຕ້ອງຫາເອງດ້ວຍການທົດລອງທຸກຄັ້ງທີ່ປ່ຽນວັດຖຸດິບ. ປະລິມານທີ່ໃຊ້ໜ້ອຍຫຼາຍສະເໝີ ເມື່ອທຽບກັບມວນຂອງແຂງແຫ້ງ.</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">ງ່າຍທີ່ຈະສັບສົນ</p>\n<p>“ເອເລັກໂຕຣໄລເຮັດໃຫ້ນ້ຳດິນເຫຼວ, ດັ່ງນັ້ນ ຍິ່ງໃສ່ຫຼາຍກໍຍິ່ງເຫຼວ” ແມ່ນຜິດ. ເສັ້ນໂຄ້ງມີ <strong>ຈຸດຕ່ຳສຸດ</strong>: ຖ້າຂາດ ນ້ຳດິນຍັງຈັບກຸ່ມ, ຖ້າເກີນ ນ້ຳດິນຈັບກຸ່ມຄືນ. ນ້ຳດິນທີ່ມີເອເລັກໂຕຣໄລເກີນຍັງເຮັດໃຫ້ຊັ້ນດິນແໜ້ນເກີນໄປ, ນ້ຳຊຶມຜ່ານຍາກ, ການຫຼໍ່ຊ້າ ແລະ ຜະລິດຕະພັນແຍກອອກຈາກແມ່ພິມຍາກ.</p>\n</section>\n<section class=\"hop tu-kiem\"><p class=\"nhan\">ກວດສອບຕົນເອງ</p>\n<p>ໂຮງງານໜຶ່ງປະສົມນ້ຳດິນດ້ວຍນ້ຳສ້າງທີ່ເປັນນ້ຳກະດ້າງ (ມີ Ca²⁺, Mg²⁺ ຫຼາຍ) ແທນນ້ຳອ່ອນທີ່ເຄີຍໃຊ້. ດ້ວຍປະລິມານແກ້ວແຫຼວເທົ່າເກົ່າ, ນ້ຳດິນຂຸ້ນກວ່າເກົ່າຢ່າງຊັດເຈນ. ຈົ່ງອະທິບາຍ ແລະ ສະເໜີວິທີແກ້.</p>\n<details><summary>ເບິ່ງຄຳຕອບ</summary>\n<p>Ca²⁺, Mg²⁺ ໃນນ້ຳກະດ້າງກັບມາຈັບໜ້າຜິວເມັດດິນໜຽວ ແລະ ໃຊ້ SiO₃²⁻ ສ່ວນໜຶ່ງໄປໃນການຕົກຕະກອນ, ປະລິມານແກ້ວແຫຼວເກົ່າຈຶ່ງບໍ່ພໍອີກ: ຊັ້ນແຜ່ກະຈາຍບາງ, |ζ| ນ້ອຍ, ນ້ຳດິນຢູ່ໃນຊ່ວງ “ຂາດ” ຂອງເສັ້ນໂຄ້ງ. ວິທີແກ້: ເຮັດການທົດລອງເສັ້ນໂຄ້ງຄວາມໜືດຄືນກັບນ້ຳໃໝ່ເພື່ອຫາປະລິມານເອເລັກໂຕຣໄລໃໝ່ (ມັກຕື່ມ soda ເພື່ອໃຫ້ Ca²⁺ ຕົກຕະກອນ), ຫຼື ປ່ຽນໄປໃຊ້ແຫຼ່ງນ້ຳອ່ອນ.</p>\n</details></section>\n"
+    },
+    {
+     "ma": "6.6",
+     "ten": "ແມ່ພິມຢິບຊຳ",
+     "loai": "li-thuyet",
+     "html": "<p>ແມ່ພິມຫຼໍ່ເຮັດດ້ວຍຢິບຊຳ ເພາະມັນລາຄາຖືກ, ຫຼໍ່ເປັນຮູບຊົງສັບຊ້ອນໄດ້ງ່າຍ ແລະ ໃຊ້ຄືນໄດ້ຫຼາຍເທື່ອ [C, tr.469]. ຢິບຊຳກໍ່ສ້າງ (CaSO<sub>4</sub>·0,5H<sub>2</sub>O, ໄດ້ພົບແລ້ວໃນບົດທີ 2) ຖືກປະສົມກັບນ້ຳ ແລະ ແຂງຕົວເປັນ CaSO<sub>4</sub>·2H<sub>2</sub>O:</p>\n<p>CaSO<sub>4</sub>·0,5H<sub>2</sub>O + 1,5H<sub>2</sub>O → CaSO<sub>4</sub>·2H<sub>2</sub>O</p>\n<p>ປະລິມານນ້ຳທີ່ໃຊ້ປະສົມຫຼາຍກວ່ານ້ຳທີ່ປະຕິກິລິຍາຕ້ອງການສະເໝີ. ນ້ຳສ່ວນເກີນລະເຫີຍອອກເມື່ອອົບແຫ້ງແມ່ພິມ, ປະໄວ້ເປັນເຄືອຂ່າຍ <strong>ທໍ່ຈິ໋ວ (mao quản, capillary)</strong> ທີ່ນ້ອຍຫຼາຍ ແລະ ເຊື່ອມຕໍ່ກັນລະຫວ່າງຜລຶກຢິບຊຳຮູບເຂັມ. ທໍ່ຈິ໋ວເຫຼົ່ານີ້ເອງທີ່ເຮັດໃຫ້ແມ່ພິມດູດນ້ຳ.</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 330\" role=\"img\" aria-label=\"ສີ່ຂັ້ນຕອນການຫຼໍ່: ເທນ້ຳດິນໃສ່ແມ່ພິມຢິບຊຳ, ແມ່ພິມດູດນ້ຳສ້າງຊັ້ນດິນ, ເທນ້ຳດິນສ່ວນເກີນອອກ, ຊິ້ນດິນດິບຫົດຕົວ ແລະ ແຍກອອກຈາກແມ່ພິມ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"342\" rx=\"8\" fill=\"#ffffff\"/>\n<text x=\"4\" y=\"14\" text-anchor=\"start\" style=\"font-size:11px;font-weight:700;fill:#18213a\">ການຫຼໍ່ແບບເທນ້ຳດິນເກີນອອກ ໃນແມ່ພິມຢິບຊຳ</text>\n<rect x=\"14\" y=\"36\" width=\"130\" height=\"100\" fill=\"#c3c9d6\" rx=\"6\"/>\n<path d=\"M38 44L50 120H108L120 44Z\" style=\"fill:#fff;stroke:none;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M38 44L50 120H108L120 44Z\" style=\"fill:#e7c9a4;stroke:none;stroke-width:1;stroke-linejoin:round\"/>\n<text x=\"79\" y=\"132\" text-anchor=\"middle\" style=\"font-size:9px;font-weight:400;fill:#56607a\">ແມ່ພິມຢິບຊຳ</text>\n<text x=\"4\" y=\"32\" text-anchor=\"start\" style=\"font-size:10px;font-weight:700;fill:#18213a\">1. ເທນ້ຳດິນໃຫ້ເຕັມແມ່ພິມ</text>\n<rect x=\"194\" y=\"36\" width=\"130\" height=\"100\" fill=\"#c3c9d6\" rx=\"6\"/>\n<path d=\"M218 44L230 120H288L300 44Z\" style=\"fill:#fff;stroke:none;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M218 44L230 120H288L300 44Z\" style=\"fill:#8a5a2b;stroke:none;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M225 44L234.2 113H283.8L293 44Z\" style=\"fill:#e7c9a4;stroke:none;stroke-width:1;stroke-linejoin:round\"/>\n<text x=\"259\" y=\"132\" text-anchor=\"middle\" style=\"font-size:9px;font-weight:400;fill:#56607a\">ແມ່ພິມຢິບຊຳ</text>\n<text x=\"184\" y=\"32\" text-anchor=\"start\" style=\"font-size:10px;font-weight:700;fill:#18213a\">2. ແມ່ພິມດູດນ້ຳ</text>\n<path d=\"M230 80L208 80M213.3 82.9L208 80L213.3 77.1\" style=\"fill:none;stroke:#2a78d6;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M298 80L320 80M314.7 77.1L320 80L314.7 82.9\" style=\"fill:none;stroke:#2a78d6;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M260 112L260 130M262.9 124.7L260 130L257.1 124.7\" style=\"fill:none;stroke:#2a78d6;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<rect x=\"14\" y=\"176\" width=\"130\" height=\"100\" fill=\"#c3c9d6\" rx=\"6\"/>\n<path d=\"M38 184L50 260H108L120 184Z\" style=\"fill:#fff;stroke:none;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M38 184L50 260H108L120 184Z\" style=\"fill:#8a5a2b;stroke:none;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M45 184L54.2 253H103.8L113 184Z\" style=\"fill:#fff;stroke:none;stroke-width:1;stroke-linejoin:round\"/>\n<text x=\"79\" y=\"272\" text-anchor=\"middle\" style=\"font-size:9px;font-weight:400;fill:#56607a\">ແມ່ພິມຢິບຊຳ</text>\n<text x=\"4\" y=\"172\" text-anchor=\"start\" style=\"font-size:10px;font-weight:700;fill:#18213a\">3. ເທນ້ຳດິນເກີນອອກ</text>\n<rect x=\"194\" y=\"176\" width=\"130\" height=\"100\" fill=\"#c3c9d6\" rx=\"6\"/>\n<path d=\"M218 184L230 260H288L300 184Z\" style=\"fill:#fff;stroke:none;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M222 184L232.4 256H285.6L296 184Z\" style=\"fill:#8a5a2b;stroke:none;stroke-width:1;stroke-linejoin:round\"/>\n<path d=\"M229 184L236.6 249H281.4L289 184Z\" style=\"fill:#fff;stroke:none;stroke-width:1;stroke-linejoin:round\"/>\n<text x=\"259\" y=\"272\" text-anchor=\"middle\" style=\"font-size:9px;font-weight:400;fill:#56607a\">ແມ່ພິມຢິບຊຳ</text>\n<text x=\"184\" y=\"172\" text-anchor=\"start\" style=\"font-size:10px;font-weight:700;fill:#18213a\">4. ຊິ້ນດິນດິບແຫ້ງ, ຫົດ, ແຍກອອກ</text>\n<rect x=\"4\" y=\"292\" width=\"12\" height=\"12\" fill=\"#e7c9a4\" rx=\"2\"/>\n<text x=\"21\" y=\"302\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ນ້ຳດິນ</text>\n<rect x=\"52\" y=\"292\" width=\"12\" height=\"12\" fill=\"#8a5a2b\" rx=\"2\"/>\n<text x=\"69\" y=\"302\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ຊັ້ນດິນ (ເສຍນ້ຳໄປສ່ວນໜຶ່ງ)</text>\n<path d=\"M214 298L234 298M228.7 295.1L234 298L228.7 300.9\" style=\"fill:none;stroke:#2a78d6;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"240\" y=\"302\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#18213a\">ນ້ຳເຂົ້າທໍ່ຈິ໋ວ</text>\n<text x=\"4\" y=\"322\" text-anchor=\"start\" style=\"font-size:10px;font-weight:400;fill:#56607a\">ແຜນຜັງຕາມຄຳອະທິບາຍໃນ [C, tr.468–469]. ຊັ້ນດິນໜາຂຶ້ນຕາມເວລາ.</text>\n</svg>\n<figcaption><strong>ຮູບ 6.</strong> ສີ່ຂັ້ນຕອນຂອງການຫຼໍ່ແບບເທນ້ຳດິນເກີນອອກ. ແຕ້ມຕາມຄຳອະທິບາຍໃນ [C, tr.468–469].</figcaption></figure>\n\n<p>ຂະບວນການຫຼໍ່ນ້ຳດິນ (đổ rót) [C, tr.468]:</p>\n<ol>\n<li>ເທນ້ຳດິນໃຫ້ເຕັມແມ່ພິມ. ແຮງທໍ່ຈິ໋ວດູດນ້ຳຈາກນ້ຳດິນເຂົ້າໄປໃນຝາແມ່ພິມ.</li>\n<li>ເມັດແຂງຖືກກັກໄວ້ຢູ່ໜ້າແມ່ພິມ, ສ້າງເປັນ <strong>ຊັ້ນດິນ (lớp mộc)</strong> ທີ່ຄ່ອຍໆໜາຂຶ້ນຕາມເວລາ.</li>\n<li>ເມື່ອຊັ້ນດິນໜາພໍແລ້ວ, ເທນ້ຳດິນທີ່ຍັງເຫຼວອອກ (<strong>ການຫຼໍ່ແບບເທນ້ຳດິນເກີນອອກ – đổ rót hồ thừa</strong>, ໃຫ້ຜະລິດຕະພັນກວງ). ຖ້າປະໄວ້ຈົນຂ້າງໃນແມ່ພິມແຂງໝົດ ເອີ້ນວ່າ <strong>ການຫຼໍ່ຕັນ (đổ rót đặc)</strong>.</li>\n<li>ຊິ້ນດິນດິບສືບຕໍ່ເສຍນ້ຳ, ຫົດຕົວ ແລະ ແຍກອອກຈາກຝາແມ່ພິມເອງ; ຖອດແມ່ພິມເອົາຊິ້ນດິນດິບອອກ.</li>\n</ol>\n<p>ຊັ້ນດິນຍິ່ງໜາ ນ້ຳກໍຍິ່ງຜ່ານມັນໄປຮອດແມ່ພິມຍາກຂຶ້ນ, ຄວາມໄວໃນການໜາຂຶ້ນຈຶ່ງຊ້າລົງເທື່ອລະໜ້ອຍ. ໃນແບບຈຳລອງການກອງແບບງ່າຍ, ຄວາມໜາຂອງຊັ້ນດິນເປັນອັດຕາສ່ວນກັບຮາກຂັ້ນສອງຂອງເວລາ: ຢາກໃຫ້ຊັ້ນດິນໜາຂຶ້ນສອງເທົ່າ ຕ້ອງລໍຖ້າດົນຂຶ້ນສີ່ເທົ່າ. ນີ້ແມ່ນເຫດຜົນທີ່ການຫຼໍ່ເໝາະກັບຜະລິດຕະພັນຝາບາງ.</p>\n<p>ຜົນທີ່ຕາມມາໃນການປະຕິບັດຕົວຈິງມີສອງຢ່າງ:</p>\n<ul>\n<li>ແມ່ພິມທີ່ດູດນ້ຳອີ່ມແລ້ວຕ້ອງ <strong>ອົບໃຫ້ແຫ້ງ</strong> ກ່ອນນຳໃຊ້ຄືນ; ດັ່ງນັ້ນ ຈຳນວນຄັ້ງທີ່ແມ່ພິມໜຶ່ງຫຼໍ່ໄດ້ຕໍ່ມື້ຈຶ່ງມີຂີດຈຳກັດ.</li>\n<li>ເອເລັກໂຕຣໄລໃນນ້ຳດິນ (Na<sub>2</sub>CO<sub>3</sub>, Na<sub>2</sub>SiO<sub>3</sub>) ຄ່ອຍໆມີປະຕິກິລິຍາກັບ CaSO<sub>4</sub> ຂອງແມ່ພິມ, ສ້າງ Na<sub>2</sub>SO<sub>4</sub> ທີ່ລະລາຍໄດ້ ແລະ ເຮັດໃຫ້ໜ້າຜິວແມ່ພິມສຶກຫຼໍ. ນີ້ແມ່ນອີກເຫດຜົນໜຶ່ງທີ່ບໍ່ຄວນໃຊ້ເອເລັກໂຕຣໄລເກີນ.</li>\n</ul>\n"
+    }
+   ]
+  },
+  {
+   "so": "p8",
+   "ten": "ສະຫຼຸບຫຍໍ້",
+   "muc": [
+    {
+     "ma": "p8",
+     "ten": null,
+     "loai": "tom-tat",
+     "html": "<ul>\n<li><strong>ເຊຣາມິກ (gốm)</strong> ແມ່ນວັດສະດຸອະນົງຄະທາດທີ່ໄດ້ຄຸນສົມບັດມາຈາກການເຜົາ. ຕາມລະດັບການຜະນຶກຕົວ: <strong>ດິນເຜົາ</strong> (ພູນ), <strong>ສະໂຕນແວ</strong> (ຜະນຶກຕົວ, ທຶບແສງ, ມີສີ), <strong>ພໍຊເລນ</strong> (ຜະນຶກຕົວສົມບູນ, ສີຂາວ). ເຊຣາມິກເຕັກນິກເຮັດຈາກຜົງສັງເຄາະບໍລິສຸດ, ບໍ່ແມ່ນຈາກດິນໜຽວ.</li>\n<li>“<strong>ກະດູກ (xương)</strong>” ແມ່ນສ່ວນປະສົມວັດຖຸດິບຂອງສາມກຸ່ມ: <strong>ອ່ອນໜຽວ (dẻo)</strong> (ດິນໜຽວ, ດິນຂາວ) ເພື່ອຂຶ້ນຮູບ; <strong>ບໍ່ໜຽວ (gầy)</strong> (quartz, ຊາມົດ) ເປັນໂຄງຄ້ຳ, ຫຼຸດການຫົດຕົວ; <strong>ຊ່ວຍຫຼອມ (chảy)</strong> (feldspar, ຫີນປູນ, dolomite) ສ້າງເຟສແກ້ວ. ພໍຊເລນແບບທົ່ວໄປ: ດິນໜຽວປະມານ 50%, quartz 25%, feldspar 25%.</li>\n<li><strong>Kaolinite</strong> Al<sub>2</sub>O<sub>3</sub>·2SiO<sub>2</sub>·2H<sub>2</sub>O = Al<sub>2</sub>(Si<sub>2</sub>O<sub>5</sub>)(OH)<sub>4</sub> ມີຊັ້ນ <strong>1:1</strong> (ແຜ່ນຮູບສີ່ໜ້າ Si ໜຶ່ງແຜ່ນ, ແຜ່ນຮູບແປດໜ້າ Al ໜຶ່ງແຜ່ນ), ຊັ້ນຕ່າງໆຍຶດກັນດ້ວຍພັນທະໄຮໂດຣເຈນ. ສ່ວນປະກອບຕາມທິດສະດີ: 46,54% SiO<sub>2</sub>; 39,49% Al<sub>2</sub>O<sub>3</sub>; 13,96% H<sub>2</sub>O (ກໍແມ່ນ MKN ນຳ).</li>\n<li>ດິນໜຽວ <strong>ອ່ອນໜຽວ</strong> ເພາະເມັດເປັນແຜ່ນນ້ອຍຫຼາຍ, ມັກນ້ຳ, ມີເຍື່ອນ້ຳຫຼໍ່ລື່ນໃຫ້ແຜ່ນເລື່ອນທັບກັນ. <strong>Montmorillonite</strong> (2:1) ມີຊັ້ນທີ່ມີປະຈຸລົບ ແລະ ມີ cation ລະຫວ່າງຊັ້ນ, ນ້ຳແຊກເຂົ້າໄດ້ຈຶ່ງພອງຕົວ.</li>\n<li>ຈຸດໜຶ່ງໃນ <strong>ຮູບສາມແຈ ທາດດິນໜຽວ – quartz – feldspar</strong> ໃຫ້ສ່ວນປະກອບແຮ່ທາດຂອງເນື້ອດິນ. ສ່ວນປະກອບອອກໄຊຂອງສ່ວນປະສົມແມ່ນຄ່າສະເລ່ຍໂດຍມວນຂອງວັດຖຸດິບ; ຫຼັງເຜົາໃຫ້ຄູນດ້ວຍ 100 : (100 – MKN).</li>\n<li><strong>ອົງປະກອບແຮ່ທາດຕາມການຄິດໄລ່ (thành phần khoáng hợp lí)</strong>: Feldspar ຄິດໄລ່ຈາກ K<sub>2</sub>O, kaolinite ຈາກ Al<sub>2</sub>O<sub>3</sub> ທີ່ເຫຼືອ, quartz ຈາກ SiO<sub>2</sub> ທີ່ເຫຼືອ. ຄິດໄລ່ສ່ວນປະສົມດ້ວຍການທຽບອັດຕາສ່ວນ: Feldspar ກ່ອນ, ທາດດິນໜຽວຕາມຫຼັງ, quartz ຕື່ມໃຫ້ຄົບໃນຂັ້ນສຸດທ້າຍ.</li>\n<li>ການກະກຽມສ່ວນປະສົມ: <strong>ບົດ, ຮ່ອນ, ກຳຈັດເຫຼັກ, ປະສົມ</strong>. ສາມແບບຕາມປະລິມານນ້ຳທີ່ເພີ່ມຂຶ້ນ: <strong>ຜົງອັດ</strong>, <strong>ສ່ວນປະສົມອ່ອນໜຽວ</strong>, <strong>ນ້ຳດິນຫຼໍ່</strong>.</li>\n<li>ເມັດດິນໜຽວມີປະຈຸລົບ, ມີ <strong>ຊັ້ນໄຟຟ້າຄູ່ (lớp điện kép)</strong>; <strong>ທ່າແຮງຊີຕາ (thế zeta)</strong> ວັດແຮງຍູ້ລະຫວ່າງເມັດ. ແກ້ວແຫຼວ ແລະ soda ປ່ຽນ Ca²⁺ ເປັນ Na⁺, ເຮັດໃຫ້ Ca²⁺ ຕົກຕະກອນ ແລະ ເພີ່ມ pH, ເຮັດໃຫ້ |ζ| ເພີ່ມຂຶ້ນ ແລະ ນ້ຳດິນເຫຼວລົງ. <strong>ເສັ້ນໂຄ້ງຄວາມໜືດມີຈຸດຕ່ຳສຸດ</strong>; ຖ້າເອເລັກໂຕຣໄລເກີນ ຈະຈັບກຸ່ມຄືນ. <strong>ແມ່ພິມຢິບຊຳ</strong> ດູດນ້ຳດ້ວຍທໍ່ຈິ໋ວ, ສ້າງຊັ້ນດິນທີ່ໜາຂຶ້ນເທື່ອລະໜ້ອຍ.</li>\n</ul>\n"
+    }
+   ]
+  },
+  {
+   "so": "7",
+   "ten": "ຕົວຢ່າງປະກອບ",
+   "muc": [
+    {
+     "ma": "7",
+     "ten": null,
+     "loai": "vi-du",
+     "html": "<p>ຕົວຢ່າງຕ່າງໆໃຊ້ມວນໂມລທີ່ຢູ່ຕົ້ນບົດ ແລະ ຕາຕະລາງວັດຖຸດິບໃນຫົວຂໍ້ 4.3 (ຕົວເລກສົມມຸດ).</p>\n"
+    },
+    {
+     "ma": "7.1",
+     "ten": "ຕົວຢ່າງ 1 – ດິນຂາວເສຍຫຍັງເມື່ອເຜົາ",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> ດິນຂາວແຫ້ງຊະນິດໜຶ່ງມີ kaolinite 85% ແລະ quartz 15% (ສົມມຸດ). ເຜົາດິນຂາວນີ້ 1 ໂຕນຈົນມວນຄົງທີ່. (a) ຄິດໄລ່ມວນນ້ຳທີ່ອອກໄປ ແລະ MKN ຂອງດິນຂາວ. (b) ຄິດໄລ່ % Al<sub>2</sub>O<sub>3</sub> ກ່ອນ ແລະ ຫຼັງເຜົາ.</p>\n<p><strong>ວິທີແກ້.</strong></p>\n<p>(a) ດິນຂາວ 1000 kg ມີ kaolinite 850 kg. Kaolinite ທຸກ 100 kg ເສຍນ້ຳໃນໂຄງສ້າງ 13,96 kg, ດັ່ງນັ້ນ 850 kg ເສຍ 850 × 13,96 : 100 = 118,7 kg. Quartz ບໍ່ເສຍຫຍັງ. MKN ຂອງດິນຂາວແມ່ນ 118,7 : 1000 × 100 = 11,87%.</p>\n<p>(b) Kaolinite ທຸກ 100 kg ມີ Al<sub>2</sub>O<sub>3</sub> 39,49 kg, ດັ່ງນັ້ນ 850 kg ມີ 850 × 39,49 : 100 = 335,7 kg. ກ່ອນເຜົາ: 335,7 : 1000 × 100 = 33,57% Al<sub>2</sub>O<sub>3</sub>. ຫຼັງເຜົາເຫຼືອ 1000 – 118,7 = 881,3 kg, ຍັງມີ Al<sub>2</sub>O<sub>3</sub> 335,7 kg, ເທົ່າກັບ 335,7 : 881,3 × 100 = 38,09%.</p>\n<p>ຂໍ້ສັງເກດ: MKN 11,87% ຕ່ຳກວ່າ 13,96% ຕາມອັດຕາສ່ວນ kaolinite (85%) ພໍດີ. ການວັດ MKN ແມ່ນວິທີທີ່ໄວໃນການປະເມີນຄວາມບໍລິສຸດຂອງດິນຂາວ, ໂດຍມີເງື່ອນໄຂວ່າຕົວຢ່າງບໍ່ມີ carbonate ແລະ ອິນຊີວັດຖຸ.</p>\n"
+    },
+    {
+     "ma": "7.2",
+     "ten": "ຕົວຢ່າງ 2 – ສ່ວນປະກອບອອກໄຊຂອງສ່ວນປະສົມພໍຊເລນ",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> ສ່ວນປະສົມມີດິນຂາວ A 40%, ດິນໜຽວ B 15%, feldspar C 27%, ຊາຍ D 18% (ຕາຕະລາງໃນຫົວຂໍ້ 4.3). ຄິດໄລ່ສ່ວນປະກອບອອກໄຊ ແລະ MKN ຂອງສ່ວນປະສົມແຫ້ງ, ສ່ວນປະກອບຂອງເນື້ອດິນຫຼັງເຜົາ, ແລະ ມວນສ່ວນປະສົມແຫ້ງທີ່ຕ້ອງໃຊ້ສຳລັບເນື້ອດິນທີ່ເຜົາແລ້ວ 100 kg.</p>\n<p><strong>ວິທີແກ້.</strong></p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Oxide</th>\n<th>A (40 kg)</th>\n<th>B (15 kg)</th>\n<th>C (27 kg)</th>\n<th>D (18 kg)</th>\n<th>ສ່ວນປະສົມ (%)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>SiO<sub>2</sub></td>\n<td>19,000</td>\n<td>8,925</td>\n<td>19,683</td>\n<td>17,820</td>\n<td>65,43</td>\n</tr>\n<tr>\n<td>Al<sub>2</sub>O<sub>3</sub></td>\n<td>14,800</td>\n<td>4,275</td>\n<td>3,861</td>\n<td>0,072</td>\n<td>23,01</td>\n</tr>\n<tr>\n<td>Fe<sub>2</sub>O<sub>3</sub></td>\n<td>0,240</td>\n<td>0,120</td>\n<td>0,054</td>\n<td>0,018</td>\n<td>0,43</td>\n</tr>\n<tr>\n<td>K<sub>2</sub>O</td>\n<td>0,320</td>\n<td>0,225</td>\n<td>2,970</td>\n<td>0</td>\n<td>3,52</td>\n</tr>\n<tr>\n<td>MKN</td>\n<td>5,280</td>\n<td>1,425</td>\n<td>0,216</td>\n<td>0,036</td>\n<td>6,96</td>\n</tr>\n</tbody>\n</table></div>\n<p>ຫຼັງເຜົາ: ສ່ວນປະສົມແຫ້ງທຸກ 100 kg ເຫຼືອເນື້ອດິນ 100 – 6,96 = 93,04 kg. SiO<sub>2</sub> = 65,43 : 93,04 × 100 = 70,32%; Al<sub>2</sub>O<sub>3</sub> = 23,01 : 93,04 × 100 = 24,73%; Fe<sub>2</sub>O<sub>3</sub> = 0,46%; K<sub>2</sub>O = 3,78%.</p>\n<p>ເນື້ອດິນທຸກ 93,04 kg ຕ້ອງໃຊ້ສ່ວນປະສົມແຫ້ງ 100 kg, ດັ່ງນັ້ນ ເນື້ອດິນ 100 kg ຕ້ອງໃຊ້ 100 : 93,04 × 100 = 107,5 kg.</p>\n<p>ຂໍ້ສັງເກດ: ທຽບກັບສ່ວນປະສົມໃນຫົວຂໍ້ 4.3, ການເພີ່ມດິນຂາວ ແລະ feldspar, ຫຼຸດຊາຍ ເຮັດໃຫ້ Al<sub>2</sub>O<sub>3</sub> ແລະ K<sub>2</sub>O ຂອງເນື້ອດິນເພີ່ມຂຶ້ນທັງສອງ (ຈາກ 23,92 ເປັນ 24,73% ແລະ ຈາກ 3,57 ເປັນ 3,78%), SiO<sub>2</sub> ຫຼຸດລົງ.</p>\n"
+    },
+    {
+     "ma": "7.3",
+     "ten": "ຕົວຢ່າງ 3 – ອົງປະກອບແຮ່ທາດຂອງ feldspar ທີ່ຂາຍຕາມທ້ອງຕະຫຼາດ",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> feldspar ບົດຊະນິດໜຶ່ງມີ SiO<sub>2</sub> 70,0%; Al<sub>2</sub>O<sub>3</sub> 16,8%; K<sub>2</sub>O 9,0%; Na<sub>2</sub>O 3,0%; MKN 0,8% (ສົມມຸດ). ຄິດໄລ່ອົງປະກອບແຮ່ທາດ: Feldspar potassium, feldspar sodium, kaolinite, quartz.</p>\n<p><strong>ວິທີແກ້.</strong> ຄິດໄລ່ສຳລັບຕົວຢ່າງ 100 g.</p>\n<ol>\n<li>Feldspar potassium: K<sub>2</sub>O ທຸກ 94,20 g ກົງກັບ 556,64 g, ດັ່ງນັ້ນ 9,0 g ກົງກັບ 9,0 × 556,64 : 94,20 = 53,18 g. ໃຊ້ Al<sub>2</sub>O<sub>3</sub> 9,0 × 101,96 : 94,20 = 9,74 g ແລະ SiO<sub>2</sub> 9,0 × 360,48 : 94,20 = 34,44 g.</li>\n<li>Feldspar sodium: Na<sub>2</sub>O ທຸກ 61,98 g ກົງກັບ 524,42 g, ດັ່ງນັ້ນ 3,0 g ກົງກັບ 3,0 × 524,42 : 61,98 = 25,38 g. ໃຊ້ Al<sub>2</sub>O<sub>3</sub> 3,0 × 101,96 : 61,98 = 4,94 g ແລະ SiO<sub>2</sub> 3,0 × 360,48 : 61,98 = 17,45 g.</li>\n<li>Al<sub>2</sub>O<sub>3</sub> ທີ່ເຫຼືອ: 16,8 – 9,74 – 4,94 = 2,12 g. ກົງກັບ kaolinite 2,12 × 258,16 : 101,96 = 5,37 g, ໃຊ້ SiO<sub>2</sub> 2,12 × 120,16 : 101,96 = 2,50 g ແລະ ມີ H<sub>2</sub>O 2,12 × 36,04 : 101,96 = 0,75 g.</li>\n<li>ແຮ່ quartz: 70,0 – 34,44 – 17,45 – 2,50 = 15,61 g.</li>\n</ol>\n<p>ຜົນ: Feldspar potassium 53,2%; feldspar sodium 25,4%; kaolinite 5,4%; quartz 15,6%; ລວມ 99,5%. ນ້ຳໃນໂຄງສ້າງທີ່ຄິດໄລ່ໄດ້ 0,75% ສອດຄ່ອງກັບ MKN 0,8%.</p>\n<p>ຂໍ້ສັງເກດ: “feldspar” ທີ່ຂາຍໃນທ້ອງຕະຫຼາດໃນຕົວຢ່າງນີ້ມີແຮ່ feldspar ພຽງ 53,2 + 25,4 = 78,6%; ຫຼາຍກວ່າ 15% ແມ່ນ quartz. ເມື່ອຄິດໄລ່ສ່ວນປະສົມຕ້ອງໃຊ້ຕົວເລກເຫຼົ່ານີ້ ບໍ່ແມ່ນຖືວ່າມັນເປັນ feldspar ບໍລິສຸດ.</p>\n"
+    },
+    {
+     "ma": "7.4",
+     "ten": "ຕົວຢ່າງ 4 – ຄິດໄລ່ສ່ວນປະສົມເມື່ອດິນໜຽວມີ feldspar ປົນ",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> ຕ້ອງການສ່ວນປະສົມທີ່ມີທາດດິນໜຽວ 50%, quartz 25%, feldspar 25%. ວັດຖຸດິບ (ອົງປະກອບແຮ່ທາດສົມມຸດ, ປັບໃຫ້ລວມເປັນ 100% ແລ້ວ): ດິນໜຽວ X ມີທາດດິນໜຽວ 68%, quartz 22%, feldspar 10%; feldspar ບົດມີ feldspar 80%, quartz 20%; ຊາຍ quartz ມີ quartz 100%. ຄິດໄລ່ສູດປະສົມ.</p>\n<p><strong>ວິທີແກ້.</strong> ຄິດໄລ່ສຳລັບສ່ວນປະສົມແຫ້ງ 100 kg. ທາດດິນໜຽວມາຈາກດິນໜຽວ X ເທົ່ານັ້ນ, ຈຶ່ງຄິດໄລ່ດິນໜຽວກ່ອນ; ດິນໜຽວນຳ feldspar ມາພ້ອມສ່ວນໜຶ່ງ ຈຶ່ງຄິດໄລ່ feldspar ບົດຕາມຫຼັງ.</p>\n<ol>\n<li>ທາດດິນໜຽວທຸກ 68 kg ກົງກັບດິນໜຽວ X 100 kg, ດັ່ງນັ້ນ 50 kg ຕ້ອງໃຊ້ດິນໜຽວ X 50 : 68 × 100 = 73,53 kg. ປະລິມານນີ້ນຳ feldspar ມາພ້ອມ 73,53 × 10 : 100 = 7,35 kg ແລະ quartz 73,53 × 22 : 100 = 16,18 kg.</li>\n<li>Feldspar ທີ່ຍັງຂາດ: 25 – 7,35 = 17,65 kg. Feldspar ທຸກ 80 kg ກົງກັບ feldspar ບົດ 100 kg, ດັ່ງນັ້ນ ຕ້ອງໃຊ້ 17,65 : 80 × 100 = 22,06 kg, ນຳ quartz ມາພ້ອມ 22,06 × 20 : 100 = 4,41 kg.</li>\n<li>Quartz ມີແລ້ວ 16,18 + 4,41 = 20,59 kg; ຍັງຂາດຊາຍ 25 – 20,59 = 4,41 kg.</li>\n<li>ລວມ: 73,53 + 22,06 + 4,41 = 100,00 kg.</li>\n</ol>\n<p>ສູດປະສົມ: ດິນໜຽວ X 73,5%; feldspar ບົດ 22,1%; ຊາຍ quartz 4,4%.</p>\n<p>ຂໍ້ສັງເກດ: ທຽບກັບຫົວຂໍ້ 4.5 (ໃຊ້ດິນຂາວກັ່ນຕອງ), ດິນໜຽວ X ນຳ quartz ມານຳຫຼາຍ ແລະ feldspar ອີກໜ້ອຍໜຶ່ງ, ຈຶ່ງຕ້ອງຕື່ມຊາຍພຽງໜ້ອຍດຽວ. ຖ້າດິນໜຽວມີ quartz ຫຼາຍກວ່ານີ້ອີກ, ປະລິມານຊາຍທີ່ຄິດໄລ່ໄດ້ຈະຕິດລົບ: ໃນກໍລະນີນັ້ນ ບໍ່ສາມາດບັນລຸຈຸດເປົ້າໝາຍດ້ວຍຊຸດວັດຖຸດິບນີ້.</p>\n"
+    },
+    {
+     "ma": "7.5",
+     "ten": "ຕົວຢ່າງ 5 – ນ້ຳດິນຂຸ້ນ ແລະ ນ້ຳດິນເຫຼວ",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> ຂອງແຂງຂອງສ່ວນປະສົມໜຶ່ງມີຄວາມໜາແໜ້ນ 2,60 g/cm³ (ສົມມຸດ). (a) ນ້ຳດິນທີ່ມີຂອງແຂງ 70% ແລະ ນ້ຳ 30% ໂດຍມວນ ມີຄວາມໜາແໜ້ນເທົ່າໃດ? (b) ຕ້ອງໃຊ້ຂອງແຂງຈັກ kg ແລະ ນ້ຳຈັກ kg ເພື່ອປະສົມນ້ຳດິນນີ້ 10 L? (c) ສົມມຸດວ່າເມື່ອບໍ່ມີເອເລັກໂຕຣໄລ, ຕ້ອງເຈືອຈາງຈົນເຫຼືອຂອງແຂງ 55% ນ້ຳດິນຈຶ່ງເທໄດ້. ດ້ວຍຂອງແຂງ 100 kg ເທົ່າກັນ, ປະລິມານນ້ຳທີ່ຕ້ອງໃຊ້ເພີ່ມຂຶ້ນຈັກເທົ່າ?</p>\n<p><strong>ວິທີແກ້.</strong></p>\n<p>(a) ພິຈາລະນານ້ຳດິນ 100 g: ຂອງແຂງ 70 g ມີບໍລິມາດ 70 : 2,60 = 26,92 cm³; ນ້ຳ 30 g ມີບໍລິມາດ 30 cm³. ບໍລິມາດລວມ 56,92 cm³. ຄວາມໜາແໜ້ນ = 100 : 56,92 = 1,757 g/cm³.</p>\n<p>(b) ນ້ຳດິນ 10 L ໜັກ 10 × 1,757 = 17,57 kg. ນ້ຳດິນທຸກ 100 kg ມີຂອງແຂງ 70 kg, ດັ່ງນັ້ນ ນ້ຳດິນ 17,57 kg ມີຂອງແຂງ 17,57 × 70 : 100 = 12,30 kg ແລະ ນ້ຳ 17,57 – 12,30 = 5,27 kg.</p>\n<p>(c) ນ້ຳດິນທີ່ມີຂອງແຂງ 70%: ຂອງແຂງທຸກ 70 kg ໄປກັບນ້ຳ 30 kg, ດັ່ງນັ້ນ ຂອງແຂງ 100 kg ໄປກັບນ້ຳ 100 × 30 : 70 = 42,9 kg. ນ້ຳດິນທີ່ມີຂອງແຂງ 55%: ນ້ຳ 100 × 45 : 55 = 81,8 kg. ອັດຕາສ່ວນ 81,8 : 42,9 = 1,91.</p>\n<p>ຂໍ້ສັງເກດ: ຖ້າບໍ່ມີເອເລັກໂຕຣໄລ, ປະລິມານນ້ຳທີ່ແມ່ພິມຢິບຊຳຕ້ອງດູດ ແລະ ເຕົາອົບຕ້ອງເຮັດໃຫ້ລະເຫີຍ ຈະເພີ່ມເກືອບສອງເທົ່າ. ເອເລັກໂຕຣໄລພຽງສອງສາມສ່ວນພັນ ແທນນ້ຳໄດ້ຫຼາຍສິບ kg; ນັ້ນແມ່ນຄວາມໝາຍທາງເສດຖະກິດຂອງທ່າແຮງຊີຕາ.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "8",
+   "ten": "ບົດຝຶກຫັດ ແລະ ຄຳຕອບ",
+   "muc": [
+    {
+     "ma": "8",
+     "ten": null,
+     "loai": "bai-tap",
+     "html": "<p>ມວນໂມລ: SiO<sub>2</sub> 60,08; Al<sub>2</sub>O<sub>3</sub> 101,96; H<sub>2</sub>O 18,02; K<sub>2</sub>O 94,20; Na<sub>2</sub>O 61,98; CaO 56,08; kaolinite 258,16; feldspar potassium 556,64; feldspar sodium 524,42 g/mol. ປັດເສດຜົນໃຫ້ເຫຼືອ 0,1 (ປະລິມານເປັນ %, ມວນ), ເວັ້ນແຕ່ໂຈດກຳນົດຢ່າງອື່ນ. ທຸກສ່ວນປະກອບວັດຖຸດິບ, ຄວາມຊຸ່ມ, ຄວາມໜາແໜ້ນ, ຄ່າວັດຄວາມໜືດໃນບົດຝຶກຫັດແມ່ນຕົວເລກສົມມຸດຂອງບົດ.</p>\n",
+     "bai": [
+      {
+       "id": "t5-b1",
+       "ma": "1",
+       "muc": null,
+       "ten": "",
+       "html": "<p>(a) ຈັດຜະລິດຕະພັນໜຶ່ງໃຫ້ຖືກປະເພດເຊຣາມິກໂດຍອີງໃສ່ເນື້ອດິນຂອງມັນ. (b) ພິຈາລະນາຂໍ້ຄວາມກ່ຽວກັບວັດຖຸດິບສາມກຸ່ມ. (c) ນັກສຶກສາຄົນໜຶ່ງສະເໜີເຮັດຖ້ວຍພໍຊເລນຈາກດິນຂາວບໍລິສຸດຢ່າງດຽວ “ເພື່ອໃຫ້ຂາວທີ່ສຸດ”. ຈົ່ງບອກຄວາມຫຍຸ້ງຍາກສອງຢ່າງທີ່ຈະພົບ ແລະ ວິທີແກ້ດ້ວຍວັດຖຸດິບສອງກຸ່ມທີ່ເຫຼືອ.</p>\n<div data-cau=\"t5-b1-loai\"></div>\n<div data-cau=\"t5-b1-ds\"></div>\n<div data-cau=\"t5-b1-gt\"></div>\n",
+       "cau": "t5-b1-gt"
+      },
+      {
+       "id": "t5-b2",
+       "ma": "2",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ດິນຂາວກັ່ນຕອງ K ມີ kaolinite 88% ແລະ quartz 12%. (a) ຄິດໄລ່ມວນໂມລ ແລະ % Al<sub>2</sub>O<sub>3</sub> ຕາມທິດສະດີຂອງ kaolinite (ປັດເສດຮອດ 0,01). (b) ຄິດໄລ່ມວນທີ່ເສຍໄປເມື່ອເຜົາຕາມທິດສະດີຂອງ kaolinite (ປັດເສດຮອດ 0,01). (c) ຄິດໄລ່ MKN ຂອງດິນຂາວ K. (d) ຄິດໄລ່ % Al<sub>2</sub>O<sub>3</sub> ຂອງດິນຂາວ K ຫຼັງເຜົາ. (e) ຕ້ອງໃຊ້ດິນຂາວ K ແຫ້ງຈັກ kg ເພື່ອໃຫ້ໄດ້ດິນຂາວເຜົາແລ້ວ 1000 kg?</p>\n<div data-cau=\"t5-b2-m\"></div>\n<div data-cau=\"t5-b2-al\"></div>\n<div data-cau=\"t5-b2-mkn\"></div>\n<div data-cau=\"t5-b2-mknk\"></div>\n<div data-cau=\"t5-b2-alnung\"></div>\n<div data-cau=\"t5-b2-kg\"></div>\n",
+       "cau": "t5-b2-kg"
+      },
+      {
+       "id": "t5-b3",
+       "ma": "3",
+       "muc": null,
+       "ten": "",
+       "html": "<p>(a) ພິຈາລະນາຂໍ້ຄວາມກ່ຽວກັບໂຄງສ້າງຂອງ kaolinite ແລະ montmorillonite. (b) ເລືອກເຫດຜົນຫຼັກທີ່ເຮັດໃຫ້ດິນໜຽວອ່ອນໜຽວເມື່ອມີນ້ຳ. (c) ອະທິບາຍວ່າຍ້ອນຫຍັງການຕື່ມ bentonite (ມີ montmorillonite ຫຼາຍ) ສອງສາມເປີເຊັນ ຈຶ່ງເຮັດໃຫ້ສ່ວນປະສົມອ່ອນໜຽວຂຶ້ນຢ່າງຊັດເຈນ, ແຕ່ຖ້າຕື່ມຫຼາຍ ຜະລິດຕະພັນຈະແຕກເມື່ອອົບແຫ້ງ.</p>\n<div data-cau=\"t5-b3-ds\"></div>\n<div data-cau=\"t5-b3-deo\"></div>\n<div data-cau=\"t5-b3-gt\"></div>\n",
+       "cau": "t5-b3-gt"
+      },
+      {
+       "id": "t5-b4",
+       "ma": "4",
+       "muc": null,
+       "ten": "",
+       "html": "<p>Feldspar ທີ່ຂາຍຕາມທ້ອງຕະຫຼາດຊະນິດໜຶ່ງມີ K<sub>2</sub>O 11,0% ແລະ Na<sub>2</sub>O 2,5%. (a) ຄິດໄລ່ % K<sub>2</sub>O ຕາມທິດສະດີຂອງ feldspar potassium K<sub>2</sub>O·Al<sub>2</sub>O<sub>3</sub>·6SiO<sub>2</sub> (ປັດເສດຮອດ 0,01). (b) ຖືວ່າ K<sub>2</sub>O ທັງໝົດຢູ່ໃນ feldspar potassium ແລະ Na<sub>2</sub>O ທັງໝົດຢູ່ໃນ feldspar sodium, ຄິດໄລ່ % ຂອງແຕ່ລະແຮ່ທາດໃນວັດຖຸດິບ. (c) ຄິດໄລ່ປະລິມານ Al<sub>2</sub>O<sub>3</sub> (%) ທີ່ຢູ່ໃນແຮ່ feldspar ສອງຊະນິດນັ້ນ. (d) ເລືອກຄຳອະທິບາຍທີ່ຖືກຕ້ອງກ່ຽວກັບບົດບາດຂອງ feldspar ເມື່ອເຜົາ.</p>\n<div data-cau=\"t5-b4-k2o\"></div>\n<div data-cau=\"t5-b4-ttk\"></div>\n<div data-cau=\"t5-b4-ttna\"></div>\n<div data-cau=\"t5-b4-al\"></div>\n<div data-cau=\"t5-b4-vt\"></div>\n",
+       "cau": "t5-b4-vt"
+      },
+      {
+       "id": "t5-b5",
+       "ma": "5",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ສ່ວນປະສົມສອງອັນມີສ່ວນປະກອບແຮ່ທາດ (ທາດດິນໜຽວ; quartz; feldspar) ແມ່ນ M (55; 30; 15) ແລະ N (30; 25; 45). (a) ປະສົມ M 60 kg ກັບ N 40 kg. ຄິດໄລ່ສ່ວນປະກອບແຮ່ທາດຂອງສານປະສົມ. (b) ຢາກໃຫ້ສານປະສົມ M ແລະ N ມີ feldspar 24% ພໍດີ N ຕ້ອງກວມຈັກເປີເຊັນ? (c) ວັດຖຸດິບໜຶ່ງມີອົງປະກອບແຮ່ທາດຕາມການຄິດໄລ່: ທາດດິນໜຽວ 46,0%; quartz 26,5%; feldspar 19,5%; ສ່ວນປະກອບອື່ນ 8,0%. ປັບສາມອົງປະກອບຫຼັກໃຫ້ລວມເປັນ 100% ເພື່ອວາງໃສ່ຮູບສາມແຈ. (d) ເຜົາ M, N ແລະ ສານປະສົມໃນຂໍ້ (a) ທີ່ອຸນຫະພູມດຽວກັນ; ສ່ວນປະສົມໃດສ້າງເຟສແກ້ວຫຼາຍທີ່ສຸດ?</p>\n<div data-cau=\"t5-b5-set\"></div>\n<div data-cau=\"t5-b5-tt\"></div>\n<div data-cau=\"t5-b5-n\"></div>\n<div data-cau=\"t5-b5-quy\"></div>\n<div data-cau=\"t5-b5-chon\"></div>\n",
+       "cau": "t5-b5-chon"
+      },
+      {
+       "id": "t5-b6",
+       "ma": "6",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ໂຮງງານໜຶ່ງໃຊ້ວັດຖຸດິບສີ່ຊະນິດຕໍ່ໄປນີ້ (% ໂດຍມວນແຫ້ງ):</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ວັດຖຸດິບ</th>\n<th>SiO<sub>2</sub></th>\n<th>Al<sub>2</sub>O<sub>3</sub></th>\n<th>Fe<sub>2</sub>O<sub>3</sub></th>\n<th>K<sub>2</sub>O</th>\n<th>Na<sub>2</sub>O</th>\n<th>MKN</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cao lanh K</td>\n<td>48,0</td>\n<td>36,5</td>\n<td>0,8</td>\n<td>0,7</td>\n<td>0,1</td>\n<td>13,0</td>\n</tr>\n<tr>\n<td>ດິນໜຽວສີຂາວ S</td>\n<td>60,0</td>\n<td>26,0</td>\n<td>1,5</td>\n<td>2,0</td>\n<td>0,3</td>\n<td>9,0</td>\n</tr>\n<tr>\n<td>ແຮ່ feldspar T</td>\n<td>67,0</td>\n<td>18,0</td>\n<td>0,2</td>\n<td>10,5</td>\n<td>3,0</td>\n<td>0,5</td>\n</tr>\n<tr>\n<td>ຊາຍ quartz Q</td>\n<td>98,5</td>\n<td>0,8</td>\n<td>0,1</td>\n<td>0,1</td>\n<td>0</td>\n<td>0,3</td>\n</tr>\n</tbody>\n</table></div>\n<p>ສ່ວນປະສົມມີ K 30%, S 20%, T 28%, Q 22%. (a) ຄິດໄລ່ % SiO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub> ແລະ MKN ຂອງສ່ວນປະສົມແຫ້ງ. (b) ຄິດໄລ່ຜົນບວກ K<sub>2</sub>O + Na<sub>2</sub>O ຂອງເນື້ອດິນຫຼັງເຜົາ (ປັດເສດຮອດ 0,01). (c) ຄິດໄລ່ % Fe<sub>2</sub>O<sub>3</sub> ຂອງເນື້ອດິນຫຼັງເຜົາ (ປັດເສດຮອດ 0,01). (d) ຕ້ອງໃຊ້ສ່ວນປະສົມແຫ້ງຈັກ kg ສຳລັບເນື້ອດິນທີ່ເຜົາແລ້ວ 100 kg? (e) ວັດຖຸດິບໃດໃຫ້ Fe<sub>2</sub>O<sub>3</sub> ຫຼາຍທີ່ສຸດ, ແລະ ຄວນເຮັດແນວໃດຖ້າຢາກໃຫ້ເນື້ອດິນຂາວຂຶ້ນ?</p>\n<div data-cau=\"t5-b6-si\"></div>\n<div data-cau=\"t5-b6-al\"></div>\n<div data-cau=\"t5-b6-mkn\"></div>\n<div data-cau=\"t5-b6-kiem\"></div>\n<div data-cau=\"t5-b6-fe\"></div>\n<div data-cau=\"t5-b6-kg\"></div>\n<div data-cau=\"t5-b6-gt\"></div>\n",
+       "cau": "t5-b6-gt"
+      },
+      {
+       "id": "t5-b7",
+       "ma": "7",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ດິນໜຽວ E ມີ SiO<sub>2</sub> 63,0%; Al<sub>2</sub>O<sub>3</sub> 24,0%; K<sub>2</sub>O 2,4%; MKN 7,6%. (a) ຄິດໄລ່ % feldspar potassium ຕາມອົງປະກອບແຮ່ທາດຕາມການຄິດໄລ່. (b) ຄິດໄລ່ % kaolinite. (c) ຄິດໄລ່ % quartz ອິດສະຫຼະ. (d) ຄິດໄລ່ປະລິມານນ້ຳໃນໂຄງສ້າງທີ່ກົງກັບ kaolinite ໃນຂໍ້ (b) (ປັດເສດຮອດ 0,01) ແລະ ທຽບກັບ MKN ທີ່ວັດໄດ້. (e) ປັບສາມແຮ່ທາດໃຫ້ລວມເປັນ 100%; ດິນໜຽວ E ຢູ່ໃກ້ຈອມໃດທີ່ສຸດຂອງຮູບສາມແຈ?</p>\n<div data-cau=\"t5-b7-tt\"></div>\n<div data-cau=\"t5-b7-kao\"></div>\n<div data-cau=\"t5-b7-ta\"></div>\n<div data-cau=\"t5-b7-h2o\"></div>\n<div data-cau=\"t5-b7-quy\"></div>\n",
+       "cau": "t5-b7-quy"
+      },
+      {
+       "id": "t5-b8",
+       "ma": "8",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ຕ້ອງການສ່ວນປະສົມທີ່ມີທາດດິນໜຽວ 45%, quartz 30%, feldspar 25%. ອົງປະກອບແຮ່ທາດຂອງວັດຖຸດິບ (ປັບໃຫ້ລວມເປັນ 100% ແລ້ວ): ດິນຂາວ F ມີທາດດິນໜຽວ 88%, quartz 12%; feldspar G ມີ feldspar 75%, quartz 25%; ຊາຍ quartz ມີ quartz 100%; ດິນໜຽວ H ມີທາດດິນໜຽວ 60%, quartz 30%, feldspar 10%. (a) ຄິດໄລ່ສູດປະສົມເມື່ອໃຊ້ດິນຂາວ F, feldspar G ແລະ ຊາຍ. (b) ຄິດໄລ່ສູດປະສົມເມື່ອປ່ຽນດິນຂາວ F ເປັນດິນໜຽວ H. (c) ຖ້າດິນໜຽວ H ມີ quartz 45% (ແລະ ທາດດິນໜຽວ 45%, feldspar 10%) ຈະບັນລຸເປົ້າໝາຍໄດ້ບໍ? ຍ້ອນຫຍັງ?</p>\n<div data-cau=\"t5-b8-f\"></div>\n<div data-cau=\"t5-b8-g\"></div>\n<div data-cau=\"t5-b8-cat\"></div>\n<div data-cau=\"t5-b8-h\"></div>\n<div data-cau=\"t5-b8-g2\"></div>\n<div data-cau=\"t5-b8-cat2\"></div>\n<div data-cau=\"t5-b8-gt\"></div>\n",
+       "cau": "t5-b8-gt"
+      },
+      {
+       "id": "t5-b9",
+       "ma": "9",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ນ້ຳດິນຫຼັງຈາກບົດປຽກມີຄວາມຊຸ່ມ 45%. ໂຮງງານມີສອງສາຍການຜະລິດ: ອັດກອງນ້ຳດິນໃຫ້ເປັນສ່ວນປະສົມອ່ອນໜຽວທີ່ມີຄວາມຊຸ່ມ 22%, ແລະ ອົບແຫ້ງນ້ຳດິນແບບສີດພົ່ນໃຫ້ເປັນຜົງອັດທີ່ມີຄວາມຊຸ່ມ 6%. ຄິດໄລ່ສຳລັບຂອງແຂງແຫ້ງ 1000 kg. (a) ມວນນ້ຳດິນເບື້ອງຕົ້ນ. (b) ປະລິມານນ້ຳທີ່ເຄື່ອງອັດກອງຕ້ອງແຍກອອກ. (c) ປະລິມານນ້ຳທີ່ເຄື່ອງອົບແບບສີດພົ່ນຕ້ອງເຮັດໃຫ້ລະເຫີຍ. (d) ຈັບຄູ່ແຕ່ລະແບບສ່ວນປະສົມກັບວິທີຂຶ້ນຮູບທີ່ເໝາະສົມ. (e) ຍ້ອນຫຍັງບໍ່ວ່າສ່ວນປະສົມແບບໃດ, ເຂົາກໍພະຍາຍາມໃຊ້ນ້ຳໜ້ອຍທີ່ສຸດເທົ່າທີ່ເປັນໄປໄດ້?</p>\n<div data-cau=\"t5-b9-ho\"></div>\n<div data-cau=\"t5-b9-loc\"></div>\n<div data-cau=\"t5-b9-say\"></div>\n<div data-cau=\"t5-b9-ghep\"></div>\n<div data-cau=\"t5-b9-gt\"></div>\n",
+       "cau": "t5-b9-gt"
+      },
+      {
+       "id": "t5-b10",
+       "ma": "10",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ນ້ຳດິນຫຼໍ່ໜຶ່ງມີຄວາມໜາແໜ້ນ 1,80 g/cm³; ຂອງແຂງໃນນ້ຳດິນມີຄວາມໜາແໜ້ນ 2,60 g/cm³. ເພື່ອຫາປະລິມານແກ້ວແຫຼວ, ຫ້ອງທົດລອງວັດເວລາໄຫຼຂອງນ້ຳດິນບໍລິມາດເທົ່າກັນຜ່ານຈວຍ (ເວລາຍິ່ງດົນ ນ້ຳດິນກໍຍິ່ງໜືດ):</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ແກ້ວແຫຼວ (% ທຽບກັບຂອງແຂງແຫ້ງ)</th>\n<th>0</th>\n<th>0,1</th>\n<th>0,2</th>\n<th>0,3</th>\n<th>0,4</th>\n<th>0,5</th>\n<th>0,6</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ເວລາໄຫຼ (s)</td>\n<td>95</td>\n<td>52</td>\n<td>31</td>\n<td>24</td>\n<td>26</td>\n<td>38</td>\n<td>60</td>\n</tr>\n</tbody>\n</table></div>\n<p>(a) ຄິດໄລ່ມວນຂອງແຂງ ແລະ ມວນນ້ຳໃນນ້ຳດິນ 1 L. (b) ຄິດໄລ່ຄວາມຊຸ່ມຂອງນ້ຳດິນ. (c) ແກ້ວແຫຼວປະລິມານໃດເຮັດໃຫ້ນ້ຳດິນເຫຼວທີ່ສຸດ, ແລະ ຕ້ອງໃຊ້ຈັກ kg ສຳລັບນ້ຳດິນທີ່ມີຂອງແຂງແຫ້ງ 250 kg (ປັດເສດຮອດ 0,01)? (d) ພິຈາລະນາຂໍ້ຄວາມກ່ຽວກັບຕາຕະລາງຂໍ້ມູນ. (e) ໃນແບບຈຳລອງການກອງແບບງ່າຍ, ຄວາມໜາຂອງຊັ້ນດິນເປັນອັດຕາສ່ວນກັບຮາກຂັ້ນສອງຂອງເວລາ. ຫຼັງຈາກ 5 ນາທີ ຊັ້ນດິນໜາ 2 mm; ຕ້ອງໃຊ້ເວລາຈັກນາທີຈຶ່ງຈະໜາ 6 mm? (f) ອະທິບາຍວ່າຍ້ອນຫຍັງຕັ້ງແຕ່ 0,4% ຂຶ້ນໄປ ເວລາໄຫຼຈຶ່ງເພີ່ມຄືນ.</p>\n<div data-cau=\"t5-b10-ran\"></div>\n<div data-cau=\"t5-b10-nuoc\"></div>\n<div data-cau=\"t5-b10-am\"></div>\n<div data-cau=\"t5-b10-ttl\"></div>\n<div data-cau=\"t5-b10-ds\"></div>\n<div data-cau=\"t5-b10-tg\"></div>\n<div data-cau=\"t5-b10-gt\"></div>\n",
+       "cau": "t5-b10-gt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "p11",
+   "ten": "ເອກະສານອ່ານເພີ່ມ",
+   "muc": [
+    {
+     "ma": "p11",
+     "ten": null,
+     "loai": "tham-khao",
+     "html": "<p>ບໍ່ບັງຄັບ. ບົດຮຽນນີ້ພຽງພໍແລ້ວສຳລັບບົດຝຶກຫັດ ແລະ ພາກສອບເສັງຂອງບົດທີ 5; ເອກະສານຕໍ່ໄປນີ້ສຳລັບຜູ້ທີ່ຢາກສຶກສາໃຫ້ເລິກກວ່າ.</p>\n<ul>\n<li>[2] Nguyễn Văn Dũng (2009). <em>Công nghệ sản xuất gốm sứ</em>. NXB ĐHQG TP.HCM: ບັນດາບົດກ່ຽວກັບວັດຖຸດິບ, ການຄິດໄລ່ສ່ວນປະສົມ ແລະ ນ້ຳດິນຫຼໍ່ (ຕາມຫຼັກສູດ: tr.15, tr.40). ນີ້ແມ່ນແຫຼ່ງຂອງຕົວເລກເຕັກໂນໂລຊີສະເພາະ (ຊ່ວງສ່ວນປະກອບຂອງພໍຊເລນແຕ່ລະຊະນິດ, ຄວາມຊຸ່ມຂອງສ່ວນປະສົມ, ປະລິມານເອເລັກໂຕຣໄລ) ທີ່ບົດນີ້ບໍ່ໄດ້ກ່າວເຖິງ.</li>\n<li>[C] W. D. Callister, D. G. Rethwisch (2018). <em>Materials Science and Engineering: An Introduction</em>, 10th ed. Wiley: ຫົວຂໍ້ 12.3 (silicate ແບບຊັ້ນ, kaolinite, tr.418), ຫົວຂໍ້ 13.4 (ຜະລິດຕະພັນຈາກດິນໜຽວ), ຫົວຂໍ້ 13.12 (ລັກສະນະຂອງດິນໜຽວ, ສ່ວນປະກອບຂອງສ່ວນປະສົມ, ການຂຶ້ນຮູບແບບອ່ອນໜຽວ, ການຫຼໍ່ນ້ຳດິນ, ການອົບແຫ້ງ, ການເຜົາ; tr.466–471).</li>\n<li>[8] M. W. Barsoum. <em>Fundamentals of Ceramics</em>: ບົດກ່ຽວກັບໂຄງສ້າງຂອງເຊຣາມິກ, ໃນນັ້ນມີ silicate.</li>\n</ul>\n"
+    }
+   ]
+  }
+ ],
+ "cau": {
+  "t5-vd-nhom": {
+   "id": "t5-vd-nhom",
+   "loai": "trac_nghiem",
+   "de": "ລອງເບິ່ງ: ສ່ວນປະສົມດິນໜຽວໜຶ່ງອ່ອນໜຽວຫຼາຍ, ຜະລິດຕະພັນຫົດຕົວຫຼາຍ ແລະ ມັກແຕກເມື່ອອົບແຫ້ງ. ຄວນຕື່ມວັດຖຸດິບໃດເພື່ອແກ້ໄຂກ່ອນໝູ່?",
+   "phuong_an": [
+    "ຊາຍ quartz ບົດລະອຽດ ຫຼື ຊາມົດ",
+    "ຕື່ມດິນໜຽວອ່ອນໜຽວຊະນິດດຽວກັບທີ່ກຳລັງໃຊ້",
+    "ຕື່ມນ້ຳເພື່ອໃຫ້ກ້ອນດິນອ່ອນລົງອີກ",
+    "ແກ້ວແຫຼວເພື່ອໃຫ້ນ້ຳດິນເຫຼວ ໄຫຼງ່າຍ"
+   ],
+   "dap_an": 0,
+   "giai_thich": "ການຫົດຕົວ ແລະ ແຕກເມື່ອອົບແຫ້ງ ແມ່ນຍ້ອນມີແຮ່ດິນໜຽວທີ່ກັກນ້ຳຫຼາຍເກີນໄປ. ວັດຖຸດິບບໍ່ໜຽວ (quartz, ຊາມົດ) ບໍ່ມີຄວາມອ່ອນໜຽວ, ເປັນໂຄງຄ້ຳ ແລະ ຫຼຸດປະລິມານນ້ຳທີ່ຕ້ອງເອົາອອກ, ຈຶ່ງຫຼຸດການຫົດຕົວ. ການຕື່ມດິນໜຽວ ຫຼື ນ້ຳ ເຮັດໃຫ້ຫົດຕົວຫຼາຍຂຶ້ນ; ແກ້ວແຫຼວແມ່ນເອເລັກໂຕຣໄລສຳລັບນ້ຳດິນຫຼໍ່, ບໍ່ໄດ້ແກ້ບັນຫາການຫົດຕົວ."
+  },
+  "t5-vd-mkn": {
+   "id": "t5-vd-mkn",
+   "loai": "tra_loi_ngan",
+   "de": "ລອງເບິ່ງ: ເຜົາດິນຂາວແຫ້ງ 500 g ທີ່ມີ kaolinite 90% ແລະ quartz 10% ຈົນມວນຄົງທີ່. ມວນຫຼຸດລົງຈັກກຣາມ (ປັດເສດຮອດ 0,1)?",
+   "dap_an": 62.8,
+   "don_vi": "g",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "ດິນຂາວ 500 g ມີ kaolinite 500 × 90 : 100 = 450 g. Kaolinite ທຸກ 100 g ເສຍນ້ຳໃນໂຄງສ້າງ 13,96 g, ດັ່ງນັ້ນ 450 g ເສຍ 450 × 13,96 : 100 = 62,8 g. Quartz ບໍ່ເສຍຫຍັງ."
+  },
+  "t5-vd-tamgiac": {
+   "id": "t5-vd-tamgiac",
+   "loai": "tra_loi_ngan",
+   "de": "ລອງເບິ່ງ: ຈຸດໜຶ່ງໃນຮູບສາມແຈມີທາດດິນໜຽວ 42% ແລະ feldspar 31%. ຈຸດນັ້ນມີ quartz ຈັກ %?",
+   "dap_an": 27,
+   "don_vi": "%",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "ຜົນບວກຂອງສາມອົງປະກອບເທົ່າກັບ 100%, ດັ່ງນັ້ນ quartz = 100 – 42 – 31 = 27%."
+  },
+  "t5-vd-kieu": {
+   "id": "t5-vd-kieu",
+   "loai": "trac_nghiem",
+   "de": "ລອງເບິ່ງ: ໂຮງງານໜຶ່ງຢາກເຮັດໂຖດອກໄມ້ທີ່ກວງ, ຝາບາງ, ຮູບຊົງສັບຊ້ອນ. ຄວນກະກຽມສ່ວນປະສົມໃນຮູບແບບໃດ?",
+   "phuong_an": [
+    "ຜົງອັດເຄິ່ງແຫ້ງ, ແລ້ວອັດໃນແມ່ພິມເຫຼັກກ້າ",
+    "ສ່ວນປະສົມອ່ອນໜຽວ, ແລ້ວອັດລີດຜ່ານຫົວຂຶ້ນຮູບ",
+    "ນ້ຳດິນຫຼໍ່, ແລ້ວເທໃສ່ແມ່ພິມຢິບຊຳ",
+    "ຜົງແຫ້ງສະນິດ, ແລ້ວໂຮຍໃສ່ແມ່ພິມດິນ"
+   ],
+   "dap_an": 2,
+   "giai_thich": "ຮູບກວງ, ຝາບາງ, ສັບຊ້ອນ ແມ່ນຈຸດແຂງຂອງການຫຼໍ່ນ້ຳດິນ: ນ້ຳດິນໄຫຼເຂົ້າທຸກລາຍລະອຽດຂອງແມ່ພິມ, ແມ່ພິມຢິບຊຳດູດນ້ຳສ້າງຊັ້ນດິນຕິດຕາມຝາແມ່ພິມ. ການອັດຜົງເໝາະກັບຮູບພຽງ, ງ່າຍໆ; ການອັດລີດເໝາະກັບຜະລິດຕະພັນທີ່ມີໜ້າຕັດບໍ່ປ່ຽນ."
+  },
+  "t5-vd-zeta": {
+   "id": "t5-vd-zeta",
+   "loai": "dung_sai",
+   "de": "ລອງເບິ່ງ: ຂໍ້ຄວາມແຕ່ລະຂໍ້ຕໍ່ໄປນີ້ກ່ຽວກັບນ້ຳດິນໜຽວ ຖືກ ຫຼື ຜິດ?",
+   "y": [
+    "ການແທນ Ca²⁺ ດ້ວຍ Na⁺ ຢູ່ໜ້າຜິວເມັດດິນໜຽວ ເຮັດໃຫ້ຊັ້ນແຜ່ກະຈາຍໜາຂຶ້ນ.",
+    "ຂະໜາດຂອງທ່າແຮງຊີຕາຍິ່ງນ້ອຍ ສານແຂວນລອຍກໍຍິ່ງໝັ້ນຄົງ, ຍິ່ງຈັບກຸ່ມຍາກ.",
+    "Soda ເຮັດໃຫ້ Ca²⁺ ຕົກຕະກອນເປັນ CaCO₃ ດັ່ງນັ້ນ Ca²⁺ ບໍ່ກັບຄືນສູ່ໜ້າຜິວເມັດດິນໜຽວ.",
+    "ເອເລັກໂຕຣໄລເຮັດໃຫ້ນ້ຳດິນເຫຼວລົງ ເພາະມັນເພີ່ມປະລິມານນ້ຳໃນນ້ຳດິນ."
+   ],
+   "dap_an": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "giai_thich": [
+    "ຖືກ: Na⁺ ມີວາເລັນໜຶ່ງ, ຖືກດຶງອ່ອນກວ່າ ຈຶ່ງແຜ່ອອກໄປໄກໜ້າຜິວຫຼາຍກວ່າ.",
+    "ຜິດ: |ζ| ນ້ອຍ ແຮງຍູ້ກໍອ່ອນ, ເມັດຕິດກັນ ແລະ ຈັບກຸ່ມງ່າຍ.",
+    "ຖືກ: ຍ້ອນແນວນັ້ນ ປະຕິກິລິຍາແລກປ່ຽນໄອອອນຈຶ່ງດຳເນີນໄປທາງສ້າງ Na–ດິນ ທາງດຽວ.",
+    "ຜິດ: ປະລິມານນ້ຳບໍ່ປ່ຽນ; ນ້ຳທີ່ຖືກຂັງໃນໂຄງສ້າງຈັບກຸ່ມຖືກປ່ອຍອອກມາ."
+   ]
+  },
+  "t5-b1-loai": {
+   "id": "t5-b1-loai",
+   "loai": "trac_nghiem",
+   "de": "(a) ຜະລິດຕະພັນໜຶ່ງມີເນື້ອດິນສີນ້ຳຕານ, ຜະນຶກຕົວແລ້ວ, ເກືອບບໍ່ຊຶມນ້ຳ ເຖິງວ່າບໍ່ໄດ້ເຄືອບ. ມັນແມ່ນ",
+   "phuong_an": [
+    "ດິນເຜົາ, ເພາະເນື້ອດິນມີສີນ້ຳຕານແດງ",
+    "ສະໂຕນແວ, ເພາະເນື້ອດິນຜະນຶກຕົວ ແລະ ມີສີ",
+    "ພໍຊເລນ, ເພາະເນື້ອດິນເກືອບບໍ່ຊຶມນ້ຳ",
+    "ເຊຣາມິກເຕັກນິກ, ເພາະເນື້ອດິນບໍ່ມີນ້ຳເຄືອບ"
+   ],
+   "an": true
+  },
+  "t5-b1-ds": {
+   "id": "t5-b1-ds",
+   "loai": "dung_sai",
+   "de": "(b) ແຕ່ລະຂໍ້ຄວາມຕໍ່ໄປນີ້ຖືກ ຫຼື ຜິດ?",
+   "y": [
+    "ຕື່ມ quartz ໃສ່ສ່ວນປະສົມເພື່ອເພີ່ມຄວາມອ່ອນໜຽວເມື່ອຂຶ້ນຮູບ.",
+    "Feldspar ສ້າງເຟສແກ້ວຍຶດເມັດເຂົ້າກັນເມື່ອເຜົາ.",
+    "ຊາມົດແມ່ນດິນໜຽວທີ່ເຜົາແລ້ວບົດ, ໃຊ້ເປັນວັດຖຸດິບບໍ່ໜຽວ.",
+    "ຫີນປູນນຳ CaO ເຂົ້າໃນເນື້ອດິນ ແລະ ບໍ່ເຮັດໃຫ້ມວນປ່ຽນແປງເມື່ອເຜົາ."
+   ],
+   "an": true
+  },
+  "t5-b1-gt": {
+   "id": "t5-b1-gt",
+   "loai": "tu_luan",
+   "de": "(c) ບອກຄວາມຫຍຸ້ງຍາກສອງຢ່າງເມື່ອເຮັດຖ້ວຍພໍຊເລນຈາກດິນຂາວຢ່າງດຽວ ແລະ ວິທີແກ້.",
+   "an": true
+  },
+  "t5-b2-m": {
+   "id": "t5-b2-m",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ມວນໂມລຂອງ kaolinite",
+   "don_vi": "g/mol",
+   "an": true
+  },
+  "t5-b2-al": {
+   "id": "t5-b2-al",
+   "loai": "tra_loi_ngan",
+   "de": "% Al₂O₃ ຕາມທິດສະດີຂອງ kaolinite",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b2-mkn": {
+   "id": "t5-b2-mkn",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ມວນທີ່ເສຍໄປເມື່ອເຜົາຕາມທິດສະດີຂອງ kaolinite",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b2-mknk": {
+   "id": "t5-b2-mknk",
+   "loai": "tra_loi_ngan",
+   "de": "(c) MKN ຂອງດິນຂາວ K",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b2-alnung": {
+   "id": "t5-b2-alnung",
+   "loai": "tra_loi_ngan",
+   "de": "(d) % Al₂O₃ ຂອງດິນຂາວ K ຫຼັງເຜົາ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b2-kg": {
+   "id": "t5-b2-kg",
+   "loai": "tra_loi_ngan",
+   "de": "(e) ດິນຂາວ K ແຫ້ງທີ່ຕ້ອງໃຊ້",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t5-b3-ds": {
+   "id": "t5-b3-ds",
+   "loai": "dung_sai",
+   "de": "(a) ຂໍ້ຄວາມແຕ່ລະຂໍ້ຕໍ່ໄປນີ້ ຖືກ ຫຼື ຜິດ?",
+   "y": [
+    "ແຕ່ລະຊັ້ນຂອງ kaolinite ມີແຜ່ນຮູບສີ່ໜ້າຂອງ silicon ໜຶ່ງແຜ່ນ ແລະ ແຜ່ນຮູບແປດໜ້າຂອງ aluminium ໜຶ່ງແຜ່ນ.",
+    "ໃນຜລຶກ kaolinite ມີໂມເລກຸນ H₂O ແຊກຢູ່ລະຫວ່າງຊັ້ນ.",
+    "ຊັ້ນ montmorillonite ເປັນກາງທາງໄຟຟ້າ ດັ່ງນັ້ນ ລະຫວ່າງຊັ້ນບໍ່ມີ cation.",
+    "ຊັ້ນ kaolinite ທີ່ຢູ່ຕິດກັນ ຍຶດກັນດ້ວຍພັນທະໄຮໂດຣເຈນລະຫວ່າງໜ້າ OH ແລະ ໜ້າ O."
+   ],
+   "an": true
+  },
+  "t5-b3-deo": {
+   "id": "t5-b3-deo",
+   "loai": "trac_nghiem",
+   "de": "(b) ເຫດຜົນຫຼັກທີ່ເຮັດໃຫ້ດິນໜຽວອ່ອນໜຽວເມື່ອມີນ້ຳ",
+   "phuong_an": [
+    "ນ້ຳລະລາຍ kaolinite ສ່ວນໜຶ່ງໃຫ້ເປັນສານລະລາຍກາວໜຽວ",
+    "ເຍື່ອນ້ຳອ້ອມເມັດຮູບແຜ່ນ ເຮັດໃຫ້ພວກມັນເລື່ອນທັບກັນໄດ້",
+    "ນ້ຳມີປະຕິກິລິຍາກັບ kaolinite ສ້າງ hydrate ໃໝ່ທີ່ອ່ອນກວ່າ",
+    "ນ້ຳເຮັດໃຫ້ເມັດ quartz ໃນດິນໜຽວພອງຕົວ ແລະ ອ່ອນລົງ"
+   ],
+   "an": true
+  },
+  "t5-b3-gt": {
+   "id": "t5-b3-gt",
+   "loai": "tu_luan",
+   "de": "(c) ອະທິບາຍຜົນສອງດ້ານຂອງ bentonite.",
+   "an": true
+  },
+  "t5-b4-k2o": {
+   "id": "t5-b4-k2o",
+   "loai": "tra_loi_ngan",
+   "de": "(a) % K₂O ຕາມທິດສະດີຂອງ feldspar potassium",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b4-ttk": {
+   "id": "t5-b4-ttk",
+   "loai": "tra_loi_ngan",
+   "de": "(b) % feldspar potassium ໃນວັດຖຸດິບ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b4-ttna": {
+   "id": "t5-b4-ttna",
+   "loai": "tra_loi_ngan",
+   "de": "% feldspar sodium ໃນວັດຖຸດິບ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b4-al": {
+   "id": "t5-b4-al",
+   "loai": "tra_loi_ngan",
+   "de": "(c) Al₂O₃ ທີ່ຢູ່ໃນແຮ່ feldspar ສອງຊະນິດ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b4-vt": {
+   "id": "t5-b4-vt",
+   "loai": "trac_nghiem",
+   "de": "(d) ບົດບາດຂອງ feldspar ເມື່ອເຜົາເນື້ອພໍຊເລນ",
+   "phuong_an": [
+    "ຄົງຮູບເປັນເມັດ, ເປັນໂຄງຄ້ຳຕ້ານການບິດບ້ຽວ",
+    "ຫຼອມເປັນເຟສແຫຼວ, ເຢັນລົງເປັນແກ້ວຍຶດເມັດ",
+    "ເສຍນ້ຳໃນໂຄງສ້າງ, ປະຮູພູນໄວ້ໃນເນື້ອດິນ",
+    "ສະຫຼາຍຕົວປ່ອຍອາຍແກັສ CO₂, ເຮັດໃຫ້ເນື້ອດິນເບົາ ແລະ ພູນ"
+   ],
+   "an": true
+  },
+  "t5-b5-set": {
+   "id": "t5-b5-set",
+   "loai": "tra_loi_ngan",
+   "de": "(a) % ທາດດິນໜຽວຂອງສານປະສົມ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b5-tt": {
+   "id": "t5-b5-tt",
+   "loai": "tra_loi_ngan",
+   "de": "% feldspar ຂອງສານປະສົມ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b5-n": {
+   "id": "t5-b5-n",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ອັດຕາສ່ວນ N ເພື່ອໃຫ້ສານປະສົມມີ feldspar 24%",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b5-quy": {
+   "id": "t5-b5-quy",
+   "loai": "tra_loi_ngan",
+   "de": "(c) % quartz ຫຼັງຈາກປັບໃຫ້ລວມເປັນ 100%",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b5-chon": {
+   "id": "t5-b5-chon",
+   "loai": "trac_nghiem",
+   "de": "(d) ສ່ວນປະສົມທີ່ສ້າງເຟສແກ້ວຫຼາຍທີ່ສຸດເມື່ອເຜົາທີ່ອຸນຫະພູມດຽວກັນ",
+   "phuong_an": [
+    "M, ເພາະມີທາດດິນໜຽວຫຼາຍທີ່ສຸດ",
+    "N, ເພາະມີ feldspar ຫຼາຍທີ່ສຸດ",
+    "ສານປະສົມ, ເພາະສາມອົງປະກອບສົມດຸນກັນ",
+    "M, ເພາະມີ quartz ຫຼາຍທີ່ສຸດ"
+   ],
+   "an": true
+  },
+  "t5-b6-si": {
+   "id": "t5-b6-si",
+   "loai": "tra_loi_ngan",
+   "de": "(a) SiO₂ ຂອງສ່ວນປະສົມແຫ້ງ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b6-al": {
+   "id": "t5-b6-al",
+   "loai": "tra_loi_ngan",
+   "de": "Al₂O₃ ຂອງສ່ວນປະສົມແຫ້ງ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b6-mkn": {
+   "id": "t5-b6-mkn",
+   "loai": "tra_loi_ngan",
+   "de": "MKN ຂອງສ່ວນປະສົມແຫ້ງ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b6-kiem": {
+   "id": "t5-b6-kiem",
+   "loai": "tra_loi_ngan",
+   "de": "(b) K₂O + Na₂O ຂອງເນື້ອດິນຫຼັງເຜົາ (ປັດເສດຮອດ 0,01)",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b6-fe": {
+   "id": "t5-b6-fe",
+   "loai": "tra_loi_ngan",
+   "de": "(c) Fe₂O₃ ຂອງເນື້ອດິນຫຼັງເຜົາ (ປັດເສດຮອດ 0,01)",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b6-kg": {
+   "id": "t5-b6-kg",
+   "loai": "tra_loi_ngan",
+   "de": "(d) ສ່ວນປະສົມແຫ້ງສຳລັບເນື້ອດິນທີ່ເຜົາແລ້ວ 100 kg",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t5-b6-gt": {
+   "id": "t5-b6-gt",
+   "loai": "tu_luan",
+   "de": "(e) ແຫຼ່ງຫຼັກຂອງ Fe₂O₃ ແລະ ວິທີເຮັດໃຫ້ເນື້ອດິນຂາວຂຶ້ນ.",
+   "an": true
+  },
+  "t5-b7-tt": {
+   "id": "t5-b7-tt",
+   "loai": "tra_loi_ngan",
+   "de": "(a) % ແຮ່ feldspar potassium",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b7-kao": {
+   "id": "t5-b7-kao",
+   "loai": "tra_loi_ngan",
+   "de": "(b) % kaolinite",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b7-ta": {
+   "id": "t5-b7-ta",
+   "loai": "tra_loi_ngan",
+   "de": "(c) % quartz ອິດສະຫຼະ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b7-h2o": {
+   "id": "t5-b7-h2o",
+   "loai": "tra_loi_ngan",
+   "de": "(d) ນ້ຳໃນໂຄງສ້າງທີ່ຄິດໄລ່ໄດ້ (ປັດເສດຮອດ 0,01)",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b7-quy": {
+   "id": "t5-b7-quy",
+   "loai": "tra_loi_ngan",
+   "de": "(e) % ທາດດິນໜຽວຫຼັງຈາກປັບສາມແຮ່ທາດໃຫ້ລວມເປັນ 100%",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b8-f": {
+   "id": "t5-b8-f",
+   "loai": "tra_loi_ngan",
+   "de": "(a) % ດິນຂາວ F",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b8-g": {
+   "id": "t5-b8-g",
+   "loai": "tra_loi_ngan",
+   "de": "% ແຮ່ feldspar G",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b8-cat": {
+   "id": "t5-b8-cat",
+   "loai": "tra_loi_ngan",
+   "de": "% ຊາຍ quartz",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b8-h": {
+   "id": "t5-b8-h",
+   "loai": "tra_loi_ngan",
+   "de": "(b) % ດິນໜຽວ H",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b8-g2": {
+   "id": "t5-b8-g2",
+   "loai": "tra_loi_ngan",
+   "de": "% feldspar G ເມື່ອໃຊ້ດິນໜຽວ H",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b8-cat2": {
+   "id": "t5-b8-cat2",
+   "loai": "tra_loi_ngan",
+   "de": "% ຊາຍ quartz ເມື່ອໃຊ້ດິນໜຽວ H (ປັດເສດຮອດ 0,01)",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b8-gt": {
+   "id": "t5-b8-gt",
+   "loai": "tu_luan",
+   "de": "(c) ດິນໜຽວທີ່ມີ quartz 45% ໃຊ້ໄດ້ບໍ? ອະທິບາຍ.",
+   "an": true
+  },
+  "t5-b9-ho": {
+   "id": "t5-b9-ho",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ມວນນ້ຳດິນເບື້ອງຕົ້ນ",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t5-b9-loc": {
+   "id": "t5-b9-loc",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ນ້ຳທີ່ແຍກອອກເມື່ອອັດກອງ",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t5-b9-say": {
+   "id": "t5-b9-say",
+   "loai": "tra_loi_ngan",
+   "de": "(c) ນ້ຳທີ່ລະເຫີຍເມື່ອອົບແຫ້ງແບບສີດພົ່ນ",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t5-b9-ghep": {
+   "id": "t5-b9-ghep",
+   "loai": "trac_nghiem",
+   "de": "(d) ການຈັບຄູ່ທີ່ຖືກຕ້ອງລະຫວ່າງແບບສ່ວນປະສົມ ແລະ ວິທີຂຶ້ນຮູບ",
+   "phuong_an": [
+    "ຜົງອັດ: ອັດໃນແມ່ພິມ; ອ່ອນໜຽວ: ອັດລີດ, ປັ້ນ; ນ້ຳດິນ: ຫຼໍ່",
+    "ຜົງອັດ: ຫຼໍ່; ອ່ອນໜຽວ: ອັດໃນແມ່ພິມ; ນ້ຳດິນ: ອັດລີດ, ປັ້ນ",
+    "ຜົງອັດ: ອັດລີດ, ປັ້ນ; ອ່ອນໜຽວ: ຫຼໍ່; ນ້ຳດິນ: ອັດໃນແມ່ພິມ",
+    "ຜົງອັດ: ອັດໃນແມ່ພິມ; ອ່ອນໜຽວ: ຫຼໍ່; ນ້ຳດິນ: ອັດລີດ, ປັ້ນ"
+   ],
+   "an": true
+  },
+  "t5-b9-gt": {
+   "id": "t5-b9-gt",
+   "loai": "tu_luan",
+   "de": "(e) ຍ້ອນຫຍັງຈຶ່ງພະຍາຍາມໃຊ້ນ້ຳໜ້ອຍທີ່ສຸດເທົ່າທີ່ເປັນໄປໄດ້?",
+   "an": true
+  },
+  "t5-b10-ran": {
+   "id": "t5-b10-ran",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ຂອງແຂງໃນນ້ຳດິນ 1 L",
+   "don_vi": "g",
+   "an": true
+  },
+  "t5-b10-nuoc": {
+   "id": "t5-b10-nuoc",
+   "loai": "tra_loi_ngan",
+   "de": "ນ້ຳໃນນ້ຳດິນ 1 L",
+   "don_vi": "g",
+   "an": true
+  },
+  "t5-b10-am": {
+   "id": "t5-b10-am",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ຄວາມຊຸ່ມຂອງນ້ຳດິນ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t5-b10-ttl": {
+   "id": "t5-b10-ttl",
+   "loai": "tra_loi_ngan",
+   "de": "(c) ແກ້ວແຫຼວສຳລັບຂອງແຂງແຫ້ງ 250 kg (ປັດເສດຮອດ 0,01)",
+   "don_vi": "kg",
+   "an": true
+  },
+  "t5-b10-ds": {
+   "id": "t5-b10-ds",
+   "loai": "dung_sai",
+   "de": "(d) ແຕ່ລະຄຳກ່າວຕໍ່ໄປນີ້ ຖືກຫຼືຜິດ?",
+   "y": [
+    "ທີ່ແກ້ວແຫຼວ 0,3%, ຂະໜາດຂອງທ່າແຮງຊີຕານ້ອຍກວ່າທີ່ 0%.",
+    "ທີ່ແກ້ວແຫຼວ 0%, ເມັດດິນໜຽວກຳລັງຈັບກຸ່ມເປັນໂຄງສ້າງທີ່ກັກນ້ຳໄວ້.",
+    "ທີ່ແກ້ວແຫຼວ 0,6%, ຊັ້ນແຜ່ກະຈາຍອ້ອມເມັດຖືກບີບໃຫ້ບາງລົງ.",
+    "ຢາກໃຫ້ນ້ຳດິນທີ່ 0,6% ເຫຼວຄືນ, ວິທີທີ່ຖືກຕ້ອງແມ່ນຕື່ມແກ້ວແຫຼວຕໍ່ໄປ."
+   ],
+   "an": true
+  },
+  "t5-b10-tg": {
+   "id": "t5-b10-tg",
+   "loai": "tra_loi_ngan",
+   "de": "(e) ເວລາທີ່ຊັ້ນດິນໃຊ້ເພື່ອໃຫ້ໜາ 6 mm",
+   "don_vi": "ນາທີ",
+   "an": true
+  },
+  "t5-b10-gt": {
+   "id": "t5-b10-gt",
+   "loai": "tu_luan",
+   "de": "(f) ອະທິບາຍຊ່ວງເພີ່ມຂຶ້ນຂອງເສັ້ນໂຄ້ງຄວາມໜືດ.",
+   "an": true
+  }
+ }
+}

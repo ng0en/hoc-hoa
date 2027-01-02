@@ -1,0 +1,682 @@
+{
+ "buoi": 11,
+ "tieuDe": "ວັດສະດຸ perovskite: ສຳປະສິດທົນຮັບ ແລະ ຊ່ອງຫວ່າງພະລັງງານ",
+ "moDau": "",
+ "phan": [
+  {
+   "so": "p1",
+   "ten": "ຈຸດປະສົງຂອງບົດຮຽນ",
+   "muc": [
+    {
+     "ma": "p1",
+     "ten": null,
+     "loai": "mo-dau",
+     "html": "<p>ວິຊາ CHEM1458 – ວັດສະດຸອະນົງຄະທາດ · ພາກທີ 3: ວັດສະດຸອະນົງຄະທາດຂັ້ນສູງ · ບົດທີ 11 ໃນຫຼັກສູດ 15 ບົດ.</p>\n<p>ຫຼັງຈາກຮຽນບົດນີ້ ນັກສຶກສາສາມາດ:</p>\n<ol>\n<li>ອະທິບາຍໂຄງສ້າງ perovskite ABX₃: ຕຳແໜ່ງ ແລະ ເລກໂຄອໍດິເນຊັນຂອງ A, B, X; ນັບຈຳນວນໄອອອນໃນໜ່ວຍເຊວ; ກວດສອບຄວາມເປັນກາງຂອງປະຈຸໄຟຟ້າ.</li>\n<li>ພິສູດສູດສຳປະສິດທົນຮັບ Goldschmidt ຈາກເລຂາຄະນິດຂອງໜ່ວຍເຊວ; ຄິດໄລ່ສຳປະສິດທົນຮັບ t ແລະ ສຳປະສິດແປດໜ້າ μ ຈາກລັດສະໝີໄອອອນ; ຄາດຄະເນໂຄງສ້າງ ແລະ ຮູ້ຂອບເຂດຈຳກັດຂອງການຄາດຄະເນນັ້ນ.</li>\n<li>ເຊື່ອມໂຍງການຜິດໄປຈາກໂຄງສ້າງອຸດົມຄະຕິ (ຮູບແປດໜ້າອຽງ, ແຄຕໄອອອນເລື່ອນອອກຈາກໃຈກາງ) ກັບຄຸນສົມບັດ ແລະ ການນຳໃຊ້.</li>\n<li>ອະທິບາຍແຖບວາເລນ ແລະ ແຖບນຳໄຟຟ້າຂອງ perovskite ອອກໄຊ ແລະ perovskite halide; ປ່ຽນໄປມາລະຫວ່າງຊ່ອງຫວ່າງພະລັງງານ Eg ກັບຂອບການດູດກືນ.</li>\n<li>ຫາຄ່າ Eg ຈາກສະເປັກຕຣຳ UV-Vis ດ້ວຍເສັ້ນສະແດງ Tauc, ເລືອກເລກກຳລັງໃຫ້ຖືກ ແລະ ຮູ້ຈັກຂໍ້ຜິດພາດທີ່ພົບເລື້ອຍ.</li>\n</ol>\n<p><strong>ຄຳຖາມເປີດບົດ.</strong> ຜົງ BaTiO₃ ໃນຕົວເກັບປະຈຸມີສີຂາວ. ຊັ້ນ CH₃NH₃PbI₃ ໃນເຊວແສງຕາເວັນລຸ້ນໃໝ່ເກືອບເປັນສີດຳ. ສານທັງສອງມີໂຄງສ້າງແບບດຽວກັນ. ຍ້ອນຫຍັງສີຈຶ່ງຕ່າງກັນຫຼາຍປານນັ້ນ, ແລະ ຈະວັດຄວາມແຕກຕ່າງນັ້ນດ້ວຍຕົວເລກດຽວໄດ້ແນວໃດ?</p>\n<section class=\"hop cach-lam\"><p class=\"nhan\">ວິທີຮຽນ</p>\n<p>ບົດນີ້ມີການຄິດໄລ່ຫຼັກສອງຢ່າງ. <strong>ຫົວຂໍ້ 1–3:</strong> ໃຊ້ລັດສະໝີໄອອອນຄິດໄລ່ສຳປະສິດທົນຮັບ ເພື່ອຄາດເດົາໂຄງສ້າງ. <strong>ຫົວຂໍ້ 4–5:</strong> ໃຊ້ສະເປັກຕຣຳ UV-Vis ຄິດໄລ່ຊ່ອງຫວ່າງພະລັງງານ. ໃຜທີ່ກຳລັງຮຽນ ວິຊາສະເປັກຕຣຳອະນົງຄະທາດ (Phổ vô cơ, CHEM1715) ຈະໄດ້ພົບສະເປັກຕຣຳການສະທ້ອນແບບກະຈາຍ, ຟັງຊັນ Kubelka–Munk ແລະ ເສັ້ນສະແດງ Tauc ອີກເທື່ອໜຶ່ງໃນອາທິດທີ 5 ຂອງວິຊານັ້ນ; ໃຜທີ່ບໍ່ໄດ້ຮຽນວິຊານັ້ນ ພຽງແຕ່ອ່ານຫົວຂໍ້ 5 ກໍພໍ, ທຸກຢ່າງທີ່ຕ້ອງໃຊ້ມີຄົບຢູ່ທີ່ນີ້.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "1",
+   "ten": "ໂຄງສ້າງ perovskite",
+   "muc": [
+    {
+     "ma": "1.1",
+     "ten": "ແຮ່ທາດໜຶ່ງຊະນິດ, ວັດສະດຸໜຶ່ງຕະກູນ",
+     "loai": "li-thuyet",
+     "html": "<p><strong>Perovskite</strong> ເດີມແມ່ນຊື່ແຮ່ທາດຂອງ calcium titanate CaTiO₃. ປັດຈຸບັນຄຳນີ້ໝາຍເຖິງ <strong>ແບບໂຄງສ້າງ (kiểu cấu trúc)</strong> ໜຶ່ງ ທີ່ມີສູດທົ່ວໄປ ABX₃:</p>\n<ul>\n<li><strong>A</strong> ແມ່ນແຄຕໄອອອນຂະໜາດໃຫຍ່: Ca²⁺, Sr²⁺, Ba²⁺, Pb²⁺, La³⁺, Cs⁺, ຫຼື ແຄຕໄອອອນອິນຊີຂະໜາດນ້ອຍ ເຊັ່ນ methylammonium CH₃NH₃⁺;</li>\n<li><strong>B</strong> ແມ່ນແຄຕໄອອອນທີ່ນ້ອຍກວ່າ: Ti⁴⁺, Zr⁴⁺, Fe³⁺, Nb⁵⁺, Pb²⁺, Sn²⁺;</li>\n<li><strong>X</strong> ແມ່ນແອນໄອອອນ: O²⁻ (perovskite ອອກໄຊ) ຫຼື F⁻, Cl⁻, Br⁻, I⁻ (perovskite halide).</li>\n</ul>\n<p>ຊື່ &quot;titanate&quot; ອາດເຮັດໃຫ້ເຮົາຄິດເຖິງໄອອອນ TiO₃²⁻ ຄືກັບ carbonate CO₃²⁻. ບໍ່ແມ່ນແນວນັ້ນ: ໃນຜລຶກບໍ່ມີໄອອອນ TiO₃²⁻ ແຍກຢູ່ຕ່າງຫາກ; CaTiO₃ ແມ່ນ <strong>ອອກໄຊຄູ່ (oxide kép)</strong> ຂອງ Ca(II) ແລະ Ti(IV) [1, tr.200].</p>\n<p>ປະຈຸໄຟຟ້າຕ້ອງຫັກລ້າງກັນໝົດ: z(A) + z(B) = 3 × |z(X)|. ສຳລັບອອກໄຊ, ຜົນບວກປະຈຸຂອງແຄຕໄອອອນທັງສອງແມ່ນ +6 ເຊິ່ງແບ່ງໄດ້ຫຼາຍແບບ:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ແບບ</th>\n<th>ຕົວຢ່າງ</th>\n<th>ປະຈຸ A + B</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1 + 5</td>\n<td>NaNbO₃, KNbO₃</td>\n<td>(+1) + (+5)</td>\n</tr>\n<tr>\n<td>2 + 4</td>\n<td>CaTiO₃, SrTiO₃, BaTiO₃, BaZrO₃</td>\n<td>(+2) + (+4)</td>\n</tr>\n<tr>\n<td>3 + 3</td>\n<td>LaFeO₃</td>\n<td>(+3) + (+3)</td>\n</tr>\n<tr>\n<td>1 + 2 (X⁻)</td>\n<td>KMgF₃, CsPbBr₃, CH₃NH₃PbI₃</td>\n<td>(+1) + (+2)</td>\n</tr>\n</tbody>\n</table></div>\n<p>ຍ້ອນ A, B, X ປ່ຽນແທນດ້ວຍໄອອອນໄດ້ຫຼາຍຊະນິດນີ້ເອງ, perovskite ຈຶ່ງເປັນຕະກູນວັດສະດຸທີ່ &quot;ປັບ&quot; ຄຸນສົມບັດໄດ້ດ້ວຍເຄມີ.</p>\n"
+    },
+    {
+     "ma": "1.2",
+     "ten": "ໜ່ວຍເຊວແບບຄິວບິກ",
+     "loai": "li-thuyet",
+     "html": "<p>ໃນໂຄງສ້າງອຸດົມຄະຕິ, ໜ່ວຍເຊວເປັນຮູບກ້ອນ (ຄິວບິກ, lập phương). ມີສອງວິທີແຕ້ມໂຄງສ້າງອັນດຽວກັນ:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ວິທີວາງຈຸດເລີ່ມ</th>\n<th>A</th>\n<th>B</th>\n<th>X</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>A ຢູ່ຈຸດຈອມ (ຮູບ 1, ຊ້າຍ)</td>\n<td>8 ຈຸດຈອມ</td>\n<td>ໃຈກາງກ້ອນ</td>\n<td>6 ໃຈກາງໜ້າ</td>\n</tr>\n<tr>\n<td>B ຢູ່ຈຸດຈອມ (ຮູບ 1, ຂວາ)</td>\n<td>ໃຈກາງກ້ອນ</td>\n<td>8 ຈຸດຈອມ</td>\n<td>12 ຈຸດກາງຂອງຂ້າງ</td>\n</tr>\n</tbody>\n</table></div>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"ສອງວິທີເລືອກໜ່ວຍເຊວ perovskite: A ຢູ່ຈຸດຈອມ, B ຢູ່ໃຈກາງ, X ຢູ່ໃຈກາງໜ້າ; ຫຼື B ຢູ່ຈຸດຈອມ, A ຢູ່ໃຈກາງ, X ຢູ່ຈຸດກາງຂອງຂ້າງ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"252\" rx=\"8\" fill=\"#ffffff\"/>\n<path d=\"M20.0 190.0L132.0 190.0\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M20.0 190.0L60.3 163.1\" style=\"fill:none;stroke:#a9b1c4;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"4 4\"/>\n<path d=\"M20.0 190.0L20.0 78.0\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M20.0 78.0L132.0 78.0\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M20.0 78.0L60.3 51.1\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M60.3 163.1L60.3 51.1\" style=\"fill:none;stroke:#a9b1c4;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"4 4\"/>\n<path d=\"M60.3 163.1L172.3 163.1\" style=\"fill:none;stroke:#a9b1c4;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"4 4\"/>\n<path d=\"M132.0 190.0L172.3 163.1\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M132.0 190.0L132.0 78.0\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M60.3 51.1L172.3 51.1\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M132.0 78.0L172.3 51.1\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M172.3 163.1L172.3 51.1\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M40.2 120.6L116.3 107.1L96.2 64.6Z\" style=\"fill:#eb6834;fill-opacity:0.13;stroke:#eb6834;stroke-width:1.2\"/>\n<path d=\"M40.2 120.6L116.3 107.1L96.2 176.6Z\" style=\"fill:#eb6834;fill-opacity:0.13;stroke:#eb6834;stroke-width:1.2\"/>\n<path d=\"M116.3 107.1L152.2 120.6L96.2 64.6Z\" style=\"fill:#eb6834;fill-opacity:0.13;stroke:#eb6834;stroke-width:1.2\"/>\n<path d=\"M116.3 107.1L152.2 120.6L96.2 176.6Z\" style=\"fill:#eb6834;fill-opacity:0.13;stroke:#eb6834;stroke-width:1.2\"/>\n<path d=\"M76.0 134.0L40.2 120.6L96.2 64.6Z\" style=\"fill:#eb6834;fill-opacity:0.13;stroke:#eb6834;stroke-width:1.2\"/>\n<path d=\"M76.0 134.0L152.2 120.6L96.2 64.6Z\" style=\"fill:#eb6834;fill-opacity:0.13;stroke:#eb6834;stroke-width:1.2\"/>\n<path d=\"M76.0 134.0L40.2 120.6L96.2 176.6Z\" style=\"fill:#eb6834;fill-opacity:0.13;stroke:#eb6834;stroke-width:1.2\"/>\n<path d=\"M76.0 134.0L152.2 120.6L96.2 176.6Z\" style=\"fill:#eb6834;fill-opacity:0.13;stroke:#eb6834;stroke-width:1.2\"/>\n<circle cx=\"60.3\" cy=\"163.1\" r=\"9\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"60.3\" cy=\"51.1\" r=\"9\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"172.3\" cy=\"163.1\" r=\"9\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"172.3\" cy=\"51.1\" r=\"9\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"116.3\" cy=\"107.1\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"96.2\" cy=\"120.6\" r=\"6.5\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"96.2\" cy=\"176.6\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"96.2\" cy=\"64.6\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"40.2\" cy=\"120.6\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"152.2\" cy=\"120.6\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"20.0\" cy=\"190.0\" r=\"9\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"20.0\" cy=\"78.0\" r=\"9\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"132.0\" cy=\"190.0\" r=\"9\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"132.0\" cy=\"78.0\" r=\"9\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"76.0\" cy=\"134.0\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<path d=\"M200.0 190.0L312.0 190.0\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M200.0 190.0L240.3 163.1\" style=\"fill:none;stroke:#a9b1c4;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"4 4\"/>\n<path d=\"M200.0 190.0L200.0 78.0\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M200.0 78.0L312.0 78.0\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M200.0 78.0L240.3 51.1\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M240.3 163.1L240.3 51.1\" style=\"fill:none;stroke:#a9b1c4;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"4 4\"/>\n<path d=\"M240.3 163.1L352.3 163.1\" style=\"fill:none;stroke:#a9b1c4;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"4 4\"/>\n<path d=\"M312.0 190.0L352.3 163.1\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M312.0 190.0L312.0 78.0\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M240.3 51.1L352.3 51.1\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M312.0 78.0L352.3 51.1\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M352.3 163.1L352.3 51.1\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" />\n<circle cx=\"240.3\" cy=\"163.1\" r=\"6.5\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"240.3\" cy=\"51.1\" r=\"6.5\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"352.3\" cy=\"163.1\" r=\"6.5\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"352.3\" cy=\"51.1\" r=\"6.5\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"240.3\" cy=\"107.1\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"296.3\" cy=\"163.1\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"296.3\" cy=\"51.1\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"352.3\" cy=\"107.1\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"276.2\" cy=\"120.6\" r=\"10\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"220.2\" cy=\"176.6\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"220.2\" cy=\"64.6\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"332.2\" cy=\"176.6\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"332.2\" cy=\"64.6\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"200.0\" cy=\"190.0\" r=\"6.5\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"200.0\" cy=\"78.0\" r=\"6.5\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"312.0\" cy=\"190.0\" r=\"6.5\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"312.0\" cy=\"78.0\" r=\"6.5\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"256.0\" cy=\"190.0\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"200.0\" cy=\"134.0\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"256.0\" cy=\"78.0\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"312.0\" cy=\"134.0\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"96\" y=\"20\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#18213a\">A ຢູ່ຈຸດຈອມ</text>\n<text x=\"276\" y=\"20\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#18213a\">B ຢູ່ຈຸດຈອມ</text>\n<circle cx=\"92.0\" cy=\"226.0\" r=\"7\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"105\" y=\"230\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">A</text>\n<circle cx=\"162.0\" cy=\"226.0\" r=\"7\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"175\" y=\"230\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">B</text>\n<circle cx=\"232.0\" cy=\"226.0\" r=\"7\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"245\" y=\"230\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">X</text>\n</svg>\n<figcaption><strong>ຮູບ 1.</strong> ສອງວິທີເລືອກໜ່ວຍເຊວຂອງໂຄງສ້າງ perovskite ອັນດຽວກັນ. ເບື້ອງຊ້າຍ, B ຢູ່ໃນຮູບແປດໜ້າ X₆. ເບື້ອງຂວາ, A ຢູ່ລະຫວ່າງໄອອອນ X 12 ໜ່ວຍ. ເປັນແຜນຜັງ, ບໍ່ໄດ້ແຕ້ມຕາມອັດຕາສ່ວນລັດສະໝີ.</figcaption></figure>\n<figure class=\"hinh mo-phong\"><div data-mo-phong=\"vlvc-o-mang\"></div><figcaption>ແບບຈຳລອງທີ່ໝຸນໄດ້. ປ່ຽນວິທີວາງຈຸດເລີ່ມ, ເປີດປິດຮູບແປດໜ້າ BX₆ ແລະ ນັບຈຳນວນໄອອອນໃນເຊວຄືນໃໝ່.</figcaption></figure>\n\n<p>ນັບຕາມແບບ A ຢູ່ຈຸດຈອມ (ຈື່ວ່າ ໄອອອນຢູ່ຈຸດຈອມແບ່ງໃຫ້ 8 ເຊວ, ຢູ່ໜ້າແບ່ງໃຫ້ 2 ເຊວ):</p>\n<ul>\n<li>A: 8 × 1/8 = 1;</li>\n<li>B: 1 × 1 = 1;</li>\n<li>X: 6 × 1/2 = 3.</li>\n</ul>\n<p>ໜ່ວຍເຊວບັນຈຸ <strong>ໜຶ່ງ</strong> ໜ່ວຍສູດ ABX₃ ພໍດີ.</p>\n"
+    },
+    {
+     "ma": "1.3",
+     "ten": "ເລກໂຄອໍດິເນຊັນ",
+     "loai": "li-thuyet",
+     "html": "<ul>\n<li><strong>B ມີເລກໂຄອໍດິເນຊັນ 6</strong>: ໄອອອນ X ຫົກໜ່ວຍປະກອບເປັນຮູບແປດໜ້າ, ໄລຍະຫ່າງ B–X ເທົ່າກັບ a/2 ໂດຍ a ແມ່ນຂ້າງຂອງໜ່ວຍເຊວ.</li>\n<li><strong>A ມີເລກໂຄອໍດິເນຊັນ 12</strong>: ໄອອອນ X ສິບສອງໜ່ວຍຢູ່ຫ່າງເທົ່າກັນ, ໄລຍະຫ່າງ A–X ເທົ່າກັບເຄິ່ງໜຶ່ງຂອງເສັ້ນທະແຍງໜ້າ, ຄື a√2/2.</li>\n<li><strong>X</strong> ເຊື່ອມໄອອອນ B ສອງໜ່ວຍທີ່ຢູ່ເປັນເສັ້ນຊື່: B–X–B = 180°.</li>\n</ul>\n<p>ເບິ່ງທົ່ວທັງໂຄງຂ່າຍ, perovskite ແມ່ນ <strong>ໂຄງສາມມິຕິຂອງຮູບແປດໜ້າ BX₆ ທີ່ເຊື່ອມກັນທາງຈຸດຈອມ</strong>; ແຄຕໄອອອນ A ຕື່ມໃສ່ຊ່ອງວ່າງລະຫວ່າງຮູບແປດໜ້າແປດອັນ. ລອງທຽບກັບດິນໜຽວ (ບົດທີ 5) ແລະ zeolite (ບົດທີ 10): &quot;ດິນຈີ່&quot; ຢູ່ຫັ້ນແມ່ນຮູບສີ່ໜ້າ SiO₄ ເຊື່ອມກັນທາງຈຸດຈອມ, ສ່ວນຢູ່ນີ້ແມ່ນຮູບແປດໜ້າ BX₆ ເຊື່ອມກັນທາງຈຸດຈອມ.</p>\n<div data-cau=\"t11-vd-phoitri\"></div>\n"
+    }
+   ]
+  },
+  {
+   "so": "2",
+   "ten": "ສຳປະສິດທົນຮັບ Goldschmidt",
+   "muc": [
+    {
+     "ma": "2.1",
+     "ten": "ທີ່ມາຂອງສູດ",
+     "loai": "li-thuyet",
+     "html": "<p>ຖືວ່າໄອອອນເປັນໜ່ວຍກົມແຂງທີ່ແຕະກັນ (ແບບຈຳລອງ Goldschmidt, 1926). ໃນໜ່ວຍເຊວຄິວບິກ ມີທິດທາງສຳຜັດສອງທິດ:</p>\n<ol>\n<li><strong>ຕາມຂ້າງ:</strong> X–B–X ແຕະກັນ. ຂ້າງຂອງໜ່ວຍເຊວ a = 2(r<sub>B</sub> + r<sub>X</sub>).</li>\n<li><strong>ຕາມເສັ້ນທະແຍງໜ້າ:</strong> X–A–X ແຕະກັນ. ເສັ້ນທະແຍງໜ້າ a√2 = 2(r<sub>A</sub> + r<sub>X</sub>).</li>\n</ol>\n<p>ຖ້າຢາກໃຫ້ສອງເງື່ອນໄຂເປັນຈິງພ້ອມກັນ ກໍຕ້ອງມີ:</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>r</mi><mi>A</mi></msub><mo>+</mo><msub><mi>r</mi><mi>X</mi></msub><mo>=</mo><msqrt><mn>2</mn></msqrt><mtext> </mtext><mo stretchy=\"false\">(</mo><msub><mi>r</mi><mi>B</mi></msub><mo>+</mo><msub><mi>r</mi><mi>X</mi></msub><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">r_A + r_X = \\sqrt{2}\\,(r_B + r_X)</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.7333em;vertical-align:-0.15em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">A</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.5806em;vertical-align:-0.15em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0785em;\">X</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:1.2061em;vertical-align:-0.25em;\"></span><span class=\"mord sqrt\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.9561em;\"><span class=\"svg-align\" style=\"top:-3em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\" style=\"padding-left:0.833em;\"><span class=\"mord\">2</span></span></span><span style=\"top:-2.9161em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"hide-tail\" style=\"min-width:0.853em;height:1.08em;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400em\" height=\"1.08em\" viewBox=\"0 0 400000 1080\" preserveAspectRatio=\"xMinYMin slice\"><path d=\"M95,702\nc-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14\nc0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54\nc44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10\ns173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429\nc69,-144,104.5,-217.7,106.5,-221\nl0 -0\nc5.3,-9.3,12,-14,20,-14\nH400000v40H845.2724\ns-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7\nc-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z\nM834 80h400000v40h-400000z\"/></svg></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.0839em;\"><span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mopen\">(</span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0502em;\">B</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0785em;\">X</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mclose\">)</span></span></span></span></span></div>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" role=\"img\" aria-label=\"ໜ້າທີ່ມີ A ແລະ X: ສຳຜັດກັນຕາມເສັ້ນທະແຍງ; ໜ້າທີ່ມີ B ແລະ X: ສຳຜັດກັນຕາມຂ້າງ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"262\" rx=\"8\" fill=\"#ffffff\"/>\n<circle cx=\"46.0\" cy=\"46.0\" r=\"25.2\" style=\"fill:#2a78d6;fill-opacity:0.8;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"116.3\" cy=\"46.0\" r=\"25.2\" style=\"fill:#2a78d6;fill-opacity:0.8;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"46.0\" cy=\"116.3\" r=\"25.2\" style=\"fill:#2a78d6;fill-opacity:0.8;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"116.3\" cy=\"116.3\" r=\"25.2\" style=\"fill:#2a78d6;fill-opacity:0.8;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"81.1\" cy=\"81.1\" r=\"24.5\" style=\"fill:#1baf7a;fill-opacity:0.8;stroke:#fff;stroke-width:1.5\"/>\n<path d=\"M46 46h70.28641404994282v70.28641404994282h-70.28641404994282Z\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"4 4\"/>\n<path d=\"M46 116.28641404994282L116.28641404994282 46\" style=\"fill:none;stroke:#18213a;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round\" />\n<circle cx=\"261.1\" cy=\"46.0\" r=\"24.5\" style=\"fill:#1baf7a;fill-opacity:0.8;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"261.1\" cy=\"116.3\" r=\"24.5\" style=\"fill:#1baf7a;fill-opacity:0.8;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"226.0\" cy=\"81.1\" r=\"24.5\" style=\"fill:#1baf7a;fill-opacity:0.8;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"296.3\" cy=\"81.1\" r=\"24.5\" style=\"fill:#1baf7a;fill-opacity:0.8;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"226.0\" cy=\"46.0\" r=\"10.587499999999999\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"296.3\" cy=\"46.0\" r=\"10.587499999999999\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"226.0\" cy=\"116.3\" r=\"10.587499999999999\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"296.3\" cy=\"116.3\" r=\"10.587499999999999\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<path d=\"M226 46h70.28641404994282v70.28641404994282h-70.28641404994282Z\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"4 4\"/>\n<path d=\"M226 116.28641404994282H296.28641404994283\" style=\"fill:none;stroke:#18213a;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"81.14320702497142\" y=\"14\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#18213a\">ໜ້າທີ່ມີ A ແລະ X</text>\n<text x=\"261.1432070249714\" y=\"14\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#18213a\">ໜ້າທີ່ມີ B ແລະ X</text>\n<text x=\"81.14320702497142\" y=\"184\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:400;fill:#18213a\">a√2 = 2(r<tspan dy=\"3\" style=\"font-size:9px\">A</tspan><tspan dy=\"-3\">​</tspan> + r<tspan dy=\"3\" style=\"font-size:9px\">X</tspan><tspan dy=\"-3\">​</tspan>)</text>\n<text x=\"261.1432070249714\" y=\"184\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:400;fill:#18213a\">a = 2(r<tspan dy=\"3\" style=\"font-size:9px\">B</tspan><tspan dy=\"-3\">​</tspan> + r<tspan dy=\"3\" style=\"font-size:9px\">X</tspan><tspan dy=\"-3\">​</tspan>)</text>\n<circle cx=\"92.0\" cy=\"218.0\" r=\"7\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"105\" y=\"222\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">A</text>\n<circle cx=\"162.0\" cy=\"218.0\" r=\"7\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"175\" y=\"222\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">B</text>\n<circle cx=\"232.0\" cy=\"218.0\" r=\"7\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"245\" y=\"222\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">X</text>\n</svg>\n<figcaption><strong>ຮູບ 2.</strong> ສອງເງື່ອນໄຂການສຳຜັດ. ໃນໜ້າທີ່ມີ A ແລະ X, ໄອອອນສອງຊະນິດແຕະກັນຕາມເສັ້ນທະແຍງໜ້າ. ໃນລະນາບທີ່ມີ B ແລະ X, ພວກມັນແຕະກັນຕາມຂ້າງ.</figcaption></figure>\n\n<p>ໄອອອນຕົວຈິງບໍ່ຄ່ອຍພໍດີແບບນັ້ນ. Goldschmidt ຈຶ່ງເອົາອັດຕາສ່ວນຂອງສອງຂ້າງສົມຜົນມາວັດລະດັບຄວາມ &quot;ພໍດີ&quot;, ເອີ້ນວ່າ <strong>ສຳປະສິດທົນຮັບ (hệ số dung nạp)</strong> (tolerance factor):</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><msub><mi>r</mi><mi>A</mi></msub><mo>+</mo><msub><mi>r</mi><mi>X</mi></msub></mrow><mrow><msqrt><mn>2</mn></msqrt><mtext> </mtext><mo stretchy=\"false\">(</mo><msub><mi>r</mi><mi>B</mi></msub><mo>+</mo><msub><mi>r</mi><mi>X</mi></msub><mo stretchy=\"false\">)</mo></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">t = \\frac{r_A + r_X}{\\sqrt{2}\\,(r_B + r_X)}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6151em;\"></span><span class=\"mord mathnormal\">t</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.3075em;vertical-align:-1.0472em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.2603em;\"><span style=\"top:-2.2028em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord sqrt\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.9072em;\"><span class=\"svg-align\" style=\"top:-3em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\" style=\"padding-left:0.833em;\"><span class=\"mord\">2</span></span></span><span style=\"top:-2.8672em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"hide-tail\" style=\"min-width:0.853em;height:1.08em;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400em\" height=\"1.08em\" viewBox=\"0 0 400000 1080\" preserveAspectRatio=\"xMinYMin slice\"><path d=\"M95,702\nc-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14\nc0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54\nc44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10\ns173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429\nc69,-144,104.5,-217.7,106.5,-221\nl0 -0\nc5.3,-9.3,12,-14,20,-14\nH400000v40H845.2724\ns-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7\nc-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z\nM834 80h400000v40h-400000z\"/></svg></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1328em;\"><span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mopen\">(</span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0502em;\">B</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0785em;\">X</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mclose\">)</span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">A</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0785em;\">X</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.0472em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span></span></div>\n<ul>\n<li>t = 1: A ພໍດີກັບຊ່ອງວ່າງ.</li>\n<li>t &lt; 1: A ນ້ອຍ, ຫຼົມຢູ່ໃນຊ່ອງວ່າງ.</li>\n<li>t &gt; 1: A ໃຫຍ່ເກີນໄປ, ດັນໂຄງໃຫ້ຂະຫຍາຍອອກ, B ຈຶ່ງກັບມາຫຼົມຢູ່ໃນຮູບແປດໜ້າຂອງມັນ.</li>\n</ul>\n"
+    },
+    {
+     "ma": "2.2",
+     "ten": "ເລືອກລັດສະໝີໃຫ້ຖືກ",
+     "loai": "li-thuyet",
+     "html": "<p>ລັດສະໝີໄອອອນຂຶ້ນກັບເລກໂຄອໍດິເນຊັນ: ໄອອອນທີ່ມີເພື່ອນບ້ານຫຼາຍຈະໃຫຍ່ກວ່າ. ສະນັ້ນ ຕ້ອງໃຊ້ <strong>ລັດສະໝີຂອງ A ທີ່ເລກໂຄອໍດິເນຊັນ 12</strong> ແລະ <strong>ລັດສະໝີຂອງ B ທີ່ເລກໂຄອໍດິເນຊັນ 6</strong>. ທັງບົດນີ້ໃຊ້ລັດສະໝີປະສິດທິຜົນຂອງ Shannon [2]:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ຕຳແໜ່ງ</th>\n<th>ໄອອອນ ແລະ ລັດສະໝີ (pm)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>A, ເລກໂຄອໍດິເນຊັນ 12</td>\n<td>Ca²⁺ 134; Sr²⁺ 144; Pb²⁺ 149; Ba²⁺ 161; La³⁺ 136; K⁺ 164; Cs⁺ 188</td>\n</tr>\n<tr>\n<td>B, ເລກໂຄອໍດິເນຊັນ 6</td>\n<td>Ti⁴⁺ 60,5; Fe³⁺ (ສະປິນສູງ) 64,5; Mg²⁺ 72; Zr⁴⁺ 72; Pb²⁺ 119</td>\n</tr>\n<tr>\n<td>X</td>\n<td>O²⁻ 140; F⁻ 133; Cl⁻ 181; Br⁻ 196; I⁻ 220</td>\n</tr>\n<tr>\n<td>ແຄຕໄອອອນອິນຊີ (ລັດສະໝີປະສິດທິຜົນ) [3]</td>\n<td>CH₃NH₃⁺ 217; CH(NH₂)₂⁺ 253</td>\n</tr>\n</tbody>\n</table></div>\n<p>ແຄຕໄອອອນອິນຊີບໍ່ແມ່ນຮູບໜ່ວຍກົມ. Kieslich, Sun ແລະ Cheetham ຖືວ່າມັນໝຸນຢ່າງອິດສະຫຼະອ້ອມຈຸດໃຈກາງມວນ ເພື່ອກຳນົດລັດສະໝີປະສິດທິຜົນໃຫ້ມັນ [3]. ຕົວຫຍໍ້ທີ່ພົບເລື້ອຍໃນບົດຄວາມວິທະຍາສາດ: MA = methylammonium CH₃NH₃⁺, FA = formamidinium CH(NH₂)₂⁺.</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">ງ່າຍທີ່ຈະສັບສົນ</p>\n<p>ຖ້າໃຊ້ຜິດ ເອົາລັດສະໝີ Ca²⁺ ທີ່ເລກໂຄອໍດິເນຊັນ 6 (100 pm) ມາໃສ່ຕຳແໜ່ງ A, CaTiO₃ ຈະມີ t = 0,85 ແທນທີ່ຈະເປັນ 0,97. ຂໍ້ຜິດພາດນີ້ພົບເລື້ອຍທີ່ສຸດເວລາຄົ້ນຕາຕະລາງທ້າຍປຶ້ມ, ຍ້ອນຫຼາຍຕາຕະລາງພິມແຕ່ຄ່າທີ່ເລກໂຄອໍດິເນຊັນ 6.</p>\n</section>\n"
+    },
+    {
+     "ma": "2.3",
+     "ten": "ການອ່ານຄ່າ t",
+     "loai": "li-thuyet",
+     "html": "<p>ລອງຄິດໄລ່ກັບ titanate ສາມຊະນິດ, ຕົວຫານຮ່ວມ √2 × (60,5 + 140) = 283,5 pm:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ສານ</th>\n<th>r<sub>A</sub> + r<sub>X</sub> (pm)</th>\n<th>t</th>\n<th>ໂຄງສ້າງທີ່ອຸນຫະພູມຫ້ອງ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>CaTiO₃</td>\n<td>134 + 140 = 274</td>\n<td>0,97</td>\n<td>ອໍໂທຣອມບິກ, ຮູບແປດໜ້າອຽງ</td>\n</tr>\n<tr>\n<td>SrTiO₃</td>\n<td>144 + 140 = 284</td>\n<td>1,00</td>\n<td>ຄິວບິກ</td>\n</tr>\n<tr>\n<td>BaTiO₃</td>\n<td>161 + 140 = 301</td>\n<td>1,06</td>\n<td>ເຕຕຣາໂກນັນ, Ti⁴⁺ ເລື່ອນອອກຈາກໃຈກາງ</td>\n</tr>\n</tbody>\n</table></div>\n<p>ສາມສານ, ສາມແບບ: ນ້ອຍກວ່າ 1, ເທົ່າກັບ 1 ແລະ ໃຫຍ່ກວ່າ 1. ກົດການອ່ານທີ່ໃຊ້ທົ່ວໄປ:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ຊ່ວງ t</th>\n<th>ການຄາດຄະເນ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ສູງກວ່າປະມານ 1,06</td>\n<td>A ໃຫຍ່ເກີນໄປ; ມັກປ່ຽນໄປເປັນໂຄງສ້າງອື່ນ, ຕົວຢ່າງ ແບບເຮັກຊາໂກນັນທີ່ຮູບແປດໜ້າໃຊ້ໜ້າຮ່ວມກັນ</td>\n</tr>\n<tr>\n<td>ປະມານ 0,9–1,0</td>\n<td>perovskite, ຄິວບິກ ຫຼື ບິດບ້ຽວໜ້ອຍ [3]</td>\n</tr>\n<tr>\n<td>ປະມານ 0,8–0,9</td>\n<td>perovskite ທີ່ຮູບແປດໜ້າອຽງຫຼາຍ, ຫຼື ບໍ່ສະຖຽນ</td>\n</tr>\n<tr>\n<td>ຕ່ຳກວ່າປະມານ 0,8</td>\n<td>A ນ້ອຍເກີນໄປ; ປົກກະຕິບໍ່ເກີດ perovskite ແຕ່ເກີດແບບອື່ນ, ຕົວຢ່າງ ilmenite</td>\n</tr>\n</tbody>\n</table></div>\n<p>ຂອບເຂດເຫຼົ່ານີ້ໄດ້ມາຈາກປະສົບການ, ບໍ່ແມ່ນກົດເກນທາງວິທະຍາສາດ. ເມື່ອທຽບກັບທາດປະສົມ ABX₃ 576 ຊະນິດທີ່ຮູ້ໂຄງສ້າງແລ້ວ, ຊ່ວງທີ່ຈຳແນກໄດ້ດີທີ່ສຸດແມ່ນ 0,825 &lt; t &lt; 1,059 [4]. BaTiO₃ (t = 1,06) ຢູ່ຂອບພໍດີ, ແລະ ຕົວຈິງມັນແມ່ນ perovskite ແຕ່ຖືກບິດບ້ຽວ.</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 282\" role=\"img\" aria-label=\"ສຳປະສິດທົນຮັບຂອງແປດທາດປະສົມ ໃນແກນຈາກ 0,78 ຫາ 1,10\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"294\" rx=\"8\" fill=\"#ffffff\"/>\n<rect x=\"145.18749999999994\" y=\"26\" width=\"172.575\" height=\"200\" rx=\"0\" style=\"fill:#1baf7a;fill-opacity:0.13\"/>\n<text x=\"231.47499999999994\" y=\"16\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:400;fill:#12805a\">ປົກກະຕິເປັນ perovskite</text>\n<path d=\"M274.25 26V226\" style=\"fill:none;stroke:#56607a;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"4 4\"/>\n<path d=\"M112 44H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"106\" y=\"48\" text-anchor=\"end\" style=\"font-size:12px;font-weight:400;fill:#18213a\">CsPbI₃</text>\n<circle cx=\"164.4\" cy=\"44.0\" r=\"6\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"175.38548807974078\" y=\"48\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">0,85</text>\n<path d=\"M112 68H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"106\" y=\"72\" text-anchor=\"end\" style=\"font-size:12px;font-weight:400;fill:#18213a\">CH₃NH₃PbI₃</text>\n<circle cx=\"209.0\" cy=\"68.0\" r=\"6\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"219.996834046193\" y=\"72\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">0,91</text>\n<path d=\"M112 92H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"106\" y=\"96\" text-anchor=\"end\" style=\"font-size:12px;font-weight:400;fill:#18213a\">LaFeO₃</text>\n<circle cx=\"240.6\" cy=\"92.0\" r=\"6\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"251.57193305878602\" y=\"96\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">0,95</text>\n<path d=\"M112 116H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"106\" y=\"120\" text-anchor=\"end\" style=\"font-size:12px;font-weight:400;fill:#18213a\">CaTiO₃</text>\n<circle cx=\"249.4\" cy=\"116.0\" r=\"6\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"260.4113606397585\" y=\"120\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">0,97</text>\n<path d=\"M112 140H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"106\" y=\"144\" text-anchor=\"end\" style=\"font-size:12px;font-weight:400;fill:#18213a\">CH(NH₂)₂PbI₃</text>\n<circle cx=\"264.4\" cy=\"140.0\" r=\"6\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"275.37643593558187\" y=\"144\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">0,99</text>\n<path d=\"M112 164H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"106\" y=\"168\" text-anchor=\"end\" style=\"font-size:12px;font-weight:400;fill:#18213a\">SrTiO₃</text>\n<circle cx=\"275.4\" cy=\"164.0\" r=\"6\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"286.42089934923877\" y=\"168\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">1,00</text>\n<path d=\"M112 188H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"106\" y=\"192\" text-anchor=\"end\" style=\"font-size:12px;font-weight:400;fill:#18213a\">PbTiO₃</text>\n<circle cx=\"288.4\" cy=\"188.0\" r=\"6\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"299.4256687039788\" y=\"192\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">1,02</text>\n<path d=\"M112 212H348\" style=\"fill:none;stroke:#d5dae6;stroke-width:1;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"106\" y=\"216\" text-anchor=\"end\" style=\"font-size:12px;font-weight:400;fill:#18213a\">BaTiO₃</text>\n<circle cx=\"319.6\" cy=\"212.0\" r=\"6\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"308.63711515535516\" y=\"216\" text-anchor=\"end\" style=\"font-size:12px;font-weight:700;fill:#18213a\">1,06</text>\n<path d=\"M112 226H348\" style=\"fill:none;stroke:#18213a;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round\" />\n<path d=\"M126.75000000000001 226v5\" style=\"fill:none;stroke:#18213a;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"126.75000000000001\" y=\"244\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:400;fill:#18213a\">0,8</text>\n<path d=\"M200.5 226v5\" style=\"fill:none;stroke:#18213a;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"200.5\" y=\"244\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:400;fill:#18213a\">0,9</text>\n<path d=\"M274.25 226v5\" style=\"fill:none;stroke:#18213a;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"274.25\" y=\"244\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:400;fill:#18213a\">1,0</text>\n<path d=\"M348.00000000000006 226v5\" style=\"fill:none;stroke:#18213a;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"340\" y=\"244\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:400;fill:#18213a\">1,1</text>\n<text x=\"230\" y=\"262\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:400;fill:#18213a\">ສຳປະສິດທົນຮັບ t</text>\n<circle cx=\"20.0\" cy=\"258.0\" r=\"6\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"31\" y=\"262\" text-anchor=\"start\" style=\"font-size:11px;font-weight:400;fill:#18213a\">ບໍ່ສະຖຽນ</text>\n</svg>\n<figcaption><strong>ຮູບ 3.</strong> ສຳປະສິດທົນຮັບຂອງທາດປະສົມຈຳນວນໜຶ່ງ, ຄິດໄລ່ຈາກລັດສະໝີໃນຫົວຂໍ້ 2.2. ເຂດທີ່ລະບາຍສີແມ່ນຊ່ວງ 0,825–1,059 ຂອງ [4]. CsPbI₃ ຢູ່ໃນເຂດ ແຕ່ເຟສ perovskite ຂອງມັນບໍ່ສະຖຽນທີ່ອຸນຫະພູມຫ້ອງ (ຫົວຂໍ້ 2.5).</figcaption></figure>\n<figure class=\"hinh mo-phong\"><div data-mo-phong=\"vlvc-goldschmidt\"></div><figcaption>ເຄື່ອງຄິດໄລ່ສຳປະສິດທົນຮັບ. ເລືອກ A, B, X ເພື່ອເບິ່ງ t, ສຳປະສິດແປດໜ້າ μ, ສຳປະສິດ τ ແລະ ການຄາດຄະເນ. ເຄື່ອງຍັງເຕືອນເມື່ອປະຈຸບໍ່ສົມດຸນ. ປະສົມແຄຕໄອອອນ A ສອງຊະນິດ ເພື່ອປັບ t ໃຫ້ໄດ້ຄ່າທີ່ຕ້ອງການ.</figcaption></figure>\n"
+    },
+    {
+     "ma": "2.4",
+     "ten": "ສຳປະສິດແປດໜ້າ",
+     "loai": "li-thuyet",
+     "html": "<p>ສຳປະສິດ t ບອກພຽງວ່າ A ພໍດີຫຼືບໍ່. ແລ້ວ B ພໍດີໃນຮູບແປດໜ້າ X₆ ຫຼືບໍ່? ເຮົາໃຊ້ <strong>ສຳປະສິດແປດໜ້າ (hệ số bát diện)</strong> (octahedral factor):</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>μ</mi><mo>=</mo><mfrac><msub><mi>r</mi><mi>B</mi></msub><msub><mi>r</mi><mi>X</mi></msub></mfrac></mrow><annotation encoding=\"application/x-tex\">\\mu = \\frac{r_B}{r_X}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.625em;vertical-align:-0.1944em;\"></span><span class=\"mord mathnormal\">μ</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:1.9436em;vertical-align:-0.836em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.1076em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0785em;\">X</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0502em;\">B</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.836em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span></span></div>\n<p>ໜ່ວຍກົມ X ຫົກໜ່ວຍລຽງເປັນຮູບແປດໜ້າ, ແຕະກັນເປັນຄູ່ໆ, ເຫຼືອຮູຢູ່ກາງທີ່ມີລັດສະໝີ 0,414 r<sub>X</sub> (ເທົ່າກັບ √2 − 1). ຖ້າ μ &lt; 0,414, B ຈະ &quot;ຫຼົມໂພກ&quot;, ຮູບແປດໜ້າບໍ່ຄ່ອຍສະຖຽນ. ດັ່ງນັ້ນ ເງື່ອນໄຂທາງເລຂາຄະນິດຂັ້ນຕ່ຳແມ່ນ <strong>μ ≥ 0,414</strong>.</p>\n<p>ກວດສອບ: Ti⁴⁺ ໃນອອກໄຊມີ μ = 60,5 : 140 = 0,43, ພໍດີພໍ. Pb²⁺ ໃນ iodide ມີ μ = 119 : 220 = 0,54, ຜ່ານໄດ້ສະບາຍ.</p>\n"
+    },
+    {
+     "ma": "2.5",
+     "ten": "ຂອບເຂດຈຳກັດຂອງ t ແລະ ສຳປະສິດ τ",
+     "loai": "li-thuyet",
+     "html": "<p><strong>CsPbI₃</strong> ມີ t = (188 + 220) : (√2 × 339) = 0,85 ແລະ μ = 0,54. ທັງສອງຄ່າຢູ່ໃນຊ່ວງທີ່ຍອມຮັບໄດ້. ແຕ່ຕົວຈິງ ເຟສ perovskite ສີດຳຂອງມັນບໍ່ສະຖຽນທີ່ອຸນຫະພູມຫ້ອງ, ປ່ຽນໄວໄປເປັນເຟສສີເຫຼືອງທີ່ບໍ່ມີໂຄງສ້າງ perovskite ແລະ ໃຊ້ເຮັດເຊວແສງຕາເວັນບໍ່ໄດ້ [5].</p>\n<p>ຍ້ອນຫຍັງ t ຈຶ່ງຜິດ? ແບບຈຳລອງໜ່ວຍກົມແຂງເໝາະກັບພັນທະໄອອອນ. ພັນທະ Pb–I ມີສ່ວນເປັນໂຄວາເລນຫຼາຍ, ໄອອອນ I⁻ ປ່ຽນຮູບງ່າຍ. ໃນທາດປະສົມ 576 ຊະນິດຂ້າງເທິງ, t ຈຳແນກຖືກ 74%; ກັບອອກໄຊ ແລະ fluoride ແມ່ນ 83%, ແຕ່ກັບ iodide ເຫຼືອພຽງ 33% [4].</p>\n<p>Bartel ແລະ ຄະນະ (2019) ໃຊ້ການຮຽນຮູ້ຂອງເຄື່ອງ (machine learning) ເພື່ອຫາສູດໃໝ່, ເຊິ່ງຍັງໃຊ້ພຽງເລກອອກຊີເດຊັນ n<sub>A</sub> ຂອງ A ແລະ ລັດສະໝີສາມຄ່າ [4]:</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>τ</mi><mo>=</mo><mfrac><msub><mi>r</mi><mi>X</mi></msub><msub><mi>r</mi><mi>B</mi></msub></mfrac><mo>−</mo><msub><mi>n</mi><mi>A</mi></msub><mrow><mo fence=\"true\">(</mo><msub><mi>n</mi><mi>A</mi></msub><mo>−</mo><mfrac><mrow><msub><mi>r</mi><mi>A</mi></msub><mi mathvariant=\"normal\">/</mi><msub><mi>r</mi><mi>B</mi></msub></mrow><mrow><mi>ln</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><msub><mi>r</mi><mi>A</mi></msub><mi mathvariant=\"normal\">/</mi><msub><mi>r</mi><mi>B</mi></msub><mo stretchy=\"false\">)</mo></mrow></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">\\tau = \\frac{r_X}{r_B} - n_A\\left(n_A - \\frac{r_A/r_B}{\\ln(r_A/r_B)}\\right)</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.1132em;\">τ</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:1.9436em;vertical-align:-0.836em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.1076em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0502em;\">B</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0785em;\">X</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.836em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.4em;vertical-align:-0.95em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">n</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">A</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"minner\"><span class=\"mopen delimcenter\" style=\"top:0em;\"><span class=\"delimsizing size3\">(</span></span><span class=\"mord\"><span class=\"mord mathnormal\">n</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">A</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.427em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mop\">ln</span><span class=\"mopen\">(</span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">A</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mord\">/</span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0502em;\">B</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mclose\">)</span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">A</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mord\">/</span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0278em;\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3283em;\"><span style=\"top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0502em;\">B</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.936em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mclose delimcenter\" style=\"top:0em;\"><span class=\"delimsizing size3\">)</span></span></span></span></span></span></span></div>\n<p>ຖ້າ <strong>τ &lt; 4,18</strong> ຈະຄາດຄະເນວ່າເປັນ perovskite; ຄວາມຖືກຕ້ອງ 92% ໃນຊຸດຂໍ້ມູນດຽວກັນ. ກັບ CsPbI₃: r<sub>X</sub>/r<sub>B</sub> = 1,849; r<sub>A</sub>/r<sub>B</sub> = 1,580; ln(1,580) = 0,457. ດັ່ງນັ້ນ τ = 1,849 − (1 − 1,580 : 0,457) = 1,849 + 2,455 = <strong>4,30</strong> &gt; 4,18: ບໍ່ແມ່ນ perovskite, ກົງກັບການທົດລອງ.</p>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">ຈົດຈຳ</p>\n<p>ໃຊ້ t ເພື່ອ <strong>ເຂົ້າໃຈ</strong> ໂຄງສ້າງ ແລະ ເພື່ອຄັດເລືອກຂັ້ນຕົ້ນແບບໄວໆ. ຢ່າໃຊ້ t ເພື່ອ <strong>ສະຫຼຸບ</strong>. ກັບ iodide ແລະ bromide ຕ້ອງຄິດໄລ່ τ ຕື່ມ, ແລະ ສຸດທ້າຍຕ້ອງວັດການລ້ຽວເບນຂອງລັງສີ X.</p>\n</section>\n<div data-cau=\"t11-vd-t\"></div>\n"
+    }
+   ]
+  },
+  {
+   "so": "3",
+   "ten": "ການບິດບ້ຽວຂອງໂຄງຂ່າຍ ແລະ ຄຸນສົມບັດ",
+   "muc": [
+    {
+     "ma": "3.1",
+     "ten": "ເມື່ອ A ນ້ອຍ: ຮູບແປດໜ້າອຽງ",
+     "loai": "li-thuyet",
+     "html": "<p>ເມື່ອ t &lt; 1, ຊ່ອງວ່າງກວ້າງກວ່າແຄຕໄອອອນ A. ໂຄງບໍ່ສາມາດຫົດເທົ່າກັນທຸກດ້ານໄດ້ ເພາະພັນທະ B–X ຍັງຮັກສາຄວາມຍາວເດີມ. ທາງທີ່ເຫຼືອແມ່ນຮູບແປດໜ້າ <strong>ອຽງ</strong> ໄປ: ມຸມ B–X–B ຫຼຸດລົງຈາກ 180°, ຊ່ອງວ່າງອ້ອມ A ແຄບລົງ. ຮູບແປດໜ້າແຕ່ລະອັນເອງເກືອບບໍ່ປ່ຽນຮູບ. CaTiO₃ (t = 0,97) ຢູ່ໃນປະເພດນີ້: ໂຄງຂ່າຍຫຼຸດຄວາມສົມມາດຈາກຄິວບິກລົງເປັນອໍໂທຣອມບິກ. ເອກະສານ [6] ຖືວ່ານີ້ແມ່ນແບບບິດບ້ຽວທີ່ພົບທົ່ວໄປຂອງ perovskite ທີ່ມີ 0,9 &lt; t &lt; 1,0.</p>\n"
+    },
+    {
+     "ma": "3.2",
+     "ten": "ເມື່ອ A ໃຫຍ່: ແຄຕໄອອອນ B ເລື່ອນອອກຈາກໃຈກາງ",
+     "loai": "li-thuyet",
+     "html": "<p>ເມື່ອ t &gt; 1, ແຄຕໄອອອນ A ທີ່ໃຫຍ່ຈະຄ້ຳໂຄງໃຫ້ຂະຫຍາຍອອກ, ຮູບແປດໜ້າກວ້າງກວ່າທີ່ Ti⁴⁺ ຕ້ອງການ. Ti⁴⁺ ບໍ່ຢູ່ກົງກາງ ແຕ່ເລື່ອນໄປທາງໃດທາງໜຶ່ງ. ໃນ BaTiO₃ ທີ່ອຸນຫະພູມຫ້ອງ, ໜ່ວຍເຊວຍາວອອກຕາມທິດໜຶ່ງ (0,403 nm ທຽບກັບ 0,398 nm) [7, tr.690]. ຈຸດໃຈກາງຂອງປະຈຸບວກ ແລະ ປະຈຸລົບບໍ່ກົງກັນອີກ: ແຕ່ລະໜ່ວຍເຊວກາຍເປັນຂົ້ວຄູ່ໄຟຟ້າ.</p>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"ຊ້າຍ: ຮູບແປດໜ້າອຽງອ້ອມແຄຕໄອອອນ A ທີ່ນ້ອຍ. ຂວາ: ແຄຕໄອອອນ B ເລື່ອນອອກຈາກໃຈກາງໜ່ວຍເຊວ\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"248\" rx=\"8\" fill=\"#ffffff\"/>\n<text x=\"90\" y=\"16\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#18213a\">t &lt; 1: ອຽງ</text>\n<text x=\"276\" y=\"16\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#18213a\">t &gt; 1: ເລື່ອນຈາກໃຈກາງ</text>\n<path d=\"M90.1 81.0L55.0 102.1L33.9 67.0L69.0 45.9Z\" style=\"fill:#eb6834;fill-opacity:0.18;stroke:#eb6834;stroke-width:1.2\"/>\n<circle cx=\"90.1\" cy=\"81.0\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"55.0\" cy=\"102.1\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"33.9\" cy=\"67.0\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"69.0\" cy=\"45.9\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"62.0\" cy=\"74.0\" r=\"5\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<path d=\"M90.1 123.3L69.0 158.4L33.9 137.3L55.0 102.1Z\" style=\"fill:#eb6834;fill-opacity:0.18;stroke:#eb6834;stroke-width:1.2\"/>\n<circle cx=\"90.1\" cy=\"123.3\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"69.0\" cy=\"158.4\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"33.9\" cy=\"137.3\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"55.0\" cy=\"102.1\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"62.0\" cy=\"130.3\" r=\"5\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<path d=\"M146.4 67.0L125.3 102.1L90.1 81.0L111.3 45.9Z\" style=\"fill:#eb6834;fill-opacity:0.18;stroke:#eb6834;stroke-width:1.2\"/>\n<circle cx=\"146.4\" cy=\"67.0\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"125.3\" cy=\"102.1\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"90.1\" cy=\"81.0\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"111.3\" cy=\"45.9\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"118.3\" cy=\"74.0\" r=\"5\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<path d=\"M146.4 137.3L111.3 158.4L90.1 123.3L125.3 102.1Z\" style=\"fill:#eb6834;fill-opacity:0.18;stroke:#eb6834;stroke-width:1.2\"/>\n<circle cx=\"146.4\" cy=\"137.3\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"111.3\" cy=\"158.4\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"90.1\" cy=\"123.3\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"125.3\" cy=\"102.1\" r=\"5.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"118.3\" cy=\"130.3\" r=\"5\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"90.1\" cy=\"102.1\" r=\"8\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<path d=\"M222 46h108v108h-108Z\" style=\"fill:none;stroke:#56607a;stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round\" stroke-dasharray=\"4 4\"/>\n<circle cx=\"222.0\" cy=\"46.0\" r=\"10\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"330.0\" cy=\"46.0\" r=\"10\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"222.0\" cy=\"154.0\" r=\"10\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"330.0\" cy=\"154.0\" r=\"10\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"276.0\" cy=\"52.0\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"276.0\" cy=\"160.0\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"222.0\" cy=\"106.0\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"330.0\" cy=\"106.0\" r=\"7.5\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<circle cx=\"276\" cy=\"100\" r=\"6\" style=\"fill:none;stroke:#56607a;stroke-dasharray:2 2\"/>\n<circle cx=\"276.0\" cy=\"87.0\" r=\"6.5\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<path d=\"M298 116L298 78M294.6 84.1L298 78L301.4 84.1\" style=\"fill:none;stroke:#4a3aa7;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"90\" y=\"190\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:400;fill:#18213a\">ໂຄງຫົດອ້ອມ A</text>\n<text x=\"276\" y=\"190\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:400;fill:#18213a\">ລູກສອນ: ຂົ້ວຄູ່ໄຟຟ້າ</text>\n<circle cx=\"92.0\" cy=\"222.0\" r=\"7\" style=\"fill:#2a78d6;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"105\" y=\"226\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">A</text>\n<circle cx=\"162.0\" cy=\"222.0\" r=\"7\" style=\"fill:#eb6834;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"175\" y=\"226\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">B</text>\n<circle cx=\"232.0\" cy=\"222.0\" r=\"7\" style=\"fill:#1baf7a;fill-opacity:1;stroke:#fff;stroke-width:1.5\"/>\n<text x=\"245\" y=\"226\" text-anchor=\"start\" style=\"font-size:12px;font-weight:700;fill:#18213a\">X</text>\n</svg>\n<figcaption><strong>ຮູບ 4.</strong> ການບິດບ້ຽວສອງແບບ. ຊ້າຍ: ຮູບແປດໜ້າອຽງເມື່ອ A ນ້ອຍ (t &lt; 1). ຂວາ: B ເລື່ອນອອກຈາກໃຈກາງເມື່ອ A ໃຫຍ່ (t &gt; 1), ເກີດເປັນຂົ້ວຄູ່ໄຟຟ້າ. ໄລຍະເລື່ອນແຕ້ມໃຫ້ໃຫຍ່ເກີນຈິງ.</figcaption></figure>\n\n<p>ຂົ້ວຄູ່ໃນເຊວທີ່ຢູ່ຕິດກັນຈັດລຽງໄປທິດດຽວກັນເອງ: BaTiO₃ ແມ່ນສານ <strong>ເຟໂຣເອເລັກຕຣິກ (sắt điện)</strong> (ferroelectric). ເມື່ອໃຫ້ຄວາມຮ້ອນເກີນ 120 °C (ອຸນຫະພູມ Curie), Ti⁴⁺ ກັບຄືນສູ່ຕຳແໜ່ງສະເລ່ຍທີ່ໃຈກາງ, ໂຄງຂ່າຍກາຍເປັນຄິວບິກ ແລະ ຄຸນສົມບັດເຟໂຣເອເລັກຕຣິກໝົດໄປ [7, tr.690]. ການທີ່ Ti⁴⁺ ເລື່ອນໄດ້ງ່າຍໃນສະໜາມໄຟຟ້າ ເຮັດໃຫ້ BaTiO₃ ມີຄ່າຄົງທີ່ໄດເອເລັກຕຣິກສູງຫຼາຍ, ມັນຈຶ່ງເປັນສານໄດເອເລັກຕຣິກຂອງຕົວເກັບປະຈຸເຊຣາມິກ.</p>\n<p>ເມື່ອກົດອັດຜລຶກ, Ti⁴⁺ ເລື່ອນທີ່ ແລະ ເກີດແຮງດັນໄຟຟ້າ: ນັ້ນແມ່ນປະກົດການ <strong>ປີເອໂຊເອເລັກຕຣິກ (áp điện)</strong>, ໃຊ້ໃນໄມໂຄຣໂຟນ ແລະ ເຊັນເຊີ [1, tr.747].</p>\n"
+    },
+    {
+     "ma": "3.3",
+     "ten": "ໂຄງສ້າງດຽວ, ປະໂຫຍດຫຼາຍຢ່າງ",
+     "loai": "li-thuyet",
+     "html": "<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ວັດສະດຸ</th>\n<th>ຄຸນສົມບັດທີ່ນຳໃຊ້</th>\n<th>ການນຳໃຊ້</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>BaTiO₃</td>\n<td>ໄດເອເລັກຕຣິກ, ເຟໂຣເອເລັກຕຣິກ</td>\n<td>ຕົວເກັບປະຈຸເຊຣາມິກ, ເຊັນເຊີ [1, tr.1083]</td>\n</tr>\n<tr>\n<td>Pb(Zr,Ti)O₃</td>\n<td>ປີເອໂຊເອເລັກຕຣິກ, ໄພໂຣເອເລັກຕຣິກ</td>\n<td>ເຊັນເຊີ, ໜ່ວຍຄວາມຈຳ [1, tr.1083]</td>\n</tr>\n<tr>\n<td>CH₃NH₃PbI₃ ແລະ ສານທີ່ຄ້າຍຄືກັນ</td>\n<td>ດູດກືນແສງທີ່ຕາເບິ່ງເຫັນໄດ້ແຮງ</td>\n<td>ເຊວແສງຕາເວັນ, ຊິ້ນສ່ວນອອບໂຕເອເລັກໂຕຣນິກ [1, tr.1083]</td>\n</tr>\n<tr>\n<td>SrTiO₃</td>\n<td>ດູດກືນແສງ UV, ທົນທານທາງເຄມີ</td>\n<td>ແຜ່ນຮອງສຳລັບປູກຟິມບາງ, ຄົ້ນຄວ້າຕົວເລັ່ງປະຕິກິລິຍາດ້ວຍແສງ</td>\n</tr>\n</tbody>\n</table></div>\n<div data-cau=\"t11-vd-meo\"></div>\n"
+    }
+   ]
+  },
+  {
+   "so": "4",
+   "ten": "ຊ່ອງຫວ່າງພະລັງງານຂອງ perovskite",
+   "muc": [
+    {
+     "ma": "4.1",
+     "ten": "ເອເລັກຕຣອນໄປຈາກໃສຫາໃສ?",
+     "loai": "li-thuyet",
+     "html": "<p>ໃນຂອງແຂງ, ອໍບິຕອລຂອງອະຕອມຈຳນວນຫຼວງຫຼາຍຊ້ອນທັບກັນເປັນ <strong>ແຖບພະລັງງານ (vùng năng lượng)</strong>. ແຖບສູງສຸດທີ່ມີເອເລັກຕຣອນເຕັມແລ້ວແມ່ນ <strong>ແຖບວາເລນ (vùng hoá trị)</strong>; ແຖບຕ່ຳສຸດທີ່ຍັງວ່າງແມ່ນ <strong>ແຖບນຳໄຟຟ້າ (vùng dẫn)</strong>. ໄລຍະພະລັງງານລະຫວ່າງຍອດແຖບວາເລນ ແລະ ກົ້ນແຖບນຳໄຟຟ້າແມ່ນ <strong>ຊ່ອງຫວ່າງພະລັງງານ (năng lượng vùng cấm)</strong> Eg. ໂຟຕອນຕ້ອງມີພະລັງງານ hν ≥ Eg ຈຶ່ງສົ່ງເອເລັກຕຣອນຂຶ້ນແຖບນຳໄຟຟ້າໄດ້.</p>\n<p>ໃນ perovskite, ໂຄງ BX₆ ກຳນົດສອງແຖບນີ້; ແຄຕໄອອອນ A ເກືອບພຽງແຕ່ຊ່ວຍຄ້ຳໂຄງ:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th></th>\n<th>Perovskite oxide (SrTiO₃)</th>\n<th>Perovskite halide (CsPbX₃)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ແຖບວາເລນມາຈາກ (ຕົ້ນຕໍ)</td>\n<td>O 2p</td>\n<td>np ຂອງ halogen, ປົນກັບ Pb 6s</td>\n</tr>\n<tr>\n<td>ແຖບນຳໄຟຟ້າມາຈາກ (ຕົ້ນຕໍ)</td>\n<td>Ti 3d (ວ່າງ, ຍ້ອນ Ti⁴⁺ ແມ່ນ d⁰)</td>\n<td>Pb 6p</td>\n</tr>\n<tr>\n<td>Eg (eV)</td>\n<td>3,25 (ໂດຍອ້ອມ) [8]</td>\n<td>1,7–3,0</td>\n</tr>\n</tbody>\n</table></div>\n<figure class=\"hinh-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 286\" role=\"img\" aria-label=\"ຊ່ອງຫວ່າງພະລັງງານຂອງ SrTiO3, CsPbCl3, CsPbBr3 ແລະ CsPbI3\" font-family=\"'Be Vietnam Pro', system-ui, sans-serif\">\n<rect x=\"-6\" y=\"-6\" width=\"372\" height=\"298\" rx=\"8\" fill=\"#ffffff\"/>\n<rect x=\"10\" y=\"212\" width=\"76\" height=\"34\" rx=\"3\" style=\"fill:#2a78d6;fill-opacity:0.85\"/>\n<rect x=\"10\" y=\"41.5\" width=\"76\" height=\"34\" rx=\"3\" style=\"fill:#eb6834;fill-opacity:0.28\"/>\n<text x=\"48\" y=\"233\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#fff\">O 2p</text>\n<text x=\"48\" y=\"62.5\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#18213a\">Ti 3d</text>\n<path d=\"M26 210L26 78.5M22.6 84.6L26 78.5L29.4 84.6\" style=\"fill:none;stroke:#4a3aa7;stroke-width:2;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"34\" y=\"147.75\" text-anchor=\"start\" style=\"font-size:11.5px;font-weight:700;fill:#18213a\">3,25 eV</text>\n<text x=\"48\" y=\"264\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#18213a\">SrTiO₃</text>\n<rect x=\"98\" y=\"212\" width=\"76\" height=\"34\" rx=\"3\" style=\"fill:#2a78d6;fill-opacity:0.85\"/>\n<rect x=\"98\" y=\"52\" width=\"76\" height=\"34\" rx=\"3\" style=\"fill:#eb6834;fill-opacity:0.28\"/>\n<text x=\"136\" y=\"233\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#fff\">Cl 3p</text>\n<text x=\"136\" y=\"73\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#18213a\">Pb 6p</text>\n<path d=\"M114 210L114 89M110.6 95.1L114 89L117.4 95.1\" style=\"fill:none;stroke:#4a3aa7;stroke-width:2;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"122\" y=\"153\" text-anchor=\"start\" style=\"font-size:11.5px;font-weight:700;fill:#18213a\">3,00 eV</text>\n<text x=\"136\" y=\"264\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#18213a\">CsPbCl₃</text>\n<rect x=\"186\" y=\"212\" width=\"76\" height=\"34\" rx=\"3\" style=\"fill:#2a78d6;fill-opacity:0.85\"/>\n<rect x=\"186\" y=\"78.88000000000001\" width=\"76\" height=\"34\" rx=\"3\" style=\"fill:#eb6834;fill-opacity:0.28\"/>\n<text x=\"224\" y=\"233\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#fff\">Br 4p</text>\n<text x=\"224\" y=\"99.88000000000001\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#18213a\">Pb 6p</text>\n<path d=\"M202 210L202 115.88000000000001M198.6 122.0L202 115.88000000000001L205.4 122.0\" style=\"fill:none;stroke:#4a3aa7;stroke-width:2;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"210\" y=\"166.44\" text-anchor=\"start\" style=\"font-size:11.5px;font-weight:700;fill:#18213a\">2,36 eV</text>\n<text x=\"224\" y=\"264\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#18213a\">CsPbBr₃</text>\n<rect x=\"274\" y=\"212\" width=\"76\" height=\"34\" rx=\"3\" style=\"fill:#2a78d6;fill-opacity:0.85\"/>\n<rect x=\"274\" y=\"105.34\" width=\"76\" height=\"34\" rx=\"3\" style=\"fill:#eb6834;fill-opacity:0.28\"/>\n<text x=\"312\" y=\"233\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#fff\">I 5p</text>\n<text x=\"312\" y=\"126.34\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#18213a\">Pb 6p</text>\n<path d=\"M290 210L290 142.34M286.6 148.5L290 142.34L293.4 148.5\" style=\"fill:none;stroke:#4a3aa7;stroke-width:2;stroke-linejoin:round;stroke-linecap:round\" />\n<text x=\"298\" y=\"179.67000000000002\" text-anchor=\"start\" style=\"font-size:11.5px;font-weight:700;fill:#18213a\">1,73 eV</text>\n<text x=\"312\" y=\"264\" text-anchor=\"middle\" style=\"font-size:12px;font-weight:700;fill:#18213a\">CsPbI₃</text>\n<text x=\"180\" y=\"16\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:400;fill:#56607a\">ແຖບນຳໄຟຟ້າ (ວ່າງ) ຢູ່ເທິງ, ແຖບວາເລນ (ເຕັມ) ຢູ່ລຸ່ມ</text>\n<text x=\"180\" y=\"281\" text-anchor=\"middle\" style=\"font-size:11px;font-weight:400;fill:#56607a\">ລູກສອນ: ໂຟຕອນທີ່ມີພະລັງງານເທົ່າ Eg</text>\n</svg>\n<figcaption><strong>ຮູບ 5.</strong> ແຜນຜັງແຖບພະລັງງານຂອງ perovskite ອອກໄຊໜຶ່ງຊະນິດ ແລະ perovskite halide ສາມຊະນິດ. ຄວາມສູງຂອງຊ່ອງຫວ່າງແຕ້ມຕາມອັດຕາສ່ວນ Eg ຢ່າງຖືກຕ້ອງ; ຕຳແໜ່ງສຳບູນຂອງແຖບບໍ່ມີຄວາມໝາຍ.</figcaption></figure>\n\n<p>ສຳລັບ SrTiO₃, ການດູດກືນໂຟຕອນໝາຍເຖິງການຍ້າຍເອເລັກຕຣອນຈາກ O²⁻ ໄປຫາ Ti⁴⁺. ນັກສຶກສາທີ່ຮຽນວິຊາສະເປັກຕຣຳອະນົງຄະທາດ ຈະຮູ້ວ່ານີ້ແມ່ນ <strong>ການຍ້າຍປະຈຸຈາກລີແກນໄປຫາໂລຫະ (LMCT)</strong> ຂອງອາທິດທີ 5, ຕ່າງກັນພຽງວ່າມັນເກີດໃນທົ່ວໂຄງຂ່າຍຜລຶກ ຈຶ່ງໃຫ້ຂອບການດູດກືນ ແທນທີ່ຈະເປັນແຖບດູດກືນອັນໜຶ່ງ.</p>\n"
+    },
+    {
+     "ma": "4.2",
+     "ten": "ປ່ຽນ halogen, ປ່ຽນສີ",
+     "loai": "li-thuyet",
+     "html": "<p>ໃນຊຸດ CsPbCl₃, CsPbBr₃, CsPbI₃, ອໍບິຕອລ p ຂອງ halogen ມີພະລັງງານສູງຂຶ້ນເທື່ອລະໜ້ອຍ (3p &lt; 4p &lt; 5p), ຍ້ອນເອເລັກຕຣອນວາເລນຂອງອະຕອມທີ່ໃຫຍ່ກວ່າຖືກຍຶດໄວ້ຫຼົມກວ່າ. ຍອດແຖບວາເລນຍົກສູງຂຶ້ນຕາມ, ດັ່ງນັ້ນ Eg ຈຶ່ງຫຼຸດລົງ.</p>\n<p>ປ່ຽນ Eg ເປັນຄວາມຍາວຄື້ນຂອງຂອບການດູດກືນ:</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>λ</mi><mi>g</mi></msub><mtext> </mtext><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">n</mi><mi mathvariant=\"normal\">m</mi></mrow><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mn>1240</mn><mrow><msub><mi>E</mi><mi>g</mi></msub><mtext> </mtext><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">e</mi><mi mathvariant=\"normal\">V</mi></mrow><mo stretchy=\"false\">)</mo></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lambda_g\\,(\\mathrm{nm}) = \\frac{1240}{E_g\\,(\\mathrm{eV})}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:1.0361em;vertical-align:-0.2861em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">λ</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0359em;\">g</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.2861em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mopen\">(</span><span class=\"mord\"><span class=\"mord mathrm\">nm</span></span><span class=\"mclose\">)</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.2935em;vertical-align:-0.9721em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.3214em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0576em;\">E</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0359em;\">g</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.2861em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mopen\">(</span><span class=\"mord\"><span class=\"mord mathrm\" style=\"margin-right:0.0139em;\">eV</span></span><span class=\"mclose\">)</span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\">1240</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.9721em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span></span></div>\n<p>(ຄ່າທີ່ລະອຽດກວ່າແມ່ນ 1239,84; ທັງບົດນີ້ໃຊ້ 1240.)</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ສານ</th>\n<th>Eg (eV)</th>\n<th>ຄ່າ λg (nm)</th>\n<th>ແສງທີ່ຕາເບິ່ງເຫັນທີ່ຖືກດູດກືນ</th>\n<th>ສີ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>CsPbCl₃</td>\n<td>3,0 [9]</td>\n<td>413</td>\n<td>ໜ້ອຍຫຼາຍ (ມ່ວງ)</td>\n<td>ເກືອບຂາວ</td>\n</tr>\n<tr>\n<td>CsPbBr₃</td>\n<td>2,36 [9]</td>\n<td>525</td>\n<td>ມ່ວງ, ຟ້າ, ຂຽວບາງສ່ວນ</td>\n<td>cam</td>\n</tr>\n<tr>\n<td>CsPbI₃ (ເຟສ perovskite)</td>\n<td>1,73 [9]</td>\n<td>717</td>\n<td>ເກືອບທັງໝົດ</td>\n<td>ດຳ</td>\n</tr>\n<tr>\n<td>CH₃NH₃PbI₃</td>\n<td>1,51 [10]</td>\n<td>821</td>\n<td>ທັງໝົດ</td>\n<td>ດຳ</td>\n</tr>\n<tr>\n<td>SrTiO₃</td>\n<td>3,25 [8]</td>\n<td>382</td>\n<td>ບໍ່ມີ</td>\n<td>ຂາວ</td>\n</tr>\n<tr>\n<td>BaTiO₃</td>\n<td>3,2 [11]</td>\n<td>388</td>\n<td>ບໍ່ມີ</td>\n<td>ຂາວ</td>\n</tr>\n</tbody>\n</table></div>\n<p>ນີ້ແມ່ນເຄິ່ງທຳອິດຂອງຄຳຕອບສຳລັບຄຳຖາມເປີດບົດ: BaTiO₃ ດູດກືນແຕ່ແສງ UV ຈຶ່ງມີສີຂາວ; CH₃NH₃PbI₃ ດູດກືນແສງທີ່ຕາເບິ່ງເຫັນທັງໝົດ ຈຶ່ງມີສີດຳ. ຕົວເລກທີ່ວັດຄວາມແຕກຕ່າງນັ້ນແມ່ນ Eg.</p>\n<p>ຄ່າ Eg ທີ່ວັດໄດ້ປ່ຽນແປງຕັ້ງແຕ່ສອງສາມສ່ວນຮ້ອຍຂອງ eV ຈົນເຖິງໜຶ່ງສ່ວນສິບຂອງ eV ຕາມອຸນຫະພູມ, ຮູບແບບຕົວຢ່າງ (ຟິມ, ຜົງ, ຜລຶກ) ແລະ ວິທີປະມວນຜົນຂໍ້ມູນ. ເມື່ອອ້າງເຖິງຕົວເລກໃດໜຶ່ງ, ຄວນບັນທຶກແຫຼ່ງທີ່ມາໄວ້ນຳ.</p>\n"
+    },
+    {
+     "ma": "4.3",
+     "ten": "ປະສົມເພື່ອໄດ້ຄ່າຢູ່ເຄິ່ງກາງ",
+     "loai": "li-thuyet",
+     "html": "<p>CsPbBr₃ ແລະ CsPbI₃ ປະກອບເປັນສານລະລາຍແຂງ CsPb(Br₁₋ₓIₓ)₃ ໄດ້. ການປະເມີນທີ່ງ່າຍທີ່ສຸດແມ່ນການຄິດຄ່າລະຫວ່າງແບບເສັ້ນຊື່ (nội suy tuyến tính):</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>E</mi><mi>g</mi></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>≈</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo>−</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mtext> </mtext><msub><mi>E</mi><mi>g</mi></msub><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">s</mi><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">b</mi><mi mathvariant=\"normal\">B</mi><msub><mi mathvariant=\"normal\">r</mi><mn>3</mn></msub></mrow><mo stretchy=\"false\">)</mo><mo>+</mo><mi>x</mi><mtext> </mtext><msub><mi>E</mi><mi>g</mi></msub><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">s</mi><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">b</mi><msub><mi mathvariant=\"normal\">I</mi><mn>3</mn></msub></mrow><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">E_g(x) \\approx (1-x)\\,E_g(\\mathrm{CsPbBr_3}) + x\\,E_g(\\mathrm{CsPbI_3})</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:1.0361em;vertical-align:-0.2861em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0576em;\">E</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0359em;\">g</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.2861em;\"><span></span></span></span></span></span></span><span class=\"mopen\">(</span><span class=\"mord mathnormal\">x</span><span class=\"mclose\">)</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">≈</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mopen\">(</span><span class=\"mord\">1</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:1.0361em;vertical-align:-0.2861em;\"></span><span class=\"mord mathnormal\">x</span><span class=\"mclose\">)</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0576em;\">E</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0359em;\">g</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.2861em;\"><span></span></span></span></span></span></span><span class=\"mopen\">(</span><span class=\"mord\"><span class=\"mord mathrm\">CsPbB</span><span class=\"mord\"><span class=\"mord mathrm\">r</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathrm mtight\">3</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span><span class=\"mclose\">)</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:1.0361em;vertical-align:-0.2861em;\"></span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0576em;\">E</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0359em;\">g</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.2861em;\"><span></span></span></span></span></span></span><span class=\"mopen\">(</span><span class=\"mord\"><span class=\"mord mathrm\">CsPb</span><span class=\"mord\"><span class=\"mord mathrm\">I</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathrm mtight\">3</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span><span class=\"mclose\">)</span></span></span></span></span></div>\n<p>ກວດສອບດ້ວຍຄ່າທີ່ວັດທີ່ 2 K [12]: Eg ຂອງ CsPbBr₃ ແມ່ນ 2,342 eV, ຂອງ CsPbI₃ ແມ່ນ 1,723 eV. ກັບ CsPbI₂Br, x = 2/3, ການຄິດຄ່າລະຫວ່າງໃຫ້ 2,342 × 1/3 + 1,723 × 2/3 = 1,929 eV; ຄ່າທີ່ວັດໄດ້ແມ່ນ 1,906 eV. ຜິດກັນ 0,02 eV, ດີພໍສຳລັບເລືອກສ່ວນປະກອບເບື້ອງຕົ້ນ.</p>\n<div data-cau=\"t11-vd-lam\"></div>\n"
+    }
+   ]
+  },
+  {
+   "so": "5",
+   "ten": "ການຫາ Eg ຈາກສະເປັກຕຣຳ UV-Vis",
+   "muc": [
+    {
+     "ma": "5.1",
+     "ten": "ວັດຫຍັງ?",
+     "loai": "li-thuyet",
+     "html": "<ul>\n<li><strong>ຟິມບາງໂປ່ງໃສ:</strong> ວັດສະເປັກຕຣຳການສົ່ງຜ່ານ, ໄດ້ຄ່າການດູດກືນ A ຕາມ λ. ສຳປະສິດການດູດກືນ α ເປັນສັດສ່ວນກັບ A ຫານໃຫ້ຄວາມໜາຂອງຟິມ.</li>\n<li><strong>ຜົງ:</strong> ແສງຜ່ານທະລຸບໍ່ໄດ້. ໃຫ້ວັດ <strong>ສະເປັກຕຣຳການສະທ້ອນແບບກະຈາຍ (phổ phản xạ khuếch tán)</strong>, ໄດ້ຄ່າການສະທ້ອນ R ຕາມ λ, ແລ້ວປ່ຽນເປັນຟັງຊັນ Kubelka–Munk:</li>\n</ul>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>F</mi><mo stretchy=\"false\">(</mo><mi>R</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mfrac><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo>−</mo><mi>R</mi><msup><mo stretchy=\"false\">)</mo><mn>2</mn></msup></mrow><mrow><mn>2</mn><mi>R</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">F(R) = \\frac{(1-R)^2}{2R}</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.1389em;\">F</span><span class=\"mopen\">(</span><span class=\"mord mathnormal\" style=\"margin-right:0.0077em;\">R</span><span class=\"mclose\">)</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.1771em;vertical-align:-0.686em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.4911em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\">2</span><span class=\"mord mathnormal\" style=\"margin-right:0.0077em;\">R</span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mopen\">(</span><span class=\"mord\">1</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0077em;\">R</span><span class=\"mclose\"><span class=\"mclose\">)</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.8141em;\"><span style=\"top:-3.063em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></span></span></span></span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.686em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span></span></span></span></span></div>\n<p>F(R) ເປັນສັດສ່ວນກັບສຳປະສິດການດູດກືນ ຖ້າການກະເຈິງແສງຂອງຜົງເກືອບບໍ່ປ່ຽນ, ຈຶ່ງໃຊ້ F(R) ແທນ α ໄດ້.</p>\n<p>ສານເຄິ່ງຕົວນຳບໍ່ໃຫ້ຍອດການດູດກືນດ່ຽວໆ ແຕ່ໃຫ້ <strong>ຂອບ (bờ)</strong>: ການດູດກືນໃກ້ 0 ເມື່ອ hν &lt; Eg, ແລ້ວເພີ່ມຂຶ້ນໄວເມື່ອ hν &gt; Eg. ຂອບຕົວຈິງຄ່ອຍໆຊັນຂຶ້ນ ບໍ່ໄດ້ຕັ້ງຊື່, ດັ່ງນັ້ນ ຖ້າໃຊ້ຕາເບິ່ງເພື່ອເລືອກ λg ແຕ່ລະຄົນກໍຈະໄດ້ຄົນລະຄ່າ. ຈຶ່ງຕ້ອງມີວິທີເຮັດທີ່ມີກົດເກນ.</p>\n"
+    },
+    {
+     "ma": "5.2",
+     "ten": "ສົມຜົນ Tauc",
+     "loai": "li-thuyet",
+     "html": "<p>ຢູ່ເໜືອຂອບພໍດີ, ສຳປະສິດການດູດກືນເປັນໄປຕາມສົມຜົນຂອງ Tauc [13]:</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">(</mo><mi>α</mi><mi>h</mi><mi>ν</mi><msup><mo stretchy=\"false\">)</mo><mi>n</mi></msup><mo>=</mo><mi>B</mi><mtext> </mtext><mo stretchy=\"false\">(</mo><mi>h</mi><mi>ν</mi><mo>−</mo><msub><mi>E</mi><mi>g</mi></msub><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(\\alpha h\\nu)^{n} = B\\,(h\\nu - E_g)</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mopen\">(</span><span class=\"mord mathnormal\" style=\"margin-right:0.0037em;\">α</span><span class=\"mord mathnormal\">h</span><span class=\"mord mathnormal\" style=\"margin-right:0.0637em;\">ν</span><span class=\"mclose\"><span class=\"mclose\">)</span><span class=\"msupsub\"><span class=\"vlist-t\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.7144em;\"><span style=\"top:-3.113em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\"><span class=\"mord mathnormal mtight\">n</span></span></span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0502em;\">B</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"mopen\">(</span><span class=\"mord mathnormal\">h</span><span class=\"mord mathnormal\" style=\"margin-right:0.0637em;\">ν</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:1.0361em;vertical-align:-0.2861em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.0576em;\">E</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0359em;\">g</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.2861em;\"><span></span></span></span></span></span></span><span class=\"mclose\">)</span></span></span></span></span></div>\n<p>B ແມ່ນຄ່າຄົງທີ່. ເລກກຳລັງ n ຂຶ້ນກັບປະເພດຂອງການຍ້າຍລະດັບພະລັງງານ:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>ການຍ້າຍລະດັບ</th>\n<th>n</th>\n<th>ຕົວຢ່າງ</th>\n<th>ຄວາມໝາຍ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ໂດຍກົງ, ອະນຸຍາດ</td>\n<td>2</td>\n<td>CsPbBr₃, CH₃NH₃PbI₃</td>\n<td>ຕ້ອງການພຽງໂຟຕອນ; ດູດກືນແຮງ</td>\n</tr>\n<tr>\n<td>ໂດຍອ້ອມ, ອະນຸຍາດ</td>\n<td>1/2</td>\n<td>SrTiO₃, Si</td>\n<td>ຕ້ອງການການສັ່ນຂອງໂຄງຂ່າຍຕື່ມ; ດູດກືນອ່ອນກວ່າຢູ່ໃກ້ຂອບ</td>\n</tr>\n</tbody>\n</table></div>\n<p>ຂ້າງຂວາແມ່ນຟັງຊັນຂັ້ນໜຶ່ງຂອງ hν ແລະ ເທົ່າກັບ 0 ເມື່ອ hν = Eg. ສະນັ້ນ ໃຫ້ແຕ້ມ (αhν)ⁿ ຕາມ hν, ຕໍ່ສ່ວນເສັ້ນຊື່ລົງຫາແກນນອນ, <strong>ຈຸດຕັດນັ້ນແມ່ນ Eg</strong>.</p>\n<p>ເອກະສານບາງສະບັບຂຽນ (αhν)^(1/γ) ໂດຍ γ = 1/2 ສຳລັບແບບໂດຍກົງ ແລະ γ = 2 ສຳລັບແບບໂດຍອ້ອມ. ສອງວິທີຂຽນແມ່ນອັນດຽວກັນ. ເວລາອ່ານບົດຄວາມ, ໃຫ້ເບິ່ງແກນຕັ້ງ: ກຳລັງສອງແມ່ນໂດຍກົງ, ຮາກຂັ້ນສອງແມ່ນໂດຍອ້ອມ.</p>\n"
+    },
+    {
+     "ma": "5.3",
+     "ten": "ເຮັດເທື່ອລະຂັ້ນກັບຕົວຢ່າງຜົງໜຶ່ງ",
+     "loai": "li-thuyet",
+     "html": "<p>ຂໍ້ມູນຂ້າງລຸ່ມນີ້ແມ່ນ <strong>ຂໍ້ມູນຈຳລອງຂອງບົດຮຽນ</strong>, ຄິດໄລ່ຈາກສົມຜົນ Tauc ສຳລັບສານທີ່ມີການຍ້າຍລະດັບໂດຍກົງ, ບໍ່ແມ່ນຄ່າວັດຂອງຕົວຢ່າງຈິງ.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>λ (nm)</th>\n<th>R</th>\n<th>hν = 1240 : λ (eV)</th>\n<th>F(R)</th>\n<th>(F·hν)²</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>521,0</td>\n<td>0,194</td>\n<td>2,38</td>\n<td>1,674</td>\n<td>15,9</td>\n</tr>\n<tr>\n<td>512,4</td>\n<td>0,153</td>\n<td>2,42</td>\n<td>2,344</td>\n<td>32,2</td>\n</tr>\n<tr>\n<td>504,1</td>\n<td>0,133</td>\n<td>2,46</td>\n<td>2,826</td>\n<td>48,3</td>\n</tr>\n<tr>\n<td>496,0</td>\n<td>0,121</td>\n<td>2,50</td>\n<td>3,193</td>\n<td>63,7</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>ຂັ້ນຕອນ 1.</strong> ປ່ຽນ λ ເປັນ hν. ແຖວທຳອິດ: 1240 : 521,0 = 2,38 eV.</p>\n<p><strong>ຂັ້ນຕອນ 2.</strong> ຄິດໄລ່ F(R). ແຖວທຳອິດ: (1 − 0,194)² : (2 × 0,194) = 0,6496 : 0,388 = 1,674.</p>\n<p><strong>ຂັ້ນຕອນ 3.</strong> ຄູນກັບ hν ແລ້ວຂຶ້ນກຳລັງສອງ: (1,674 × 2,38)² = 3,984² = 15,9.</p>\n<p><strong>ຂັ້ນຕອນ 4.</strong> ກວດວ່າຢູ່ເປັນເສັ້ນຊື່ຫຼືບໍ່: ທຸກຄັ້ງທີ່ hν ເພີ່ມ 0,04 eV, ຖັນສຸດທ້າຍເພີ່ມ 16,3; 16,1; 15,4. ເກືອບເທົ່າກັນ, ດັ່ງນັ້ນ ສີ່ຈຸດຢູ່ໃນເສັ້ນຊື່ດຽວກັນ.</p>\n<p><strong>ຂັ້ນຕອນ 5.</strong> ຄວາມຊັນ: (63,7 − 15,9) : (2,50 − 2,38) = 47,8 : 0,12 = 398. ຖອຍຈາກຈຸດທຳອິດລົງຫາຄ່າແກນຕັ້ງ 0: 15,9 : 398 = 0,040 eV. ດັ່ງນັ້ນ Eg = 2,38 − 0,040 = <strong>2,34 eV</strong>, ກົງກັບ λg = 1240 : 2,34 = 530 nm. ຕົວຢ່າງມີສີສົ້ມ.</p>\n<figure class=\"hinh mo-phong\"><div data-mo-phong=\"vlvc-tauc\"></div><figcaption>ສ້າງເສັ້ນສະແດງ Tauc. ເລືອກຕົວຢ່າງໜຶ່ງ (ຂໍ້ມູນຈຳລອງ), ເລືອກເລກກຳລັງ, ລາກສອງສົ້ນຂອງສ່ວນເສັ້ນຊື່ ແລ້ວອ່ານຈຸດຕັດ. ລອງເລືອກເລກກຳລັງຜິດ ຫຼື ເປີດການດູດກືນພື້ນ ເພື່ອເບິ່ງວ່າ Eg ຜິດໄປເທົ່າໃດ.</figcaption></figure>\n"
+    },
+    {
+     "ma": "5.4",
+     "ten": "ສີ່ຂໍ້ຜິດພາດທີ່ພົບເລື້ອຍ",
+     "loai": "li-thuyet",
+     "html": "<ol>\n<li><strong>ເລືອກ n ເພື່ອໃຫ້ເສັ້ນສະແດງ &quot;ງາມ&quot;.</strong> n ຂຶ້ນກັບລັກສະນະຂອງການຍ້າຍລະດັບ, ຕ້ອງຮູ້ຈາກເອກະສານ. ສະເປັກຕຣຳອັນດຽວກັນ, n ສອງຄ່າໃຫ້ Eg ສອງຄ່າທີ່ຜິດກັນໄດ້ເຖິງສອງສາມສ່ວນສິບຂອງ eV.</li>\n<li><strong>ລະເລີຍການດູດກືນພື້ນ.</strong> ຖ້າຕົວຢ່າງມີຂໍ້ບົກພ່ອງ, ຖືກໂດບ ຫຼື ມີສານສີຕິດ, ເສັ້ນຢູ່ເບື້ອງຊ້າຍຂອງຂອບຈະບໍ່ຢູ່ທີ່ 0. ໃນກໍລະນີນັ້ນ ຕ້ອງເອົາຈຸດຕັດຂອງສ່ວນເສັ້ນຊື່ກັບ <strong>ເສັ້ນພື້ນ (đường nền)</strong>, ບໍ່ແມ່ນກັບແກນນອນ [14].</li>\n<li><strong>ເລືອກສ່ວນເສັ້ນຊື່ສັ້ນເກີນໄປ</strong> ຫຼື ເອົາຜິດໃສ່ສ່ວນຕີນໂຄ້ງ, ບ່ອນທີ່ຂໍ້ບົກພ່ອງມີອິດທິພົນຫຼັກ.</li>\n<li><strong>ປ່ຽນແກນຜິດ.</strong> ເສັ້ນສະແດງ Tauc ແຕ້ມຕາມ hν (eV), ບໍ່ໄດ້ແຕ້ມຕາມ λ. ໃນແກນ λ, ຄວາມສຳພັນແບບເສັ້ນຊື່ບໍ່ຖືກຕ້ອງອີກ.</li>\n</ol>\n<section class=\"hop vi-sao\"><p class=\"nhan\">ຍ້ອນຫຍັງ?</p>\n<p>ຍ້ອນຫຍັງການຍ້າຍລະດັບໂດຍອ້ອມຈຶ່ງດູດກືນອ່ອນ? ໂຟຕອນມີໂມເມນຕຳໜ້ອຍຫຼາຍ. ໃນສານແບບໂດຍອ້ອມ, ກົ້ນແຖບນຳໄຟຟ້າ ແລະ ຍອດແຖບວາເລນກົງກັບສອງໂມເມນຕຳທີ່ຕ່າງກັນ, ເອເລັກຕຣອນຈຶ່ງຕ້ອງການການສັ່ນຂອງໂຄງຂ່າຍ (phonon) ຕື່ມເພື່ອຊົດເຊີຍ. ເຫດການທີ່ມີສາມຝ່າຍເຂົ້າຮ່ວມເກີດຍາກກວ່າເຫດການທີ່ມີສອງຝ່າຍ. ຍ້ອນແນວນັ້ນ ແຜ່ນ silicon ຕ້ອງໜາ 200–350 µm [1, tr.447], ສ່ວນຊັ້ນ perovskite ໃນເຊວແສງຕາເວັນບາງກວ່າໜຶ່ງໄມໂຄຣແມັດກໍພໍ.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "6",
+   "ten": "ການສັງເຄາະ ແລະ ບັນຫາຄວາມທົນທານ",
+   "muc": [
+    {
+     "ma": "6.1",
+     "ten": "ສອງເສັ້ນທາງສັງເຄາະ",
+     "loai": "li-thuyet",
+     "html": "<p><strong>Perovskite ອອກໄຊ: ປະຕິກິລິຍາເຟສແຂງທີ່ອຸນຫະພູມສູງ,</strong> ຄືກັບການເຜົາ clinker (ບົດທີ 1, 2):</p>\n<p>BaCO₃ + TiO₂ → BaTiO₃ + CO₂</p>\n<p>ຜົງຖືກບົດປະສົມ, ເຜົາ, ບົດຄືນ, ອັດເປັນເມັດ ແລ້ວເຜົາໃຫ້ຜະນຶກຕົວ (ບົດທີ 6). ໄອອອນຕ້ອງແຜ່ຊຶມຜ່ານຂອງແຂງ ຈຶ່ງຕ້ອງໃຊ້ອຸນຫະພູມສູງ ແລະ ເວລາດົນ.</p>\n<p><strong>Perovskite halide: ຕົກຜລຶກຈາກສານລະລາຍທີ່ອຸນຫະພູມຕ່ຳ:</strong></p>\n<p>CH₃NH₃I + PbI₂ → CH₃NH₃PbI₃</p>\n<p>ລະລາຍສານທັງສອງໃນຕົວລະລາຍອິນຊີທີ່ມີຂົ້ວ, ເຄືອບໃສ່ແຜ່ນຮອງ, ໃຫ້ຄວາມຮ້ອນຄ່ອຍໆເພື່ອໃຫ້ຕົວລະລາຍລະເຫີຍ. ອຸນຫະພູມຕ່ຳ ແລະ ວິທີເຄືອບທີ່ງ່າຍ ແມ່ນເຫດຜົນຫຼັກທີ່ເຮັດໃຫ້ເຊວແສງຕາເວັນຊະນິດນີ້ໄດ້ຮັບຄວາມສົນໃຈ.</p>\n"
+    },
+    {
+     "ma": "6.2",
+     "ten": "ເຊວແສງຕາເວັນ perovskite: ໄດ້ຫຍັງ, ຕິດຂັດຫຍັງ",
+     "loai": "li-thuyet",
+     "html": "<p>ປະສິດທິພາບຂອງເຊວແສງຕາເວັນ perovskite ເກີນ 20% ແລ້ວ [1, tr.1083], ແລະ ບັນລຸ 25,2% ໃນການວັດທີ່ມີການຢັ້ງຢືນໃນປີ 2020 [5]. ສອງຂໍ້ຕິດຂັດໃຫຍ່ທີ່ສຸດລ້ວນແຕ່ເປັນບັນຫາທາງເຄມີ:</p>\n<ol>\n<li><strong>ບໍ່ຄ່ອຍທົນທານ.</strong> CH₃NH₃PbI₃ ໄວຕໍ່ອາຍນ້ຳ ແລະ ຄວາມຮ້ອນ. ແຄຕໄອອອນອິນຊີໜີອອກໄດ້ງ່າຍໃນຮູບສານລະເຫີຍ, ເຫຼືອ PbI₂ ສີເຫຼືອງໄວ້. ຖ້າແທນດ້ວຍ Cs⁺ ຈະທົນຄວາມຮ້ອນກວ່າ, ແຕ່ CsPbI₃ ພັດມີ t ຕ່ຳ (ຫົວຂໍ້ 2.5). ຄົນຈຶ່ງປະສົມ Cs⁺, CH₃NH₃⁺ ແລະ CH(NH₂)₂⁺ ເພື່ອດຶງ t ໃຫ້ມາຢູ່ປະມານ 0,9–1,0.</li>\n<li><strong>ມີຕະກົ່ວ (chì, Pb).</strong> ເກືອຂອງຕະກົ່ວ(II) halide ລະລາຍນ້ຳໄດ້ບາງສ່ວນ, ດັ່ງນັ້ນ ແຜງທີ່ແຕກອາດເຮັດໃຫ້ຕະກົ່ວຮົ່ວອອກມາ. ທິດທາງແກ້ໄຂ: ຫຸ້ມໃຫ້ມິດ, ເພີ່ມຊັ້ນກັກຕະກົ່ວ, ຫຼື ແທນ Pb²⁺ ດ້ວຍ Sn²⁺. ແຕ່ Sn²⁺ ພັດເກີດອອກຊີເດຊັນເປັນ Sn⁴⁺ ໄດ້ງ່າຍ.</li>\n</ol>\n"
+    },
+    {
+     "ma": "6.3",
+     "ten": "ຕອບຄຳຖາມນຳເຂົ້າບົດ",
+     "loai": "li-thuyet",
+     "html": "<p>BaTiO₃ ແລະ CH₃NH₃PbI₃ ມີໂຄງສ້າງແບບ ABX₃ ຄືກັນ, ມີ t ຕາມລຳດັບ 1,06 ແລະ 0,91. ສີບໍ່ໄດ້ຂຶ້ນກັບແບບໂຄງສ້າງ ແຕ່ຂຶ້ນກັບ <strong>Eg</strong>, ໝາຍຄວາມວ່າຂຶ້ນກັບອໍບິຕອລໃດຂອງ B ແລະ X ທີ່ປະກອບເປັນສອງແຖບ. ໃນ BaTiO₃, ເອເລັກຕຣອນຕ້ອງໄປຈາກ O 2p ຂຶ້ນ Ti 3d, ຕ້ອງການ 3,2 eV: ດູດກືນແຕ່ແສງ UV, ຜົງສີຂາວ. ໃນ CH₃NH₃PbI₃, ເອເລັກຕຣອນໄປຈາກແຖບ I 5p – Pb 6s ຂຶ້ນ Pb 6p, ຕ້ອງການພຽງ 1,51 eV: ດູດກືນແສງທີ່ຕາເບິ່ງເຫັນທັງໝົດ, ຟິມສີດຳ, ແມ່ນສິ່ງທີ່ເຊວແສງຕາເວັນຕ້ອງການພໍດີ. ຕົວເລກ Eg ອ່ານໄດ້ຈາກສະເປັກຕຣຳ UV-Vis ດ້ວຍເສັ້ນສະແດງ Tauc.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "p8",
+   "ten": "ສະຫຼຸບຫຍໍ້",
+   "muc": [
+    {
+     "ma": "p8",
+     "ten": null,
+     "loai": "tom-tat",
+     "html": "<ul>\n<li><strong>Perovskite ABX₃</strong>: ໂຄງຮູບແປດໜ້າ BX₆ ເຊື່ອມກັນທາງຈຸດຈອມ; B ມີເລກໂຄອໍດິເນຊັນ 6, A ມີເລກໂຄອໍດິເນຊັນ 12; ໜ່ວຍເຊວຄິວບິກບັນຈຸໜຶ່ງໜ່ວຍສູດ.</li>\n<li><strong>ສຳປະສິດທົນຮັບ</strong> t = (r<sub>A</sub> + r<sub>X</sub>) : [√2(r<sub>B</sub> + r<sub>X</sub>)], ໃຊ້ລັດສະໝີ A ທີ່ເລກໂຄອໍດິເນຊັນ 12. t ≈ 1: ຄິວບິກ; t &lt; 1: ຮູບແປດໜ້າອຽງ; t &gt; 1: B ເລື່ອນອອກຈາກໃຈກາງ ຫຼື ປ່ຽນໂຄງສ້າງ. <strong>ສຳປະສິດແປດໜ້າ</strong> μ = r<sub>B</sub> : r<sub>X</sub> ຕ້ອງຕັ້ງແຕ່ 0,414 ຂຶ້ນໄປ.</li>\n<li>t ຖືກປະມານສາມສ່ວນສີ່ຂອງກໍລະນີທັງໝົດ, ແຍ່ທີ່ສຸດກັບ iodide. ສຳປະສິດ τ &lt; 4,18 ຄາດຄະເນໄດ້ດີກວ່າ.</li>\n<li>ການບິດບ້ຽວຂອງໂຄງຂ່າຍໃຫ້ກຳເນີດຄຸນສົມບັດ: BaTiO₃ ເປັນເຟໂຣເອເລັກຕຣິກຢູ່ລຸ່ມ 120 °C ຍ້ອນ Ti⁴⁺ ເລື່ອນອອກຈາກໃຈກາງ.</li>\n<li><strong>Eg</strong> ຂຶ້ນກັບອໍບິຕອລຂອງ B ແລະ X. ຕາມລຳດັບ Cl → Br → I, Eg ຫຼຸດລົງ, ສີເຂັ້ມຂຶ້ນເທື່ອລະໜ້ອຍ. λg (nm) = 1240 : Eg (eV).</li>\n<li><strong>ເສັ້ນສະແດງ Tauc</strong>: ແຕ້ມ (αhν)ⁿ ຫຼື (F(R)·hν)ⁿ ຕາມ hν; n = 2 ຖ້າໂດຍກົງ, n = 1/2 ຖ້າໂດຍອ້ອມ; ຕໍ່ສ່ວນເສັ້ນຊື່ລົງຫາເສັ້ນພື້ນເພື່ອອ່ານ Eg.</li>\n</ul>\n"
+    }
+   ]
+  },
+  {
+   "so": "7",
+   "ten": "ຕົວຢ່າງປະກອບ",
+   "muc": [
+    {
+     "ma": "7.1",
+     "ten": "ຕົວຢ່າງ 1 – LaFeO₃ ແມ່ນ perovskite ຫຼືບໍ່?",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> (a) ກວດສອບຄວາມເປັນກາງຂອງປະຈຸໄຟຟ້າຂອງ LaFeO₃. (b) ຄິດໄລ່ t ແລະ μ. (c) ຄາດຄະເນໂຄງສ້າງ.</p>\n<p><strong>ວິທີແກ້.</strong></p>\n<p>(a) La³⁺ ແລະ Fe³⁺: (+3) + (+3) = +6, ສົມດຸນກັບໄອອອນ O²⁻ ສາມໜ່ວຍ.</p>\n<p>(b) t = (136 + 140) : [√2 × (64,5 + 140)] = 276 : 289,2 = 0,95. μ = 64,5 : 140 = 0,46.</p>\n<p>(c) μ &gt; 0,414 ດັ່ງນັ້ນ Fe³⁺ ຮັກສາຮູບແປດໜ້າໄວ້ໄດ້. t ຢູ່ໃນຊ່ວງ 0,9–1,0 ແລະ ນ້ອຍກວ່າ 1, ຈຶ່ງຄາດຄະເນວ່າເປັນ perovskite ທີ່ຮູບແປດໜ້າອຽງເລັກນ້ອຍ. ຕົວຈິງ LaFeO₃ ແມ່ນ perovskite ອໍໂທຣອມບິກ.</p>\n<p>ຂໍ້ສັງເກດ: ການປ່ຽນວິທີແບ່ງປະຈຸຈາກ 2 + 4 ເປັນ 3 + 3 ບໍ່ເຮັດໃຫ້ວິທີຄິດໄລ່ປ່ຽນ; ພຽງແຕ່ຕ້ອງໃຊ້ລັດສະໝີໃຫ້ຖືກ.</p>\n"
+    },
+    {
+     "ma": "7.2",
+     "ten": "ຕົວຢ່າງ 2 – ປະເມີນຂ້າງຂອງໜ່ວຍເຊວ ແລະ ຄວາມໜາແໜ້ນຂອງ SrTiO₃",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> (a) ປະເມີນຂ້າງຂອງໜ່ວຍເຊວ SrTiO₃ ຈາກລັດສະໝີໄອອອນ. (b) ຄ່າທີ່ວັດໄດ້ແມ່ນ 390,5 pm. ຄິດໄລ່ຄວາມໜາແໜ້ນ, ຮູ້ວ່າ M = 183,5 g/mol.</p>\n<p><strong>ວິທີແກ້.</strong></p>\n<p>(a) ຕາມຂ້າງ: a = 2(60,5 + 140) = 401 pm. ຕາມເສັ້ນທະແຍງໜ້າ: a = √2 × (144 + 140) = 402 pm. ສອງວິທີໃຫ້ຄ່າເກືອບຄືກັນ, ສອດຄ່ອງກັບ t = 1,00. ຄ່າທີ່ວັດໄດ້ 390,5 pm ນ້ອຍກວ່າປະມານ 3%: ພັນທະ Ti–O ມີສ່ວນເປັນໂຄວາເລນ ຈຶ່ງສັ້ນກວ່າຜົນບວກຂອງລັດສະໝີໄອອອນທັງສອງ.</p>\n<p>(b) ໜ່ວຍເຊວບັນຈຸ 1 ໜ່ວຍສູດ, ໜັກ 183,5 : (6,022 × 10²³) = 3,047 × 10⁻²² g. ບໍລິມາດເຊວ: (3,905 × 10⁻⁸ cm)³ = 5,955 × 10⁻²³ cm³. ຄວາມໜາແໜ້ນ: 3,047 × 10⁻²² : 5,955 × 10⁻²³ = 5,12 g/cm³.</p>\n"
+    },
+    {
+     "ma": "7.3",
+     "ten": "ຕົວຢ່າງ 3 – CH₃NH₃PbI₃ ແລະ CH(NH₂)₂PbI₃",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> ຄິດໄລ່ t ຂອງສານທັງສອງ. ສານໃດໃກ້ຄຽງຄິວບິກກວ່າ?</p>\n<p><strong>ວິທີແກ້.</strong> ຕົວຫານຮ່ວມ: √2 × (119 + 220) = 479,4 pm.</p>\n<ul>\n<li>CH₃NH₃PbI₃: (217 + 220) : 479,4 = 0,91.</li>\n<li>CH(NH₂)₂PbI₃: (253 + 220) : 479,4 = 0,99.</li>\n</ul>\n<p>ຕາມ t, ສານທີສອງໃກ້ຄຽງອຸດົມຄະຕິກວ່າ. ທຽບກັບ CsPbI₃ (0,85), ແຄຕໄອອອນອິນຊີທັງສອງຕື່ມຊ່ອງວ່າງໄດ້ດີກວ່າ Cs⁺.</p>\n<p>ຂໍ້ສັງເກດ: ຊ່ອງວ່າງລະຫວ່າງຮູບແປດໜ້າ PbI₆ ກວ້າງເກີນໄປສຳລັບແຄຕໄອອອນໂລຫະທຸກຊະນິດ. ນັ້ນແມ່ນເຫດຜົນທີ່ perovskite ຕະກົ່ວ iodide ຕ້ອງອາໄສແຄຕໄອອອນອິນຊີ.</p>\n"
+    },
+    {
+     "ma": "7.4",
+     "ten": "ຕົວຢ່າງ 4 – ອ່ານ Eg ຂອງສານແບບໂດຍອ້ອມ",
+     "loai": "vi-du",
+     "html": "<p><strong>ໂຈດ.</strong> ຕົວຢ່າງຜົງໜຶ່ງມີການຍ້າຍລະດັບໂດຍອ້ອມ ໃຫ້ຂໍ້ມູນຈຳລອງດັ່ງລຸ່ມນີ້. ຈົ່ງຫາ Eg ແລະ ບອກວ່າຕົວຢ່າງນີ້ໃຊ້ແສງທີ່ຕາເບິ່ງເຫັນໄດ້ຫຼືບໍ່.</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>hν (eV)</th>\n<th>3,35</th>\n<th>3,40</th>\n<th>3,45</th>\n<th>3,50</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>F(R)·hν</td>\n<td>0,250</td>\n<td>0,563</td>\n<td>1,000</td>\n<td>1,563</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>ວິທີແກ້.</strong> ແບບໂດຍອ້ອມ ດັ່ງນັ້ນ n = 1/2, ຄືເອົາຮາກຂັ້ນສອງ: 0,500; 0,750; 1,000; 1,250. ທຸກຄັ້ງທີ່ເພີ່ມ 0,05 eV ຄ່າແກນຕັ້ງເພີ່ມ 0,250: ເປັນເສັ້ນຊື່ພໍດີ, ຄວາມຊັນ 0,250 : 0,05 = 5,0. ຖອຍຈາກຈຸດທຳອິດ: 0,500 : 5,0 = 0,10 eV. Eg = 3,35 − 0,10 = <strong>3,25 eV</strong>, λg = 1240 : 3,25 = 382 nm.</p>\n<p>ຕົວຢ່າງດູດກືນແຕ່ແສງ UV, ໃຊ້ແສງທີ່ຕາເບິ່ງເຫັນບໍ່ໄດ້. ຄ່ານີ້ເທົ່າກັບ Eg ໂດຍອ້ອມຂອງ SrTiO₃ ໃນຕາຕະລາງຢູ່ຫົວຂໍ້ 4.2.</p>\n<p>ຖ້າໃຊ້ຜິດເປັນ n = 2, ຄ່າແກນຕັ້ງຈະແມ່ນ 0,063; 0,317; 1,000; 2,443: ບໍ່ເປັນເສັ້ນຊື່. ຕໍ່ສອງຈຸດສຸດທ້າຍໄດ້ຄວາມຊັນ 28,9 ແລະ ຈຸດຕັດ 3,45 − 1,000 : 28,9 = 3,42 eV, ຜິດໄປ 0,17 eV.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "8",
+   "ten": "ບົດຝຶກຫັດ ແລະ ຄຳຕອບ",
+   "muc": [
+    {
+     "ma": "8",
+     "ten": null,
+     "loai": "bai-tap",
+     "html": "<p>ໃຊ້ລັດສະໝີໃນຫົວຂໍ້ 2.2, λg (nm) = 1240 : Eg (eV), N<sub>A</sub> = 6,022 × 10²³ mol⁻¹. ມວນໂມລາ (g/mol): C 12,01; N 14,01; H 1,008; O 16,00; Ti 47,87; Ba 137,33; Pb 207,2; I 126,90. ສຳປະສິດທົນຮັບປັດເສດເຖິງ 0,01 ເວັ້ນແຕ່ໂຈດຕ້ອງການແບບອື່ນ. ສະເປັກຕຣຳທັງໝົດໃນບົດຝຶກຫັດແມ່ນ <strong>ຂໍ້ມູນຈຳລອງ</strong>.</p>\n",
+     "bai": [
+      {
+       "id": "t11-b1",
+       "ma": "1",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ພິຈາລະນາ fluoride KMgF₃ ເຊິ່ງເປັນ perovskite. (a) ໜ່ວຍເຊວຄິວບິກບັນຈຸໄອອອນ F⁻ ຈັກໜ່ວຍ? (b) ໄອອອນ K⁺ ແຕ່ລະໜ່ວຍມີໄອອອນ F⁻ ທີ່ໃກ້ທີ່ສຸດຈັກໜ່ວຍ? (c) ປະເມີນສີ່ຂໍ້ຄວາມ. (d) ອະທິບາຍວ່າຍ້ອນຫຍັງບໍ່ຄວນອ່ານສູດນີ້ຄືກັບເກືອຂອງໄອອອນ &quot;MgF₃⁻&quot;.</p>\n<div data-cau=\"t11-b1-f\"></div>\n<div data-cau=\"t11-b1-k\"></div>\n<div data-cau=\"t11-b1-ds\"></div>\n<div data-cau=\"t11-b1-gt\"></div>\n",
+       "cau": "t11-b1-gt"
+      },
+      {
+       "id": "t11-b2",
+       "ma": "2",
+       "muc": null,
+       "ten": "",
+       "html": "<p>zirconate ສາມຊະນິດ CaZrO₃, SrZrO₃, BaZrO₃. (a) ຄິດໄລ່ t ຂອງແຕ່ລະສານ. (b) ສານໃດຖືກຄາດຄະເນວ່າເປັນຄິວບິກ? (c) ປຽບທຽບມຸມ Zr–O–Zr ໃນສາມສານ ແລະ ອະທິບາຍ.</p>\n<div data-cau=\"t11-b2-ca\"></div>\n<div data-cau=\"t11-b2-sr\"></div>\n<div data-cau=\"t11-b2-ba\"></div>\n<div data-cau=\"t11-b2-chon\"></div>\n<div data-cau=\"t11-b2-gt\"></div>\n",
+       "cau": "t11-b2-gt"
+      },
+      {
+       "id": "t11-b3",
+       "ma": "3",
+       "muc": null,
+       "ten": "",
+       "html": "<p>bromide ແລະ chloride ສອງຊະນິດ CsPbBr₃, CsPbCl₃. (a) ຄິດໄລ່ t ຂອງ CsPbBr₃. (b) ຄິດໄລ່ μ ຂອງ CsPbBr₃. (c) ຄິດໄລ່ τ ຂອງ CsPbBr₃ (ປັດເສດເຖິງ 0,01). (d) ຕາມ τ, CsPbBr₃ ແມ່ນ perovskite ຫຼືບໍ່? (e) ໂດຍບໍ່ຕ້ອງຄິດໄລ່ຄືນ, ໃຫ້ບອກວ່າ τ ຂອງ CsPbCl₃ ໃຫຍ່ກວ່າ ຫຼື ນ້ອຍກວ່າ ແລະ ຍ້ອນຫຍັງ.</p>\n<div data-cau=\"t11-b3-t\"></div>\n<div data-cau=\"t11-b3-mu\"></div>\n<div data-cau=\"t11-b3-tau\"></div>\n<div data-cau=\"t11-b3-chon\"></div>\n<div data-cau=\"t11-b3-gt\"></div>\n",
+       "cau": "t11-b3-gt"
+      },
+      {
+       "id": "t11-b4",
+       "ma": "4",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ເພື່ອໃຫ້ perovskite ຕະກົ່ວ iodide ສະຖຽນ, ຄົນປະສົມ CH(NH₂)₂⁺ ໃສ່ຕຳແໜ່ງຂອງ Cs⁺: Cs₁₋ₓ[CH(NH₂)₂]ₓPbI₃. ໃຫ້ລັດສະໝີ A ແມ່ນຄ່າສະເລ່ຍເລກຄະນິດຕາມຈຳນວນໂມລ. (a) ຖ້າຢາກໄດ້ t = 0,90 ລັດສະໝີ A ສະເລ່ຍຕ້ອງເທົ່າໃດ? (b) ຄິດໄລ່ x. (c) ຍ້ອນຫຍັງຈຶ່ງບໍ່ເພີ່ມ x ໃຫ້ເຖິງ 1 ເລີຍ?</p>\n<div data-cau=\"t11-b4-r\"></div>\n<div data-cau=\"t11-b4-x\"></div>\n<div data-cau=\"t11-b4-gt\"></div>\n",
+       "cau": "t11-b4-gt"
+      },
+      {
+       "id": "t11-b5",
+       "ma": "5",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ມີຕົວຢ່າງຜົງສາມອັນ: P ມີ Eg = 2,90 eV, Q ມີ Eg = 2,20 eV, S ມີ Eg = 1,55 eV. (a) ຄິດໄລ່ λg ຂອງແຕ່ລະຕົວຢ່າງ. (b) ຈັບຄູ່ຕົວຢ່າງກັບສີ. (c) ຕົວຢ່າງໃດເໝາະທີ່ສຸດສຳລັບເຮັດຊັ້ນດູດກືນຂອງເຊວແສງຕາເວັນແບບຊັ້ນດຽວ, ຕົວຢ່າງໃດເໝາະສຳລັບເຮັດຊັ້ນປ້ອງກັນໂປ່ງໃສທີ່ກັນແສງ UV?</p>\n<div data-cau=\"t11-b5-p\"></div>\n<div data-cau=\"t11-b5-q\"></div>\n<div data-cau=\"t11-b5-s\"></div>\n<div data-cau=\"t11-b5-mau\"></div>\n<div data-cau=\"t11-b5-gt\"></div>\n",
+       "cau": "t11-b5-gt"
+      },
+      {
+       "id": "t11-b6",
+       "ma": "6",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ສະເປັກຕຣຳການສະທ້ອນແບບກະຈາຍຂອງຜົງ perovskite halide ໜຶ່ງ ທີ່ມີການຍ້າຍລະດັບໂດຍກົງ:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>λ (nm)</th>\n<th>613,9</th>\n<th>601,9</th>\n<th>590,5</th>\n<th>579,4</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>R</td>\n<td>0,191</td>\n<td>0,151</td>\n<td>0,132</td>\n<td>0,120</td>\n</tr>\n</tbody>\n</table></div>\n<p>(a) ຄິດໄລ່ F(R) ທີ່ 613,9 nm. (b) ຄິດໄລ່ (F·hν)² ທີ່ 613,9 nm ແລະ ທີ່ 579,4 nm. (c) ຫາ Eg ດ້ວຍເສັ້ນຊື່ທີ່ຜ່ານສອງຈຸດນັ້ນ. (d) ສະເໜີວິທີກວດສອບວ່າສອງຈຸດນັ້ນຢູ່ໃນສ່ວນເສັ້ນຊື່ແທ້.</p>\n<div data-cau=\"t11-b6-f\"></div>\n<div data-cau=\"t11-b6-y1\"></div>\n<div data-cau=\"t11-b6-y2\"></div>\n<div data-cau=\"t11-b6-eg\"></div>\n<div data-cau=\"t11-b6-gt\"></div>\n",
+       "cau": "t11-b6-gt"
+      },
+      {
+       "id": "t11-b7",
+       "ma": "7",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ຕົວຢ່າງ perovskite ອອກໄຊທີ່ຖືກໂດບອັນໜຶ່ງ ມີການຍ້າຍລະດັບໂດຍອ້ອມ. ເສັ້ນສະແດງ (F·hν)^(1/2) ຕາມ hν ມີສ່ວນພື້ນນອນຢູ່ທີ່ຄ່າແກນຕັ້ງ 0,30. ສອງຈຸດໃນສ່ວນຊັນ: (3,20 eV; 0,70) ແລະ (3,40 eV; 1,50). (a) ຄິດໄລ່ Eg ຖ້າຕໍ່ເສັ້ນລົງຫາແກນນອນ. (b) ຄິດໄລ່ Eg ຖ້າຕໍ່ເສັ້ນລົງຫາເສັ້ນພື້ນ. (c) ຄວນລາຍງານຄ່າໃດ? (d) ບອກສາເຫດທີ່ອາດເຮັດໃຫ້ເກີດສ່ວນພື້ນ.</p>\n<div data-cau=\"t11-b7-0\"></div>\n<div data-cau=\"t11-b7-nen\"></div>\n<div data-cau=\"t11-b7-chon\"></div>\n<div data-cau=\"t11-b7-gt\"></div>\n",
+       "cau": "t11-b7-gt"
+      },
+      {
+       "id": "t11-b8",
+       "ma": "8",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ຕ້ອງການ perovskite CsPb(Br₁₋ₓIₓ)₃ ທີ່ມີ Eg = 1,90 eV. ໃຫ້ Eg ຂອງ CsPbBr₃ ແມ່ນ 2,36 eV, ຂອງ CsPbI₃ ແມ່ນ 1,73 eV ແລະ ຖືວ່າ Eg ປ່ຽນແປງແບບເສັ້ນຊື່ຕາມ x. (a) ຄິດໄລ່ x. (b) ຂອບການດູດກືນຢູ່ໃສ? (c) ຕົວຢ່າງທີ່ກຽມໄດ້ ຕອນທຳອິດມີ Eg ຕາມທີ່ຄິດໄລ່, ແຕ່ຫຼັງຈາກສ່ອງແສງໄລຍະໜຶ່ງ, ສະເປັກຕຣຳການເປັ່ງແສງມີແຖບໃໝ່ເພີ່ມຂຶ້ນຢູ່ໃກ້ 1,75 eV. ຈົ່ງສະເໜີຄຳອະທິບາຍໜຶ່ງ.</p>\n<div data-cau=\"t11-b8-x\"></div>\n<div data-cau=\"t11-b8-lam\"></div>\n<div data-cau=\"t11-b8-gt\"></div>\n",
+       "cau": "t11-b8-gt"
+      },
+      {
+       "id": "t11-b9",
+       "ma": "9",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ກຽມ BaTiO₃ ຕາມປະຕິກິລິຍາ BaCO₃ + TiO₂ → BaTiO₃ + CO₂. (a) ຄິດໄລ່ມວນ BaCO₃ ແລະ TiO₂ ສຳລັບ BaTiO₃ 100 g. (b) ສ່ວນປະສົມວັດຖຸດິບເສຍມວນຈັກສ່ວນຮ້ອຍເມື່ອເຜົາ? (c) ແຜນວາດການລ້ຽວເບນຂອງຜະລິດຕະພັນຍັງມີເສັ້ນຂອງ BaCO₃. ຈົ່ງສະເໜີສອງວິທີແກ້ໄຂ, ໂດຍອີງໃສ່ສິ່ງທີ່ໄດ້ຮຽນກ່ຽວກັບປະຕິກິລິຍາເຟສແຂງ.</p>\n<div data-cau=\"t11-b9-ba\"></div>\n<div data-cau=\"t11-b9-ti\"></div>\n<div data-cau=\"t11-b9-mat\"></div>\n<div data-cau=\"t11-b9-gt\"></div>\n",
+       "cau": "t11-b9-gt"
+      },
+      {
+       "id": "t11-b10",
+       "ma": "10",
+       "muc": null,
+       "ten": "",
+       "html": "<p>ແຜງແສງຕາເວັນໜຶ່ງໃຊ້ຊັ້ນ CH₃NH₃PbI₃ ໜາ 500 nm. ຂໍ້ສົມມຸດຂອງໂຈດ: ຄວາມໜາແໜ້ນຂອງຊັ້ນແມ່ນ 4,16 g/cm³. (a) ຄິດໄລ່ສ່ວນຮ້ອຍມວນຂອງຕະກົ່ວໃນ CH₃NH₃PbI₃. (b) ຄິດໄລ່ມວນຕະກົ່ວໃນແຜງ 1 m². (c) ເພື່ອນຄົນໜຶ່ງເວົ້າວ່າ: &quot;ປະລິມານຕະກົ່ວນີ້ໜ້ອຍເກີນໄປ ຈຶ່ງບໍ່ຕ້ອງກັງວົນ&quot;. ເພື່ອນອີກຄົນເວົ້າວ່າ: &quot;ມີຕະກົ່ວກໍຕ້ອງຫ້າມ&quot;. ຈົ່ງຂຽນຂໍ້ຄວາມສັ້ນໆປະເມີນທັງສອງຄວາມເຫັນ; ບອກໃຫ້ຊັດວ່າຕ້ອງການຂໍ້ມູນໃດຕື່ມເພື່ອສະຫຼຸບ.</p>\n<div data-cau=\"t11-b10-pt\"></div>\n<div data-cau=\"t11-b10-m\"></div>\n<div data-cau=\"t11-b10-gt\"></div>\n",
+       "cau": "t11-b10-gt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "p11",
+   "ten": "ເອກະສານອ່ານເພີ່ມ",
+   "muc": [
+    {
+     "ma": "p11",
+     "ten": null,
+     "loai": "tham-khao",
+     "html": "<p>ບໍ່ບັງຄັບ. ບົດຮຽນນີ້ພຽງພໍແລ້ວສຳລັບບົດຝຶກຫັດຂອງບົດທີ 11; ເອກະສານຕໍ່ໄປນີ້ແມ່ນສຳລັບຜູ້ທີ່ຢາກສຶກສາໃຫ້ເລິກ.</p>\n<ul>\n<li>[1] C. E. Housecroft, A. G. Sharpe. <em>Inorganic Chemistry</em>, 5th ed. Pearson (2018): ຫົວຂໍ້ 6.11 (tr.200–201, ໂຄງສ້າງ perovskite), tr.747 (titanate), ກ່ອງຂໍ້ຄວາມກ່ຽວກັບພະລັງງານແສງຕາເວັນ (tr.447), ຫົວຂໍ້ 28.6 ແລະ ຕາຕະລາງ 28.6 (tr.1083–1084).</li>\n<li>[2] R. D. Shannon (1976). Revised effective ionic radii and systematic studies of interatomic distances in halides and chalcogenides. <em>Acta Crystallographica A</em>, 32, 751–767. (ລັດສະໝີໄອອອນ)</li>\n<li>[3] G. Kieslich, S. Sun, A. K. Cheetham (2015). An extended Tolerance Factor approach for organic–inorganic perovskites. <em>Chemical Science</em>, 6, 3430–3433; ແລະ ບົດຄວາມກ່ອນໜ້າຂອງກຸ່ມດຽວກັນ, <em>Chemical Science</em>, 2014, 5, 4712–4715.</li>\n<li>[4] C. J. Bartel ແລະ ຄະນະ (2019). New tolerance factor to predict the stability of perovskite oxides and halides. <em>Science Advances</em>, 5, eaav0693.</li>\n<li>[5] ການສຶກສາໂຄງສ້າງ CsPbI₃ ຕາມອຸນຫະພູມ: arXiv:2002.10912 (2020).</li>\n<li>[6] L. W. Hobbs. ເອກະສານການທົດລອງ 3.014, Massachusetts Institute of Technology, OpenCourseWare (2005): ລັດສະໝີໄອອອນ ແລະ ການບິດບ້ຽວໂຄງຂ່າຍຂອງ perovskite.</li>\n<li>[7] W. D. Callister, D. G. Rethwisch. <em>Materials Science and Engineering: An Introduction</em>, 10th ed. Wiley (2018): ຫົວຂໍ້ 18.24 ກ່ຽວກັບສານເຟໂຣເອເລັກຕຣິກ (tr.689–690).</li>\n<li>[8] K. van Benthem, C. Elsässer, R. H. French (2001). Bulk electronic structure of SrTiO₃: experiment and theory. <em>Journal of Applied Physics</em>, 90, 6156–6164. (ໂຄງສ້າງເອເລັກຕຣອນຂອງ SrTiO₃)</li>\n<li>[9] ຄ່າການທົດລອງຂອງຊຸດ CsPbX₃ ອ້າງອີງຕາມບົດຄວາມການຄິດໄລ່: arXiv:1808.09841 ແລະ arXiv:1801.06983 (2018).</li>\n<li>[10] M. I. Saidaminov ແລະ ຄະນະ (2015). High-quality bulk hybrid perovskite single crystals within minutes by inverse temperature crystallization. <em>Nature Communications</em>, 6, 7586.</li>\n<li>[11] S. H. Wemple (1970). Polarization fluctuations and the optical-absorption edge in BaTiO₃. <em>Physical Review B</em>, 2, 2679–2689. (ຂອບການດູດກືນຂອງ BaTiO₃)</li>\n<li>[12] Z. Yang ແລະ ຄະນະ (2017). Impact of the halide cage on the electronic properties of fully inorganic cesium lead halide perovskites. <em>ACS Energy Letters</em>, 2, 1621–1627.</li>\n<li>[13] J. Tauc, R. Grigorovici, A. Vancu (1966). Optical properties and electronic structure of amorphous germanium. <em>Physica Status Solidi B</em>, 15, 627–637. (ສົມຜົນ Tauc)</li>\n<li>[14] P. Makuła, M. Pacia, W. Macyk (2018). How to correctly determine the band gap energy of modified semiconductor photocatalysts based on UV–Vis spectra. <em>The Journal of Physical Chemistry Letters</em>, 9, 6814–6817. (ວິທີຫາ Eg ໃຫ້ຖືກຕ້ອງ)</li>\n</ul>\n"
+    }
+   ]
+  }
+ ],
+ "cau": {
+  "t11-vd-phoitri": {
+   "id": "t11-vd-phoitri",
+   "loai": "trac_nghiem",
+   "de": "ລອງເບິ່ງ: ໃນ perovskite ອຸດົມຄະຕິ SrTiO₃, ໄອອອນ Ti⁴⁺ ແຕ່ລະໜ່ວຍ ແລະ ໄອອອນ Sr²⁺ ແຕ່ລະໜ່ວຍ ຖືກອ້ອມຮອບດ້ວຍໄອອອນ O²⁻ ຈັກໜ່ວຍ?",
+   "phuong_an": [
+    "Ti⁴⁺: 6; Sr²⁺: 12",
+    "Ti⁴⁺: 12; Sr²⁺: 6",
+    "Ti⁴⁺: 4; Sr²⁺: 8",
+    "Ti⁴⁺: 6; Sr²⁺: 8"
+   ],
+   "dap_an": 0,
+   "giai_thich": "Ti⁴⁺ ນ້ອຍ ຢູ່ໃນຮູບແປດໜ້າ O₆ ດັ່ງນັ້ນເລກໂຄອໍດິເນຊັນແມ່ນ 6. Sr²⁺ ໃຫຍ່ ຢູ່ໃນຊ່ອງວ່າງລະຫວ່າງຮູບແປດໜ້າແປດອັນ, ຫ່າງເທົ່າກັນຈາກໄອອອນ O²⁻ 12 ໜ່ວຍ. ແຄຕໄອອອນຍິ່ງໃຫຍ່ ກໍຍິ່ງລຽງແອນໄອອອນອ້ອມຮອບໄດ້ຫຼາຍ."
+  },
+  "t11-vd-t": {
+   "id": "t11-vd-t",
+   "loai": "tra_loi_ngan",
+   "de": "ລອງເບິ່ງ: ຄິດໄລ່ສຳປະສິດທົນຮັບຂອງ PbTiO₃ (r ຂອງ Pb²⁺ ທີ່ເລກໂຄອໍດິເນຊັນ 12 ແມ່ນ 149 pm, Ti⁴⁺ 60,5 pm, O²⁻ 140 pm). ປັດເສດເຖິງ 0,01.",
+   "dap_an": 1.02,
+   "don_vi": "",
+   "sai_so_tuong_doi": 0.006,
+   "giai_thich": "t = (149 + 140) : (√2 × 200,5) = 289 : 283,5 = 1,02. ຄ່າໃກ້ 1 ແຕ່ທີ່ອຸນຫະພູມຫ້ອງ PbTiO₃ ຍັງຖືກບິດບ້ຽວເປັນເຕຕຣາໂກນັນ: ຄູ່ເອເລັກຕຣອນ 6s² ຂອງ Pb²⁺ ເຮັດໃຫ້ສະພາບແວດລ້ອມອ້ອມ Pb ເສຍຄວາມສົມມາດ. ນີ້ແມ່ນປັດໄຈທີ່ແບບຈຳລອງໜ່ວຍກົມແຂງເບິ່ງບໍ່ເຫັນ."
+  },
+  "t11-vd-meo": {
+   "id": "t11-vd-meo",
+   "loai": "dung_sai",
+   "de": "ລອງເບິ່ງ: ແຕ່ລະຂໍ້ຄວາມຕໍ່ໄປນີ້ຖືກ ຫຼື ຜິດ?",
+   "y": [
+    "ເມື່ອ t ນ້ອຍກວ່າ 1, ຮູບແປດໜ້າ BX₆ ມັກຈະອຽງໄປ ເພື່ອເຮັດໃຫ້ຊ່ອງວ່າງອ້ອມ A ແຄບລົງ.",
+    "BaTiO₃ ມີຄຸນສົມບັດເຟໂຣເອເລັກຕຣິກທີ່ທຸກອຸນຫະພູມ ຍ້ອນ t ຂອງມັນໃຫຍ່ກວ່າ 1 ສະເໝີ.",
+    "ໃນ perovskite, ຮູບແປດໜ້າ BX₆ ເຊື່ອມກັນທາງຈຸດຈອມ.",
+    "ຖ້າ t ເທົ່າກັບ 1,00 ພໍດີ ທາດປະສົມຈະເກີດເປັນ perovskite ຄິວບິກທີ່ສະຖຽນຢ່າງແນ່ນອນ."
+   ],
+   "dap_an": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "giai_thich": "ຂໍ້ 1 ຖືກ. ຂໍ້ 2 ຜິດ: ສູງກວ່າ 120 °C BaTiO₃ ກາຍເປັນຄິວບິກ ແລະ ໝົດຄຸນສົມບັດເຟໂຣເອເລັກຕຣິກ. ຂໍ້ 3 ຖືກ: ໄອອອນ X ແຕ່ລະໜ່ວຍແມ່ນຈຸດຈອມຮ່ວມຂອງຮູບແປດໜ້າສອງອັນ. ຂໍ້ 4 ຜິດ: t ເປັນພຽງເງື່ອນໄຂທາງເລຂາຄະນິດ; ຍັງມີສຳປະສິດແປດໜ້າ, ສ່ວນໂຄວາເລນຂອງພັນທະ ແລະ ຄູ່ເອເລັກຕຣອນອິດສະຫຼະຂອງແຄຕໄອອອນ."
+  },
+  "t11-vd-lam": {
+   "id": "t11-vd-lam",
+   "loai": "tra_loi_ngan",
+   "de": "ລອງເບິ່ງ: perovskite halide ໜຶ່ງມີ Eg = 2,00 eV. ຂອບການດູດກືນຢູ່ທີ່ຄວາມຍາວຄື້ນຈັກ nm?",
+   "dap_an": 620,
+   "don_vi": "nm",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "λg = 1240 : 2,00 = 620 nm. ສານດູດກືນທຸກຄວາມຍາວຄື້ນທີ່ສັ້ນກວ່າ 620 nm (ຈາກມ່ວງຫາສົ້ມ) ແລະ ເຫຼືອໄວ້ແຕ່ແສງສີແດງ: ຜົງມີສີແດງເຂັ້ມ."
+  },
+  "t11-b1-f": {
+   "id": "t11-b1-f",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ຈຳນວນໄອອອນ F⁻ ໃນໜຶ່ງໜ່ວຍເຊວ",
+   "don_vi": "ion",
+   "an": true
+  },
+  "t11-b1-k": {
+   "id": "t11-b1-k",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ຈຳນວນໄອອອນ F⁻ ທີ່ໃກ້ທີ່ສຸດອ້ອມໄອອອນ K⁺ ແຕ່ລະໜ່ວຍ",
+   "don_vi": "ion",
+   "an": true
+  },
+  "t11-b1-ds": {
+   "id": "t11-b1-ds",
+   "loai": "dung_sai",
+   "de": "(c) ແຕ່ລະຂໍ້ຄວາມຕໍ່ໄປນີ້ກ່ຽວກັບ KMgF₃ ຖືກ ຫຼື ຜິດ?",
+   "y": [
+    "ໄອອອນ F⁻ ແຕ່ລະໜ່ວຍເປັນຂອງຮູບແປດໜ້າ MgF₆ ສອງອັນ.",
+    "ໄລຍະຫ່າງ Mg–F ເທົ່າກັບເຄິ່ງໜຶ່ງຂອງຂ້າງໜ່ວຍເຊວ.",
+    "K⁺ ຢູ່ໃຈກາງຂອງຮູບແປດໜ້າ F₆.",
+    "ຜົນບວກປະຈຸຂອງແຄຕໄອອອນທັງສອງແມ່ນ +6."
+   ],
+   "an": true
+  },
+  "t11-b1-gt": {
+   "id": "t11-b1-gt",
+   "loai": "tu_luan",
+   "de": "(d) ຍ້ອນຫຍັງບໍ່ຄວນຖືວ່າ KMgF₃ ແມ່ນເກືອທີ່ມີໄອອອນ MgF₃⁻ ແຍກຢູ່ຕ່າງຫາກ?",
+   "an": true
+  },
+  "t11-b2-ca": {
+   "id": "t11-b2-ca",
+   "loai": "tra_loi_ngan",
+   "de": "(a) t ຂອງ CaZrO₃",
+   "don_vi": "",
+   "an": true
+  },
+  "t11-b2-sr": {
+   "id": "t11-b2-sr",
+   "loai": "tra_loi_ngan",
+   "de": "t ຂອງ SrZrO₃",
+   "don_vi": "",
+   "an": true
+  },
+  "t11-b2-ba": {
+   "id": "t11-b2-ba",
+   "loai": "tra_loi_ngan",
+   "de": "t ຂອງ BaZrO₃",
+   "don_vi": "",
+   "an": true
+  },
+  "t11-b2-chon": {
+   "id": "t11-b2-chon",
+   "loai": "trac_nghiem",
+   "de": "(b) ສານທີ່ຄາດຄະເນວ່າມີໂຄງສ້າງຄິວບິກ",
+   "phuong_an": [
+    "CaZrO₃",
+    "SrZrO₃",
+    "BaZrO₃",
+    "ທັງສາມສານ"
+   ],
+   "an": true
+  },
+  "t11-b2-gt": {
+   "id": "t11-b2-gt",
+   "loai": "tu_luan",
+   "de": "(c) ປຽບທຽບມຸມ Zr–O–Zr ໃນສາມສານ ແລະ ອະທິບາຍ.",
+   "an": true
+  },
+  "t11-b3-t": {
+   "id": "t11-b3-t",
+   "loai": "tra_loi_ngan",
+   "de": "(a) t ຂອງ CsPbBr₃",
+   "don_vi": "",
+   "an": true
+  },
+  "t11-b3-mu": {
+   "id": "t11-b3-mu",
+   "loai": "tra_loi_ngan",
+   "de": "(b) μ ຂອງ CsPbBr₃",
+   "don_vi": "",
+   "an": true
+  },
+  "t11-b3-tau": {
+   "id": "t11-b3-tau",
+   "loai": "tra_loi_ngan",
+   "de": "(c) τ ຂອງ CsPbBr₃",
+   "don_vi": "",
+   "an": true
+  },
+  "t11-b3-chon": {
+   "id": "t11-b3-chon",
+   "loai": "trac_nghiem",
+   "de": "(d) ຕາມຄ່າ τ, CsPbBr₃",
+   "phuong_an": [
+    "ແມ່ນ perovskite, ແຕ່ຢູ່ຊິດກັບເກນ",
+    "ແມ່ນ perovskite, ຫ່າງຈາກເກນຫຼາຍ",
+    "ບໍ່ແມ່ນ perovskite, ຢູ່ຊິດກັບເກນ",
+    "ບໍ່ແມ່ນ perovskite, ຫ່າງຈາກເກນຫຼາຍ"
+   ],
+   "an": true
+  },
+  "t11-b3-gt": {
+   "id": "t11-b3-gt",
+   "loai": "tu_luan",
+   "de": "(e) τ ຂອງ CsPbCl₃ ໃຫຍ່ກວ່າ ຫຼື ນ້ອຍກວ່າ τ ຂອງ CsPbBr₃? ຍ້ອນຫຍັງ?",
+   "an": true
+  },
+  "t11-b4-r": {
+   "id": "t11-b4-r",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ລັດສະໝີ A ສະເລ່ຍ",
+   "don_vi": "pm",
+   "an": true
+  },
+  "t11-b4-x": {
+   "id": "t11-b4-x",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ຄ່າ x (ປັດເສດເຖິງ 0,01)",
+   "don_vi": "",
+   "an": true
+  },
+  "t11-b4-gt": {
+   "id": "t11-b4-gt",
+   "loai": "tu_luan",
+   "de": "(c) ບອກຢ່າງໜ້ອຍສອງເຫດຜົນ ທີ່ເຮັດໃຫ້ຄົນຍັງຮັກສາ Cs⁺ ໄວ້ບາງສ່ວນ.",
+   "an": true
+  },
+  "t11-b5-p": {
+   "id": "t11-b5-p",
+   "loai": "tra_loi_ngan",
+   "de": "(a) λg ຂອງຕົວຢ່າງ P",
+   "don_vi": "nm",
+   "an": true
+  },
+  "t11-b5-q": {
+   "id": "t11-b5-q",
+   "loai": "tra_loi_ngan",
+   "de": "λg ຂອງຕົວຢ່າງ Q",
+   "don_vi": "nm",
+   "an": true
+  },
+  "t11-b5-s": {
+   "id": "t11-b5-s",
+   "loai": "tra_loi_ngan",
+   "de": "λg ຂອງຕົວຢ່າງ S",
+   "don_vi": "nm",
+   "an": true
+  },
+  "t11-b5-mau": {
+   "id": "t11-b5-mau",
+   "loai": "trac_nghiem",
+   "de": "(b) ສີທີ່ຄາດຄະເນຂອງ P, Q, S ຕາມລຳດັບ",
+   "phuong_an": [
+    "ເຫຼືອງອ່ອນຫຼາຍ; ແດງສົ້ມ; ດຳ",
+    "ດຳ; ແດງສົ້ມ; ເຫຼືອງອ່ອນຫຼາຍ",
+    "ຟ້າອ່ອນ; ຂຽວ; ດຳ",
+    "ຂາວ; ຟ້າ; ແດງ"
+   ],
+   "an": true
+  },
+  "t11-b5-gt": {
+   "id": "t11-b5-gt",
+   "loai": "tu_luan",
+   "de": "(c) ເລືອກຕົວຢ່າງສຳລັບສອງການນຳໃຊ້ ແລະ ອະທິບາຍ.",
+   "an": true
+  },
+  "t11-b6-f": {
+   "id": "t11-b6-f",
+   "loai": "tra_loi_ngan",
+   "de": "(a) F(R) ທີ່ 613,9 nm",
+   "don_vi": "",
+   "an": true
+  },
+  "t11-b6-y1": {
+   "id": "t11-b6-y1",
+   "loai": "tra_loi_ngan",
+   "de": "(b) (F·hν)² ທີ່ 613,9 nm",
+   "don_vi": "eV²",
+   "an": true
+  },
+  "t11-b6-y2": {
+   "id": "t11-b6-y2",
+   "loai": "tra_loi_ngan",
+   "de": "(F·hν)² ທີ່ 579,4 nm",
+   "don_vi": "eV²",
+   "an": true
+  },
+  "t11-b6-eg": {
+   "id": "t11-b6-eg",
+   "loai": "tra_loi_ngan",
+   "de": "(c) Eg",
+   "don_vi": "eV",
+   "an": true
+  },
+  "t11-b6-gt": {
+   "id": "t11-b6-gt",
+   "loai": "tu_luan",
+   "de": "(d) ບອກວິທີກວດສອບຄວາມເປັນເສັ້ນຊື່ ແລະ ສະເໜີຜົນ.",
+   "an": true
+  },
+  "t11-b7-0": {
+   "id": "t11-b7-0",
+   "loai": "tra_loi_ngan",
+   "de": "(a) Eg ເມື່ອຕໍ່ເສັ້ນລົງຫາແກນນອນ",
+   "don_vi": "eV",
+   "an": true
+  },
+  "t11-b7-nen": {
+   "id": "t11-b7-nen",
+   "loai": "tra_loi_ngan",
+   "de": "(b) Eg ເມື່ອຕໍ່ເສັ້ນລົງຫາເສັ້ນພື້ນ",
+   "don_vi": "eV",
+   "an": true
+  },
+  "t11-b7-chon": {
+   "id": "t11-b7-chon",
+   "loai": "trac_nghiem",
+   "de": "(c) ຄ່າທີ່ຄວນລາຍງານ",
+   "phuong_an": [
+    "ຄ່າທີ່ຕໍ່ເສັ້ນລົງຫາແກນນອນ, ຍ້ອນຄ່າແກນຕັ້ງ 0 ແມ່ນຈຸດອ້າງອີງຮ່ວມ",
+    "ຄ່າທີ່ຕໍ່ເສັ້ນລົງຫາເສັ້ນພື້ນ, ຍ້ອນສ່ວນພື້ນບໍ່ໄດ້ມາຈາກການຍ້າຍລະດັບຂ້າມຊ່ອງຫວ່າງພະລັງງານ",
+    "ຄ່າສະເລ່ຍເລກຄະນິດຂອງສອງຄ່າ",
+    "ຄ່າທີ່ນ້ອຍກວ່າ, ເພື່ອໃຫ້ວັດສະດຸດູດກືນແສງໄດ້ຫຼາຍກວ່າ"
+   ],
+   "an": true
+  },
+  "t11-b7-gt": {
+   "id": "t11-b7-gt",
+   "loai": "tu_luan",
+   "de": "(d) ບອກຢ່າງໜ້ອຍສອງສາເຫດທີ່ເຮັດໃຫ້ເກີດການດູດກືນພື້ນ ແລະ ວິທີກວດສອບໜຶ່ງວິທີ.",
+   "an": true
+  },
+  "t11-b8-x": {
+   "id": "t11-b8-x",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ຄ່າ x (ປັດເສດເຖິງ 0,01)",
+   "don_vi": "",
+   "an": true
+  },
+  "t11-b8-lam": {
+   "id": "t11-b8-lam",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ຄວາມຍາວຄື້ນຂອງຂອບການດູດກືນ",
+   "don_vi": "nm",
+   "an": true
+  },
+  "t11-b8-gt": {
+   "id": "t11-b8-gt",
+   "loai": "tu_luan",
+   "de": "(c) ອະທິບາຍແຖບໃໝ່ຢູ່ໃກ້ 1,75 eV.",
+   "an": true
+  },
+  "t11-b9-ba": {
+   "id": "t11-b9-ba",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ມວນ BaCO₃",
+   "don_vi": "g",
+   "an": true
+  },
+  "t11-b9-ti": {
+   "id": "t11-b9-ti",
+   "loai": "tra_loi_ngan",
+   "de": "ມວນ TiO₂",
+   "don_vi": "g",
+   "an": true
+  },
+  "t11-b9-mat": {
+   "id": "t11-b9-mat",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ສ່ວນມວນທີ່ເສຍໄປເມື່ອເຜົາ",
+   "don_vi": "%",
+   "an": true
+  },
+  "t11-b9-gt": {
+   "id": "t11-b9-gt",
+   "loai": "tu_luan",
+   "de": "(c) ສອງວິທີແກ້ໄຂ ແລະ ເຫດຜົນ.",
+   "an": true
+  },
+  "t11-b10-pt": {
+   "id": "t11-b10-pt",
+   "loai": "tra_loi_ngan",
+   "de": "(a) ສ່ວນຮ້ອຍມວນຂອງ Pb",
+   "don_vi": "%",
+   "an": true
+  },
+  "t11-b10-m": {
+   "id": "t11-b10-m",
+   "loai": "tra_loi_ngan",
+   "de": "(b) ມວນ Pb ໃນ 1 m²",
+   "don_vi": "g",
+   "an": true
+  },
+  "t11-b10-gt": {
+   "id": "t11-b10-gt",
+   "loai": "tu_luan",
+   "de": "(c) ປະເມີນສອງຄວາມເຫັນ ແລະ ບອກຂໍ້ມູນທີ່ຕ້ອງການຕື່ມ.",
+   "an": true
+  }
+ }
+}
