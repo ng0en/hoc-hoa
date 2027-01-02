@@ -77,3 +77,15 @@ const MU = ['', '¹', '²', '³', '⁴', '⁵', '⁶'];
 export const tenTT = (n, l) => MU[l.boi] + l.ten + (l.ten === 'T₁g' && { 2: 3, 8: 3, 3: 4, 7: 4 }[n] === l.boi ? ['(F)', '(P)'][l.thu] : l.thu ? ` (${l.thu + 1})` : '');
 // Tìm Δo/B từ hai vân đã quy kết: mọi x có E₂(x)/E₁(x) = ν₂/ν₁
 export function timTS(d, a, b, va, vb) { const f = x => { const e = Atai(a, x), g = Atai(b, x); return e > 1e-6 ? g / e - vb / va : NaN; }, ra = []; for (let x = .5; x < 50; x += .1) { const p = f(x), q = f(x + .1); if (p * q <= 0 && Math.abs(p - q) < .5) { const t = x + .1 * p / (p - q); ra.push({ x: t, B: va / Atai(a, t) }); } } return ra; }
+
+// Phép đối xứng viết bằng toạ độ: [tên, ma trận, ảnh của (x, y, z), giải thích]
+export const PHEP_TD = [
+  ['C₄', quay(0, 1), '(−y, x, z)', 'Hướng +x quay thành +y, hướng +y quay thành −x. Độ cao z giữ nguyên.'],
+  ['C₂', quay(-1, 0), '(−x, −y, z)', 'Quay 180°: hướng +x thành −x, hướng +y thành −y. Độ cao z giữ nguyên.'],
+  ['C₄³', quay(0, -1), '(y, −x, z)', 'Quay 270° cũng là quay ngược lại 90°: hướng +x thành −y, hướng +y thành +x.'],
+  ['σ(xy)', quay(1, 0, -1), '(x, y, −z)', 'Gương nằm ngang: chỉ hướng z vuông góc với gương nên chỉ z đổi dấu.'],
+  ['σ(xz)', guong(0), '(x, −y, z)', 'Gương chứa trục x và trục z: chỉ y vuông góc với gương nên chỉ y đổi dấu.'],
+  ['σ(yz)', guong(Math.PI / 2), '(−x, y, z)', 'Gương chứa trục y và trục z: chỉ x vuông góc với gương nên chỉ x đổi dấu.'],
+  ['i', quay(-1, 0, -1), '(−x, −y, −z)', 'Đi qua gốc sang phía đối diện: cả ba hướng đều đảo ngược.'],
+  ['S₄', quay(0, 1, -1), '(−y, x, −z)', 'Bước quay C₄ cho (−y, x, z), sau đó gương nằm ngang đổi dấu z.']].map(([ten, M, anh, vi]) => ({ ten, M: M.map(r => r.map(Math.round)), anh, vi }));
+export const apToaDo = (M, v) => M.map(r => r.reduce((t, a, i) => t + a * v[i], 0) || 0);

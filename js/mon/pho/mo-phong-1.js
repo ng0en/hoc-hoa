@@ -22,6 +22,34 @@ function nhanPhep(o) {
   o.replaceChildren(than); ve();
 }
 
+// Toạ độ của một điểm sau mỗi phép: nhìn từ trên xuống, tách thành đoạn đường theo x và theo y
+function toaDo(o) {
+  const DAU = [3, 1, 2]; let dau = [...DAU], truoc = [...DAU], phep = T.PHEP_TD[0], lan = 1; const so = v => `(${v.map(x => tron(x)).join(', ')})`, than = h('div', { 'aria-live': 'polite' });
+  const sau = () => T.apToaDo(phep.M, truoc);
+  const hinh = noiVe(W => { const w = Math.min(W, 560), cot = 74, B = Math.min(380, w - cot), u = B / 10.4, cx = B / 2, cy = B / 2 + 6, H = B + 14, v = truoc, m = sau(), X = x => cx + x * u, Y = y => cy - y * u, id = 'td' + Math.random().toString(36).slice(2, 7);
+    const g = s('svg', { viewBox: `0 0 ${w} ${H}`, width: w, height: H, role: 'img', 'aria-label': `Phép ${phep.ten} đưa điểm ${so(v)} tới ${so(m)}` });
+    for (let i = -4; i <= 4; i++) g.append(s('line', { x1: X(i), x2: X(i), y1: Y(4.3), y2: Y(-4.3), class: i ? 'pd-luoi' : 'pd-truc' }), s('line', { y1: Y(i), y2: Y(i), x1: X(-4.3), x2: X(4.3), class: i ? 'pd-luoi' : 'pd-truc' }));
+    for (const i of [-4, -2, 2, 4]) g.append(s('text', { x: X(i), y: Y(0) + 15, 'text-anchor': 'middle', class: 'pd-so' }, tron(i)), s('text', { x: X(0) - 6, y: Y(i) + 4, 'text-anchor': 'end', class: 'pd-so' }, tron(i)));
+    g.append(s('text', { x: X(4.7), y: Y(0) + 5, 'text-anchor': 'middle', class: 'pd-ten' }, 'x'), s('text', { x: X(0), y: Y(4.6) + 2, 'text-anchor': 'middle', class: 'pd-ten' }, 'y'));
+    if (phep.ten === 'σ(xz)' || phep.ten === 'σ(yz)') { const ngang = phep.ten === 'σ(xz)'; g.append(s('line', { x1: ngang ? X(-4.3) : X(0), x2: ngang ? X(4.3) : X(0), y1: ngang ? Y(0) : Y(4.3), y2: ngang ? Y(0) : Y(-4.3), style: `stroke:${mau(7)};stroke-width:6;opacity:.3` })); }
+    // đoạn x ô rồi đoạn y ô, trước (nét đứt) và sau (nét liền): dời cả hai đoạn theo phần nằm ngang của phép
+    const duong = (M, dut) => { const a = T.apToaDo(M, [v[0], 0, 0]), b = T.apToaDo(M, [v[0], v[1], 0]), kieu = c => `stroke:${c};stroke-width:${dut ? 2.5 : 4.5};stroke-linecap:round;${dut ? 'stroke-dasharray:2 6;' : ''}`; g.append(s('line', { x1: X(0), y1: Y(0), x2: X(a[0]), y2: Y(a[1]), style: kieu(mau(1)) }), s('line', { x1: X(a[0]), y1: Y(a[1]), x2: X(b[0]), y2: Y(b[1]), style: kieu(mau(2)) })); };
+    duong([[1, 0, 0], [0, 1, 0], [0, 0, 1]], true); duong(phep.M, false);
+    const trung = v[0] === m[0] && v[1] === m[1], cham = (p, d, nhan) => { const tren = p[1] >= 0; g.append(s('circle', { cx: X(p[0]), cy: Y(p[1]), r: 7, style: d ? 'fill:var(--muc);stroke:var(--mat);stroke-width:2' : 'fill:var(--mat);stroke:var(--mo);stroke-width:2.5' })); if (nhan) g.append(s('text', { x: Math.max(34, Math.min(B - 34, X(p[0]))), y: Y(p[1]) + (tren ? -13 : 23), 'text-anchor': 'middle', class: 'pd-nhan' }, nhan)); };
+    cham(v, false, trung ? '' : 'trước phép'); cham(m, true, trung ? 'x, y không đổi' : 'sau phép');
+    // cột độ cao z
+    const zx = B + cot / 2 + 4; g.append(s('line', { x1: zx, x2: zx, y1: Y(4.3), y2: Y(-4.3), class: 'pd-truc' }), s('text', { x: zx, y: Y(4.6) + 2, 'text-anchor': 'middle', class: 'pd-ten' }, 'z'));
+    for (const i of [-4, -2, 0, 2, 4]) g.append(s('line', { x1: zx - 4, x2: zx + 4, y1: Y(i), y2: Y(i), class: 'pd-truc' }), s('text', { x: zx - 10, y: Y(i) + 4, 'text-anchor': 'end', class: 'pd-so' }, tron(i)));
+    g.append(s('line', { x1: zx, x2: zx, y1: Y(0), y2: Y(m[2]), style: `stroke:${mau(3)};stroke-width:4.5` }), s('circle', { cx: zx, cy: Y(v[2]), r: 7, style: 'fill:var(--mat);stroke:var(--mo);stroke-width:2.5' }), s('circle', { cx: zx, cy: Y(m[2]), r: 7, style: 'fill:var(--muc);stroke:var(--mat);stroke-width:2' }));
+    return g; });
+  const keo = ['x', 'y', 'z'].map((t, i) => thanh(t, -4, 4, 1, DAU[i], '', v => { dau[i] = v; truoc = [...dau]; lan = 1; ve(); }));
+  const lua = h('div', { class: 'pd-lua', role: 'group', 'aria-label': 'Chọn phép' }, T.PHEP_TD.map(p => h('button', { type: 'button', onclick: () => { phep = p; truoc = [...dau]; lan = 1; ve(); } }, p.ten)));
+  const ve = () => { const m = sau(); [...lua.children].forEach((b, i) => { const c = T.PHEP_TD[i] === phep; b.setAttribute('aria-pressed', c); b.style.cssText = c ? 'background:var(--mau);color:var(--tren-mau);border-color:var(--mau)' : ''; });
+    thay(than, h('p', {}, h('b', {}, `${phep.ten}: (x, y, z) → ${phep.anh}`), h('br'), phep.vi), h('p', {}, `Lần ${lan}: ${so(truoc)} → `, h('b', {}, so(m)), lan > 1 ? `. Tính từ điểm đầu ${so(dau)}, đã làm ${phep.ten} ${lan} lần.` : '.')); hinh.ve(); };
+  o.replaceChildren(dk(keo), lua, hinh, luu('Đoạn xanh dương: x ô. Đoạn cam: y ô. Cột bên phải: độ cao z. Chấm rỗng là điểm trước khi làm phép, chấm đặc là điểm sau.'), than, h('div', { class: 'hang' }, nut('Làm thêm một lần nữa', () => { truoc = sau(); lan++; ve(); }), nut('Về điểm đầu', () => { truoc = [...dau]; lan = 1; ve(); })));
+  ve();
+}
+
 // Trò chơi đoán nhóm điểm
 const DO = [['CHFClBr', 'bốn nguyên tử khác nhau quanh C', 'C₁', 'không có yếu tố đối xứng nào ngoài E'], ['SOCl₂', 'chóp tam giác, S ở đỉnh, hai Cl giống nhau', 'Cs', 'chỉ có một mặt gương, chứa S, O và đi giữa hai Cl'], ['H₂O₂', 'dạng gập, không phẳng', 'C₂', 'chỉ có một trục C₂, không có mặt gương'], ['SO₂', 'gấp khúc', 'C₂v', 'có C₂ và hai mặt σv'], ['NH₃', 'chóp tam giác', 'C₃v', 'có C₃ và ba mặt σv, không có trục C₂ vuông góc'], ['POCl₃', 'tứ diện lệch, ba Cl giống nhau', 'C₃v', 'trục C₃ trùng với liên kết P–O, ba mặt σv'], ['XeOF₄', 'chóp vuông, O ở đỉnh', 'C₄v', 'có C₄ và bốn mặt gương chứa trục'], ['trans-N₂F₂', 'phẳng', 'C₂h', 'có C₂ vuông góc với mặt phân tử, σh và i'], ['B(OH)₃', 'phẳng, ba nhóm OH xoay cùng chiều', 'C₃h', 'có C₃ và σh, không có trục C₂ vuông góc'], ['[Co(en)₃]³⁺', 'ba vòng càng như cánh quạt', 'D₃', 'có C₃ và ba C₂ vuông góc, không có mặt gương'], ['C₂H₄', 'phẳng', 'D₂h', 'ba trục C₂ vuông góc từng đôi, có σh'], ['BF₃', 'tam giác phẳng', 'D₃h', 'có C₃, ba C₂ vuông góc và σh'], ['PF₅', 'lưỡng chóp tam giác', 'D₃h', 'có C₃, ba C₂ vuông góc và σh'], ['[PtCl₄]²⁻', 'vuông phẳng', 'D₄h', 'có C₄, bốn C₂ vuông góc và σh'], ['Benzene', 'lục giác đều, phẳng', 'D₆h', 'có C₆, sáu C₂ vuông góc và σh'], ['Allene, CH₂=C=CH₂', 'hai nhóm CH₂ ở hai mặt phẳng vuông góc', 'D₂d', 'trục S₄, hai C₂ vuông góc, hai σd, không có σh'], ['C₂H₆ so le', 'hai nhóm CH₃ lệch nhau 60°', 'D₃d', 'có C₃, ba C₂ vuông góc, ba σd, không có σh'], ['HCN', 'thẳng', 'C∞v', 'phân tử thẳng không có tâm đối xứng'], ['CO₂', 'thẳng', 'D∞h', 'phân tử thẳng có tâm đối xứng'], ['P₄', 'bốn P ở bốn đỉnh tứ diện đều', 'Td', 'đối xứng tứ diện đều'], ['SF₆', 'bát diện đều', 'Oh', 'đối xứng bát diện đều']];
 function doNhom(o) {
@@ -138,4 +166,4 @@ function soVanCO(o) {
   const hoi = h('div'); const ve = () => { lo = false; bao.replaceChildren(); phan.hidden = true; cau.ve(); hoi.replaceChildren(h('p', {}, h('b', {}, `${ten} có bao nhiêu vân ν(CO) trong phổ IR?`)), h('div', { class: 'pd-lua' }, [1, 2, 3, 4].map(n => h('button', { type: 'button', onclick: () => mo(n) }, String(n))))); };
   o.replaceChildren(dk(chon('Cấu trúc', Object.keys(T.CO), ten, x => { ten = x; ve(); })), cau, hoi, bao, phan, than); ve();
 }
-export const MP1 = { 'nhan-phep': nhanPhep, 'do-nhom': doNhom, 'ha-doi-xung': haDoiXung, 'don-vi': donVi, beer, boltzmann: boltz, 'be-rong': beRong, 'vach-h': vachH, 'lo-xo': loXo, morse, fourier, 'so-van-co': soVanCO };
+export const MP1 = { 'toa-do': toaDo, 'nhan-phep': nhanPhep, 'do-nhom': doNhom, 'ha-doi-xung': haDoiXung, 'don-vi': donVi, beer, boltzmann: boltz, 'be-rong': beRong, 'vach-h': vachH, 'lo-xo': loXo, morse, fourier, 'so-van-co': soVanCO };
