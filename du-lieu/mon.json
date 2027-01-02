@@ -118,19 +118,27 @@
    {
     "so": 5,
     "chuDe": "Phổ hấp thụ electron I",
-    "cauHoi": null,
+    "cauHoi": "Mn(VII) trong KMnO₄ không có electron d nào mà tím đậm, Mn(II) có năm electron d mà gần như không màu: màu của một chất thật ra từ đâu ra?",
     "loai": "li-thuyet",
-    "doc": null,
-    "coLiThuyet": false,
+    "doc": "Housecroft & Sharpe, Inorganic Chemistry 5e, mục 4.7, 17.4, 20.7 và 27.4; Miessler, Fischer & Tarr, Inorganic Chemistry 5e, mục 6.4.2, 7.3, 11.1 và 11.3.7",
+    "soMuc": 27,
+    "soBai": 23,
+    "soCauBT": 23,
+    "soVD": 6,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
     "so": 6,
     "chuDe": "Phổ hấp thụ electron II",
-    "cauHoi": null,
+    "cauHoi": "Ion Ni²⁺ trong nước có tới ba vân d–d chứ không phải một: ba vân từ đâu ra, và vân nào mới cho biết Δo?",
     "loai": "li-thuyet",
-    "doc": null,
-    "coLiThuyet": false,
+    "doc": "Miessler, Fischer & Tarr, Inorganic Chemistry 5e, mục 11.2 và 11.3; Housecroft & Sharpe, Inorganic Chemistry 5e, mục 20.3, 20.6, 20.7 và 20.9; Harris & Bertolucci, Symmetry and Spectroscopy, mục 5-7",
+    "soMuc": 31,
+    "soBai": 24,
+    "soCauBT": 24,
+    "soVD": 6,
+    "coLiThuyet": true,
     "soCau": 0
    }
   ]
@@ -183,11 +191,15 @@
    },
    {
     "so": 4,
-    "chuDe": "Tham quan nhà máy hoặc trạm nghiền xi măng gần TP.HCM (nửa ngày)",
+    "chuDe": "Tham quan trạm nghiền xi măng Hà Tiên, Thủ Đức (nửa ngày): kho clinker và phụ gia, nghiền với thạch cao và phụ gia khoáng, silô, đóng bao, kiểm tra chất lượng, lọc bụi",
     "cauHoi": "Những gì học ở buổi 1–3 diễn ra thế nào ở nhà máy thật?",
     "loai": "tham-quan",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 6,
+    "soBai": 7,
+    "soCauBT": 19,
+    "soVD": 4,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
@@ -196,7 +208,11 @@
     "cauHoi": "“Nhất xương nhì da, thứ ba dạc lò”: “xương” gốm gồm những gì?",
     "loai": "ly-thuyet",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 37,
+    "soBai": 10,
+    "soCauBT": 53,
+    "soVD": 5,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
@@ -205,7 +221,11 @@
     "cauHoi": "Vì sao đất nung ở 800 °C vẫn xốp, còn sứ phải nung trên 1200 °C?",
     "loai": "ly-thuyet",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 36,
+    "soBai": 10,
+    "soCauBT": 51,
+    "soVD": 6,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
@@ -214,7 +234,11 @@
     "cauHoi": "Thêm bao nhiêu bột thuỷ tinh thì xương kết khối được ở 800 °C?",
     "loai": "thuc-hanh",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 7,
+    "soBai": 5,
+    "soCauBT": 9,
+    "soVD": 3,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
@@ -223,7 +247,11 @@
     "cauHoi": "Vì sao men Bát Tràng rạn, men Biên Hoà xanh và hoa lam Chu Đậu màu lam?",
     "loai": "ly-thuyet",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 32,
+    "soBai": 10,
+    "soCauBT": 55,
+    "soVD": 5,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
@@ -232,7 +260,11 @@
     "cauHoi": "Đơn men nhóm tính ở buổi 8 cho kết quả có đúng dự đoán không?",
     "loai": "thuc-hanh",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 8,
+    "soBai": 5,
+    "soCauBT": 8,
+    "soVD": 3,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
@@ -241,7 +273,11 @@
     "cauHoi": "Vì sao 1 gam MOF có thể có diện tích bề mặt hàng nghìn m²?",
     "loai": "ly-thuyet",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 33,
+    "soBai": 10,
+    "soCauBT": 51,
+    "soVD": 5,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
@@ -250,7 +286,11 @@
     "cauHoi": "Vì sao pin LiFePO4 bền hơn nhưng chứa ít năng lượng hơn pin NMC?",
     "loai": "ly-thuyet",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 39,
+    "soBai": 10,
+    "soCauBT": 54,
+    "soVD": 5,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
@@ -259,7 +299,11 @@
     "cauHoi": "Đề xuất có khả thi ở cơ sở cụ thể tại Việt Nam không?",
     "loai": "thuyet-trinh",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 7,
+    "soBai": 4,
+    "soCauBT": 7,
+    "soVD": 0,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
@@ -268,7 +312,11 @@
     "cauHoi": "Như buổi 12",
     "loai": "thuyet-trinh",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 7,
+    "soBai": 4,
+    "soCauBT": 7,
+    "soVD": 0,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
@@ -277,7 +325,11 @@
     "cauHoi": "Đề xuất có khả thi ở một cơ sở gốm sứ cụ thể không?",
     "loai": "thuyet-trinh",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 7,
+    "soBai": 4,
+    "soCauBT": 7,
+    "soVD": 0,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
@@ -286,7 +338,11 @@
     "cauHoi": "Như buổi 14",
     "loai": "thuyet-trinh",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 7,
+    "soBai": 4,
+    "soCauBT": 7,
+    "soVD": 0,
+    "coLiThuyet": true,
     "soCau": 0
    }
   ]

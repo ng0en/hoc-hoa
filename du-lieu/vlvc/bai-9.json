@@ -1,0 +1,240 @@
+{
+ "buoi": 9,
+ "tieuDe": "Thực hành 2: pha men và tráng men",
+ "moDau": "",
+ "phan": [
+  {
+   "so": "p1",
+   "ten": "Mục tiêu bài học",
+   "muc": [
+    {
+     "ma": "p1",
+     "ten": null,
+     "loai": "mo-dau",
+     "html": "<p>Học phần CHEM1458 – Vật liệu vô cơ · Phần 2: Gốm sứ · Buổi thực hành, không có lí thuyết mới.</p>\n<p>Sau buổi thực hành, sinh viên có thể:</p>\n<ol>\n<li>Cân, nghiền ướt và tráng men nhiệt độ thấp lên sản phẩm đã nung mộc theo đơn men nhóm đã tính ở buổi 8.</li>\n<li>Thiết kế 6 mẫu thử chỉ khác nhau ở <strong>một yếu tố</strong>, ghi dự đoán trước khi nung và đối chiếu với kết quả sau khi nung.</li>\n<li>Làm việc an toàn với bột men và oxide màu.</li>\n</ol>\n<p><strong>Câu hỏi của buổi.</strong> Đơn men nhóm tính ở buổi 8 cho kết quả có đúng dự đoán không?</p>\n<section class=\"hop cach-lam\"><p class=\"nhan\">Cách học</p>\n<p>Trước buổi: mang theo đơn men, công thức Seger và bảng khối lượng cần cân đã chuẩn bị theo buổi 8, mục 3.6; làm ba câu ở mục 6; gõ thiết kế và dự đoán vào bài 1 và bài 2 ở mục 7 <strong>trước khi nung</strong>. Sau khi nhận sản phẩm ở buổi 11: điền bài 4 và bài 5. Các buổi thực hành không có điểm riêng; kết quả dùng cho phiếu kết quả nộp ở buổi 11.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "1",
+   "ten": "Chuẩn bị",
+   "muc": [
+    {
+     "ma": "1",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p><strong>Đọc lại.</strong></p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Cần nhớ</th>\n<th>Đọc lại ở</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Từ đơn men sang công thức Seger và ngược lại</td>\n<td>Buổi 8, mục 3.3, 3.4; Ví dụ 3, 4</td>\n</tr>\n<tr>\n<td>Men nhiệt độ thấp: bo, kiềm, frit; vì sao men B pha xong dùng ngay</td>\n<td>Buổi 8, mục 3.5</td>\n</tr>\n<tr>\n<td>Bốn việc nhóm chuẩn bị cho buổi này</td>\n<td>Buổi 8, mục 3.6</td>\n</tr>\n<tr>\n<td>Rạn men, bong men; tráng dày và tráng mỏng</td>\n<td>Buổi 8, mục 4.2 và 4.4</td>\n</tr>\n<tr>\n<td>Oxide màu và ion tạo màu; vẽ dưới men</td>\n<td>Buổi 8, mục 5.1 và 5.4</td>\n</tr>\n<tr>\n<td>Bụi silic, kim loại nặng trong men, nước thải</td>\n<td>Buổi 8, mục 7</td>\n</tr>\n<tr>\n<td>Tấm kê và lớp chống dính</td>\n<td>Buổi 6, mục 6.2</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Hai men của lớp</strong> (% khối lượng):</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Men</th>\n<th>Thành phần</th>\n<th>Vai trò</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>A – đối chứng</td>\n<td>Frit men nhiệt độ thấp không chì mua sẵn (loại nung 750–800 °C) + 10% cao lanh</td>\n<td>Bảo đảm nhóm nào cũng có sản phẩm đẹp</td>\n</tr>\n<tr>\n<td>B – sinh viên tự pha</td>\n<td>Bột thuỷ tinh 55 + borax (hàn the) 35 + cao lanh 10; thêm 0,5% CMC làm keo</td>\n<td>Men borosilicat natri; điểm xuất phát</td>\n</tr>\n<tr>\n<td>Oxide màu thêm vào A hoặc B</td>\n<td>CoO 0,5–1 (xanh lam); CuO 2–4 (xanh lục); Fe<sub>2</sub>O<sub>3</sub> 3–5 (nâu vàng); MnO<sub>2</sub> 2–4 (nâu tím)</td>\n<td>Màu của ion kim loại chuyển tiếp trong mạng thuỷ tinh</td>\n</tr>\n</tbody>\n</table></div>\n<p>Oxide màu tính <strong>thêm</strong> theo phần trăm của đơn men khô (buổi 8, mục 3.6); CMC tính theo cùng cách.</p>\n<p><strong>Tính khối lượng cần cân.</strong> Cứ 100 g đơn khô cần bấy nhiêu gam mỗi nguyên liệu, vậy mẻ m gam cần m : 100 lần bấy nhiêu. Ví dụ với mẻ 50 g men B có 3% CuO (khối lượng mẻ là số giả định để minh hoạ; khối lượng mỗi mẻ của lớp: giảng viên thông báo sau): bột thuỷ tinh 50 × 55 : 100 = 27,5 g; borax 50 × 35 : 100 = 17,5 g; cao lanh 50 × 10 : 100 = 5,0 g; CMC 50 × 0,5 : 100 = 0,25 g; CuO 50 × 3 : 100 = 1,5 g.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "2",
+   "ten": "Mỗi nhóm đổi một yếu tố",
+   "muc": [
+    {
+     "ma": "2",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>Mỗi nhóm thay đổi đúng <strong>một</strong> yếu tố trên 6 mẫu thử, chọn trong bốn yếu tố sau:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Yếu tố thay đổi</th>\n<th>Khoảng thay đổi</th>\n<th>Những gì phải giữ nguyên</th>\n<th>Điều nên quan sát</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Lượng borax trong men B</td>\n<td>25–45%; giữ cao lanh 10%, phần còn lại là bột thuỷ tinh</td>\n<td>Xương, độ dày men, oxide màu (nếu có)</td>\n<td>Men chảy phẳng đến đâu, bóng hay sần, rạn nhiều hay ít</td>\n</tr>\n<tr>\n<td>Lượng thuỷ tinh trong xương</td>\n<td>Các mẫu thử khác tỉ lệ đã làm ở buổi 7</td>\n<td>Cùng một men, cùng độ dày</td>\n<td>Men bám và rạn trên từng xương thế nào</td>\n</tr>\n<tr>\n<td>Loại hoặc lượng oxide màu</td>\n<td>Trong khoảng của bảng ở mục 1</td>\n<td>Cùng men nền, cùng độ dày, cùng xương</td>\n<td>Màu, độ đậm, độ đều màu</td>\n</tr>\n<tr>\n<td>Độ dày lớp men</td>\n<td>Quanh khoảng 0,5–1 mm</td>\n<td>Cùng một mẻ men, cùng xương</td>\n<td>Rạn, chảy dồn, bọt khí</td>\n</tr>\n</tbody>\n</table></div>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">Ghi nhớ</p>\n<p>Muốn kết luận được &quot;yếu tố này gây ra kết quả kia&quot; thì giữa các mẫu chỉ được khác nhau <strong>một</strong> thứ. Sáu mẫu của nhóm dùng cùng xương, cùng mẻ nung, cùng cách tráng; chỉ yếu tố đã chọn thay đổi. Men A là men đối chứng của lớp; mẫu đối chứng nằm trong 6 mẫu thử hay làm thêm ngoài 6 mẫu: giảng viên thông báo sau.</p>\n</section>\n<p><strong>Phong cách làng nghề.</strong> Nhóm có thể chọn một &quot;phong cách&quot; cho mẫu thử: men có CuO kiểu Biên Hoà, vẽ CoO dưới men kiểu Chu Đậu, hoặc men rạn có chủ ý kiểu Bát Tràng. Men tro truyền thống chảy ở nhiệt độ cao hơn nhiều so với 800 °C; nhóm muốn thử tro trấu phải trộn với borax và chấp nhận men không chảy hết.</p>\n<p><strong>Ghi dự đoán trước khi nung.</strong> Với từng mẫu, dự đoán ba điều: men chảy phẳng đến đâu, có rạn không, màu gì. Men giàu natri và bo giãn nở nhiều hơn xương đất nung nên dễ rạn; kết quả rạn men của lớp sẽ được dùng để thảo luận hệ số giãn nở nhiệt ở buổi 11.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "3",
+   "ten": "An toàn với bột men và oxide màu",
+   "muc": [
+    {
+     "ma": "3",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<ul>\n<li><strong>Oxide Co, Mn, Cu độc khi hít phải bụi.</strong> Đeo khẩu trang và găng khi cân oxide màu và bột men; cân nhẹ tay, đậy lọ ngay sau khi lấy.</li>\n<li><strong>Lớp không dùng men chì.</strong></li>\n<li><strong>Giữ vật liệu ướt.</strong> Men được nghiền ướt trong cối; lau bàn và dụng cụ bằng khăn ướt, không quét khô, không thổi bụi (buổi 8, mục 7).</li>\n<li><strong>Không đổ men thừa và nước rửa xuống cống.</strong> Gom vào thùng chứa theo hướng dẫn của giảng viên.</li>\n<li>Không ăn uống trong phòng thí nghiệm; tháo găng và rửa tay sau khi làm.</li>\n<li>Sinh viên <strong>không vận hành lò</strong>. Nung men do giảng viên thực hiện ngoài giờ học.</li>\n<li><strong>Sản phẩm chỉ để trang trí, không dùng đựng thực phẩm:</strong> men borax kém bền hoá và có thể thôi kim loại màu.</li>\n</ul>\n"
+    }
+   ]
+  },
+  {
+   "so": "4",
+   "ten": "Các bước pha men, nghiền, tráng men",
+   "muc": [
+    {
+     "ma": "4",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<ol>\n<li><strong>Nhận sản phẩm và mẫu thử đã nung mộc.</strong> Kiểm tra kí hiệu, lau sạch bụi bằng khăn ẩm.</li>\n<li><strong>Cân</strong> từng nguyên liệu theo bảng khối lượng của nhóm. Ghi khối lượng cân thực tế, không ghi khối lượng dự định.</li>\n<li><strong>Nghiền ướt</strong> trong cối: cho bột vào cối, thêm nước từng ít một, nghiền đến khi hồ men mịn và đều. Men B chứa borax tan trong nước nên pha xong dùng ngay và khuấy đều trước mỗi lần tráng (buổi 8, mục 3.5).</li>\n<li><strong>Tráng men</strong> bằng cách nhúng hoặc quét, lớp men dày khoảng 0,5–1 mm. <strong>Chừa chân đế 3–5 mm không men</strong> để sản phẩm không dính xuống tấm kê. Nhóm vẽ dưới men: vẽ oxide màu lên xương trước, rồi phủ men trong lên trên (buổi 8, mục 5.4).</li>\n<li><strong>Ghi nhãn và xếp.</strong> Ghi số mẫu ở chỗ không có men. Đặt sản phẩm lên tấm kê hoặc chén nung đã phủ lớp chống dính (cao lanh : alumina = 1 : 1), không để các sản phẩm chạm nhau.</li>\n<li><strong>Dọn dẹp</strong> theo mục 3.</li>\n</ol>\n<p>Sau buổi:</p>\n<ol start=\"7\">\n<li><strong>Nung men (giảng viên).</strong> Tới 500 °C với khoảng 100 °C/giờ; tới 780–800 °C với khoảng 150 °C/giờ; giữ 15–20 phút; nguội trong lò, không mở cửa lò khi còn trên 300 °C.</li>\n<li><strong>Buổi 11:</strong> trả sản phẩm. Nhóm nộp phiếu kết quả gồm độ co, độ hút nước của mẫu thử, ảnh men và giải thích bằng lí thuyết.</li>\n</ol>\n<section class=\"hop nham-lan\"><p class=\"nhan\">Dễ nhầm</p>\n<p>Tráng thật dày không làm men đẹp hơn. Lớp men dày tích nhiều năng lượng đàn hồi hơn và dễ chứa bọt khí, nên dễ rạn hơn lớp mỏng cùng thành phần (buổi 8, mục 4.4); men dày còn chảy dồn xuống chân đế và dính tấm kê.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "5",
+   "ten": "Đối chiếu sau khi nung",
+   "muc": [
+    {
+     "ma": "5",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>Khi nhận sản phẩm ở buổi 11, mô tả từng mẫu theo cùng một bộ tiêu chí để so được với nhau:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Tiêu chí</th>\n<th>Cách ghi</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Men chảy</td>\n<td>Chảy phẳng và bóng; chảy chưa hết (sần, đục); chảy dồn xuống chân</td>\n</tr>\n<tr>\n<td>Rạn</td>\n<td>Không rạn; rạn thưa; rạn dày (ước lượng khoảng cách giữa các vết rạn)</td>\n</tr>\n<tr>\n<td>Màu</td>\n<td>Màu gì, đậm hay nhạt, đều hay loang</td>\n</tr>\n<tr>\n<td>Khuyết tật</td>\n<td>Bọt khí, lỗ kim, co men để lộ xương, bong men ở mép, dính tấm kê</td>\n</tr>\n</tbody>\n</table></div>\n<p>Chụp ảnh cả 6 mẫu xếp cạnh nhau theo thứ tự của yếu tố thay đổi, cùng một nền và cùng ánh sáng. Dự đoán sai không phải là kết quả xấu: phần đáng giá là lời giải thích vì sao sai.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "6",
+   "ten": "Câu hỏi trước buổi",
+   "muc": [
+    {
+     "ma": "6",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<div data-cau=\"t9-vd-can\"></div>\n<div data-cau=\"t9-vd-motyeuto\"></div>\n<div data-cau=\"t9-vd-borax\"></div>\n"
+    }
+   ]
+  },
+  {
+   "so": "7",
+   "ten": "Bài tập: thiết kế, dự đoán và đối chiếu (gõ trên web)",
+   "muc": [
+    {
+     "ma": "7",
+     "ten": null,
+     "loai": "bai-tap",
+     "html": "<p>Các ô dưới đây không chấm máy; giảng viên đọc được bài làm. Bài 1 và bài 2 phải điền <strong>trước khi nung</strong>.</p>\n",
+     "bai": [
+      {
+       "id": "t9-b1",
+       "ma": "1",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Đơn men và yếu tố thay đổi.</strong></p>\n<div data-cau=\"t9-b1-don\"></div>\n<div data-cau=\"t9-b1-yeuto\"></div>\n",
+       "cau": "t9-b1-yeuto"
+      },
+      {
+       "id": "t9-b2",
+       "ma": "2",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Dự đoán trước khi nung.</strong></p>\n<div data-cau=\"t9-b2-dudoan\"></div>\n<div data-cau=\"t9-b2-lido\"></div>\n",
+       "cau": "t9-b2-lido"
+      },
+      {
+       "id": "t9-b3",
+       "ma": "3",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Ghi chép khi làm.</strong></p>\n<div data-cau=\"t9-b3-ghichep\"></div>\n",
+       "cau": "t9-b3-ghichep"
+      },
+      {
+       "id": "t9-b4",
+       "ma": "4",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Kết quả sau khi nung</strong> (điền khi nhận sản phẩm ở buổi 11).</p>\n<div data-cau=\"t9-b4-ketqua\"></div>\n",
+       "cau": "t9-b4-ketqua"
+      },
+      {
+       "id": "t9-b5",
+       "ma": "5",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Đối chiếu và giải thích.</strong></p>\n<div data-cau=\"t9-b5-doichieu\"></div>\n<div data-cau=\"t9-b5-cauhoi\"></div>\n",
+       "cau": "t9-b5-cauhoi"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cau": {
+  "t9-vd-can": {
+   "id": "t9-vd-can",
+   "loai": "tra_loi_ngan",
+   "de": "Nhóm pha một mẻ 40 g men B theo đơn bột thuỷ tinh 55 : borax 35 : cao lanh 10 và thêm 3% CuO tính theo đơn khô. Cần cân bao nhiêu gam CuO?",
+   "dap_an": 1.2,
+   "don_vi": "g",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "Oxide màu tính thêm theo phần trăm của đơn khô: 40 × 3 : 100 = 1,2 g CuO. Ba nguyên liệu chính: bột thuỷ tinh 40 × 55 : 100 = 22,0 g; borax 40 × 35 : 100 = 14,0 g; cao lanh 40 × 10 : 100 = 4,0 g."
+  },
+  "t9-vd-motyeuto": {
+   "id": "t9-vd-motyeuto",
+   "loai": "trac_nghiem",
+   "de": "Nhóm muốn biết lượng borax ảnh hưởng thế nào đến rạn men. Bộ 6 mẫu nào cho phép kết luận?",
+   "phuong_an": [
+    "Borax tăng dần từ 25 đến 45%; mẫu nhiều borax tráng dày hơn",
+    "Borax tăng dần từ 25 đến 45%; cùng xương, cùng độ dày men",
+    "Borax giữ 35%; mỗi mẫu thêm một oxide màu khác nhau",
+    "Borax tăng dần từ 25 đến 45%; mỗi mẫu một loại xương khác"
+   ],
+   "dap_an": 1,
+   "giai_thich": "Chỉ bộ thứ hai đổi đúng một yếu tố. Ở bộ thứ nhất và thứ tư, độ dày men hoặc xương đổi cùng lúc với borax, nên không biết rạn là do yếu tố nào (lớp men dày tự nó đã dễ rạn hơn; buổi 8, mục 4.4). Bộ thứ ba không đổi borax."
+  },
+  "t9-vd-borax": {
+   "id": "t9-vd-borax",
+   "loai": "dung_sai",
+   "de": "Nhóm tăng borax trong men B từ 35% lên 45% và giảm bột thuỷ tinh tương ứng, giữ cao lanh 10%. Mỗi dự đoán sau đúng hay sai?",
+   "y": [
+    "Số mol B₂O₃ trong công thức Seger tăng.",
+    "Men khó chảy hơn ở 800 °C.",
+    "Men dễ rạn hơn vì phần Na₂O trong cột bazơ tăng.",
+    "Lớp men sau nung bền nước hơn."
+   ],
+   "dap_an": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "giai_thich": [
+    "Đúng: borax là nguồn B₂O₃ duy nhất của đơn (buổi 8, mục 3.6).",
+    "Sai: bớt SiO₂, thêm B₂O₃ và Na₂O thì men chảy dễ hơn.",
+    "Đúng: nhiều kiềm hơn thì hệ số giãn nở của men lớn hơn, men bị kéo mạnh hơn khi nguội.",
+    "Sai: men nhiều kiềm, ít SiO₂ kém bền nước hơn."
+   ]
+  },
+  "t9-b1-don": {
+   "id": "t9-b1-don",
+   "loai": "tu_luan",
+   "de": "Ghi số nhóm, men nền (A hoặc B), đơn men và công thức Seger nhóm đã tính ở buổi 8, khối lượng mẻ và khối lượng cần cân của từng nguyên liệu.",
+   "an": true
+  },
+  "t9-b1-yeuto": {
+   "id": "t9-b1-yeuto",
+   "loai": "tu_luan",
+   "de": "Nhóm đổi yếu tố nào? Ghi giá trị của yếu tố đó ở từng mẫu 1–6 (nếu có mẫu đối chứng thì ghi rõ) và liệt kê những gì được giữ giống nhau giữa các mẫu. Nhóm có chọn phong cách làng nghề nào không?",
+   "an": true
+  },
+  "t9-b2-dudoan": {
+   "id": "t9-b2-dudoan",
+   "loai": "tu_luan",
+   "de": "Với từng mẫu 1–6, dự đoán: men chảy phẳng đến đâu, có rạn không, màu gì. Mẫu nào nhóm nghĩ sẽ đẹp nhất, mẫu nào dễ hỏng nhất?",
+   "an": true
+  },
+  "t9-b2-lido": {
+   "id": "t9-b2-lido",
+   "loai": "tu_luan",
+   "de": "Nêu lí do của dự đoán bằng kiến thức buổi 8: công thức Seger (tỉ lệ SiO₂, B₂O₃, kiềm), hệ số giãn nở nhiệt của men so với xương, ion tạo màu.",
+   "an": true
+  },
+  "t9-b3-ghichep": {
+   "id": "t9-b3-ghichep",
+   "loai": "tu_luan",
+   "de": "Khối lượng cân thực tế của từng nguyên liệu; lượng nước và thời gian nghiền; cách tráng (nhúng hay quét, mấy lớp) và độ dày ước lượng của từng mẫu; những điều lệch so với kế hoạch.",
+   "an": true
+  },
+  "t9-b4-ketqua": {
+   "id": "t9-b4-ketqua",
+   "loai": "tu_luan",
+   "de": "Mô tả từng mẫu 1–6 theo bốn tiêu chí ở mục 5: men chảy, rạn, màu, khuyết tật. Ghi cả kết quả của mẫu đối chứng, nếu có.",
+   "an": true
+  },
+  "t9-b5-doichieu": {
+   "id": "t9-b5-doichieu",
+   "loai": "tu_luan",
+   "de": "So kết quả với dự đoán ở bài 2 cho từng mẫu: đúng hay sai? Yếu tố nhóm thay đổi ảnh hưởng thế nào đến kết quả? Giải thích bằng lí thuyết buổi 8.",
+   "an": true
+  },
+  "t9-b5-cauhoi": {
+   "id": "t9-b5-cauhoi",
+   "loai": "tu_luan",
+   "de": "Trả lời câu hỏi của buổi: đơn men nhóm tính ở buổi 8 cho kết quả có đúng dự đoán không? Nếu làm lại, nhóm sẽ đổi gì trong đơn men hoặc cách tráng, và vì sao?",
+   "an": true
+  }
+ }
+}

@@ -218,3 +218,252 @@ function t3Michelson() {
     + mui(360, 340, 440, 340, XAM, 1.6) + chu(530, 336, 'giao thoa đồ I(δ)', 'font-size="13.5"') + chu(530, 356, '→ biến đổi Fourier → phổ', `font-size="13" fill="${XAM}"`));
 }
 Object.assign(HINH, { 'gieng-the': t3GiengThe, 'cho-nhan-pi': t3ChoNhan, 'dong-phan-co': t3DongPhanCO, 'thang-co': t3ThangCO, 'phoi-tri-so4': t3Sulfate, 'michelson': t3Michelson });
+
+/* ---------- Tuần 5: phổ hấp thụ electron I ---------- */
+const t5Hop = (x, y, w, h, t, nen = '#e8f2f5', vien = XANH, k = 'font-size="13.5"') => `<rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="6" fill="${nen}" stroke="${vien}"/>` + chu(x, y + 5, t, k);
+const t5Muc = (x, y, w, m = DEN, k = 'stroke-width="2.5"') => doan(x - w / 2, y, x + w / 2, y, m, k);
+
+// Bánh xe màu bổ sung. Khoảng bước sóng: Miessler 5e, Bảng 11.1
+function t5BanhXeMau() {
+  const cx = 250, cy = 190, R = 130, mau = [['Đỏ', '650–700', '#d7263d', '#fff'], ['Cam', '580–650', '#f08a24', DEN], ['Vàng', '550–580', '#f4d03f', DEN], ['Lục', '490–550', '#2e9e5b', '#fff'], ['Lam', '450–490', '#2a6fdb', '#fff'], ['Tím', '400–450', '#7d3fbf', '#fff']];
+  const p = (g, r) => [cx + r * Math.cos(g * Math.PI / 180), cy + r * Math.sin(g * Math.PI / 180)];
+  let s = '';
+  mau.forEach(([ten, kh, nen, chuMau], i) => {
+    const a = -120 + i * 60, [x1, y1] = p(a, R), [x2, y2] = p(a + 60, R), [tx, ty] = p(a + 30, R * .62), [nx, ny] = p(a + 30, R + 34);
+    s += `<path d="M${cx} ${cy} L${x1.toFixed(1)} ${y1.toFixed(1)} A${R} ${R} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)} Z" fill="${nen}" stroke="#fff" stroke-width="2"/>`
+      + chu(tx, ty + 5, ten, `font-weight="600" fill="${chuMau}"`) + chu(nx, ny + 5, kh + ' nm', 'font-size="13"');
+  });
+  const [ax, ay] = p(-90, R * .3), [bx, by] = p(90, R * .3);
+  return svg(500, 405, 'Bánh xe màu: hai màu bổ sung cho nhau nằm ở hai ô đối diện',
+    s + mui(ax, ay, bx, by, '#fff', 2.5) + mui(bx, by, ax, ay, '#fff', 2.5) + `<circle cx="${cx}" cy="${cy}" r="5" fill="#fff"/>`
+    + chu(cx, 396, 'hấp thụ màu ở một ô → thấy màu ở ô đối diện', `font-size="13.5" fill="${XAM}"`));
+}
+
+// Sơ đồ mức năng lượng định tính: chuyển điện tích phối tử → kim loại (LMCT) và kim loại → phối tử (MLCT)
+function t5ChuyenDienTich() {
+  const e = (x, y) => `<circle cx="${x}" cy="${y - 7}" r="4" fill="${DEN}"/>`;
+  const khung = (X, ten, than, ghi) => chu(X + 170, 24, ten, 'font-weight="600"') + chu(X + 80, 50, 'orbital chủ yếu', `font-size="12.5" fill="${XAM}"`) + chu(X + 80, 66, 'của kim loại', `font-size="12.5" fill="${XAM}"`)
+    + chu(X + 260, 50, 'orbital chủ yếu', `font-size="12.5" fill="${XAM}"`) + chu(X + 260, 66, 'của phối tử', `font-size="12.5" fill="${XAM}"`) + than + ghi.map((t, i) => chu(X + 170, 300 + i * 19, t, 'font-size="13.5"')).join('');
+  const lmct = t5Muc(80, 110, 80) + chu(22, 115, 'd', 'font-size="13"') + t5Muc(80, 150, 80) + e(66, 150) + chu(22, 155, 'd', 'font-size="13"')
+    + t5Muc(260, 230, 80) + e(246, 230) + e(274, 230) + t5Muc(260, 260, 80) + e(246, 260) + e(274, 260) + chu(326, 250, 'σ, π', 'font-size="13"') + chu(326, 267, '(đầy)', `font-size="12.5" fill="${XAM}"`)
+    + mui(232, 226, 112, 156, CAM, 3) + chu(196, 178, 'LMCT', `font-weight="600" fill="${CAM}"`) + mui(52, 148, 52, 114, XANH, 2) + chu(34, 136, 'd–d', `font-size="12.5" fill="${XANH}"`);
+  const X = 380, mlct = t5Muc(X + 260, 100, 80) + t5Muc(X + 260, 124, 80) + chu(X + 326, 110, 'π*', 'font-size="13"') + chu(X + 326, 127, '(trống)', `font-size="12.5" fill="${XAM}"`)
+    + t5Muc(X + 80, 150, 80) + chu(X + 22, 155, 'd', 'font-size="13"') + t5Muc(X + 80, 210, 80) + e(X + 58, 210) + e(X + 80, 210) + e(X + 102, 210) + chu(X + 22, 215, 'd', 'font-size="13"') + chu(X + 80, 232, '(có electron)', `font-size="12.5" fill="${XAM}"`)
+    + mui(X + 112, 202, X + 228, 130, CAM, 3) + chu(X + 150, 152, 'MLCT', `font-weight="600" fill="${CAM}"`) + mui(X + 52, 206, X + 52, 154, XANH, 2) + chu(X + 34, 184, 'd–d', `font-size="12.5" fill="${XANH}"`);
+  return svg(760, 345, 'Sơ đồ mức năng lượng của chuyển điện tích từ phối tử sang kim loại và từ kim loại sang phối tử',
+    khung(0, 'a) LMCT: phối tử → kim loại', lmct, ['kim loại số oxi hoá cao, dễ bị khử;', 'phối tử dễ bị oxi hoá (O²⁻, Cl⁻, Br⁻, I⁻)'])
+    + khung(X, 'b) MLCT: kim loại → phối tử', mlct, ['kim loại số oxi hoá thấp, dễ bị oxi hoá;', 'phối tử có π* trống thấp (bpy, phen, CO, CN⁻)'])
+    + doan(370, 40, 370, 330, '#cfd8dc', 'stroke-dasharray="4 4"'));
+}
+
+// Máy quang phổ UV-Vis hai chùm tia (sơ đồ khối)
+function t5MayHaiChum() {
+  return svg(780, 270, 'Sơ đồ khối máy quang phổ tử ngoại – khả kiến hai chùm tia',
+    t5Hop(70, 130, 110, 56, '') + chu(70, 124, 'Nguồn sáng', 'font-size="13.5"') + chu(70, 142, 'đèn D₂ + đèn W', `font-size="12.5" fill="${XAM}"`)
+    + mui(126, 130, 172, 130, CAM, 3) + t5Hop(230, 130, 110, 56, '') + chu(230, 124, 'Bộ đơn sắc', 'font-size="13.5"') + chu(230, 142, 'chọn bước sóng λ', `font-size="12.5" fill="${XAM}"`)
+    + mui(286, 130, 336, 130, CAM, 2.5) + doan(330, 150, 362, 110, XANH, 'stroke-width="5"') + chu(346, 176, 'chia chùm', `font-size="12.5" fill="${XANH}"`)
+    + mui(350, 122, 448, 72, CAM, 2) + mui(350, 134, 448, 188, CAM, 2)
+    + o(450, 40, 56, 64, '#fbdcc9', CAM, 'stroke-width="1.5"') + chu(478, 30, 'cuvet mẫu', 'font-size="13.5"') + chu(478, 77, 'I', `font-weight="600" fill="${CAM}"`)
+    + o(450, 158, 56, 64, '#f7f9fa', XAM, 'stroke-width="1.5"') + chu(478, 242, 'cuvet so sánh (dung môi)', 'font-size="13.5"') + chu(478, 195, 'I₀', `font-weight="600" fill="${XAM}"`)
+    + mui(508, 72, 598, 118, CAM, 1.6) + mui(508, 188, 598, 142, CAM, 2)
+    + t5Hop(650, 130, 100, 56, 'Detector') + chu(650, 186, 'A = log(I₀/I)', 'font-size="13.5" font-weight="600"') + chu(650, 206, 'tại từng bước sóng', `font-size="12.5" fill="${XAM}"`));
+}
+
+// Vùng hoá trị, vùng dẫn, vùng cấm Eg và bờ hấp thụ của chất bán dẫn (sơ đồ định tính)
+function t5VungCam() {
+  const bo = []; for (let x = 0; x <= 240; x += 4) bo.push(`${(440 + x).toFixed(0)} ${(236 - 150 / (1 + Math.exp((x - 110) / 9))).toFixed(1)}`);
+  return svg(760, 300, 'Vùng hoá trị, vùng dẫn và bờ hấp thụ của chất bán dẫn',
+    chu(170, 22, 'a) Sơ đồ vùng năng lượng', 'font-weight="600"')
+    + o(70, 44, 200, 56, '#f7f9fa', XAM) + chu(170, 77, 'vùng dẫn (trống)', 'font-size="13.5"')
+    + o(70, 190, 200, 56, '#cfe6ee', XANH) + chu(170, 223, 'vùng hoá trị (đầy)', 'font-size="13.5"')
+    + mui(290, 190, 290, 102, XAM, 1.4) + mui(290, 100, 290, 188, XAM, 1.4) + chu(316, 150, 'Eg', 'font-weight="600"')
+    + mui(150, 190, 150, 102, CAM, 3) + chu(104, 140, 'hν ≥ Eg', `font-size="13" fill="${CAM}"`) + chu(104, 158, 'bị hấp thụ', `font-size="13" fill="${CAM}"`)
+    + mui(210, 190, 210, 150, XAM, 2, 'stroke-dasharray="5 4"') + chu(226, 128, 'hν < Eg:', `font-size="13" fill="${XAM}"`) + chu(226, 144, 'đi qua', `font-size="13" fill="${XAM}"`)
+    + chu(170, 276, 'năng lượng tăng từ dưới lên', `font-size="12.5" fill="${XAM}"`)
+    + chu(570, 22, 'b) Phổ hấp thụ (sơ đồ định tính)', 'font-weight="600"')
+    + doan(440, 236, 700, 236, XAM) + doan(440, 236, 440, 50, XAM) + chu(424, 60, 'A', 'font-style="italic"') + chu(690, 258, 'λ', 'font-style="italic"')
+    + `<path d="M${bo.join(' L')}" fill="none" stroke="${CAM}" stroke-width="2.5"/>`
+    + doan(574, 236, 574, 244, DEN) + chu(574, 262, 'λg = hc/Eg', 'font-size="13.5" font-weight="600"') + chu(490, 76, 'hấp thụ mạnh', 'font-size="13"') + chu(650, 220, 'trong suốt', 'font-size="13"') + chu(602, 150, 'bờ hấp thụ', `font-size="13" fill="${CAM}"`));
+}
+
+// Đồ thị Tauc minh hoạ (sơ đồ định tính, không theo số liệu của chất nào)
+function t5Tauc() {
+  const X = e => 80 + (e - 2) * 380, Y = v => 250 - v * 190, f = e => .02 + (e > 2.5 ? (e - 2.5) * 1.55 : 0) + .05 * Math.exp(-((e - 2.5) ** 2) / .004) * (e <= 2.5 ? 1 : .2), p = [];
+  for (let e = 2; e <= 3.1001; e += .01) p.push(`${X(e).toFixed(1)} ${Y(Math.min(f(e), 1)).toFixed(1)}`);
+  return svg(600, 320, 'Đồ thị Tauc: ngoại suy đoạn thẳng xuống trục hoành để tìm Eg',
+    doan(80, 250, 540, 250, XAM) + doan(80, 250, 80, 40, XAM) + chu(70, 34, '(F(R)·hν)ⁿ', 'font-size="13.5"') + chu(520, 274, 'hν / eV', 'font-size="13.5"')
+    + doan(X(2.44), Y(-.07), X(3.06), Y(.89), XANH, 'stroke-width="1.6" stroke-dasharray="6 5"')
+    + `<path d="M${p.join(' L')}" fill="none" stroke="${CAM}" stroke-width="2.5"/>`
+    + `<circle cx="${X(2.485)}" cy="250" r="5" fill="${XANH}"/>` + chu(X(2.485), 276, 'Eg', `font-weight="600" fill="${XANH}"`)
+    + chu(X(2.2), 222, 'chân phổ: hν < Eg', `font-size="13" fill="${XAM}"`) + chu(X(2.62), 92, 'đoạn thẳng', `font-size="13" fill="${CAM}"`) + chu(X(2.62), 110, 'dùng để ngoại suy', `font-size="13" fill="${CAM}"`)
+    + chu(310, 308, 'sơ đồ định tính', `font-size="12.5" fill="${XAM}"`));
+}
+
+// I₂ tự do và phức cho – nhận với dung môi: vân khả kiến dịch về phía năng lượng cao, xuất hiện vân chuyển điện tích. Theo ý của Miessler 5e, Hình 6.10 (định tính)
+function t5Iod() {
+  const e2 = (x, y) => `<circle cx="${x - 9}" cy="${y - 7}" r="4" fill="${DEN}"/><circle cx="${x + 9}" cy="${y - 7}" r="4" fill="${DEN}"/>`;
+  const noi = (a, b, c, d) => doan(a, b, c, d, '#cfd8dc', 'stroke-dasharray="4 4"');
+  return svg(720, 330, 'Mức năng lượng của I₂ tự do, của chất cho và của phức cho – nhận',
+    chu(110, 24, 'I₂ tự do', 'font-weight="600"') + chu(360, 24, 'Phức I₂ · chất cho', 'font-weight="600"') + chu(610, 24, 'Chất cho (dung môi)', 'font-weight="600"')
+    + t5Muc(110, 120, 80) + chu(40, 125, 'σ*', 'font-size="13.5"') + t5Muc(110, 210, 80) + e2(110, 210) + chu(40, 215, 'π*', 'font-size="13.5"')
+    + t5Muc(360, 80, 80) + chu(430, 76, 'σ* của phức', 'font-size="13"') + t5Muc(360, 210, 80) + e2(360, 210) + t5Muc(360, 280, 80) + e2(360, 280) + chu(428, 300, 'σ của phức', 'font-size="13"')
+    + t5Muc(610, 240, 80) + e2(610, 240) + chu(610, 262, 'cặp electron', `font-size="12.5" fill="${XAM}"`)
+    + noi(150, 120, 320, 80) + noi(150, 210, 320, 210) + noi(570, 240, 400, 280) + noi(570, 240, 400, 80) + noi(150, 120, 320, 280)
+    + mui(96, 208, 96, 124, XANH, 3) + chu(150, 170, 'khả kiến', `font-size="13" fill="${XANH}"`)
+    + mui(340, 208, 340, 84, XANH, 3) + chu(296, 150, 'khả kiến,', `font-size="13" fill="${XANH}"`) + chu(296, 167, 'ΔE lớn hơn', `font-size="13" fill="${XANH}"`)
+    + mui(384, 278, 384, 84, CAM, 3) + chu(436, 170, 'chuyển điện tích', `font-size="13" fill="${CAM}"`) + chu(436, 187, '(tử ngoại)', `font-size="13" fill="${CAM}"`));
+}
+Object.assign(HINH, { 't5-banh-xe-mau': t5BanhXeMau, 't5-chuyen-dien-tich': t5ChuyenDienTich, 't5-may-hai-chum': t5MayHaiChum, 't5-vung-cam': t5VungCam, 't5-tauc': t5Tauc, 't5-iod': t5Iod });
+
+/* ---------- Tuần 6: phổ hấp thụ electron II ---------- */
+const t6Chu = (x, y, t, neo = 'middle', k = '') => `<text x="${x}" y="${y}" text-anchor="${neo}" ${k}>${t}</text>`;
+const t6Duong = (p, m, w, k = '') => p.length < 2 ? '' : `<path d="M${p.map(q => q[0].toFixed(1) + ' ' + q[1].toFixed(1)).join(' L')}" fill="none" stroke="${m}" stroke-width="${w}" ${k}/>`;
+
+// Trị riêng (xếp tăng dần) của một ma trận đối xứng nhỏ, bằng phép quay Jacobi
+function t6TriRieng(A0) {
+  const n = A0.length, A = A0.map(r => r.slice());
+  for (let lan = 0; lan < 60; lan++) {
+    let ngoai = 0; for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) ngoai += A[i][j] ** 2;
+    if (ngoai < 1e-20) break;
+    for (let p = 0; p < n; p++) for (let q = p + 1; q < n; q++) {
+      if (Math.abs(A[p][q]) < 1e-15) continue;
+      const th = (A[q][q] - A[p][p]) / (2 * A[p][q]), t = (th < 0 ? -1 : 1) / (Math.abs(th) + Math.sqrt(th * th + 1)), c = 1 / Math.sqrt(t * t + 1), s = t * c;
+      for (let k = 0; k < n; k++) { const a = A[k][p], b = A[k][q]; A[k][p] = c * a - s * b; A[k][q] = s * a + c * b; }
+      for (let k = 0; k < n; k++) { const a = A[p][k], b = A[q][k]; A[p][k] = c * a - s * b; A[q][k] = s * a + c * b; }
+    }
+  }
+  return A.map((r, i) => r[i]).sort((a, b) => a - b);
+}
+// Ma trận đối xứng từ đường chéo d và nửa trên (đọc theo hàng)
+const t6MaTran = (d, tren = []) => { const n = d.length, M = d.map((x, i) => d.map((_, j) => i === j ? x : 0)); let k = 0; for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) M[i][j] = M[j][i] = tren[k++]; return M; };
+
+// Ma trận năng lượng của Tanabe và Sugano (J. Phys. Soc. Jpn. 1954, 9, 753) cho d² và d³ trong trường bát diện, đơn vị B (B = 1), C = tỉ số C/B, D = Dq/B.
+// Với d⁸ và d⁷ chỉ cần đổi dấu Dq. Đã đối chiếu với phép chéo hoá đầy đủ 45 (d², d⁸) và 120 (d³, d⁷) định thức Slater: lệch dưới 10⁻¹² B.
+// Mỗi dòng: [nhãn, độ bội spin, hàm (C, D) → ma trận, nhãn riêng cho từng nghiệm (nếu cần)]
+const T6_R2 = Math.SQRT2, T6_R3 = Math.sqrt(3), T6_R6 = Math.sqrt(6);
+const T6_TS = {
+  2: [
+    ['T₁g', 3, (C, D) => t6MaTran([-5 - 8 * D, 4 + 2 * D], [6]), ['³T₁g(F)', '³T₁g(P)']],
+    ['T₂g', 3, (C, D) => [[-8 + 2 * D]]],
+    ['A₂g', 3, (C, D) => [[-8 + 12 * D]]],
+    ['A₁g', 1, (C, D) => t6MaTran([10 + 5 * C - 8 * D, 8 + 4 * C + 12 * D], [T6_R6 * (2 + C)])],
+    ['Eg', 1, (C, D) => t6MaTran([1 + 2 * C - 8 * D, 2 * C + 12 * D], [-2 * T6_R3])],
+    ['T₂g', 1, (C, D) => t6MaTran([1 + 2 * C - 8 * D, 2 * C + 2 * D], [2 * T6_R3])],
+    ['T₁g', 1, (C, D) => [[4 + 2 * C + 2 * D]]],
+  ],
+  3: [
+    ['A₂g', 4, (C, D) => [[-15 - 12 * D]]],
+    ['T₂g', 4, (C, D) => [[-15 - 2 * D]]],
+    ['T₁g', 4, (C, D) => t6MaTran([-3 - 2 * D, -12 + 8 * D], [6]), ['⁴T₁g(F)', '⁴T₁g(P)']],
+    ['Eg', 2, (C, D) => t6MaTran([-6 + 3 * C - 12 * D, 8 + 6 * C - 2 * D, -1 + 3 * C - 2 * D, -8 + 4 * C + 18 * D], [-6 * T6_R2, -3 * T6_R2, 0, 10, T6_R3 * (2 + C), 2 * T6_R3])],
+    ['T₁g', 2, (C, D) => t6MaTran([-6 + 3 * C - 12 * D, 3 * C - 2 * D, -6 + 3 * C - 2 * D, -6 + 3 * C + 8 * D, -2 + 3 * C + 8 * D], [-3, 3, 0, -2 * T6_R3, -3, 3, 3 * T6_R3, -3, -T6_R3, 2 * T6_R3])],
+    ['T₂g', 2, (C, D) => t6MaTran([5 * C - 12 * D, -6 + 3 * C - 2 * D, 4 + 3 * C - 2 * D, 6 + 5 * C + 8 * D, -2 + 3 * C + 8 * D], [-3 * T6_R3, -5 * T6_R3, 4 + 2 * C, 2, 3, -3 * T6_R3, -3 * T6_R3, -T6_R3, T6_R3, 10])],
+    ['A₁g', 2, (C, D) => [[-11 + 3 * C - 2 * D]]],
+    ['A₂g', 2, (C, D) => [[9 + 3 * C - 2 * D]]],
+  ],
+};
+const T6_MU = ['', '¹', '²', '³', '⁴'];
+
+// Giản đồ Tanabe–Sugano vẽ từ tính toán: n = 2, 3 hoặc 8; cb = C/B; tuDo = số hạng ion tự do [nhãn, E/B]
+function t6TanabeSugano(n, cb, tuDo) {
+  const bo = T6_TS[n === 8 ? 2 : n], dau = n === 8 ? -1 : 1, boiCoBan = Math.max(...bo.map(b => b[1]));
+  const X0 = 96, X1 = 560, Y0 = 430, Y1 = 34, XM = 40, YM = 70, X = x => X0 + x / XM * (X1 - X0), Y = e => Y0 - e / YM * (Y0 - Y1);
+  const cot = []; for (let x = 0; x <= XM + 1e-9; x += .5) cot.push(x);
+  const tri = cot.map(x => bo.map(b => t6TriRieng(b[2](cb, dau * x / 10)))), day = tri.map(t => Math.min(...t.flat()));
+  let s = '', phai = [], tren = [];
+  bo.forEach((b, i) => b[2](cb, 0).forEach((_, r) => {
+    const E = cot.map((x, k) => tri[k][i][r] - day[k]), chinh = b[1] === boiCoBan, ten = b[3]?.[r] ?? T6_MU[b[1]] + b[0];
+    if (E.every(e => e < 1e-9)) { s += doan(X0, Y0, X1, Y0, CAM, 'stroke-width="3"') + t6Chu(X1 + 8, Y0 + 5, ten, 'start', `font-size="13" font-weight="600" fill="${CAM}"`); return; }
+    const p = []; let ra = null;
+    for (let k = 0; k < cot.length; k++) {
+      if (E[k] <= YM) { p.push([X(cot[k]), Y(E[k])]); continue; }
+      if (k > 0 && E[k - 1] <= YM) { const f = (YM - E[k - 1]) / (E[k] - E[k - 1]); ra = X(cot[k - 1] + f * .5); p.push([ra, Y1]); }
+      break;
+    }
+    s += t6Duong(p, chinh ? CAM : XANH, chinh ? 2.6 : 1.1, chinh ? '' : 'opacity=".85"');
+    if (ra === null && E.at(-1) <= YM) phai.push({ y: Y(E.at(-1)) + 4, ten, chinh });
+    else if (ra !== null) tren.push({ x: ra, ten, chinh });
+  }));
+  phai.sort((a, b) => b.y - a.y); phai.forEach((l, i) => { if (i && phai[i - 1].y - l.y < 14) l.y = phai[i - 1].y - 14; });
+  tren.sort((a, b) => a.x - b.x); let hang = 0; tren.forEach((l, i) => { hang = i && l.x - tren[i - 1].x < 40 ? (hang + 1) % 2 : 0; l.y = Y1 - 6 - hang * 14; });
+  const nhan = l => `font-size="${l.chinh ? 13 : 12}" ${l.chinh ? `font-weight="600" fill="${CAM}"` : `fill="${XANH}"`}`;
+  s += phai.map(l => t6Chu(X1 + 8, l.y, l.ten, 'start', nhan(l))).join('') + tren.map(l => t6Chu(l.x, l.y, l.ten, 'middle', nhan(l))).join('');
+  let truc = doan(X0, Y0, X0, Y1, DEN) + doan(X0, Y1, X1, Y1, '#cfd8dc') + doan(X1, Y0, X1, Y1, '#cfd8dc');
+  for (let x = 0; x <= XM; x += 10) truc += doan(X(x), Y0, X(x), Y0 + 6, DEN) + chu(X(x), Y0 + 22, x, 'font-size="13"') + (x ? doan(X(x), Y0, X(x), Y1, '#e3e9ec') : '');
+  for (let e = 0; e <= YM; e += 10) truc += doan(X0 - 6, Y(e), X0, Y(e), DEN) + t6Chu(X0 - 10, Y(e) + 4.5, e, 'end', 'font-size="13"') + (e ? doan(X0, Y(e), X1, Y(e), '#e3e9ec') : '');
+  const td = tuDo.map(([t, e]) => ({ t, y: Y(e) + 4 })).sort((a, b) => b.y - a.y); td.forEach((l, i) => { if (i && td[i - 1].y - l.y < 13) l.y = td[i - 1].y - 13; });
+  truc += td.map(l => t6Chu(X0 - 38, l.y, l.t, 'end', `font-size="12.5" fill="${XAM}"`)).join('');
+  return svg(650, 480, `Giản đồ Tanabe–Sugano của cấu hình d${n} trong trường bát diện, vẽ từ tính toán`,
+    truc + s + chu((X0 + X1) / 2, Y0 + 44, 'Δo / B', 'font-size="14"') + `<text transform="translate(18 ${(Y0 + Y1) / 2}) rotate(-90)" text-anchor="middle" font-size="14">E / B</text>`
+    + t6Chu(X0 + 10, Y1 + 18, `d${'⁰¹²³⁴⁵⁶⁷⁸⁹'[n]}, C/B = ${String(cb).replace('.', ',')}`, 'start', 'font-size="13.5" font-weight="600"'));
+}
+const t6TSd2 = () => t6TanabeSugano(2, 4.42, [['³F', 0], ['¹D', 5 + 2 * 4.42], ['³P', 15], ['¹G', 12 + 2 * 4.42], ['¹S', 22 + 7 * 4.42]]);
+const t6TSd3 = () => t6TanabeSugano(3, 4.5, [['⁴F', 0], ['⁴P', 15], ['²G', 4 + 3 * 4.5], ['²H, ²P', 9 + 3 * 4.5], ['²D', 20 + 5 * 4.5 - Math.sqrt(193 + 8 * 4.5 + 4 * 4.5 ** 2)], ['²F', 24 + 3 * 4.5]]);
+const t6TSd8 = () => t6TanabeSugano(8, 4.71, [['³F', 0], ['¹D', 5 + 2 * 4.71], ['³P', 15], ['¹G', 12 + 2 * 4.71], ['¹S', 22 + 7 * 4.71]]);
+
+// Giản đồ Orgel cho số hạng D: một đường đi lên, một đường đi xuống, không có tương tác
+function t6OrgelD() {
+  const XC = 330, Y = 170, W = 230, x = d => XC + d * W, y = e => Y - e * 20;
+  return svg(660, 330, 'Giản đồ Orgel cho số hạng cơ bản D: d¹, d⁴, d⁶, d⁹',
+    doan(XC, 30, XC, 270, XAM, 'stroke-dasharray="4 4"') + doan(x(-1), Y, x(1), Y, '#cfd8dc')
+    + doan(x(-1), y(-6), x(1), y(6), XANH, 'stroke-width="2.6"') + doan(x(-1), y(4), x(1), y(-4), CAM, 'stroke-width="2.6"')
+    + t6Chu(x(1) + 8, y(6) + 5, 'Eg', 'start', `font-weight="600" fill="${XANH}"`) + t6Chu(x(1) + 8, y(-4) + 5, 'T₂g', 'start', `font-weight="600" fill="${CAM}"`)
+    + t6Chu(x(-1) - 8, y(4) + 5, 'T₂g', 'end', `font-weight="600" fill="${CAM}"`) + t6Chu(x(-1) - 8, y(-6) + 5, 'Eg', 'end', `font-weight="600" fill="${XANH}"`)
+    + t6Chu(XC - 10, Y - 8, 'D', 'end', 'font-weight="600"')
+    + mui(x(.8), y(-3.2), x(.8), y(4.8) + 2, DEN, 1.8) + t6Chu(x(.8) - 8, Y - 14, 'Δo', 'end', 'font-size="14"')
+    + mui(x(-.8), y(-4.8), x(-.8), y(3.2) + 2, DEN, 1.8) + t6Chu(x(-.8) + 8, Y - 14, 'Δo', 'start', 'font-size="14"')
+    + t6Chu(x(.8) + 6, y(4.8) + 26, '+6Dq', 'start', `font-size="12.5" fill="${XAM}"`) + t6Chu(x(.8) + 6, y(-3.2) - 12, '−4Dq', 'start', `font-size="12.5" fill="${XAM}"`)
+    + mui(XC + 12, 292, x(1), 292, XAM, 1.5) + mui(XC - 12, 292, x(-1), 292, XAM, 1.5) + chu(XC, 297, '0', `font-size="13" fill="${XAM}"`)
+    + chu(x(.55), 284, 'Δ tăng', `font-size="13" fill="${XAM}"`) + chu(x(-.55), 284, 'Δ tăng', `font-size="13" fill="${XAM}"`)
+    + chu(x(.55), 314, 'd¹, d⁶ bát diện;  d⁴, d⁹ tứ diện', 'font-size="13.5"') + chu(x(-.55), 314, 'd⁴, d⁹ bát diện;  d¹, d⁶ tứ diện', 'font-size="13.5"')
+    + `<text transform="translate(20 ${Y}) rotate(-90)" text-anchor="middle" font-size="14">Năng lượng</text>`);
+}
+
+// Giản đồ Orgel cho số hạng F và P cùng độ bội, tính từ ma trận 2 × 2 của hai số hạng T₁ (đơn vị B; trục hoành Dq/B từ −2 đến 2)
+function t6OrgelF() {
+  const XC = 340, Y = 215, W = 235, DM = 2, x = d => XC + d / DM * W, y = e => Y - e * 5.2;
+  const T1 = (d, k) => (15 - 6 * d + k * Math.sqrt((15 + 6 * d) ** 2 + 64 * d * d)) / 2;
+  const ve = f => { const p = []; for (let d = -DM; d <= DM + 1e-9; d += .05) p.push([x(d), y(f(d))]); return p; };
+  const thang = d => [[x(-DM), y(-6 * -DM)], [x(DM), y(-6 * DM)]];
+  return svg(700, 440, 'Giản đồ Orgel cho số hạng cơ bản F: d², d³, d⁷, d⁸ spin cao',
+    doan(XC, 24, XC, 380, XAM, 'stroke-dasharray="4 4"')
+    + t6Duong(thang(), '#9fb0b7', 1.2, 'stroke-dasharray="5 4"') + doan(x(-DM), y(15), x(DM), y(15), '#9fb0b7', 'stroke-width="1.2" stroke-dasharray="5 4"')
+    + t6Duong(ve(d => 12 * d), XANH, 2.4) + t6Duong(ve(d => 2 * d), DEN, 2.4) + t6Duong(ve(d => T1(d, -1)), CAM, 2.6) + t6Duong(ve(d => T1(d, 1)), CAM, 2.6)
+    + t6Chu(XC - 8, y(0) - 8, 'F', 'end', 'font-weight="600"') + t6Chu(XC - 8, y(15) - 8, 'P', 'end', 'font-weight="600"') + mui(XC + 14, y(.6), XC + 14, y(14.4), XAM, 1.4) + t6Chu(XC + 20, y(7.5) + 5, '15B', 'start', `font-size="13" fill="${XAM}"`)
+    + t6Chu(x(DM) + 8, y(24) + 5, 'A₂g', 'start', `font-weight="600" fill="${XANH}"`) + t6Chu(x(DM) + 8, y(T1(DM, 1)) + 5, 'T₁g(P)', 'start', `font-weight="600" fill="${CAM}"`)
+    + t6Chu(x(DM) + 8, y(4) + 5, 'T₂g', 'start', 'font-weight="600"') + t6Chu(x(DM) + 8, y(T1(DM, -1)) + 5, 'T₁g(F)', 'start', `font-weight="600" fill="${CAM}"`)
+    + t6Chu(x(-DM) - 8, y(T1(-DM, 1)) + 5, 'T₁g(P)', 'end', `font-weight="600" fill="${CAM}"`) + t6Chu(x(-DM) - 8, y(T1(-DM, -1)) + 5, 'T₁g(F)', 'end', `font-weight="600" fill="${CAM}"`)
+    + t6Chu(x(-DM) - 8, y(-4) + 5, 'T₂g', 'end', 'font-weight="600"') + t6Chu(x(-DM) - 8, y(-24) + 5, 'A₂g', 'end', `font-weight="600" fill="${XANH}"`)
+    + t6Chu(x(1.2), y(-6 * 1.2) + 22, 'nếu không tương tác', 'middle', 'font-size="12" fill="#7d8e95"')
+    + mui(XC + 12, 398, x(DM), 398, XAM, 1.5) + mui(XC - 12, 398, x(-DM), 398, XAM, 1.5) + chu(XC, 403, '0', `font-size="13" fill="${XAM}"`)
+    + chu(x(1.1), 390, 'Δ tăng', `font-size="13" fill="${XAM}"`) + chu(x(-1.1), 390, 'Δ tăng', `font-size="13" fill="${XAM}"`)
+    + chu(x(1.1), 424, 'd², d⁷ bát diện;  d³, d⁸ tứ diện', 'font-size="13.5"') + chu(x(-1.1), 424, 'd³, d⁸ bát diện;  d², d⁷ tứ diện', 'font-size="13.5"')
+    + `<text transform="translate(20 ${Y}) rotate(-90)" text-anchor="middle" font-size="14">Năng lượng</text>`);
+}
+
+// Các mức orbital σ, π, n, π*, σ* và bốn loại chuyển mức của phân tử hữu cơ (sơ đồ định tính, không theo tỉ lệ)
+function t6ChuyenMucHuuCo() {
+  const muc = [['σ*', 50, XAM], ['π*', 100, CAM], ['n', 190, XANH], ['π', 240, CAM], ['σ', 300, XAM]], yy = Object.fromEntries(muc.map(m => [m[0], m[1]]));
+  const len = (x, a, b, m, t, ghi) => mui(x, yy[a] - 3, x, yy[b] + 5, m, 2.4) + chu(x, 330, t, 'font-size="13.5" font-weight="600"') + chu(x, 350, ghi, `font-size="12.5" fill="${XAM}"`);
+  return svg(640, 365, 'Các mức orbital σ, π, n, π*, σ* và bốn loại chuyển mức electron của phân tử hữu cơ',
+    muc.map(([t, y, m]) => doan(110, y, 590, y, m, `stroke-width="${t.includes('*') ? 1.6 : 2.6}" ${t.includes('*') ? 'stroke-dasharray="7 4"' : ''}`) + t6Chu(96, y + 5, t, 'end', `font-weight="600" fill="${m}"`)).join('')
+    + t6Chu(20, 80, 'trống', 'start', `font-size="12.5" fill="${XAM}"`) + t6Chu(20, 250, 'có electron', 'start', `font-size="12.5" fill="${XAM}"`)
+    + len(170, 'σ', 'σ*', XAM, 'σ → σ*', 'dưới 200 nm') + len(290, 'n', 'σ*', XAM, 'n → σ*', 'quanh 200 nm')
+    + len(410, 'π', 'π*', CAM, 'π → π*', 'mạnh') + len(530, 'n', 'π*', XANH, 'n → π*', 'yếu, sóng dài nhất'));
+}
+
+// Đồ thị Job cho phức ML₃: hai đường tiệm cận cắt nhau tại phần mol phối tử 0,75 (sơ đồ, không phải số liệu đo)
+function t6Job() {
+  const X0 = 80, X1 = 560, Y0 = 290, Y1 = 40, X = v => X0 + v * (X1 - X0), Y = a => Y0 - a * (Y0 - Y1), xm = .75;
+  const t1 = v => v / xm * .9, t2 = v => (1 - v) / (1 - xm) * .9, thuc = v => -Math.log(Math.exp(-9 * t1(v)) + Math.exp(-9 * t2(v))) / 9;
+  const p = []; for (let v = 0; v <= 1.0001; v += .01) p.push([X(v), Y(Math.max(0, thuc(v)))]);
+  let truc = doan(X0, Y0, X1, Y0, DEN) + doan(X0, Y0, X0, Y1 - 10, DEN);
+  for (let v = 0; v <= 1.001; v += .25) truc += doan(X(v), Y0, X(v), Y0 + 6, DEN) + chu(X(v), Y0 + 22, String(v).replace('.', ','), 'font-size="13"');
+  return svg(640, 350, 'Đồ thị Job: độ hấp thụ theo phần mol của phối tử, cực đại tại 0,75 ứng với phức ML₃',
+    truc + doan(X(0), Y(0), X(.86), Y(t1(.86)), XAM, 'stroke-dasharray="6 4"') + doan(X(1), Y(0), X(.66), Y(t2(.66)), XAM, 'stroke-dasharray="6 4"')
+    + t6Duong(p, CAM, 2.6) + [.1, .2, .3, .4, .5, .6, .7, .8, .9].map(v => `<circle cx="${X(v).toFixed(1)}" cy="${Y(thuc(v)).toFixed(1)}" r="4" fill="${CAM}"/>`).join('')
+    + doan(X(xm), Y(.9), X(xm), Y0, XANH, 'stroke-dasharray="3 4"') + t6Chu(X(xm) - 8, Y0 - 10, 'x = 0,75', 'end', `font-size="13" fill="${XANH}"`)
+    + t6Chu(X(xm) + 12, Y(.9) + 2, 'giao điểm của hai tiếp tuyến', 'start', `font-size="13" fill="${XAM}"`) + t6Chu(X(.3), Y(.62), 'thiếu phối tử', 'middle', `font-size="13" fill="${XAM}"`) + t6Chu(X(.95), Y(.42), 'thiếu kim loại', 'middle', `font-size="13" fill="${XAM}"`)
+    + chu((X0 + X1) / 2, Y0 + 46, 'phần mol của phối tử, x = n(L) : [n(M) + n(L)]', 'font-size="14"') + `<text transform="translate(26 ${(Y0 + Y1) / 2}) rotate(-90)" text-anchor="middle" font-size="14">A (đã hiệu chỉnh)</text>`);
+}
+Object.assign(HINH, { 't6-chuyen-muc-huu-co': t6ChuyenMucHuuCo, 't6-orgel-d': t6OrgelD, 't6-orgel-f': t6OrgelF, 't6-ts-d2': t6TSd2, 't6-ts-d3': t6TSd3, 't6-ts-d8': t6TSd8, 't6-job': t6Job });

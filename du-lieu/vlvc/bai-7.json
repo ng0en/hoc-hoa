@@ -1,0 +1,220 @@
+{
+ "buoi": 7,
+ "tieuDe": "Thực hành 1: nặn và tạo hình",
+ "moDau": "",
+ "phan": [
+  {
+   "so": "p1",
+   "ten": "Mục tiêu bài học",
+   "muc": [
+    {
+     "ma": "p1",
+     "ten": null,
+     "loai": "mo-dau",
+     "html": "<p>Học phần CHEM1458 – Vật liệu vô cơ · Phần 2: Gốm sứ · Buổi thực hành, không có lí thuyết mới.</p>\n<p>Sau buổi thực hành, sinh viên có thể:</p>\n<ol>\n<li>Nhào phối liệu đất sét đỏ có bột thuỷ tinh tái chế, nặn và tạo hình 1–2 sản phẩm nhỏ bằng cán lá rồi cắt, ép khuôn thạch cao hoặc vuốt tay.</li>\n<li>Làm 6 mẫu thử có vạch mốc 100 mm của nhóm; đo và tính độ ẩm, co sấy, co nung, co toàn phần theo công thức của buổi 6.</li>\n<li>Giải thích vai trò của bột thuỷ tinh trong xương nung ở 800 °C và dự đoán trước kết quả của nhóm.</li>\n</ol>\n<p><strong>Câu hỏi của buổi.</strong> Thêm bao nhiêu bột thuỷ tinh thì xương kết khối được ở 800 °C?</p>\n<section class=\"hop cach-lam\"><p class=\"nhan\">Cách học</p>\n<p>Trước buổi: đọc mục 1–2 và làm ba câu ở mục 5. Trong buổi: làm theo mục 3, ghi số đo vào sổ theo mẫu bảng ở mục 4. Sau buổi: gõ số liệu và nhận xét vào các ô ở mục 6. Các buổi thực hành không có điểm riêng; số liệu của nhóm dùng cho phiếu kết quả nộp ở buổi 11 và cho câu &quot;giải thích kết quả thực hành&quot; của đề tự luận cuối kì.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "1",
+   "ten": "Chuẩn bị",
+   "muc": [
+    {
+     "ma": "1",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p><strong>Đọc lại.</strong></p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Cần nhớ</th>\n<th>Đọc lại ở</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Nguyên liệu dẻo, gầy, chảy; bột thuỷ tinh thuộc nhóm nào</td>\n<td>Buổi 5, mục 2</td>\n</tr>\n<tr>\n<td>Tạo hình dẻo; chọn cách tạo hình theo hình dạng</td>\n<td>Buổi 6, mục 1</td>\n</tr>\n<tr>\n<td>Vì sao sấy nhanh thì nứt</td>\n<td>Buổi 6, mục 2.3</td>\n</tr>\n<tr>\n<td>Mẫu thử có vạch mốc; công thức độ ẩm và độ co</td>\n<td>Buổi 6, mục 2.4 và Ví dụ 1</td>\n</tr>\n<tr>\n<td>Kết khối có pha lỏng; vai trò của bột thuỷ tinh</td>\n<td>Buổi 6, mục 4.3</td>\n</tr>\n<tr>\n<td>Độ hút nước</td>\n<td>Buổi 6, mục 4.4 và Ví dụ 3</td>\n</tr>\n<tr>\n<td>Đường cong nung mộc của lớp</td>\n<td>Buổi 6, mục 6.4</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Phối liệu xương của lớp.</strong> Đất sét đỏ (đất làm gạch, đất nung) 70–80% + bột thuỷ tinh soda–vôi tái chế (chai, kính vỡ, hạt dưới 75 µm) 20–30%, tính theo khối lượng. Thuỷ tinh mềm ra ở khoảng 700–730 °C, nên ở 800 °C nó đóng vai trò của tràng thạch trong sứ: tạo pha lỏng gắn kết các hạt. Giảng viên nung thử trước ba tỉ lệ (0%, 15%, 30% thuỷ tinh) và đo độ hút nước để chọn phối liệu cho lớp.</p>\n<p><strong>Yếu tố thay đổi của nhóm.</strong> Ở hai buổi thực hành, mỗi nhóm thay đổi đúng một yếu tố trên 6 mẫu thử: lượng borax trong men (25–45%), lượng thuỷ tinh trong xương, loại hoặc lượng oxide màu, hoặc độ dày lớp men. Nhóm chọn &quot;lượng thuỷ tinh trong xương&quot; phải làm các mẫu thử khác tỉ lệ ngay ở buổi này; các nhóm còn lại làm 6 mẫu thử cùng một phối liệu và đổi yếu tố ở buổi 9. Nhóm nào đổi yếu tố nào và các tỉ lệ cụ thể: giảng viên thông báo sau.</p>\n<p><strong>Dụng cụ và vật liệu.</strong> Đất sét, bột thuỷ tinh, khuôn thạch cao và tấm kê lò do phòng thí nghiệm chuẩn bị. Buổi này cần thước đo đến mm, dao khắc vạch và cân. Danh sách đầy đủ và những gì sinh viên tự mang: giảng viên thông báo sau.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "2",
+   "ten": "An toàn",
+   "muc": [
+    {
+     "ma": "2",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<ul>\n<li>Bột thuỷ tinh và đất khô là bột rất mịn: đeo khẩu trang khi cân và trộn bột khô; làm ẩm sớm để bột không bay.</li>\n<li>Lau bàn bằng khăn ướt, không quét khô, không thổi bụi (buổi 8, mục 7).</li>\n<li>Đất thừa và mộc hỏng gom lại để ngâm rã dùng lại; không đổ bùn đất xuống bồn rửa.</li>\n<li>Không ăn uống trong phòng thí nghiệm; rửa tay sau khi làm.</li>\n<li>Sinh viên <strong>không vận hành lò</strong>. Nung mộc do giảng viên thực hiện ngoài giờ học.</li>\n<li>Sản phẩm của lớp chỉ để trang trí, không dùng đựng thực phẩm.</li>\n</ul>\n"
+    }
+   ]
+  },
+  {
+   "so": "3",
+   "ten": "Các bước nặn và tạo hình",
+   "muc": [
+    {
+     "ma": "3",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<ol>\n<li><strong>Nhào phối liệu.</strong> Trộn đều đất sét với bột thuỷ tinh theo tỉ lệ của nhóm, thêm nước từng ít một và nhào đến khi khối đất dẻo, không dính tay, vê thành thỏi rồi uốn cong mà không nứt. Quá nhiều nước thì mộc xệ và co nhiều; quá ít thì nứt khi nặn (buổi 6, mục 1.1).</li>\n<li><strong>Tạo hình sản phẩm.</strong> Mỗi sinh viên làm 1–2 sản phẩm bằng một trong ba cách: cán lá rồi cắt, ép vào khuôn thạch cao, hoặc vuốt tay. Sản phẩm gợi ý: lót ly, mặt dây chuyền, chén mini đường kính không quá 8 cm, dày 5–7 mm. Giữ độ dày đều; chỗ dày chỗ mỏng khô không cùng lúc nên dễ nứt.</li>\n<li><strong>Làm mẫu thử.</strong> Mỗi nhóm làm 6 mẫu thử hình thanh dẹt từ cùng khối đất với sản phẩm. Ngay sau khi tạo hình, khắc lên mỗi mẫu hai vạch mảnh cách nhau đúng 100 mm, khắc số mẫu và kí hiệu nhóm, rồi cân từng mẫu (khối lượng mẫu ướt).</li>\n<li><strong>Đánh dấu và xếp phơi.</strong> Khắc kí hiệu của mình dưới đáy sản phẩm. Đặt sản phẩm và mẫu thử lên khay theo hướng dẫn, không chồng lên nhau.</li>\n</ol>\n<p>Sau buổi:</p>\n<ol start=\"5\">\n<li><strong>Phơi và sấy.</strong> Phơi khô trong bóng râm 7–10 ngày, sau đó sấy 110 °C qua đêm.</li>\n<li><strong>Nung mộc (giảng viên).</strong> Tới 200 °C với khoảng 60 °C/giờ; từ 200 đến 600 °C với 50–100 °C/giờ (kaolinit mất nước và thạch anh chuyển pha ở 573 °C); từ 600 đến 800 °C với khoảng 150 °C/giờ; giữ 30 phút; nguội tự nhiên trong lò.</li>\n<li><strong>Đo lại mẫu thử</strong> sau sấy và sau nung (mục 4). Mẫu đã nung mộc có ở buổi 9; thời điểm nhóm đo mẫu sau sấy, sau nung và đo độ hút nước: giảng viên thông báo sau.</li>\n</ol>\n<section class=\"hop nham-lan\"><p class=\"nhan\">Dễ nhầm</p>\n<p>Đừng mang mộc ra phơi nắng &quot;cho nhanh khô&quot;. Mặt hướng nắng khô và co trước, mặt kia chưa co, nên sản phẩm cong rồi nứt (buổi 6, mục 2.3). Quy trình của lớp phơi trong bóng râm 7–10 ngày chính là để bề mặt không khô nhanh hơn lõi.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "4",
+   "ten": "Mẫu thử có vạch mốc và cách tính",
+   "muc": [
+    {
+     "ma": "4",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>Mỗi mẫu thử cần các số đo sau:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Thời điểm</th>\n<th>Đo gì</th>\n<th>Kí hiệu</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Vừa tạo hình (buổi 7)</td>\n<td>Khoảng cách hai vạch mốc; khối lượng mẫu ướt</td>\n<td>L0 (= 100,0 mm); <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>m</mi><mi>u</mi></msub></mrow><annotation encoding=\"application/x-tex\">m_u</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.5806em;vertical-align:-0.15em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">m</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">u</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span></td>\n</tr>\n<tr>\n<td>Sau khi sấy 110 °C</td>\n<td>Khoảng cách hai vạch mốc; khối lượng mẫu khô</td>\n<td>L1; <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>m</mi><mi>k</mi></msub></mrow><annotation encoding=\"application/x-tex\">m_k</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.5806em;vertical-align:-0.15em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">m</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3361em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0315em;\">k</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span></td>\n</tr>\n<tr>\n<td>Sau khi nung mộc 800 °C</td>\n<td>Khoảng cách hai vạch mốc; khối lượng mẫu khô đã nung</td>\n<td>L2; m1</td>\n</tr>\n<tr>\n<td>Sau khi cho mẫu đã nung hút nước đến bão hoà, lau khô bề mặt</td>\n<td>Khối lượng mẫu bão hoà nước</td>\n<td>m2</td>\n</tr>\n</tbody>\n</table></div>\n<p>Công thức (như buổi 6, mục 2.4 và 4.4; mọi kết quả tính bằng %):</p>\n<div class=\"ct toan\"><span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>W</mi><mi>u</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>m</mi><mi>u</mi></msub><mo>−</mo><msub><mi>m</mi><mi>k</mi></msub></mrow><msub><mi>m</mi><mi>u</mi></msub></mfrac><mo>×</mo><mn>100</mn><mspace width=\"2em\"/><msub><mi>s</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><msub><mi>L</mi><mn>0</mn></msub><mo>−</mo><msub><mi>L</mi><mn>1</mn></msub></mrow><msub><mi>L</mi><mn>0</mn></msub></mfrac><mo>×</mo><mn>100</mn><mspace width=\"2em\"/><msub><mi>s</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><msub><mi>L</mi><mn>1</mn></msub><mo>−</mo><msub><mi>L</mi><mn>2</mn></msub></mrow><msub><mi>L</mi><mn>1</mn></msub></mfrac><mo>×</mo><mn>100</mn><mspace width=\"2em\"/><mi>s</mi><mo>=</mo><mfrac><mrow><msub><mi>L</mi><mn>0</mn></msub><mo>−</mo><msub><mi>L</mi><mn>2</mn></msub></mrow><msub><mi>L</mi><mn>0</mn></msub></mfrac><mo>×</mo><mn>100</mn><mspace width=\"2em\"/><mi>H</mi><mo>=</mo><mfrac><mrow><msub><mi>m</mi><mn>2</mn></msub><mo>−</mo><msub><mi>m</mi><mn>1</mn></msub></mrow><msub><mi>m</mi><mn>1</mn></msub></mfrac><mo>×</mo><mn>100</mn></mrow><annotation encoding=\"application/x-tex\">W_u = \\frac{m_u - m_k}{m_u}\\times 100\n\\qquad\ns_1 = \\frac{L_0 - L_1}{L_0}\\times 100\n\\qquad\ns_2 = \\frac{L_1 - L_2}{L_1}\\times 100\n\\qquad\ns = \\frac{L_0 - L_2}{L_0}\\times 100\n\\qquad\nH = \\frac{m_2 - m_1}{m_1}\\times 100</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.8333em;vertical-align:-0.15em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.1389em;\">W</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">u</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.0963em;vertical-align:-0.836em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.2603em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\">m</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">u</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\">m</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">u</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">m</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3361em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0315em;\">k</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.836em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.7944em;vertical-align:-0.15em;\"></span><span class=\"mord\">100</span><span class=\"mspace\" style=\"margin-right:2em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">s</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">1</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.1963em;vertical-align:-0.836em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.3603em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\">L</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">0</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\">L</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">0</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">L</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">1</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.836em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.7944em;vertical-align:-0.15em;\"></span><span class=\"mord\">100</span><span class=\"mspace\" style=\"margin-right:2em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">s</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.1963em;vertical-align:-0.836em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.3603em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\">L</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">1</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\">L</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">1</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">L</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.836em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">100</span><span class=\"mspace\" style=\"margin-right:2em;\"></span><span class=\"mord mathnormal\">s</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.1963em;vertical-align:-0.836em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.3603em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\">L</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">0</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\">L</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">0</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">L</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.836em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.6833em;\"></span><span class=\"mord\">100</span><span class=\"mspace\" style=\"margin-right:2em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0813em;\">H</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:2.0963em;vertical-align:-0.836em;\"></span><span class=\"mord\"><span class=\"mopen nulldelimiter\"></span><span class=\"mfrac\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:1.2603em;\"><span style=\"top:-2.314em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\">m</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">1</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span><span style=\"top:-3.23em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"frac-line\" style=\"border-bottom-width:0.04em;\"></span></span><span style=\"top:-3.677em;\"><span class=\"pstrut\" style=\"height:3em;\"></span><span class=\"mord\"><span class=\"mord\"><span class=\"mord mathnormal\">m</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">m</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">1</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.836em;\"><span></span></span></span></span></span><span class=\"mclose nulldelimiter\"></span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">×</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">100</span></span></span></span></span></div>\n<p>(<span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>W</mi><mi>u</mi></msub></mrow><annotation encoding=\"application/x-tex\">W_u</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.8333em;vertical-align:-0.15em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\" style=\"margin-right:0.1389em;\">W</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">u</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span> là độ ẩm tính theo khối lượng mẫu ướt; <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>s</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">s_1</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.5806em;vertical-align:-0.15em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">s</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">1</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span> là co sấy; <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>s</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">s_2</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.5806em;vertical-align:-0.15em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">s</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3011em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mtight\">2</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span> là co nung; <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">s</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">s</span></span></span></span> là co toàn phần; <span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>H</mi></mrow><annotation encoding=\"application/x-tex\">H</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6833em;\"></span><span class=\"mord mathnormal\" style=\"margin-right:0.0813em;\">H</span></span></span></span> là độ hút nước.)</p>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">Ghi nhớ</p>\n<p>Co nung tính trên chiều dài <strong>sau sấy</strong> L1, không phải trên L0. Vì vậy co toàn phần không bằng co sấy cộng co nung. Khi tính kích thước phải nặn, dùng co toàn phần: muốn có kích thước d sau nung thì nặn d × 100 : (100 – s).</p>\n</section>\n<p>Mẫu bảng ghi trong sổ của nhóm (chép lại, mỗi mẫu thử một hàng):</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Mẫu</th>\n<th>% thuỷ tinh trong xương</th>\n<th>L0 (mm)</th>\n<th><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>m</mi><mi>u</mi></msub></mrow><annotation encoding=\"application/x-tex\">m_u</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.5806em;vertical-align:-0.15em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">m</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.1514em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\">u</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span> (g)</th>\n<th>L1 (mm)</th>\n<th><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>m</mi><mi>k</mi></msub></mrow><annotation encoding=\"application/x-tex\">m_k</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.5806em;vertical-align:-0.15em;\"></span><span class=\"mord\"><span class=\"mord mathnormal\">m</span><span class=\"msupsub\"><span class=\"vlist-t vlist-t2\"><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.3361em;\"><span style=\"top:-2.55em;margin-left:0em;margin-right:0.05em;\"><span class=\"pstrut\" style=\"height:2.7em;\"></span><span class=\"sizing reset-size6 size3 mtight\"><span class=\"mord mathnormal mtight\" style=\"margin-right:0.0315em;\">k</span></span></span></span><span class=\"vlist-s\">​</span></span><span class=\"vlist-r\"><span class=\"vlist\" style=\"height:0.15em;\"><span></span></span></span></span></span></span></span></span></span> (g)</th>\n<th>L2 (mm)</th>\n<th>m1 (g)</th>\n<th>m2 (g)</th>\n<th>Ghi chú (nứt, cong, màu)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td></td>\n<td>100,0</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>2</td>\n<td></td>\n<td>100,0</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>…</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>6</td>\n<td></td>\n<td>100,0</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table></div>\n<p>Đo khoảng cách vạch mốc đến 0,5 mm; đặt thước sát hai vạch, cùng một người đo cả ba lần để sai số giống nhau.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "5",
+   "ten": "Câu hỏi trước buổi",
+   "muc": [
+    {
+     "ma": "5",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<div data-cau=\"t7-vd-thuytinh\"></div>\n<div data-cau=\"t7-vd-co\"></div>\n<div data-cau=\"t7-vd-nan\"></div>\n"
+    }
+   ]
+  },
+  {
+   "so": "6",
+   "ten": "Bài tập: bảng ghi số liệu của nhóm (gõ trên web)",
+   "muc": [
+    {
+     "ma": "6",
+     "ten": null,
+     "loai": "bai-tap",
+     "html": "<p>Số đo của mỗi nhóm khác nhau nên các ô dưới đây không chấm máy; giảng viên đọc được bài làm. Gõ số theo kiểu Việt Nam (dấu phẩy thập phân), mỗi mẫu thử một dòng, ví dụ: <code>Mẫu 1: L0 = 100,0 mm; mu = 41,2 g</code>. Bài 1 và bài 2 điền ngay sau buổi 7; bài 3, 4 và 5 điền khi đã có số đo sau sấy và sau nung.</p>\n",
+     "bai": [
+      {
+       "id": "t7-b1",
+       "ma": "1",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Phối liệu, yếu tố thay đổi và dự đoán.</strong></p>\n<div data-cau=\"t7-b1-phoilieu\"></div>\n<div data-cau=\"t7-b1-dudoan\"></div>\n",
+       "cau": "t7-b1-dudoan"
+      },
+      {
+       "id": "t7-b2",
+       "ma": "2",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Số đo lúc vừa tạo hình.</strong></p>\n<div data-cau=\"t7-b2-uot\"></div>\n",
+       "cau": "t7-b2-uot"
+      },
+      {
+       "id": "t7-b3",
+       "ma": "3",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Sau khi sấy: độ ẩm và co sấy.</strong></p>\n<div data-cau=\"t7-b3-sodo\"></div>\n<div data-cau=\"t7-b3-tinh\"></div>\n",
+       "cau": "t7-b3-tinh"
+      },
+      {
+       "id": "t7-b4",
+       "ma": "4",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Sau khi nung mộc: co nung, co toàn phần, độ hút nước.</strong></p>\n<div data-cau=\"t7-b4-sodo\"></div>\n<div data-cau=\"t7-b4-tinh\"></div>\n",
+       "cau": "t7-b4-tinh"
+      },
+      {
+       "id": "t7-b5",
+       "ma": "5",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Nhận xét.</strong></p>\n<div data-cau=\"t7-b5-nhanxet\"></div>\n<div data-cau=\"t7-b5-cauhoi\"></div>\n",
+       "cau": "t7-b5-cauhoi"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cau": {
+  "t7-vd-thuytinh": {
+   "id": "t7-vd-thuytinh",
+   "loai": "trac_nghiem",
+   "de": "Trong phối liệu xương của lớp, bột thuỷ tinh soda–vôi (20–30%) có vai trò gì khi nung ở 800 °C?",
+   "phuong_an": [
+    "Làm phối liệu dẻo hơn, dễ nặn và giữ hình tốt hơn",
+    "Mềm ra thành pha lỏng, gắn các hạt đất nung lại với nhau",
+    "Phân huỷ sinh khí CO₂, tạo lỗ xốp cho xương nhẹ hơn",
+    "Phản ứng với kaolinit tạo mullit ngay từ 800 °C"
+   ],
+   "dap_an": 1,
+   "giai_thich": "Thuỷ tinh soda–vôi mềm ra ở khoảng 700–730 °C, nên ở 800 °C nó đủ linh động để bám vào các hạt và gắn chúng lại, đóng vai trò của tràng thạch trong sứ (buổi 6, mục 4.3). Khi nặn, bột thuỷ tinh là nguyên liệu gầy: nó làm giảm độ dẻo chứ không tăng."
+  },
+  "t7-vd-co": {
+   "id": "t7-vd-co",
+   "loai": "tra_loi_ngan",
+   "de": "Một mẫu thử có L0 = 100,0 mm; sau sấy L1 = 94,0 mm; sau nung L2 = 92,5 mm. Co toàn phần là bao nhiêu phần trăm?",
+   "dap_an": 7.5,
+   "don_vi": "%",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "Co toàn phần = (100,0 – 92,5) : 100,0 × 100 = 7,5%. Co sấy = (100,0 – 94,0) : 100,0 × 100 = 6,0%; co nung = (94,0 – 92,5) : 94,0 × 100 = 1,6%. Tổng 6,0 + 1,6 = 7,6 khác 7,5 vì co nung tính trên chiều dài sau sấy."
+  },
+  "t7-vd-nan": {
+   "id": "t7-vd-nan",
+   "loai": "tra_loi_ngan",
+   "de": "Phối liệu của nhóm có co toàn phần 8,0%. Muốn chén mini có đường kính 75 mm sau khi nung thì phải nặn đường kính bao nhiêu mm (làm tròn đến 0,1)?",
+   "dap_an": 81.5,
+   "don_vi": "mm",
+   "sai_so_tuong_doi": 0.005,
+   "giai_thich": "Cứ 100 mm lúc nặn còn 100 – 8,0 = 92,0 mm sau nung, vậy muốn có 75 mm sau nung phải nặn 75 × 100 : 92,0 = 81,5 mm."
+  },
+  "t7-b1-phoilieu": {
+   "id": "t7-b1-phoilieu",
+   "loai": "tu_luan",
+   "de": "Ghi số nhóm, tỉ lệ đất sét : bột thuỷ tinh của từng mẫu thử, cách tạo hình đã dùng và yếu tố nhóm sẽ thay đổi trên 6 mẫu thử. Những gì được giữ giống nhau giữa các mẫu?",
+   "an": true
+  },
+  "t7-b1-dudoan": {
+   "id": "t7-b1-dudoan",
+   "loai": "tu_luan",
+   "de": "Dự đoán trước khi có kết quả: co sấy, co nung và độ hút nước của mẫu sẽ lớn hay nhỏ so với đất sét không có bột thuỷ tinh? Nêu lí do bằng kiến thức buổi 5 và buổi 6.",
+   "an": true
+  },
+  "t7-b2-uot": {
+   "id": "t7-b2-uot",
+   "loai": "tu_luan",
+   "de": "Với từng mẫu thử 1–6: khoảng cách vạch mốc L0 (mm) và khối lượng mẫu ướt (g). Ghi thêm độ dày mẫu và điều bất thường khi nặn (dính tay, nứt mép, quá mềm).",
+   "an": true
+  },
+  "t7-b3-sodo": {
+   "id": "t7-b3-sodo",
+   "loai": "tu_luan",
+   "de": "Với từng mẫu thử 1–6: L1 (mm) và khối lượng mẫu khô (g) sau khi sấy 110 °C. Mẫu nào nứt hoặc cong?",
+   "an": true
+  },
+  "t7-b3-tinh": {
+   "id": "t7-b3-tinh",
+   "loai": "tu_luan",
+   "de": "Tính độ ẩm tính theo khối lượng mẫu ướt và co sấy của từng mẫu, rồi giá trị trung bình của các mẫu cùng phối liệu. Viết rõ phép tính cho một mẫu.",
+   "an": true
+  },
+  "t7-b4-sodo": {
+   "id": "t7-b4-sodo",
+   "loai": "tu_luan",
+   "de": "Với từng mẫu thử 1–6: L2 (mm), khối lượng mẫu khô sau nung m1 (g) và khối lượng mẫu bão hoà nước m2 (g). Mô tả màu, tiếng gõ, mẫu nào nứt, biến dạng hoặc dính tấm kê.",
+   "an": true
+  },
+  "t7-b4-tinh": {
+   "id": "t7-b4-tinh",
+   "loai": "tu_luan",
+   "de": "Tính co nung, co toàn phần và độ hút nước của từng mẫu, rồi giá trị trung bình của các mẫu cùng phối liệu. Kiểm tra: co toàn phần có bằng co sấy cộng co nung không?",
+   "an": true
+  },
+  "t7-b5-nhanxet": {
+   "id": "t7-b5-nhanxet",
+   "loai": "tu_luan",
+   "de": "So kết quả với dự đoán ở bài 1: điều gì đúng, điều gì sai, vì sao? Với độ hút nước đo được, xương của nhóm gần đất nung, sành hay sứ (buổi 6, mục 4.4)?",
+   "an": true
+  },
+  "t7-b5-cauhoi": {
+   "id": "t7-b5-cauhoi",
+   "loai": "tu_luan",
+   "de": "Trả lời câu hỏi của buổi bằng số liệu của nhóm (và của nhóm đổi lượng thuỷ tinh, nếu có): thêm bao nhiêu bột thuỷ tinh thì xương kết khối được ở 800 °C? Nêu một nguồn sai số trong phép đo của nhóm.",
+   "an": true
+  }
+ }
+}

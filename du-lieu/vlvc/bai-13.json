@@ -1,0 +1,169 @@
+{
+ "buoi": 13,
+ "tieuDe": "Thuyết trình dự án (buổi 12–15)",
+ "moDau": "",
+ "phan": [
+  {
+   "so": "p1",
+   "ten": "Mục tiêu bài học",
+   "muc": [
+    {
+     "ma": "p1",
+     "ten": null,
+     "loai": "mo-dau",
+     "html": "<p>Học phần CHEM1458 – Vật liệu vô cơ · Phần 3–4: Quy trình thực tiễn (dự án nhóm) · Trang này dùng chung cho bốn buổi thuyết trình 12, 13, 14 và 15.</p>\n<p>Sau bốn buổi, sinh viên có thể:</p>\n<ol>\n<li>Trình bày trong 12 phút một đề xuất điều chỉnh một công đoạn ở một nhà máy xi măng hoặc cơ sở gốm sứ có thật ở Việt Nam, có cơ sở hoá học và tính toán.</li>\n<li>Trả lời phản biện và đặt câu hỏi phản biện có chất lượng cho nhóm khác.</li>\n<li>Phối hợp trong nhóm đúng tiến độ.</li>\n</ol>\n<p><strong>Câu hỏi của buổi.</strong> Buổi 12–13 (xi măng): đề xuất có khả thi ở cơ sở cụ thể tại Việt Nam không? Buổi 14–15 (gốm sứ): đề xuất có khả thi ở một cơ sở gốm sứ cụ thể không?</p>\n<section class=\"hop cach-lam\"><p class=\"nhan\">Cách học</p>\n<p>Nhóm trình bày đọc mục 1–3 và mục 5. Nhóm phản biện đọc bản thảo của nhóm bạn (nhận từ buổi 11), rồi điền phiếu phản biện ở mục 6. Mọi sinh viên trong lớp điền bài 4 của phiếu sau mỗi buổi mình dự. Ngày học cụ thể của từng buổi: giảng viên thông báo sau.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "1",
+   "ten": "Nhiệm vụ dự án",
+   "muc": [
+    {
+     "ma": "1",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>Mỗi nhóm chọn một nhà máy xi măng hoặc một cơ sở gốm sứ <strong>có thật ở Việt Nam</strong>, mô tả quy trình hiện tại, rồi đề xuất điều chỉnh <strong>một công đoạn</strong> cho phù hợp điều kiện thực tiễn (nguyên liệu địa phương, chi phí năng lượng, quy định môi trường). Mỗi nhóm dẫn ít nhất 2 bài báo khoa học.</p>\n<p>Lớp có 48 sinh viên chia thành 16 nhóm, mỗi nhóm 3 người. Đề tài và lịch thuyết trình đã bốc thăm ở buổi 1.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "2",
+   "ten": "Lịch và danh sách đề tài",
+   "muc": [
+    {
+     "ma": "2",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>Tám nhóm xi măng thuyết trình ở buổi 12–13, tám nhóm gốm sứ ở buổi 14–15, để nhóm gốm sứ dùng được kết quả thực hành. Đề tài dưới đây là đề tài gợi ý theo chương trình.</p>\n<p><strong>Xi măng (buổi 12–13)</strong></p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Buổi</th>\n<th>Nhóm</th>\n<th>Đề tài gợi ý</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>12</td>\n<td>1</td>\n<td>Thay một phần clinker bằng xỉ lò cao hoặc tro bay ở một nhà máy xi măng miền Nam</td>\n</tr>\n<tr>\n<td>12</td>\n<td>2</td>\n<td>Xi măng LC3 (đất sét nung + đá vôi) với nguồn đất sét Việt Nam</td>\n</tr>\n<tr>\n<td>12</td>\n<td>3</td>\n<td>Nhiên liệu thay thế (lốp xe, bùn thải, rác phân loại) trong lò quay</td>\n</tr>\n<tr>\n<td>12</td>\n<td>4</td>\n<td>Bê tông khối lớn: bài học từ đài móng Landmark 81</td>\n</tr>\n<tr>\n<td>13</td>\n<td>5</td>\n<td>Bê tông trong nước sông lợ: bài học từ hầm Thủ Thiêm</td>\n</tr>\n<tr>\n<td>13</td>\n<td>6</td>\n<td>Cacbon hoá và thu giữ CO<sub>2</sub> trong vật liệu xi măng</td>\n</tr>\n<tr>\n<td>13</td>\n<td>7</td>\n<td>Bê tông tự lành vết nứt</td>\n</tr>\n<tr>\n<td>13</td>\n<td>8</td>\n<td>Giảm bụi và NOx ở nhà máy xi măng</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Gốm sứ (buổi 14–15)</strong></p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Buổi</th>\n<th>Nhóm</th>\n<th>Đề tài gợi ý</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>14</td>\n<td>9</td>\n<td>Phục dựng men rạn Bát Tràng bằng nguyên liệu trong nước</td>\n</tr>\n<tr>\n<td>14</td>\n<td>10</td>\n<td>Màu lam coban: gốm hoa lam Chu Đậu xưa và nay</td>\n</tr>\n<tr>\n<td>14</td>\n<td>11</td>\n<td>Men xanh đồng Biên Hoà: hoá học và cách giữ nghề</td>\n</tr>\n<tr>\n<td>14</td>\n<td>12</td>\n<td>Men tro trấu – vôi của Phù Lãng và Lái Thiêu</td>\n</tr>\n<tr>\n<td>15</td>\n<td>13</td>\n<td>Giải pháp kĩ thuật giúp bảo tồn gốm nung lộ thiên Bàu Trúc</td>\n</tr>\n<tr>\n<td>15</td>\n<td>14</td>\n<td>Nung nhanh gạch ốp lát trong lò con lăn</td>\n</tr>\n<tr>\n<td>15</td>\n<td>15</td>\n<td>Men không chì cho gốm gia dụng</td>\n</tr>\n<tr>\n<td>15</td>\n<td>16</td>\n<td>Tái chế thuỷ tinh và phế phẩm gốm làm nguyên liệu (dùng số liệu từ thực hành của lớp)</td>\n</tr>\n</tbody>\n</table></div>\n<p>Buổi 15 dành <strong>10 phút cuối</strong> để tổng kết môn và giới thiệu cấu trúc đề tự luận (mục 5).</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "3",
+   "ten": "Cách chạy một buổi",
+   "muc": [
+    {
+     "ma": "3",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>Mỗi buổi 120 phút có 4 nhóm, mỗi nhóm 30 phút:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Phần</th>\n<th>Thời lượng</th>\n<th>Nội dung</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Trình bày</td>\n<td>12 phút</td>\n<td>Mỗi thành viên phụ trách một phần khoảng 4 phút, để giảng viên chấm được từng cá nhân</td>\n</tr>\n<tr>\n<td>Hỏi đáp</td>\n<td>10 phút</td>\n<td>Nhóm phản biện được chỉ định hỏi trước 5 phút, sau đó cả lớp hỏi</td>\n</tr>\n<tr>\n<td>Giảng viên nhận xét</td>\n<td>5 phút</td>\n<td>Nhận xét và chấm theo rubric</td>\n</tr>\n<tr>\n<td>Chuyển nhóm</td>\n<td>3 phút</td>\n<td>Chuyển máy cho nhóm sau</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Phản biện chéo.</strong> Phản biện xoay vòng trong buổi. Ở buổi 12: nhóm 1 phản biện nhóm 2, nhóm 2 phản biện nhóm 3, nhóm 3 phản biện nhóm 4, nhóm 4 phản biện nhóm 1. Ba buổi sau xoay vòng theo cùng cách giữa bốn nhóm của buổi:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Buổi</th>\n<th>Nhóm phản biện → nhóm trình bày</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>12</td>\n<td>1 → 2; 2 → 3; 3 → 4; 4 → 1</td>\n</tr>\n<tr>\n<td>13</td>\n<td>5 → 6; 6 → 7; 7 → 8; 8 → 5</td>\n</tr>\n<tr>\n<td>14</td>\n<td>9 → 10; 10 → 11; 11 → 12; 12 → 9</td>\n</tr>\n<tr>\n<td>15</td>\n<td>13 → 14; 14 → 15; 15 → 16; 16 → 13</td>\n</tr>\n</tbody>\n</table></div>\n<p>Nhóm phản biện nhận bản thảo báo cáo của nhóm kia từ buổi 11 (mốc 4).</p>\n<p><strong>Slide.</strong> Nộp slide <strong>trước buổi thuyết trình 1 ngày</strong> để giảng viên gom vào một máy, tránh mất thời gian chuyển. Cách nộp (địa chỉ, định dạng tệp): giảng viên thông báo sau.</p>\n<section class=\"hop nham-lan\"><p class=\"nhan\">Dễ nhầm</p>\n<p>12 phút cho ba người nghĩa là mỗi người chỉ có khoảng 4 phút. Đừng dành phần lớn thời gian để mô tả quy trình hiện tại của cơ sở: phần được chấm là <strong>đề xuất điều chỉnh</strong> có cơ sở hoá học và tính toán đúng hay không. Tập nói có bấm giờ trước buổi.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "4",
+   "ten": "Mốc nộp và tiêu chí chấm",
+   "muc": [
+    {
+     "ma": "4",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>Dự án nhóm chiếm 40% điểm học phần (đánh giá CLO 1 và CLO 2); bài tự luận cuối kì chiếm 60% (đánh giá CLO 3). Bảy mốc của dự án:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Mốc</th>\n<th>Buổi</th>\n<th>Sản phẩm</th>\n<th>Trọng số trong 40%</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>3</td>\n<td>Đề cương 1 trang: cơ sở được chọn, công đoạn cần điều chỉnh, câu hỏi chính</td>\n<td>5%</td>\n</tr>\n<tr>\n<td>2</td>\n<td>4</td>\n<td>Phiếu quan sát khi tham quan + câu trả lời của kĩ sư cho 3 câu hỏi của nhóm</td>\n<td>5%</td>\n</tr>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>Dàn ý báo cáo kèm tính toán hoặc số liệu sơ bộ</td>\n<td>5%</td>\n</tr>\n<tr>\n<td>4</td>\n<td>11</td>\n<td>Bản thảo báo cáo viết (8–12 trang), gửi cả cho nhóm phản biện</td>\n<td>10%</td>\n</tr>\n<tr>\n<td>5</td>\n<td>12–15</td>\n<td>Thuyết trình 12 phút + trả lời phản biện (điểm từng thành viên theo phần mình trình bày)</td>\n<td>10%</td>\n</tr>\n<tr>\n<td>6</td>\n<td>12–15</td>\n<td>Chất lượng câu hỏi khi là nhóm phản biện</td>\n<td>3%</td>\n</tr>\n<tr>\n<td>7</td>\n<td>15</td>\n<td>Phiếu đánh giá đồng đẳng trong nhóm (CLO 2)</td>\n<td>2%</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Rubric.</strong> Rubric chấm dùng 4 mức của master rubric trong đề cương (dưới 30%, 30–50%, 50–80%, 80–100%), với hai tiêu chí chính:</p>\n<ul>\n<li>Đề xuất có cơ sở hoá học và tính toán đúng (CLO 1).</li>\n<li>Nhóm phối hợp đúng tiến độ (CLO 2).</li>\n</ul>\n<p>Mẫu phiếu đánh giá đồng đẳng (mốc 7) và cách nộp: giảng viên thông báo sau.</p>\n<section class=\"hop ghi-nho\"><p class=\"nhan\">Ghi nhớ</p>\n<p>Trong bốn buổi này mỗi sinh viên có hai vai: <strong>người trình bày</strong> (mốc 5, chấm theo phần mình nói và trả lời phản biện) và <strong>người phản biện</strong> (mốc 6, chấm theo chất lượng câu hỏi). Cả hai vai đều cần đọc kĩ bản thảo từ buổi 11.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "5",
+   "ten": "Buổi 15: tổng kết và cấu trúc đề tự luận",
+   "muc": [
+    {
+     "ma": "5",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>Mười phút cuối buổi 15, giảng viên tổng kết môn và giới thiệu cấu trúc đề tự luận cuối kì (60% điểm học phần, đánh giá CLO 3). Theo chương trình, đề gồm 3–4 câu, trong đó có:</p>\n<ul>\n<li>ít nhất một câu <strong>tính toán</strong> (Bogue, phối liệu, CO<sub>2</sub> hoặc công thức Seger);</li>\n<li>một câu <strong>giải thích kết quả</strong> kiểu các buổi thực hành (độ co, độ hút nước, rạn men);</li>\n<li>một câu yêu cầu <strong>đề xuất điều chỉnh quy trình</strong> trong tình huống cho sẵn.</li>\n</ul>\n<p>Đề có hỏi về vật liệu tiên tiến (buổi 10–11) hay không, thời gian làm bài và các quy định khác của bài thi: giảng viên thông báo sau.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "6",
+   "ten": "Bài tập: phiếu phản biện (gõ trên web)",
+   "muc": [
+    {
+     "ma": "6",
+     "ten": null,
+     "loai": "bai-tap",
+     "html": "<p>Các ô dưới đây không chấm máy; giảng viên đọc được bài làm. Bài 1–3 dành cho <strong>nhóm phản biện</strong> (bài 1 và bài 2 làm trước buổi, bài 3 làm ngay sau phần hỏi đáp). Bài 4 dành cho <strong>mọi sinh viên</strong> dự buổi đó. Trang web lưu bài làm riêng cho từng buổi 12, 13, 14, 15: hãy điền phiếu trên trang của đúng buổi mình dự.</p>\n",
+     "bai": [
+      {
+       "id": "t13-b1",
+       "ma": "1",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Đọc bản thảo của nhóm bạn.</strong></p>\n<div data-cau=\"t12-b1-tomtat\"></div>\n<div data-cau=\"t12-b1-coso\"></div>\n",
+       "cau": "t12-b1-coso"
+      },
+      {
+       "id": "t13-b2",
+       "ma": "2",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Câu hỏi phản biện.</strong> Nhóm phản biện có 5 phút hỏi trước cả lớp.</p>\n<div data-cau=\"t12-b2-cauhoi\"></div>\n",
+       "cau": "t12-b2-cauhoi"
+      },
+      {
+       "id": "t13-b3",
+       "ma": "3",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Sau phần hỏi đáp.</strong></p>\n<div data-cau=\"t12-b3-traloi\"></div>\n<div data-cau=\"t12-b3-khathi\"></div>\n",
+       "cau": "t12-b3-khathi"
+      },
+      {
+       "id": "t13-b4",
+       "ma": "4",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Dành cho mọi sinh viên dự buổi.</strong></p>\n<div data-cau=\"t12-b4-hocduoc\"></div>\n<div data-cau=\"t12-b4-lienhe\"></div>\n",
+       "cau": "t12-b4-lienhe"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cau": {
+  "t12-b1-tomtat": {
+   "id": "t12-b1-tomtat",
+   "loai": "tu_luan",
+   "de": "Ghi số nhóm của em, số nhóm và đề tài của nhóm được phản biện. Tóm tắt trong 3–4 câu: cơ sở được chọn, công đoạn được đề xuất điều chỉnh, và lợi ích mà nhóm bạn nêu ra.",
+   "an": true
+  },
+  "t12-b1-coso": {
+   "id": "t12-b1-coso",
+   "loai": "tu_luan",
+   "de": "Cơ sở hoá học và tính toán của đề xuất là gì (phản ứng, công thức, số liệu)? Em đã kiểm lại phép tính nào, kết quả có khớp không? Số liệu nào là giả định, số liệu nào có nguồn?",
+   "an": true
+  },
+  "t12-b2-cauhoi": {
+   "id": "t12-b2-cauhoi",
+   "loai": "tu_luan",
+   "de": "Viết các câu hỏi nhóm em sẽ hỏi, xếp theo thứ tự ưu tiên. Với mỗi câu, ghi một dòng: vì sao câu hỏi này quan trọng với tính đúng đắn hoặc tính khả thi của đề xuất?",
+   "an": true
+  },
+  "t12-b3-traloi": {
+   "id": "t12-b3-traloi",
+   "loai": "tu_luan",
+   "de": "Ghi lại câu trả lời của nhóm trình bày cho từng câu hỏi của nhóm em. Câu trả lời nào thuyết phục, câu nào chưa? Vì sao?",
+   "an": true
+  },
+  "t12-b3-khathi": {
+   "id": "t12-b3-khathi",
+   "loai": "tu_luan",
+   "de": "Trả lời câu hỏi của buổi cho đề tài này: đề xuất có khả thi ở cơ sở cụ thể mà nhóm bạn chọn không? Nêu một điểm mạnh nhất và một điều nhóm bạn nên bổ sung.",
+   "an": true
+  },
+  "t12-b4-hocduoc": {
+   "id": "t12-b4-hocduoc",
+   "loai": "tu_luan",
+   "de": "Với mỗi nhóm trình bày trong buổi (trừ nhóm em): ghi một điều em học được và một câu hỏi em muốn hỏi thêm.",
+   "an": true
+  },
+  "t12-b4-lienhe": {
+   "id": "t12-b4-lienhe",
+   "loai": "tu_luan",
+   "de": "Chọn một đề tài trong buổi và nối với một mục lí thuyết hoặc một kết quả thực hành của lớp: mục nào, liên hệ thế nào?",
+   "an": true
+  }
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "buoi": 4,
+ "tieuDe": "Tham quan trạm nghiền xi măng Hà Tiên, Thủ Đức",
+ "moDau": "",
+ "phan": [
+  {
+   "so": "p1",
+   "ten": "Mục tiêu bài học",
+   "muc": [
+    {
+     "ma": "p1",
+     "ten": null,
+     "loai": "mo-dau",
+     "html": "<p>Học phần CHEM1458 – Vật liệu vô cơ · Phần 1: Xi măng Portland · Buổi tham quan (nửa ngày), không có lí thuyết mới.</p>\n<p>Sau buổi tham quan, sinh viên có thể:</p>\n<ol>\n<li>Chỉ ra trên dây chuyền thật các công đoạn đã học: kho clinker và phụ gia, nghiền clinker với thạch cao và phụ gia khoáng, silô xi măng, đóng bao và xuất xi măng, phòng kiểm tra chất lượng, lọc bụi.</li>\n<li>Giải thích bằng hoá học của buổi 1–3 vì sao mỗi công đoạn được làm như vậy.</li>\n<li>Ghi chép theo phiếu quan sát, đặt câu hỏi cho kĩ sư và ghi lại câu trả lời để dùng cho dự án nhóm.</li>\n</ol>\n<p><strong>Câu hỏi của buổi.</strong> Những gì học ở buổi 1–3 diễn ra thế nào ở nhà máy thật?</p>\n<section class=\"hop cach-lam\"><p class=\"nhan\">Cách học</p>\n<p>Trang này là <strong>phiếu quan sát</strong> của buổi 4. Trước khi đi: đọc mục 1–3, làm bốn câu ôn nhanh ở mục 4 và viết sẵn 3 câu hỏi của nhóm (bài 6). Trong lúc tham quan: ghi nhanh vào sổ hoặc điện thoại. Sau khi về: gõ phần ghi chép vào các ô ở mục 5. Ngày, giờ, điểm tập trung và phương tiện đi lại: giảng viên thông báo sau.</p>\n</section>\n"
+    }
+   ]
+  },
+  {
+   "so": "1",
+   "ten": "Trạm nghiền khác nhà máy có lò nung ở đâu",
+   "muc": [
+    {
+     "ma": "1",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>Nơi lớp đến là một <strong>trạm nghiền</strong>, không phải nhà máy xi măng đầy đủ. Trạm nghiền <strong>không có lò quay</strong>: clinker được nung ở nơi khác, gần mỏ đá vôi, rồi chở về trạm đặt gần nơi tiêu thụ. Lí do đã nêu ở buổi 2 (mục 5.1): clinker dạng hạt ít hút ẩm nên bảo quản và vận chuyển dễ hơn xi măng bột.</p>\n<p>So với Hình 1 của buổi 2 (dây chuyền sản xuất xi măng theo phương pháp khô), trạm nghiền chỉ có phần từ silô clinker trở xuống:</p>\n<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Công đoạn</th>\n<th>Nhà máy có lò nung</th>\n<th>Trạm nghiền</th>\n<th>Đã học ở</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Khai thác, đập đá vôi và đất sét</td>\n<td>Có</td>\n<td>Không</td>\n<td>Buổi 2, mục 1</td>\n</tr>\n<tr>\n<td>Cân định lượng, nghiền phối liệu</td>\n<td>Có</td>\n<td>Không</td>\n<td>Buổi 2, mục 3 và 4.1</td>\n</tr>\n<tr>\n<td>Tháp trao đổi nhiệt, canxinơ, lò quay, làm nguội</td>\n<td>Có</td>\n<td>Không</td>\n<td>Buổi 1, mục 2.3–2.4; buổi 2, mục 4</td>\n</tr>\n<tr>\n<td>Kho (silô) clinker, kho thạch cao và phụ gia</td>\n<td>Có</td>\n<td><strong>Có</strong></td>\n<td>Buổi 2, mục 5.1</td>\n</tr>\n<tr>\n<td>Nghiền clinker với thạch cao và phụ gia khoáng</td>\n<td>Có</td>\n<td><strong>Có</strong></td>\n<td>Buổi 2, mục 5; buổi 3, mục 2 và 4</td>\n</tr>\n<tr>\n<td>Silô xi măng, đóng bao và xuất xi măng</td>\n<td>Có</td>\n<td><strong>Có</strong></td>\n<td>Buổi 2, mục 5.1</td>\n</tr>\n<tr>\n<td>Phòng kiểm tra chất lượng</td>\n<td>Có</td>\n<td><strong>Có</strong></td>\n<td>Buổi 1, mục 3–4; buổi 2, mục 5.2</td>\n</tr>\n<tr>\n<td>Lọc bụi</td>\n<td>Có, ở nhiều ống khói</td>\n<td><strong>Có</strong>, ở các điểm phát sinh bụi của trạm</td>\n<td>Buổi 2, mục 7.1</td>\n</tr>\n</tbody>\n</table></div>\n<p>Từ bảng này suy ra ba điều nên để ý khi tham quan:</p>\n<ul>\n<li><strong>Không có phản ứng tạo clinker ở trạm.</strong> Phân huỷ CaCO<sub>3</sub> và tạo C3S xảy ra trong lò, ở nơi nung clinker. Vì vậy CO<sub>2</sub> từ đá vôi và từ nhiên liệu (buổi 2, mục 6) không thoát ra ở trạm nghiền.</li>\n<li><strong>Trạm nghiền tiêu thụ chủ yếu là điện.</strong> Nghiền là khâu tốn điện nhất của ngành xi măng (buổi 2, mục 5.1), và phần lớn điện năng biến thành nhiệt làm xi măng nóng lên.</li>\n<li><strong>Trạm nghiền là nơi quyết định tỉ lệ clinker trong xi măng.</strong> Thay một phần clinker bằng phụ gia khoáng là hướng giảm CO<sub>2</sub> nhanh và rẻ nhất hiện nay (buổi 2, mục 6.3; buổi 3, mục 4). Việc đó được làm ngay ở máy nghiền xi măng.</li>\n</ul>\n<section class=\"hop nham-lan\"><p class=\"nhan\">Dễ nhầm</p>\n<p>Đừng tìm lò quay, tháp trao đổi nhiệt hay ống khói lò ở trạm nghiền. Mọi câu hỏi về nung clinker (nhiệt độ lò, nhiên liệu, NOx, đồng xử lí chất thải) thuộc về nhà máy nung clinker. Nếu đề tài của nhóm liên quan đến lò, hãy hỏi kĩ sư clinker của trạm được nung ở đâu và trạm nhận những thông tin gì về clinker khi nhập hàng.</p>\n</section>\n<p>Trang này không nêu số liệu nào về trạm (sản lượng, loại sản phẩm, thiết bị cụ thể). Những gì cần biết, hãy hỏi kĩ sư và ghi vào phiếu.</p>\n"
+    }
+   ]
+  },
+  {
+   "so": "2",
+   "ten": "Đọc lại gì trước khi đi",
+   "muc": [
+    {
+     "ma": "2",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<div class=\"bang\"><table>\n<thead>\n<tr>\n<th>Cần nhớ</th>\n<th>Đọc lại ở</th>\n<th>Để quan sát công đoạn</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Bốn khoáng C3S, C2S, C3A, C4AF và vai trò của từng khoáng</td>\n<td>Buổi 1, mục 1.4</td>\n<td>Kho clinker; phòng kiểm tra chất lượng</td>\n</tr>\n<tr>\n<td>Làm nguội nhanh cho clinker dễ nghiền hơn</td>\n<td>Buổi 1, mục 2.4</td>\n<td>Kho clinker; nghiền</td>\n</tr>\n<tr>\n<td>Hệ số KH, LSF, môđun n, p; tính Bogue từ phân tích oxide</td>\n<td>Buổi 1, mục 3 và 4</td>\n<td>Phòng kiểm tra chất lượng</td>\n</tr>\n<tr>\n<td>Máy nghiền bi, máy nghiền đứng, máy phân li; điện năng nghiền</td>\n<td>Buổi 2, mục 5.1</td>\n<td>Nghiền</td>\n</tr>\n<tr>\n<td>Vì sao phải có thạch cao; vì sao quản lí theo SO<sub>3</sub> của xi măng</td>\n<td>Buổi 2, mục 5.2 và Ví dụ 4; buổi 3, mục 2</td>\n<td>Kho thạch cao; nghiền; phòng kiểm tra chất lượng</td>\n</tr>\n<tr>\n<td>Nhiệt độ nghiền, hemihydrat và ninh kết giả</td>\n<td>Buổi 2, mục 5.3</td>\n<td>Nghiền (làm mát máy nghiền)</td>\n</tr>\n<tr>\n<td>Các hướng giảm CO<sub>2</sub>; tỉ lệ clinker trong xi măng</td>\n<td>Buổi 2, mục 6.3</td>\n<td>Kho phụ gia; nghiền</td>\n</tr>\n<tr>\n<td>Lọc bụi tĩnh điện, lọc bụi túi vải; bụi thu được đi đâu</td>\n<td>Buổi 2, mục 7.1</td>\n<td>Lọc bụi</td>\n</tr>\n<tr>\n<td>Ba kiểu phụ gia khoáng; phản ứng puzolan; phụ gia đổi tính chất bê tông thế nào</td>\n<td>Buổi 3, mục 4.1–4.3</td>\n<td>Kho phụ gia; các loại xi măng xuất xưởng</td>\n</tr>\n<tr>\n<td>Xi măng LC3</td>\n<td>Buổi 3, mục 4.4</td>\n<td>Câu hỏi cho kĩ sư</td>\n</tr>\n</tbody>\n</table></div>\n"
+    }
+   ]
+  },
+  {
+   "so": "3",
+   "ten": "An toàn khi tham quan",
+   "muc": [
+    {
+     "ma": "3",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>Trạm nghiền là nơi đang sản xuất: có xe tải, băng tải, thiết bị quay, bụi và tiếng ồn. Quy tắc chung:</p>\n<ul>\n<li>Mang và dùng đồ bảo hộ <strong>theo đúng hướng dẫn của nhà máy</strong>. Trang phục và những thứ sinh viên cần tự chuẩn bị: giảng viên thông báo sau.</li>\n<li>Luôn <strong>đi theo đoàn</strong>, theo lối được chỉ dẫn; không tự tách ra, không vào khu vực chưa được cho phép.</li>\n<li><strong>Không chạm</strong> vào thiết bị, băng tải, tủ điện, nút bấm, vật liệu trên dây chuyền.</li>\n<li><strong>Chỉ chụp ảnh, quay phim khi được phép.</strong> Hỏi người hướng dẫn trước khi chụp.</li>\n<li>Nghe hướng dẫn an toàn của nhà máy ở đầu buổi và làm theo; có sự cố thì báo ngay cho người hướng dẫn hoặc giảng viên.</li>\n</ul>\n"
+    }
+   ]
+  },
+  {
+   "so": "4",
+   "ten": "Ôn nhanh trước chuyến đi",
+   "muc": [
+    {
+     "ma": "4",
+     "ten": null,
+     "loai": "li-thuyet",
+     "html": "<p>Bốn câu dưới đây dùng đúng số liệu của buổi 2 và buổi 3. Làm xong bấm Kiểm tra để xem giải thích.</p>\n<div data-cau=\"t4-vd-thachcao\"></div>\n<div data-cau=\"t4-vd-so3\"></div>\n<div data-cau=\"t4-vd-co2\"></div>\n<div data-cau=\"t4-vd-tram\"></div>\n"
+    }
+   ]
+  },
+  {
+   "so": "5",
+   "ten": "Bài tập: phiếu quan sát (gõ và nộp trên web)",
+   "muc": [
+    {
+     "ma": "5",
+     "ten": null,
+     "loai": "bai-tap",
+     "html": "<p>Phiếu đi theo đúng dòng vật liệu của trạm. Mỗi công đoạn gồm ba phần: <strong>thấy gì</strong> (quan sát trực tiếp), <strong>hỏi được gì</strong> (thông tin kĩ sư cho biết, ghi rõ là lời kĩ sư) và <strong>giải thích</strong> (nối với buổi 1–3). Ô nào không quan sát hoặc không hỏi được thì ghi rõ &quot;không quan sát được&quot;, không đoán.</p>\n<p>Phiếu quan sát cùng câu trả lời của kĩ sư cho 3 câu hỏi của nhóm là <strong>mốc 2 của dự án</strong> (5% trong 40% điểm dự án), nộp <strong>sau buổi tham quan 1 tuần</strong>. Trang web lưu bài theo từng sinh viên; nhóm nộp chung một bản hay mỗi thành viên một bản: giảng viên thông báo sau.</p>\n",
+     "bai": [
+      {
+       "id": "t4-b1",
+       "ma": "1",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Kho clinker, thạch cao và phụ gia.</strong> Quan sát nơi nhận và chứa nguyên liệu của trạm.</p>\n<div data-cau=\"t4-b1-thay\"></div>\n<div data-cau=\"t4-b1-hoi\"></div>\n<div data-cau=\"t4-b1-gt\"></div>\n",
+       "cau": "t4-b1-gt"
+      },
+      {
+       "id": "t4-b2",
+       "ma": "2",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Cân định lượng và nghiền xi măng.</strong> Quan sát đường đi của vật liệu từ kho vào máy nghiền và ra khỏi máy nghiền.</p>\n<div data-cau=\"t4-b2-thay\"></div>\n<div data-cau=\"t4-b2-hoi\"></div>\n<div data-cau=\"t4-b2-gt\"></div>\n",
+       "cau": "t4-b2-gt"
+      },
+      {
+       "id": "t4-b3",
+       "ma": "3",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Silô xi măng, đóng bao và xuất xi măng.</strong></p>\n<div data-cau=\"t4-b3-thay\"></div>\n<div data-cau=\"t4-b3-hoi\"></div>\n<div data-cau=\"t4-b3-gt\"></div>\n",
+       "cau": "t4-b3-gt"
+      },
+      {
+       "id": "t4-b4",
+       "ma": "4",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Phòng kiểm tra chất lượng.</strong></p>\n<div data-cau=\"t4-b4-thay\"></div>\n<div data-cau=\"t4-b4-hoi\"></div>\n<div data-cau=\"t4-b4-gt\"></div>\n",
+       "cau": "t4-b4-gt"
+      },
+      {
+       "id": "t4-b5",
+       "ma": "5",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Lọc bụi và môi trường.</strong></p>\n<div data-cau=\"t4-b5-thay\"></div>\n<div data-cau=\"t4-b5-hoi\"></div>\n<div data-cau=\"t4-b5-gt\"></div>\n",
+       "cau": "t4-b5-gt"
+      },
+      {
+       "id": "t4-b6",
+       "ma": "6",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Ba câu hỏi của nhóm cho kĩ sư.</strong> Viết trước buổi tham quan. Câu hỏi nên gắn với đề tài dự án của nhóm hoặc với một điều nhóm chưa hiểu ở buổi 1–3, và phải là câu mà sách không trả lời được (số liệu, kinh nghiệm, khó khăn thực tế của trạm).</p>\n<div data-cau=\"t4-b6-cauhoi\"></div>\n<div data-cau=\"t4-b6-traloi\"></div>\n",
+       "cau": "t4-b6-traloi"
+      },
+      {
+       "id": "t4-b7",
+       "ma": "7",
+       "muc": null,
+       "ten": "",
+       "html": "<p><strong>Tổng hợp.</strong> Trả lời câu hỏi của buổi bằng chính những gì đã thấy.</p>\n<div data-cau=\"t4-b7-sodo\"></div>\n<div data-cau=\"t4-b7-khac\"></div>\n",
+       "cau": "t4-b7-khac"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cau": {
+  "t4-vd-thachcao": {
+   "id": "t4-vd-thachcao",
+   "loai": "trac_nghiem",
+   "de": "Vì sao trạm nghiền phải nghiền clinker cùng với thạch cao?",
+   "phuong_an": [
+    "Để ion sunfat kìm phản ứng của C3A, tránh ninh kết tức thời",
+    "Để bổ sung CaO cho clinker, làm tăng lượng khoáng C3S",
+    "Để clinker mềm ra, giảm điện năng tiêu tốn khi nghiền",
+    "Để tăng cường độ muộn của xi măng sau tuổi 28 ngày"
+   ],
+   "dap_an": 0,
+   "giai_thich": "Không có thạch cao, C3A phản ứng với nước gần như tức thì và hồ xi măng cứng lại ngay. Ion sunfat do thạch cao tan ra làm C3A tạo ettringit rồi chậm hẳn lại, đủ thời gian để trộn, chở và đổ bê tông (buổi 2, mục 5.2; buổi 3, mục 2.2). Thạch cao là chất điều chỉnh thời gian ninh kết."
+  },
+  "t4-vd-so3": {
+   "id": "t4-vd-so3",
+   "loai": "tra_loi_ngan",
+   "de": "Clinker có 0,5% SO₃, đá thạch cao có 42,0% SO₃ (số liệu giả định của Ví dụ 4, buổi 2). Xi măng gồm 96% clinker và 4% đá thạch cao có bao nhiêu % SO₃ (làm tròn đến 0,01)?",
+   "dap_an": 2.16,
+   "don_vi": "%",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "Trong 100 kg xi măng có 96 kg clinker và 4 kg đá thạch cao. SO₃ từ clinker: 96 × 0,5 : 100 = 0,48 kg. SO₃ từ thạch cao: 4 × 42,0 : 100 = 1,68 kg. Tổng 2,16 kg, tức 2,16% SO₃, dưới giới hạn 3,5% của EN 197-1 (buổi 2, mục 5.2)."
+  },
+  "t4-vd-co2": {
+   "id": "t4-vd-co2",
+   "loai": "tra_loi_ngan",
+   "de": "Ở Ví dụ 5 của buổi 2, sản xuất 1 tấn clinker thải khoảng 811 kg CO₂. Một tấn xi măng chứa 65% clinker (phần còn lại là phụ gia khoáng và thạch cao) ứng với bao nhiêu kg CO₂ từ clinker? Bỏ qua CO₂ của điện và của việc chuẩn bị phụ gia; làm tròn đến 1 kg.",
+   "dap_an": 527,
+   "don_vi": "kg",
+   "sai_so_tuong_doi": 0.01,
+   "giai_thich": "Cứ 1 tấn clinker ứng với 811 kg CO₂, vậy 0,65 tấn clinker ứng với 0,65 × 811 = 527 kg. Xi măng chứa 95% clinker ứng với 0,95 × 811 = 770 kg. Giảm tỉ lệ clinker từ 95% xuống 65% bớt được 770 – 527 = 243 kg CO₂ cho mỗi tấn xi măng, tức khoảng 32%. Phép tính này làm ở máy nghiền xi măng, không cần đổi gì ở lò."
+  },
+  "t4-vd-tram": {
+   "id": "t4-vd-tram",
+   "loai": "dung_sai",
+   "de": "Mỗi nhận định sau về trạm nghiền xi măng đúng hay sai?",
+   "y": [
+    "Ở trạm nghiền không xảy ra phản ứng CaCO₃ → CaO + CO₂.",
+    "Bụi thu được ở lọc bụi của máy nghiền xi măng là chất thải, phải đem chôn lấp.",
+    "Nếu xi măng trong máy nghiền nóng quá khoảng 105 °C, thạch cao mất nước thành hemihydrat và có thể gây ninh kết giả.",
+    "Tiêu chuẩn giới hạn phần trăm thạch cao pha vào, không giới hạn SO₃ của xi măng."
+   ],
+   "dap_an": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "giai_thich": [
+    "Đúng: phản ứng này xảy ra trong tháp trao đổi nhiệt, canxinơ và lò quay, mà trạm nghiền không có lò.",
+    "Sai: bụi thu được chính là xi măng, được đưa trở lại dây chuyền (buổi 2, mục 7.1).",
+    "Đúng: xem buổi 2, mục 5.3. Vì vậy máy nghiền phải được làm mát.",
+    "Sai: giới hạn trong tiêu chuẩn là SO₃ của xi măng; clinker cũng tự có một ít SO₃ phải cộng vào (buổi 2, mục 5.2)."
+   ]
+  },
+  "t4-b1-thay": {
+   "id": "t4-b1-thay",
+   "loai": "tu_luan",
+   "de": "Thấy gì: clinker được chứa ở đâu (silô, kho có mái, bãi)? Mô tả hạt clinker (màu, cỡ hạt, hình dạng). Trạm có những kho thạch cao và phụ gia nào, các vật liệu đó trông ra sao?",
+   "an": true
+  },
+  "t4-b1-hoi": {
+   "id": "t4-b1-hoi",
+   "loai": "tu_luan",
+   "de": "Hỏi được gì: clinker, thạch cao và từng loại phụ gia khoáng đến trạm bằng phương tiện gì, từ đâu? Khi nhập clinker, trạm nhận hoặc tự kiểm tra những chỉ tiêu nào?",
+   "an": true
+  },
+  "t4-b1-gt": {
+   "id": "t4-b1-gt",
+   "loai": "tu_luan",
+   "de": "Giải thích: vì sao chở clinker về gần nơi tiêu thụ rồi mới nghiền, thay vì chở xi măng bột? Mỗi phụ gia khoáng em thấy thuộc kiểu nào trong ba kiểu ở buổi 3, mục 4.1?",
+   "an": true
+  },
+  "t4-b2-thay": {
+   "id": "t4-b2-thay",
+   "loai": "tu_luan",
+   "de": "Thấy gì: vật liệu được đưa vào máy nghiền bằng gì, cân ở đâu? Máy nghiền thuộc loại nào (nghiền bi, nghiền đứng, loại khác)? Có máy phân li không? Ghi lại tiếng ồn, độ nóng, bụi quanh khu vực nghiền.",
+   "an": true
+  },
+  "t4-b2-hoi": {
+   "id": "t4-b2-hoi",
+   "loai": "tu_luan",
+   "de": "Hỏi được gì: tỉ lệ clinker, thạch cao, phụ gia khoáng cho từng loại xi măng do ai quyết định và chỉnh theo số liệu nào? Máy nghiền được làm mát bằng cách nào, nhiệt độ xi măng ra khỏi máy được khống chế ở mức nào? Độ mịn được kiểm soát ra sao?",
+   "an": true
+  },
+  "t4-b2-gt": {
+   "id": "t4-b2-gt",
+   "loai": "tu_luan",
+   "de": "Giải thích: vì sao phải khống chế nhiệt độ trong máy nghiền (buổi 2, mục 5.3)? Vì sao lượng thạch cao được quản lí theo SO₃ của xi măng chứ không theo % thạch cao (buổi 2, mục 5.2)?",
+   "an": true
+  },
+  "t4-b3-thay": {
+   "id": "t4-b3-thay",
+   "loai": "tu_luan",
+   "de": "Thấy gì: xi măng sau nghiền được chứa ở đâu? Xi măng được xuất theo những dạng nào (bao, rời bằng xe bồn, dạng khác)? Ghi lại những thông tin in trên vỏ bao mà em đọc được. Khâu đóng bao và bốc xếp làm bằng tay hay bằng máy?",
+   "an": true
+  },
+  "t4-b3-hoi": {
+   "id": "t4-b3-hoi",
+   "loai": "tu_luan",
+   "de": "Hỏi được gì: trạm đang xuất những loại xi măng nào, các loại khác nhau ở điểm gì (tỉ lệ clinker, loại phụ gia, độ mịn)? Xi măng lưu trong silô và trong bao được bao lâu?",
+   "an": true
+  },
+  "t4-b3-gt": {
+   "id": "t4-b3-gt",
+   "loai": "tu_luan",
+   "de": "Giải thích: vì sao xi măng phải chứa trong silô kín và bao phải chống ẩm? Dựa vào buổi 3, mục 4.3, loại xi măng nhiều phụ gia khoáng hợp với công trình nào hơn, loại ít phụ gia hợp với công trình nào hơn?",
+   "an": true
+  },
+  "t4-b4-thay": {
+   "id": "t4-b4-thay",
+   "loai": "tu_luan",
+   "de": "Thấy gì: phòng có những thiết bị và phép thử nào (phân tích thành phần hoá, độ mịn, thời gian ninh kết, cường độ nén, phép thử khác)? Mẫu thử cường độ trông ra sao, được bảo dưỡng ở đâu?",
+   "an": true
+  },
+  "t4-b4-hoi": {
+   "id": "t4-b4-hoi",
+   "loai": "tu_luan",
+   "de": "Hỏi được gì: mẫu được lấy ở những điểm nào trên dây chuyền, bao lâu một lần? Chỉ tiêu nào được đo nhanh để chỉnh máy nghiền ngay, chỉ tiêu nào phải chờ nhiều ngày? Khi một chỉ tiêu lệch, trạm chỉnh gì?",
+   "an": true
+  },
+  "t4-b4-gt": {
+   "id": "t4-b4-gt",
+   "loai": "tu_luan",
+   "de": "Giải thích: chọn hai phép thử em thấy và nói mỗi phép thử kiểm soát điều gì đã học ở buổi 1–3 (ví dụ SO₃ và thời gian ninh kết với C3A; cường độ 28 ngày với C3S, C2S).",
+   "an": true
+  },
+  "t4-b5-thay": {
+   "id": "t4-b5-thay",
+   "loai": "tu_luan",
+   "de": "Thấy gì: thiết bị lọc bụi đặt ở những điểm nào của trạm (kho, điểm đổ liệu, máy nghiền, silô, đóng bao)? Em có thấy bụi ở đâu không? Ghi lại những biện pháp khác về môi trường mà em thấy (che chắn, tưới nước, cây xanh, biển báo tiếng ồn).",
+   "an": true
+  },
+  "t4-b5-hoi": {
+   "id": "t4-b5-hoi",
+   "loai": "tu_luan",
+   "de": "Hỏi được gì: trạm dùng loại lọc bụi nào (túi vải, tĩnh điện)? Bụi thu được đi đâu? Ngoài bụi, trạm còn phải theo dõi những chỉ tiêu môi trường nào (tiếng ồn, nước thải, điện năng)?",
+   "an": true
+  },
+  "t4-b5-gt": {
+   "id": "t4-b5-gt",
+   "loai": "tu_luan",
+   "de": "Giải thích: vì sao trạm nghiền có vấn đề bụi nhưng không có vấn đề NOₓ, SO₂ như nhà máy có lò nung (buổi 2, mục 7)? So với lò nung, phát thải CO₂ liên quan đến trạm nghiền đến từ đâu?",
+   "an": true
+  },
+  "t4-b6-cauhoi": {
+   "id": "t4-b6-cauhoi",
+   "loai": "tu_luan",
+   "de": "Ba câu hỏi nhóm chuẩn bị cho kĩ sư (đánh số 1, 2, 3; ghi tên đề tài của nhóm ở dòng đầu).",
+   "an": true
+  },
+  "t4-b6-traloi": {
+   "id": "t4-b6-traloi",
+   "loai": "tu_luan",
+   "de": "Sau buổi tham quan: câu trả lời của kĩ sư cho từng câu hỏi (ghi sát lời kĩ sư), kèm một nhận xét của nhóm: câu trả lời đó giúp gì cho đề tài?",
+   "an": true
+  },
+  "t4-b7-sodo": {
+   "id": "t4-b7-sodo",
+   "loai": "tu_luan",
+   "de": "Viết sơ đồ dòng vật liệu của trạm bằng chữ và mũi tên (ví dụ: kho clinker → cân → …), ghi dưới mỗi công đoạn một mục của buổi 1–3 liên quan.",
+   "an": true
+  },
+  "t4-b7-khac": {
+   "id": "t4-b7-khac",
+   "loai": "tu_luan",
+   "de": "Nêu một điều ở trạm đúng như đã học, một điều khác với hình dung của em sau buổi 1–3, và một điều em vẫn chưa giải thích được.",
+   "an": true
+  }
+ }
+}
