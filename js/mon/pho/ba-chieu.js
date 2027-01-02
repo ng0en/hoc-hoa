@@ -23,7 +23,7 @@ export async function gan3D(g, { pt: id, che = 'phep', lop, gon = false, laKhoa 
   if (gon) cv.style.touchAction = 'pan-y'; // trong bài đọc: vuốt dọc vẫn cuộn trang
   const Rm = Math.max(...pt.nt.map(a => Math.hypot(...a[1])));
   const phang = k => pt.nt.every(a => Math.abs(a[1][k]) < .01) && !pt.thang;
-  let cam = nhan(quay([1, 0, 0], phang(2) ? -.8 : -1.25), quay([0, 0, 1], phang(0) ? -1.15 : -.55)); // z hướng lên; phân tử phẳng thì nhìn vào mặt phân tử
+  let cam = nhan(quay([1, 0, 0], pt.nhin?.[0] ?? (phang(2) ? -.8 : -1.25)), quay([0, 0, 1], pt.nhin?.[1] ?? (phang(0) ? -1.15 : -.55))); // z hướng lên; phân tử phẳng thì nhìn vào mặt phân tử
   let M = I3, chay = null, yt = null, lichSu = [], so = true, muiTen = true, md = 0, tp = 0, dao = !giamCD, t0 = performance.now(), thay = true, raf = 0, huy = false;
 
   /* ---------- Vẽ ---------- */
@@ -119,7 +119,7 @@ export async function gan3D(g, { pt: id, che = 'phep', lop, gon = false, laKhoa 
   function dungDK() {
     if (che === 'phep') {
       const thu = lop?.length ? (pt.thu || []).filter(x => lop.includes(x.ten)) : pt.thu || [];
-      const nut = [...lopHien.flat(), ...thu.map(x => ({ ...x, loai: 'C', truc: [0, 0, 1], goc: 90, n: 4, k: 1 }))];
+      const nut = [...lopHien.flat(), ...thu.map(x => ({ loai: 'C', truc: [0, 0, 1], goc: 90, n: 4, k: 1, ...x }))];
       dk.innerHTML = `${lopHien.map(L => `<div class="lop"><span class="mo">${esc(L[0].nhanLop)}</span>${L.length > 9 ? `<select data-l aria-label="Chọn phép trong lớp ${esc(L[0].nhanLop)}"><option value="">chọn phép…</option>${L.map(o => `<option>${esc(o.ten)}</option>`).join('')}</select>` : L.map(nutPhep).join('')}</div>`).join('')}
         ${thu.length ? `<div class="lop"><span class="mo">Thử</span>${thu.map(nutPhep).join('')}</div>` : ''}
         <div class="tt" aria-live="polite"></div><div class="hang"><button type="button" class="phu gon" data-dau>Về ban đầu</button><label class="nho"><input type="checkbox" data-so checked>Đánh số nguyên tử</label></div>`;

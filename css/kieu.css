@@ -189,3 +189,5 @@ figure.hinh3d{border:1px solid var(--vien);border-radius:12px;padding:14px;backg
 .pho-do .pd-khung{margin-bottom:8px}.pho-do .pd-lua{margin-bottom:10px}
 .mp-kt{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:end;border-top:1px solid var(--vien);padding-top:10px;margin:10px 0}.mp-kt label{display:grid;gap:4px;font-size:.9rem;font-weight:500;flex:1 1 220px;max-width:380px}.mp-kt input{min-height:42px;box-sizing:border-box;width:100%;padding:6px 10px;border:1.5px solid var(--vien);border-radius:8px;background:var(--mat);color:var(--muc);font:inherit}.mp-kt .mp-nut{min-height:42px}.mp-kt p{flex:1 0 100%;margin:0}.mp-kt p:empty{display:none}
 .mp-ba{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:8px}.pho-do canvas{display:block;width:100%}
+/* Kí hiệu đối xứng (js/mon/pho/ki-hieu.js): số mũ thẳng trên chỉ số */
+.kh-chong{display:inline-grid;justify-items:start}.kh-chong>*{grid-area:1/1}.kh-chong>:last-child{position:relative;top:-.16em}.kh-an{display:none}sub.kh{font-size:.68em;vertical-align:-.17em}

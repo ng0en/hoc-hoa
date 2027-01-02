@@ -197,10 +197,10 @@ const S4z = nhan(sig([0, 0, 1]), Cz(4)), S6z = nhan(sig([0, 0, 1]), Cz(6));
 const hh = den(52.25, 0.96), nf = den(66, 1.4);
 export const PHANTU = [
   { id: 'h2o', ten: 'H₂O', nhom: 'C2v', sinh: [Cz(2), sig([0, 1, 0])], nt: [['O', [0, 0, 0.2]], ['H', [0, hh[0], 0.2 - hh[1]]], ['H', [0, -hh[0], 0.2 - hh[1]]]], lk: sao(2) },
-  { id: 'nh3', ten: 'NH₃', nhom: 'C3v', khoa: '1', sinh: [Cz(3), sig([0, 1, 0])], nt: [['N', [0, 0, 0.25]], ...vong('H', 3, 0.94, -0.13)], lk: sao(3) },
+  { id: 'nh3', ten: 'NH₃', nhom: 'C3v', khoa: '1', nhin: [-.75, .25], sinh: [Cz(3), sig([0, 1, 0])], nt: [['N', [0, 0, 0.25]], ...vong('H', 3, 0.94, -0.13)], lk: sao(3) },
   { id: 'bf3', ten: 'BF₃', nhom: 'D3h', khoa: '1', sinh: [Cz(3), C2x, sig([0, 0, 1])], nt: [['B', [0, 0, 0]], ...vong('F', 3, 1.31)], lk: sao(3) },
   { id: 'ch4', ten: 'CH₄', nhom: 'Td', khoa: '1', sinh: [quay([1, 1, 1], 2 * PI / 3), Cz(2), sig([1, -1, 0])], nt: [['C', [0, 0, 0]], ...[[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]].map(v => ['H', v.map(x => x * 0.63)])], lk: sao(4),
-    thu: [{ ten: 'C₄', M: Cz(4), loi: 'Các H không trùng vị trí ban đầu: trục z không phải trục C₄.' }] },
+    thu: [{ ten: 'C₄', M: Cz(4), loi: 'Các H không trùng vị trí ban đầu: trục z không phải trục C₄.' }, { ten: 'σh', loai: 's', M: sig([0, 0, 1]), loi: 'Các H không trùng vị trí ban đầu: mặt xy không phải mặt gương của CH₄.' }] },
   { id: 'ptcl4', ten: '[PtCl₄]²⁻', nhom: 'D4h', khoa: '1', sinh: [Cz(4), C2x, AM], nt: [['Pt', [0, 0, 0]], ...vong('Cl', 4, 2.3)], lk: sao(4) },
   { id: 'pf5', ten: 'PF₅', nhom: 'D3h', sinh: [Cz(3), C2x, sig([0, 0, 1])], nt: [['P', [0, 0, 0]], ...vong('F', 3, 1.53), ['F', [0, 0, 1.58]], ['F', [0, 0, -1.58]]], lk: sao(5) },
   { id: 'sf6', ten: 'SF₆', nhom: 'Oh', khoa: '1', sinh: [Cz(4), quay([1, 1, 1], 2 * PI / 3), AM], nt: [['S', [0, 0, 0]], ...[[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]].map(v => ['F', v.map(x => x * 1.56)])], lk: sao(6) },
@@ -214,7 +214,8 @@ export const PHANTU = [
   { id: 'co-en3', ten: '[Co(en)₃]³⁺', nhom: 'D3', chiPhep: true, ghiChu: 'Không vẽ các nguyên tử H.', sinh: [Cz(3), C2x],
     nt: [['Co', [0, 0, 0]], ...vong('N', 3, 1.6, 1.13, 30), ...vong('N', 3, 1.6, -1.13, -30), ...vong('C', 3, 2.66, 0.69, 6), ...vong('C', 3, 2.66, -0.69, -6)],
     lk: [...sao(6), ...[0, 1, 2].flatMap(i => [[1 + i, 7 + i], [4 + i, 10 + i], [7 + i, 10 + i]])] },
-  { id: 'allene', ten: 'Allene, C₃H₄', nhom: 'D2d', chiPhep: true, sinh: [S4z, quay([1, 1, 0], PI)], nt: [['C', [0, 0, 0]], ['C', [0, 0, 1.31]], ['C', [0, 0, -1.31]], ['H', [0.93, 0, 1.87]], ['H', [-0.93, 0, 1.87]], ['H', [0, 0.93, -1.87]], ['H', [0, -0.93, -1.87]]], lk: [[0, 1], [0, 2], [1, 3], [1, 4], [2, 5], [2, 6]] },
+  { id: 'allene', ten: 'Allene, C₃H₄', nhom: 'D2d', chiPhep: true, sinh: [S4z, quay([1, 1, 0], PI)], nt: [['C', [0, 0, 0]], ['C', [0, 0, 1.31]], ['C', [0, 0, -1.31]], ['H', [0.93, 0, 1.87]], ['H', [-0.93, 0, 1.87]], ['H', [0, 0.93, -1.87]], ['H', [0, -0.93, -1.87]]], lk: [[0, 1], [0, 2], [1, 3], [1, 4], [2, 5], [2, 6]],
+    thu: [{ ten: 'C₄', M: Cz(4), loi: 'Mới quay 90°: bốn H rơi vào chỗ trống. Bấm tiếp σh để làm bước còn lại.' }, { ten: 'σh', loai: 's', M: sig([0, 0, 1]), loi: 'Mới soi gương: bốn H rơi vào chỗ trống. Bấm tiếp C₄ để làm bước còn lại.' }] },
   { id: 'ethane', ten: 'C₂H₆ so le', nhom: 'D3d', chiPhep: true, an: '1', sinh: [S6z, quay([0, 1, 0], PI)], nt: [['C', [0, 0, 0.77]], ['C', [0, 0, -0.77]], ...vong('H', 3, 1.02, 1.16), ...vong('H', 3, 1.02, -1.16, 60)], lk: [[0, 1], [0, 2], [0, 3], [0, 4], [1, 5], [1, 6], [1, 7]] },
   { id: 'benzene', ten: 'C₆H₆', nhom: 'D6h', chiPhep: true, sinh: [Cz(6), C2x, AM], nt: [...vong('C', 6, 1.39), ...vong('H', 6, 2.48)], lk: [...Array(6).keys()].flatMap(i => [[i, (i + 1) % 6], [i, i + 6]]) },
   { id: 'h2o2', ten: 'H₂O₂', nhom: 'C2', chiPhep: true, sinh: [Cz(2)], nt: [['O', [0.73, 0, 0]], ['O', [-0.73, 0, 0]], ['H', [0.9, 0.78, 0.52]], ['H', [-0.9, -0.78, 0.52]]], lk: [[0, 1], [0, 2], [1, 3]] },

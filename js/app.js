@@ -316,6 +316,7 @@ async function dinhTuyen() {
   } catch (e) { console.error(e); ra = h('div', {}, h('h1', {}, 'Chưa tải được trang'), h('p', {}, 'Kiểm tra kết nối mạng rồi tải lại trang.'), h('a', { href: '#/' }, 'Về trang chủ')); }
   if (l !== luot) return;
   chinh.replaceChildren(...[ra].flat(3).filter(Boolean));
+  import('./mon/pho/ki-hieu.js').then(m => M()?.id === 'pho' ? m.ganKiHieu(chinh) : m.thoiKiHieu());
   sauKhiGan.forEach(f => f());
   document.title = (chinh.querySelector('h1')?.textContent || 'Trang') + ' | ' + TEN_WEB;
   scrollTo(0, 0);
