@@ -90,32 +90,32 @@
        "ma": "1",
        "muc": null,
        "ten": "",
-       "html": "<p><strong>Đọc bản thảo của nhóm bạn.</strong></p>\n<div data-cau=\"t12-b1-tomtat\"></div>\n<div data-cau=\"t12-b1-coso\"></div>\n",
-       "cau": "t12-b1-coso"
+       "html": "<p><strong>Đọc bản thảo của nhóm bạn.</strong></p>\n<div data-cau=\"t14-b1-tomtat\"></div>\n<div data-cau=\"t14-b1-coso\"></div>\n",
+       "cau": "t14-b1-coso"
       },
       {
        "id": "t14-b2",
        "ma": "2",
        "muc": null,
        "ten": "",
-       "html": "<p><strong>Câu hỏi phản biện.</strong> Nhóm phản biện có 5 phút hỏi trước cả lớp.</p>\n<div data-cau=\"t12-b2-cauhoi\"></div>\n",
-       "cau": "t12-b2-cauhoi"
+       "html": "<p><strong>Câu hỏi phản biện.</strong> Nhóm phản biện có 5 phút hỏi trước cả lớp.</p>\n<div data-cau=\"t14-b2-cauhoi\"></div>\n",
+       "cau": "t14-b2-cauhoi"
       },
       {
        "id": "t14-b3",
        "ma": "3",
        "muc": null,
        "ten": "",
-       "html": "<p><strong>Sau phần hỏi đáp.</strong></p>\n<div data-cau=\"t12-b3-traloi\"></div>\n<div data-cau=\"t12-b3-khathi\"></div>\n",
-       "cau": "t12-b3-khathi"
+       "html": "<p><strong>Sau phần hỏi đáp.</strong></p>\n<div data-cau=\"t14-b3-traloi\"></div>\n<div data-cau=\"t14-b3-khathi\"></div>\n",
+       "cau": "t14-b3-khathi"
       },
       {
        "id": "t14-b4",
        "ma": "4",
        "muc": null,
        "ten": "",
-       "html": "<p><strong>Dành cho mọi sinh viên dự buổi.</strong></p>\n<div data-cau=\"t12-b4-hocduoc\"></div>\n<div data-cau=\"t12-b4-lienhe\"></div>\n",
-       "cau": "t12-b4-lienhe"
+       "html": "<p><strong>Dành cho mọi sinh viên dự buổi.</strong></p>\n<div data-cau=\"t14-b4-hocduoc\"></div>\n<div data-cau=\"t14-b4-lienhe\"></div>\n",
+       "cau": "t14-b4-lienhe"
       }
      ]
     }
@@ -123,44 +123,44 @@
   }
  ],
  "cau": {
-  "t12-b1-tomtat": {
-   "id": "t12-b1-tomtat",
+  "t14-b1-tomtat": {
+   "id": "t14-b1-tomtat",
    "loai": "tu_luan",
    "de": "Ghi số nhóm của em, số nhóm và đề tài của nhóm được phản biện. Tóm tắt trong 3–4 câu: cơ sở được chọn, công đoạn được đề xuất điều chỉnh, và lợi ích mà nhóm bạn nêu ra.",
    "an": true
   },
-  "t12-b1-coso": {
-   "id": "t12-b1-coso",
+  "t14-b1-coso": {
+   "id": "t14-b1-coso",
    "loai": "tu_luan",
    "de": "Cơ sở hoá học và tính toán của đề xuất là gì (phản ứng, công thức, số liệu)? Em đã kiểm lại phép tính nào, kết quả có khớp không? Số liệu nào là giả định, số liệu nào có nguồn?",
    "an": true
   },
-  "t12-b2-cauhoi": {
-   "id": "t12-b2-cauhoi",
+  "t14-b2-cauhoi": {
+   "id": "t14-b2-cauhoi",
    "loai": "tu_luan",
    "de": "Viết các câu hỏi nhóm em sẽ hỏi, xếp theo thứ tự ưu tiên. Với mỗi câu, ghi một dòng: vì sao câu hỏi này quan trọng với tính đúng đắn hoặc tính khả thi của đề xuất?",
    "an": true
   },
-  "t12-b3-traloi": {
-   "id": "t12-b3-traloi",
+  "t14-b3-traloi": {
+   "id": "t14-b3-traloi",
    "loai": "tu_luan",
    "de": "Ghi lại câu trả lời của nhóm trình bày cho từng câu hỏi của nhóm em. Câu trả lời nào thuyết phục, câu nào chưa? Vì sao?",
    "an": true
   },
-  "t12-b3-khathi": {
-   "id": "t12-b3-khathi",
+  "t14-b3-khathi": {
+   "id": "t14-b3-khathi",
    "loai": "tu_luan",
    "de": "Trả lời câu hỏi của buổi cho đề tài này: đề xuất có khả thi ở cơ sở cụ thể mà nhóm bạn chọn không? Nêu một điểm mạnh nhất và một điều nhóm bạn nên bổ sung.",
    "an": true
   },
-  "t12-b4-hocduoc": {
-   "id": "t12-b4-hocduoc",
+  "t14-b4-hocduoc": {
+   "id": "t14-b4-hocduoc",
    "loai": "tu_luan",
    "de": "Với mỗi nhóm trình bày trong buổi (trừ nhóm em): ghi một điều em học được và một câu hỏi em muốn hỏi thêm.",
    "an": true
   },
-  "t12-b4-lienhe": {
-   "id": "t12-b4-lienhe",
+  "t14-b4-lienhe": {
+   "id": "t14-b4-lienhe",
    "loai": "tu_luan",
    "de": "Chọn một đề tài trong buổi và nối với một mục lí thuyết hoặc một kết quả thực hành của lớp: mục nào, liên hệ thế nào?",
    "an": true
