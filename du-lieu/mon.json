@@ -112,7 +112,11 @@
     "cauHoi": null,
     "loai": "on-tap",
     "doc": null,
-    "coLiThuyet": false,
+    "soMuc": 23,
+    "soBai": 26,
+    "soCauBT": 26,
+    "soVD": 6,
+    "coLiThuyet": true,
     "soCau": 0
    },
    {
