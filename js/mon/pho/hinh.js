@@ -1,6 +1,6 @@
 // Hình vẽ tĩnh trong bài đọc, chèn bằng [[hinh: tên | chú thích]].
 const CAM = '#c2410c', XANH = '#0d7a99', XAM = '#66777e', DEN = '#1f3038';
-const svg = (w, h, t, s) => `<svg viewBox="0 0 ${w} ${h}" style="margin:auto;max-width:${w}px;min-width:${Math.min(w, 560)}px" role="img" aria-label="${t}" font-family="system-ui, sans-serif" font-size="15" fill="${DEN}">${s}</svg>`;
+const svg = (w, h, t, s) => `<svg viewBox="0 0 ${w} ${h}" style="margin:auto;max-width:${w}px;min-width:${Math.min(w, 560)}px" role="img" aria-label="${t}" font-family="'Ki hieu', system-ui, sans-serif" font-size="15" fill="${DEN}">${s}</svg>`;
 const chu = (x, y, t, k = '') => `<text x="${x}" y="${y}" text-anchor="middle" ${k}>${t}</text>`;
 const doan = (a, b, c, d, m, k = '') => `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${m}" ${k}/>`;
 const mui = (x1, y1, x2, y2, m, w = 2.5, k = '') => { const g = Math.atan2(y2 - y1, x2 - x1), f = (d, a) => `${(x2 - d * Math.cos(g + a)).toFixed(1)},${(y2 - d * Math.sin(g + a)).toFixed(1)}`; return doan(x1, y1, (x2 - 6 * Math.cos(g)).toFixed(1), (y2 - 6 * Math.sin(g)).toFixed(1), m, `stroke-width="${w}" ${k}`) + `<polygon points="${x2},${y2} ${f(10, .45)} ${f(10, -.45)}" fill="${m}"/>`; };
@@ -288,7 +288,7 @@ function t5VungCam() {
 
 // Đồ thị Tauc minh hoạ (sơ đồ định tính, không theo số liệu của chất nào)
 function t5Tauc() {
-  const X = e => 80 + (e - 2) * 380, Y = v => 250 - v * 190, f = e => .02 + (e > 2.5 ? (e - 2.5) * 1.55 : 0) + .05 * Math.exp(-((e - 2.5) ** 2) / .004) * (e <= 2.5 ? 1 : .2), p = [];
+  const X = e => 80 + (e - 2) * 380, Y = v => 250 - v * 190, f = e => .02 + 1.55 * .025 * Math.log(1 + Math.exp((e - 2.5) / .025)), p = [];
   for (let e = 2; e <= 3.1001; e += .01) p.push(`${X(e).toFixed(1)} ${Y(Math.min(f(e), 1)).toFixed(1)}`);
   return svg(600, 320, 'Đồ thị Tauc: ngoại suy đoạn thẳng xuống trục hoành để tìm Eg',
     doan(80, 250, 540, 250, XAM) + doan(80, 250, 80, 40, XAM) + chu(70, 34, '(F(R)·hν)ⁿ', 'font-size="13.5"') + chu(520, 274, 'hν / eV', 'font-size="13.5"')
@@ -395,7 +395,7 @@ function t6TanabeSugano(n, cb, tuDo) {
   truc += td.map(l => t6Chu(X0 - 38, l.y, l.t, 'end', `font-size="12.5" fill="${XAM}"`)).join('');
   return svg(650, 480, `Giản đồ Tanabe–Sugano của cấu hình d${n} trong trường bát diện, vẽ từ tính toán`,
     truc + s + chu((X0 + X1) / 2, Y0 + 44, 'Δo / B', 'font-size="14"') + `<text transform="translate(18 ${(Y0 + Y1) / 2}) rotate(-90)" text-anchor="middle" font-size="14">E / B</text>`
-    + t6Chu(X0 + 10, Y1 + 18, `d${'⁰¹²³⁴⁵⁶⁷⁸⁹'[n]}, C/B = ${String(cb).replace('.', ',')}`, 'start', 'font-size="13.5" font-weight="600"'));
+    + t6Chu(X1 - 10, Y0 - 24, `d${'⁰¹²³⁴⁵⁶⁷⁸⁹'[n]}, C/B = ${String(cb).replace('.', ',')}`, 'end', 'font-size="13.5" font-weight="600"'));
 }
 const t6TSd2 = () => t6TanabeSugano(2, 4.42, [['³F', 0], ['¹D', 5 + 2 * 4.42], ['³P', 15], ['¹G', 12 + 2 * 4.42], ['¹S', 22 + 7 * 4.42]]);
 const t6TSd3 = () => t6TanabeSugano(3, 4.5, [['⁴F', 0], ['⁴P', 15], ['²G', 4 + 3 * 4.5], ['²H, ²P', 9 + 3 * 4.5], ['²D', 20 + 5 * 4.5 - Math.sqrt(193 + 8 * 4.5 + 4 * 4.5 ** 2)], ['²F', 24 + 3 * 4.5]]);
@@ -434,7 +434,7 @@ function t6OrgelF() {
     + t6Chu(x(DM) + 8, y(4) + 5, 'T₂g', 'start', 'font-weight="600"') + t6Chu(x(DM) + 8, y(T1(DM, -1)) + 5, 'T₁g(F)', 'start', `font-weight="600" fill="${CAM}"`)
     + t6Chu(x(-DM) - 8, y(T1(-DM, 1)) + 5, 'T₁g(P)', 'end', `font-weight="600" fill="${CAM}"`) + t6Chu(x(-DM) - 8, y(T1(-DM, -1)) + 5, 'T₁g(F)', 'end', `font-weight="600" fill="${CAM}"`)
     + t6Chu(x(-DM) - 8, y(-4) + 5, 'T₂g', 'end', 'font-weight="600"') + t6Chu(x(-DM) - 8, y(-24) + 5, 'A₂g', 'end', `font-weight="600" fill="${XANH}"`)
-    + t6Chu(x(1.2), y(-6 * 1.2) + 22, 'nếu không tương tác', 'middle', 'font-size="12" fill="#7d8e95"')
+    + t6Chu(x(1.05), y(-6 * 1.05) - 5, 'nếu không tương tác', 'start', 'font-size="12" fill="#7d8e95"')
     + mui(XC + 12, 398, x(DM), 398, XAM, 1.5) + mui(XC - 12, 398, x(-DM), 398, XAM, 1.5) + chu(XC, 403, '0', `font-size="13" fill="${XAM}"`)
     + chu(x(1.1), 390, 'Δ tăng', `font-size="13" fill="${XAM}"`) + chu(x(-1.1), 390, 'Δ tăng', `font-size="13" fill="${XAM}"`)
     + chu(x(1.1), 424, 'd², d⁷ bát diện;  d³, d⁸ tứ diện', 'font-size="13.5"') + chu(x(-1.1), 424, 'd³, d⁸ bát diện;  d², d⁷ tứ diện', 'font-size="13.5"')
